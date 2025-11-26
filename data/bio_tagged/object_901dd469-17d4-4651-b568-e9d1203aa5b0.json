@@ -1,0 +1,250 @@
+{
+  "id": 32179,
+  "annotations": [
+    {
+      "id": 3653,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 6,
+            "end": 33,
+            "text": "ថ្ងៃទី១២ ខែមិថុនា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "566ec84f-5b59-4163-832e-262b1478f6f5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 37,
+            "end": 52,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "359fdb5e-3377-4e58-9d98-9a84abd33172",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 104,
+            "end": 115,
+            "text": "ជំងឺ ផ្តាសាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3231129f-d9b9-43ac-ac39-dd3f280242fa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "b612400f-6aa4-40e8-a0f2-657d6e8f16b7",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 119,
+            "end": 130,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7Y7YnFa89l",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.294508Z",
+      "updated_at": "2025-07-10T07:47:12.294511Z",
+      "draft_created_at": null,
+      "lead_time": 6.0,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "ff560ce5-1ed6-4547-99e4-627736dea24e",
+      "import_id": 1575,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32179,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "901dd469-17d4-4651-b568-e9d1203aa5b0",
+    "title": "ក្រសួងសុខាភិបាល ចេញសេចក្តីប្រកាសព័ត៌មាន ស្តីពីការបង្ការការកើនឡើងនូវជំងឺផ្តាសាយ និងជំងឺកូវីដ១៩",
+    "content": "នៅរសៀលថ្ងៃទី១២ ខែមិថុនា ឆ្នាំ២០២៤នេះ ក្រសួងសុខាភិបាល ចេញសេចក្តីប្រកាសព័ត៌មាន ស្តីពីការបង្ការការកើនឡើងនូវជំងឺផ្តាសាយ និងជំងឺកូវីដ១៩។",
+    "datetime": "2024-06-13T01:30:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/344462-2024-06-12-11-30-16.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.943226Z",
+  "updated_at": "2025-07-10T07:47:11.943229Z",
+  "inner_id": 123,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "នៅរសៀលថ្ងៃទី១២ ខែមិថុនា ឆ្នាំ២០២៤នេះ ក្រសួងសុខាភិបាល ចេញសេចក្តីប្រកាសព័ត៌មាន ស្តីពីការបង្ការការកើនឡើងនូវជំងឺផ្តាសាយ និងជំងឺកូវីដ១៩។",
+      "tokens": [
+        "នៅ",
+        "រសៀល",
+        "ថ្ងៃទី",
+        "១២",
+        " ",
+        "ខែមិថុនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ចេញ",
+        "សេចក្តីប្រកាស",
+        "ព័ត៌មាន",
+        " ",
+        "ស្តីពី",
+        "ការបង្ការ",
+        "ការកើនឡើង",
+        "នូវ",
+        "ជំងឺ",
+        "ផ្តាសាយ",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

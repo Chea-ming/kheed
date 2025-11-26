@@ -1,0 +1,4574 @@
+{
+  "id": 32064,
+  "annotations": [
+    {
+      "id": 3538,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 267,
+            "end": 287,
+            "text": "ជំងឺរលាកស្បែក atopic",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b594c88b-e795-4ad6-95c7-f56c9d68320b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3601,
+            "end": 3619,
+            "text": "atopic dermatitis​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "mZKKPJuloy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2185,
+            "end": 2202,
+            "text": "ជំងឺ ទឹកនោម ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4691f21b-5531-4db1-a0ef-89f9b98b30fb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 84,
+            "end": 101,
+            "text": "ទីក្រុង Guangzhou",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "hoobLpxMpv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 239,
+            "end": 256,
+            "text": "atopic dermatitis",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "NHJhkU-LBQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 624,
+            "end": 641,
+            "text": "atopic dermatitis",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "zUF57rcNKd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 917,
+            "end": 932,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3f0d7a7d-82c0-43bb-a193-36c4e90d8ca1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1265,
+            "end": 1280,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f2eb7bae-d7f7-407f-88c6-0c1c7f8ef013",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1369,
+            "end": 1384,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bd569bc1-fd31-4fb0-9b1d-dd0d0c57f748",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1504,
+            "end": 1519,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "80536496-c7f4-43e1-a14b-6dabb0adc4c4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1564,
+            "end": 1579,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "99026a91-c046-45a5-9122-6e2aa39ae920",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1749,
+            "end": 1764,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f882098a-1a33-494e-9ca2-5fad7164d43b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1803,
+            "end": 1818,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "19a12954-5bbc-4479-b275-2a4466ae964a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2027,
+            "end": 2042,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1cb2782f-8262-4207-b972-af908612f0ec",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2083,
+            "end": 2098,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "23dd641a-07fe-4b0d-8a42-0f8713efd6ee",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2449,
+            "end": 2464,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "eaff0caa-8955-41e9-962d-b13b9d203854",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2621,
+            "end": 2636,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "57239a13-a523-4dde-8277-2331e70bfa34",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2801,
+            "end": 2816,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5586ea23-d172-4a6f-a70e-40e7df5a2b4d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2822,
+            "end": 2837,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "23a25aa1-a1b7-4e66-887d-9c546dbf8667",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2973,
+            "end": 2988,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bad558cc-29c4-465f-af34-4a63b9b51859",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3356,
+            "end": 3371,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4b162b41-df64-48f1-8c63-c29ab2567199",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3392,
+            "end": 3407,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "535e74ba-9baa-437e-90d2-c402ae920682",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3419,
+            "end": 3434,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aa734162-b98f-4ba1-bf25-47a072154599",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 225,
+            "end": 238,
+            "text": "ជំងឺរលាកស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "70480772-2888-41c8-8e0e-bd850d8bbfed",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 604,
+            "end": 617,
+            "text": "ជំងឺរលាកស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "24ae9744-4cfa-4ad0-9ca8-1d9fd16c47a9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3581,
+            "end": 3594,
+            "text": "ជំងឺរលាកស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0da3c68b-9b46-4d84-b304-0479660f75c2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 298,
+            "end": 310,
+            "text": "រមាស់​ស្បែក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "74620e35-19c7-4c1d-b55c-948a2180e143",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1894,
+            "end": 1905,
+            "text": "ទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "47c8c03a-65f9-43b4-83ce-354c4d8ff7c9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2476,
+            "end": 2486,
+            "text": "មេរោគផ្សិត",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "b242b69c-75c9-413b-9cec-b387ece447a5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2531,
+            "end": 2541,
+            "text": "មេរោគផ្សិត",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "feb0b966-3345-43e9-af69-819cd43a08d2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2693,
+            "end": 2703,
+            "text": "មេរោគផ្សិត",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "7b7a696a-de66-46fc-babb-cb6121c7e6f2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 102,
+            "end": 111,
+            "text": "ប្រទេសចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "dbca378a-612a-404d-bfb0-993d5d839b40",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 187,
+            "end": 194,
+            "text": "សើស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "da37923f-e331-4a06-8191-5286b7c9d8aa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 32,
+            "end": 37,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "d4bbd586-357c-444c-877b-f0dd5088729a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 422,
+            "end": 427,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "33768eaa-1fbd-4c23-9302-72adcca0255b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 504,
+            "end": 509,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "e2c4bab5-a44a-4ea6-9559-8de84c1ec112",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1242,
+            "end": 1247,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "b9cc37e6-796a-4ce8-8ae6-b889efef99ad",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1830,
+            "end": 1835,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "0e0dde37-10c2-4537-b403-84b5b708218a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1844,
+            "end": 1849,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "c25c12f6-869d-4d3e-8354-007e4d691d65",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1999,
+            "end": 2004,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "e69c7cfc-c431-469a-ac96-e272337ce15c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2553,
+            "end": 2558,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "4c76bde5-d50c-481d-aff5-f7bbbba605be",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2646,
+            "end": 2651,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "47a77aba-f122-43bc-aefe-863ec32ef9e4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2678,
+            "end": 2683,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "15289787-196d-4c56-aeb2-622286070f69",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2756,
+            "end": 2761,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "9825d3b7-3dde-4565-aad8-6e8c7990bc44",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3024,
+            "end": 3029,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "5b07c00c-bedd-4fc6-8217-95b4f03b7d24",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3133,
+            "end": 3138,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "db8d2c84-6726-4e7d-af0e-829cdfdeb9db",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3305,
+            "end": 3310,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "18e153ca-6d4f-48de-bf7a-2fc2e4aadcff",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3337,
+            "end": 3342,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "95070d1e-97a1-4079-87f9-3774d6438109",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3499,
+            "end": 3504,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "1597111a-16e5-4fc1-b22d-d7605663930d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "9a1f9077-0621-417b-bed2-09db87a5eaa3",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2912,
+            "end": 2928,
+            "text": "osmotic diuresis",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "HJZF3dHWVA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "498c9821-d5b5-48c0-af50-4a0f6a663ab2",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 49,
+            "end": 55,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.964020Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.144827Z",
+      "updated_at": "2025-07-10T07:59:04.813594Z",
+      "draft_created_at": null,
+      "lead_time": 238.42,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "492c052a-cb4a-4349-a92f-b33ee70cd425",
+      "import_id": 1461,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32064,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "35be322c-0fe6-4c68-abcc-2820440d6c17",
+    "title": "​ជំងឺ​ស្បែកឬ​រមាស់លើ​រាង​កាយ ​ ​ក៏ជា​សញ្ញា​នៃ​ជំងឺ​ទឹកនោមផ្អែម មិនគួរមើលរំលង",
+    "content": "ដោយសារតែមិនមានរោគសញ្ញាអ្វីក្រៅពីរមាស់ស្បែក ស្រ្តីម្នាក់ឈ្មោះ Yang អាយុ ៥២ឆ្នាំ រស់នៅទីក្រុង Guangzhou ប្រទេសចិន បានប្រាប់គ្រូពេទ្យថា ស្ថានភាពនេះមានរយៈពេល ២ ខែ ហើយបានទៅជួបគ្រូពេទ្យជំនាញខាងសើស្បែកជាច្រើនដង។ គ្រូពេទ្យខ្លះថា វាជាជំងឺរលាកស្បែក atopic dermatitis ខ្លះថាវាជាជំងឺរលាកស្បែក atopic ។ ក្រៅ​ពី​រមាស់​ស្បែក អ្នកស្រី Yang បាន​បង្ហើប​ប្រាប់​គ្រូពេទ្យ​ថា នាង​ស្រក​ទម្ងន់​ច្រើន​ក្នុង​រយៈពេល ២ ខែ​កន្លង​មក​នេះ។ នាងជឿថា ស្បែករមាស់របស់នាង បណ្តាលឲ្យនាងមានបញ្ហាជាច្រើន ដែលនាំឲ្យបាត់បង់ចំណង់អាហារ និងគេងមិនលក់។ រមាស់តូចមួយនៅលើស្បែកដែលមានរយៈពេល ២ ខែដោយមិនមានភាពប្រសើរឡើង។ វេជ្ជបណ្ឌិតយល់ថាបញ្ហានេះមិនមែនគ្រាន់តែជាជំងឺរលាកស្បែកប្រភេទ atopic dermatitis នោះទេ។ តាម​ការ​ណែនាំ​របស់​វេជ្ជបណ្ឌិត អ្នកស្រី Yang បាន​ធ្វើ​តេស្ត​ឈាម​ជា​លើក​ដំបូង បើ​ទោះ​ជា​វា​គ្រាន់​តែ​ជា​ការ​ធ្វើ​តេស្ត​ធម្មតា​ក៏​ដោយ ក៏​បញ្ហា​ត្រូវ​បាន​រក​ឃើញ​យ៉ាង​ឆាប់​រហ័ស។ វេជ្ជបណ្ឌិតបាននិយាយថា កម្រិតជាតិស្ករក្នុងឈាមរបស់លោកស្រី Yang គឺខ្ពស់រហូតដល់ ១៤mmol/L ខណៈពេលដែលជំងឺទឹកនោមផ្អែមប្រភេទទី២ ត្រូវបានធ្វើរោគវិនិច្ឆ័យប្រសិនបើវាស្ថិតនៅកម្រិត ៧ mmol/L ។ អ្នកស្រី Yang មានការភ្ញាក់ផ្អើលយ៉ាងខ្លាំង។ ហេតុអ្វីបានជាជាតិស្ករក្នុងឈាមឡើងខ្ពស់ ប៉ុន្តែរាងកាយមិនមានរោគសញ្ញា? នាង​ហាក់​មិន​ជឿ​លទ្ធផល​តេស្ត​នេះ​ទេ ប៉ុន្តែ​វេជ្ជបណ្ឌិត​បាន​បញ្ជាក់​ថា នាង​មាន​សញ្ញា​ច្បាស់លាស់។ ទាំងនេះរួមបញ្ចូលការសម្រកទម្ងន់ និងរមាស់ស្បែក ដែលជាសញ្ញានៃជំងឺទឹកនោមផ្អែម ប៉ុន្តែមនុស្សជាច្រើនមិនអើពើនឹងពួកគេ។ នៅក្នុងក្រសែភ្នែករបស់មនុស្សជាច្រើន រោគសញ្ញាធម្មតានៃជំងឺទឹកនោមផ្អែមតែងតែត្រូវបានព្រមានដោយដោយសញ្ញា៣គឺ ញ៉ាំច្រើន ផឹកច្រើន នោមច្រើន​ ប៉ុន្តែវានៅតែស្រក់ទម្ងន់ដដែល។ ប៉ុន្តែតាមការពិត មិនមែនអ្នកជំងឺទឹកនោមផ្អែមទាំងអស់សុទ្ធតែមានរោគសញ្ញាធម្មតាបែបនេះទេ។ អ្នកជំងឺទឹកនោមផ្អែមខ្លះមិនជួបប្រទះរោគសញ្ញាទាំងនេះទាល់តែសោះ ឬគ្រាន់តែមានរោគសញ្ញានៃផលវិបាកនៃជំងឺដូចជា ភ្នែកមិនច្បាស់ ស្ពឹកដៃជើង ហើមជើង ឬការថយចុះទិន្នផលទឹកនោម។ ពួកគេបានរកឃើញដោយចៃដន្យថាពួកគេមានជំងឺទឹកនោមផ្អែមនៅពេលពួកគេទៅជួបគ្រូពេទ្យ។ ហេតុអ្វីបានជាជំងឺទឹកនោមផ្អែមធ្វើឲ្យស្បែករមាស់? តើ​ការ​រមាស់​ក្នុង​ករណី​អ្វីខ្លះ​ជា​សញ្ញា​ព្រមាន​នៃ​ជំងឺ​ទឹកនោមផ្អែម​? យោងតាមលោកវេជ្ជបណ្ឌិត Nguyen Xuan Quang (បណ្ឌិតសភាវេជ្ជសាស្ត្រយោធា) បានឲ្យដឹងថា ប្រសិនបើអ្នករមាស់ជើងយូរ ចូរប្រយ័ត្នចំពោះជំងឺទឹកនោមផ្អែម។ នៅពេលនិយាយអំពីការផ្លាស់ប្តូរជើងដោយសារតែជំងឺទឹកនោមផ្អែម រឿងដំបូងដែលគិតគឺដំបៅ។ ដូច្នេះ​តើ​អ្នក​ដឹង​ទេ​ថា​ហេតុ​អ្វី​បាន​ជា​របួស​តូច​នៅ​ជើង​អ្នក​ជំងឺ​ទឹកនោម​ផ្អែម​មិន​ដែល​ជា​សះស្បើយ​ទេ? មូលហេតុគឺជាតិស្ករក្នុងឈាមខ្ពស់នាំឲ្យភាពស៊ាំថយចុះ ហើយភាពស៊ាំនៃស្បែកក៏នឹងថយចុះផងដែរ។ សូម្បីតែមុខរបួសតូចមួយនឹងត្រូវបានវាយប្រហារដោយបាក់តេរីជាច្រើន។ គិតទៅ ក្រោមឥទ្ធិពលនៃបាក់តេរី តើមុខរបួសអាចជាសះស្បើយដោយរបៀបណា? ដូចគ្នានេះដែរ អ្នកជំងឺទឹកនោមផ្អែមគឺងាយនឹងឆ្លងមេរោគផ្សិតនៅជើងទាំងពីរ ដោយសារការថយចុះនៃភាពស៊ាំ។ ការឆ្លងមេរោគផ្សិតអាចបណ្តាលឲ្យរមាស់ជើង។ កាន់តែច្បាស់នៅថ្ងៃសើម ភ្លៀង ក្រចកជើងងាយប្រែពណ៌។ មិនមែនអ្នកជំងឺទឹកនោមផ្អែមទាំងអស់នឹងរមាស់ជើងនោះទេ។ មនុស្សមួយចំនួនមិនរមាស់ និងមិនមានមេរោគផ្សិតនៅលើជើងរបស់ពួកគេ។ លើកលែងតែជើង ប្រសិនបើអ្នកមានអារម្មណ៍រមាស់នៅតំបន់ផ្សេងទៀតនៃរាងកាយ សូមប្រយ័ត្នចំពោះជំងឺទឹកនោមផ្អែម។ អ្នកជំងឺទឹកនោមផ្អែមនឹងមានជាតិគ្លុយកូសក្នុងទឹកនោមដោយសារតែជាតិស្ករក្នុងឈាមឡើងខ្ពស់ ដែលនាំឲ្យកើត osmotic diuresis ។ ប្រសិនបើបរិមាណទឹកនោមដែលបញ្ចេញច្រើនពេក អ្នកជំងឺទឹកនោមផ្អែមនឹងខ្សោះជាតិទឹក ហើយស្បែកកាន់តែស្ងួត រមាស់កាន់តែខ្លាំង។ នេះ​គឺ​ស្រដៀង​នឹង​ការ​ងូត​ទឹក​ក្តៅ​ខ្លាំង​ពេក​ក្នុង​រដូវរងា​ដែល​នឹង​ធ្វើ​ឱ្យ​ស្បែក​កាន់តែ​រមាស់។ លើសពីនេះ ស្បែកក៏ជារបាំងទីមួយរបស់រាងកាយប្រឆាំងនឹងការលុកលុយរបស់អតិសុខុមប្រាណខាងក្រៅផងដែរ។ នៅពេលដែលភាពស៊ាំត្រូវបានកាត់បន្ថយ ស្បែកងាយនឹងឆ្លងបាក់តេរី។ នេះក៏អាចនាំឱ្យស្បែករមាស់ផងដែរ។ ការសិក្សាបង្ហាញថាការរមាស់ស្បែកចំពោះអ្នកជំងឺទឹកនោមផ្អែមគឺ ៧-៤៣% ខ្ពស់ជាងអ្នកជំងឺទឹកនោមផ្អែម ២.៧ ដង។អ្នកជំងឺទឹកនោមផ្អែមជាច្រើនប្រហែលជាមិនមានរោគសញ្ញា “3 ច្រើន 1 តិច” ធម្មតាទេ ប៉ុន្តែការរមាស់ស្បែកគឺជារោគសញ្ញាដំបូង។ ដូច្នេះហើយ អ្នកជំនាញបានណែនាំថា មនុស្សមិនគួរគិតថា វាជាជំងឺរលាកស្បែកប្រភេទ atopic dermatitis​ ធ្វើតេស្តឈាម និងពិនិត្យកម្រិតជាតិស្ករក្នុងឈាម ដើម្បីទទួលបានការធ្វើរោគវិនិច្ឆ័យត្រឹមត្រូវ និងទាន់ពេលវេលា៕",
+    "datetime": "2024-07-01T15:58:00+07:00",
+    "domain": "kampucheathmey.com",
+    "url": "https://www.kampucheathmey.com/health/729861"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.873993Z",
+  "updated_at": "2025-07-10T07:59:04.813594Z",
+  "inner_id": 8,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ដោយសារតែមិនមានរោគសញ្ញាអ្វីក្រៅពីរមាស់ស្បែក ស្រ្តីម្នាក់ឈ្មោះ Yang អាយុ ៥២ឆ្នាំ រស់នៅទីក្រុង Guangzhou ប្រទេសចិន បានប្រាប់គ្រូពេទ្យថា ស្ថានភាពនេះមានរយៈពេល ២ ខែ ហើយបានទៅជួបគ្រូពេទ្យជំនាញខាងសើស្បែកជាច្រើនដង។",
+      "tokens": [
+        "ដោយសារតែ",
+        "មិន",
+        "មាន",
+        "រោគសញ្ញា",
+        "អ្វី",
+        "ក្រៅពីរ",
+        "មាស់",
+        "ស្បែក",
+        " ",
+        "ស្រ្តី",
+        "ម្នាក់",
+        "ឈ្មោះ",
+        " ",
+        "Yang",
+        " ",
+        "អាយុ",
+        " ",
+        "៥២",
+        "ឆ្នាំ",
+        " ",
+        "រស់",
+        "នៅ",
+        "ទីក្រុង",
+        " ",
+        "Guangzhou",
+        " ",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "បាន",
+        "ប្រាប់",
+        "គ្រូពេទ្យ",
+        "ថា",
+        " ",
+        "ស្ថានភាព",
+        "នេះ",
+        "មាន",
+        "រយៈពេល",
+        " ",
+        "២",
+        " ",
+        "ខែ",
+        " ",
+        "ហើយ",
+        "បាន",
+        "ទៅ",
+        "ជួប",
+        "គ្រូពេទ្យ",
+        "ជំនាញ",
+        "ខាង",
+        "សើស្បែក",
+        "ជាច្រើន",
+        "ដង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គ្រូពេទ្យខ្លះថា វាជាជំងឺរលាកស្បែក atopic dermatitis ខ្លះថាវាជាជំងឺរលាកស្បែក atopic ។",
+      "tokens": [
+        "គ្រូពេទ្យ",
+        "ខ្លះ",
+        "ថា",
+        " ",
+        "វា",
+        "ជា",
+        "ជំងឺ",
+        "រលាក",
+        "ស្បែក",
+        " ",
+        "atopic",
+        " ",
+        "dermatitis",
+        " ",
+        "ខ្លះ",
+        "ថា",
+        "វា",
+        "ជា",
+        "ជំងឺ",
+        "រលាក",
+        "ស្បែក",
+        " ",
+        "atopic",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រៅ​ពី​រមាស់​ស្បែក អ្នកស្រី Yang បាន​បង្ហើប​ប្រាប់​គ្រូពេទ្យ​ថា នាង​ស្រក​ទម្ងន់​ច្រើន​ក្នុង​រយៈពេល ២ ខែ​កន្លង​មក​នេះ។",
+      "tokens": [
+        "ក្រៅពីរ",
+        "មាស់",
+        "ស្បែក",
+        " ",
+        "អ្នកស្រី",
+        " ",
+        "Yang",
+        " ",
+        "បាន",
+        "បង្ហើប",
+        "ប្រាប់",
+        "គ្រូពេទ្យ",
+        "ថា",
+        " ",
+        "នាង",
+        "ស្រក",
+        "ទម្ងន់",
+        "ច្រើន",
+        "ក្នុង",
+        "រយៈពេល",
+        " ",
+        "២",
+        " ",
+        "ខែ",
+        "កន្លងមក",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាងជឿថា ស្បែករមាស់របស់នាង បណ្តាលឲ្យនាងមានបញ្ហាជាច្រើន ដែលនាំឲ្យបាត់បង់ចំណង់អាហារ និងគេងមិនលក់។",
+      "tokens": [
+        "នាង",
+        "ជឿ",
+        "ថា",
+        " ",
+        "ស្បែក",
+        "រមាស់",
+        "របស់",
+        "នាង",
+        " ",
+        "បណ្តាលឲ្យ",
+        "នាង",
+        "មាន",
+        "បញ្ហា",
+        "ជាច្រើន",
+        " ",
+        "ដែល",
+        "នាំឲ្យ",
+        "បាត់បង់",
+        "ចំណង់",
+        "អាហារ",
+        " ",
+        "និង",
+        "គេង",
+        "មិន",
+        "លក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រមាស់តូចមួយនៅលើស្បែកដែលមានរយៈពេល ២ ខែដោយមិនមានភាពប្រសើរឡើង។",
+      "tokens": [
+        "រមាស់",
+        "តូច",
+        "មួយ",
+        "នៅលើ",
+        "ស្បែក",
+        "ដែល",
+        "មាន",
+        "រយៈពេល",
+        " ",
+        "២",
+        " ",
+        "ខែ",
+        "ដោយ",
+        "មិន",
+        "មាន",
+        "ភាពប្រសើរឡើង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វេជ្ជបណ្ឌិតយល់ថាបញ្ហានេះមិនមែនគ្រាន់តែជាជំងឺរលាកស្បែកប្រភេទ atopic dermatitis នោះទេ។",
+      "tokens": [
+        "វេជ្ជបណ្ឌិត",
+        "យល់",
+        "ថា",
+        "បញ្ហា",
+        "នេះ",
+        "មិន",
+        "មែន",
+        "គ្រាន់តែ",
+        "ជា",
+        "ជំងឺ",
+        "រលាក",
+        "ស្បែក",
+        "ប្រភេទ",
+        " ",
+        "atopic",
+        " ",
+        "dermatitis",
+        " ",
+        "នោះ",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាម​ការ​ណែនាំ​របស់​វេជ្ជបណ្ឌិត អ្នកស្រី Yang បាន​ធ្វើ​តេស្ត​ឈាម​ជា​លើក​ដំបូង បើ​ទោះ​ជា​វា​គ្រាន់​តែ​ជា​ការ​ធ្វើ​តេស្ត​ធម្មតា​ក៏​ដោយ ក៏​បញ្ហា​ត្រូវ​បាន​រក​ឃើញ​យ៉ាង​ឆាប់​រហ័ស។",
+      "tokens": [
+        "តាម",
+        "ការណែនាំ",
+        "របស់",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "អ្នកស្រី",
+        " ",
+        "Yang",
+        " ",
+        "បាន",
+        "ធ្វើតេស្ត",
+        "ឈាម",
+        "ជា",
+        "លើក",
+        "ដំបូង",
+        " ",
+        "បើ",
+        "ទោះជា",
+        "វា",
+        "គ្រាន់តែ",
+        "ជា",
+        "ការធ្វើតេស្ត",
+        "ធម្មតា",
+        "ក៏ដោយ",
+        " ",
+        "ក៏",
+        "បញ្ហា",
+        "ត្រូវបាន",
+        "រកឃើញ",
+        "យ៉ាង",
+        "ឆាប់រហ័ស",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វេជ្ជបណ្ឌិតបាននិយាយថា កម្រិតជាតិស្ករក្នុងឈាមរបស់លោកស្រី Yang គឺខ្ពស់រហូតដល់ ១៤mmol/L ខណៈពេលដែលជំងឺទឹកនោមផ្អែមប្រភេទទី២ ត្រូវបានធ្វើរោគវិនិច្ឆ័យប្រសិនបើវាស្ថិតនៅកម្រិត ៧ mmol/L ។",
+      "tokens": [
+        "វេជ្ជបណ្ឌិត",
+        "បាន",
+        "និយាយ",
+        "ថា",
+        " ",
+        "កម្រិត",
+        "ជាតិ",
+        "ស្ករ",
+        "ក្នុង",
+        "ឈាម",
+        "របស់",
+        "លោកស្រី",
+        " ",
+        "Yang",
+        " ",
+        "គឺ",
+        "ខ្ពស់",
+        "រហូតដល់",
+        " ",
+        "១៤mmol/L",
+        " ",
+        "ខណៈពេល",
+        "ដែល",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ប្រភេទ",
+        "ទី២",
+        " ",
+        "ត្រូវបាន",
+        "ធ្វើ",
+        "រោគវិនិច្ឆ័យ",
+        "ប្រសិនបើ",
+        "វា",
+        "ស្ថិត",
+        "នៅ",
+        "កម្រិត",
+        " ",
+        "៧",
+        " ",
+        "mmol/L",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកស្រី Yang មានការភ្ញាក់ផ្អើលយ៉ាងខ្លាំង។",
+      "tokens": [
+        "អ្នកស្រី",
+        " ",
+        "Yang",
+        " ",
+        "មាន",
+        "ការភ្ញាក់ផ្អើល",
+        "យ៉ាង",
+        "ខ្លាំង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ហេតុអ្វីបានជាជាតិស្ករក្នុងឈាមឡើងខ្ពស់ ប៉ុន្តែរាងកាយមិនមានរោគសញ្ញា?",
+      "tokens": [
+        "ហេតុ",
+        "អ្វី",
+        "បានជាជាតិ",
+        "ស្ករ",
+        "ក្នុង",
+        "ឈាម",
+        "ឡើង",
+        "ខ្ពស់",
+        " ",
+        "ប៉ុន្តែ",
+        "រាងកាយ",
+        "មិន",
+        "មាន",
+        "រោគសញ្ញា",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាង​ហាក់​មិន​ជឿ​លទ្ធផល​តេស្ត​នេះ​ទេ ប៉ុន្តែ​វេជ្ជបណ្ឌិត​បាន​បញ្ជាក់​ថា នាង​មាន​សញ្ញា​ច្បាស់លាស់។",
+      "tokens": [
+        "នាង",
+        "ហាក់",
+        "មិន",
+        "ជឿ",
+        "លទ្ធផល",
+        "តេស្ត",
+        "នេះ",
+        "ទេ",
+        " ",
+        "ប៉ុន្តែ",
+        "វេជ្ជបណ្ឌិត",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "នាង",
+        "មាន",
+        "សញ្ញា",
+        "ច្បាស់លាស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទាំងនេះរួមបញ្ចូលការសម្រកទម្ងន់ និងរមាស់ស្បែក ដែលជាសញ្ញានៃជំងឺទឹកនោមផ្អែម ប៉ុន្តែមនុស្សជាច្រើនមិនអើពើនឹងពួកគេ។",
+      "tokens": [
+        "ទាំង",
+        "នេះ",
+        "រួមបញ្ចូល",
+        "ការសម្រក",
+        "ទម្ងន់",
+        " ",
+        "និង",
+        "រមាស់",
+        "ស្បែក",
+        " ",
+        "ដែល",
+        "ជា",
+        "សញ្ញា",
+        "នៃ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ប៉ុន្តែ",
+        "មនុស្ស",
+        "ជាច្រើន",
+        "មិន",
+        "អើពើ",
+        "នឹង",
+        "ពួកគេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅក្នុងក្រសែភ្នែករបស់មនុស្សជាច្រើន រោគសញ្ញាធម្មតានៃជំងឺទឹកនោមផ្អែមតែងតែត្រូវបានព្រមានដោយដោយសញ្ញា៣គឺ ញ៉ាំច្រើន ផឹកច្រើន នោមច្រើន​ ប៉ុន្តែវានៅតែស្រក់ទម្ងន់ដដែល។",
+      "tokens": [
+        "នៅក្នុង",
+        "ក្រសែភ្នែក",
+        "របស់",
+        "មនុស្ស",
+        "ជាច្រើន",
+        " ",
+        "រោគសញ្ញា",
+        "ធម្មតា",
+        "នៃ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "តែងតែ",
+        "ត្រូវបាន",
+        "ព្រមាន",
+        "ដោយ",
+        "ដោយ",
+        "សញ្ញា",
+        "៣គឺ",
+        " ",
+        "ញ៉ាំ",
+        "ច្រើន",
+        " ",
+        "ផឹក",
+        "ច្រើន",
+        " ",
+        "នោម",
+        "ច្រើន",
+        " ",
+        "ប៉ុន្តែ",
+        "វា",
+        "នៅតែ",
+        "ស្រក់",
+        "ទម្ងន់",
+        "ដដែល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប៉ុន្តែតាមការពិត មិនមែនអ្នកជំងឺទឹកនោមផ្អែមទាំងអស់សុទ្ធតែមានរោគសញ្ញាធម្មតាបែបនេះទេ។",
+      "tokens": [
+        "ប៉ុន្តែ",
+        "តាម",
+        "ការពិត",
+        " ",
+        "មិន",
+        "មែន",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ទាំងអស់",
+        "សុទ្ធតែ",
+        "មាន",
+        "រោគសញ្ញា",
+        "ធម្មតា",
+        "បែប",
+        "នេះ",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកជំងឺទឹកនោមផ្អែមខ្លះមិនជួបប្រទះរោគសញ្ញាទាំងនេះទាល់តែសោះ ឬគ្រាន់តែមានរោគសញ្ញានៃផលវិបាកនៃជំងឺដូចជា ភ្នែកមិនច្បាស់ ស្ពឹកដៃជើង ហើមជើង ឬការថយចុះទិន្នផលទឹកនោម។",
+      "tokens": [
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ខ្លះ",
+        "មិន",
+        "ជួបប្រទះ",
+        "រោគសញ្ញា",
+        "ទាំង",
+        "នេះ",
+        "ទាល់តែសោះ",
+        " ",
+        "ឬ",
+        "គ្រាន់តែ",
+        "មាន",
+        "រោគសញ្ញា",
+        "នៃ",
+        "ផលវិបាក",
+        "នៃ",
+        "ជំងឺ",
+        "ដូចជា",
+        " ",
+        "ភ្នែក",
+        "មិន",
+        "ច្បាស់",
+        " ",
+        "ស្ពឹក",
+        "ដៃ",
+        "ជើង",
+        " ",
+        "ហើម",
+        "ជើង",
+        " ",
+        "ឬ",
+        "ការថយចុះ",
+        "ទិន្នផល",
+        "ទឹកនោម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពួកគេបានរកឃើញដោយចៃដន្យថាពួកគេមានជំងឺទឹកនោមផ្អែមនៅពេលពួកគេទៅជួបគ្រូពេទ្យ។",
+      "tokens": [
+        "ពួកគេ",
+        "បាន",
+        "រកឃើញ",
+        "ដោយ",
+        "ចៃដន្យ",
+        "ថា",
+        "ពួកគេ",
+        "មាន",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "នៅពេល",
+        "ពួកគេ",
+        "ទៅ",
+        "ជួប",
+        "គ្រូពេទ្យ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ហេតុអ្វីបានជាជំងឺទឹកនោមផ្អែមធ្វើឲ្យស្បែករមាស់?",
+      "tokens": [
+        "ហេតុ",
+        "អ្វី",
+        "បានជា",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ធ្វើឲ្យ",
+        "ស្បែក",
+        "រមាស់",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តើ​ការ​រមាស់​ក្នុង​ករណី​អ្វីខ្លះ​ជា​សញ្ញា​ព្រមាន​នៃ​ជំងឺ​ទឹកនោមផ្អែម​?",
+      "tokens": [
+        "តើ",
+        "ការរមាស់",
+        "ក្នុង",
+        "ករណី",
+        "អ្វី",
+        "ខ្លះ",
+        "ជា",
+        "សញ្ញា",
+        "ព្រមាន",
+        "នៃ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យោងតាមលោកវេជ្ជបណ្ឌិត Nguyen Xuan Quang (បណ្ឌិតសភាវេជ្ជសាស្ត្រយោធា) បានឲ្យដឹងថា ប្រសិនបើអ្នករមាស់ជើងយូរ ចូរប្រយ័ត្នចំពោះជំងឺទឹកនោមផ្អែម។",
+      "tokens": [
+        "យោង",
+        "តាម",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "Nguyen",
+        " ",
+        "Xuan",
+        " ",
+        "Quang",
+        " ",
+        "(",
+        "បណ្ឌិត",
+        "សភា",
+        "វេជ្ជសាស្ត្រ",
+        "យោធា",
+        ")",
+        " ",
+        "បាន",
+        "ឲ្យដឹង",
+        "ថា",
+        " ",
+        "ប្រសិនបើ",
+        "អ្នក",
+        "រមាស់",
+        "ជើង",
+        "យូរ",
+        " ",
+        "ចូរ",
+        "ប្រយ័ត្ន",
+        "ចំពោះ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅពេលនិយាយអំពីការផ្លាស់ប្តូរជើងដោយសារតែជំងឺទឹកនោមផ្អែម រឿងដំបូងដែលគិតគឺដំបៅ។",
+      "tokens": [
+        "នៅពេល",
+        "និយាយ",
+        "អំពី",
+        "ការផ្លាស់ប្តូរ",
+        "ជើង",
+        "ដោយសារតែ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "រឿង",
+        "ដំបូង",
+        "ដែល",
+        "គិត",
+        "គឺ",
+        "ដំបៅ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះ​តើ​អ្នក​ដឹង​ទេ​ថា​ហេតុ​អ្វី​បាន​ជា​របួស​តូច​នៅ​ជើង​អ្នក​ជំងឺ​ទឹកនោម​ផ្អែម​មិន​ដែល​ជា​សះស្បើយ​ទេ?",
+      "tokens": [
+        "ដូច្នេះ",
+        "តើ",
+        "អ្នក",
+        "ដឹង",
+        "ទេ",
+        "ថា",
+        "ហេតុ",
+        "អ្វី",
+        "បានជា",
+        "របួស",
+        "តូច",
+        "នៅ",
+        "ជើង",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "មិន",
+        "ដែល",
+        "ជាសះស្បើយ",
+        "ទេ",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មូលហេតុគឺជាតិស្ករក្នុងឈាមខ្ពស់នាំឲ្យភាពស៊ាំថយចុះ ហើយភាពស៊ាំនៃស្បែកក៏នឹងថយចុះផងដែរ។",
+      "tokens": [
+        "មូលហេតុ",
+        "គឺជាតិ",
+        "ស្ករ",
+        "ក្នុង",
+        "ឈាម",
+        "ខ្ពស់",
+        "នាំឲ្យ",
+        "ភាពស៊ាំ",
+        "ថយចុះ",
+        " ",
+        "ហើយ",
+        "ភាពស៊ាំ",
+        "នៃ",
+        "ស្បែក",
+        "ក៏",
+        "នឹង",
+        "ថយចុះ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូម្បីតែមុខរបួសតូចមួយនឹងត្រូវបានវាយប្រហារដោយបាក់តេរីជាច្រើន។",
+      "tokens": [
+        "សូម្បីតែ",
+        "មុខរបួស",
+        "តូច",
+        "មួយ",
+        "នឹង",
+        "ត្រូវបាន",
+        "វាយប្រហារ",
+        "ដោយ",
+        "បាក់តេរី",
+        "ជាច្រើន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គិតទៅ ក្រោមឥទ្ធិពលនៃបាក់តេរី តើមុខរបួសអាចជាសះស្បើយដោយរបៀបណា?",
+      "tokens": [
+        "គិត",
+        "ទៅ",
+        " ",
+        "ក្រោម",
+        "ឥទ្ធិពល",
+        "នៃ",
+        "បាក់តេរី",
+        " ",
+        "តើ",
+        "មុខរបួស",
+        "អាច",
+        "ជាសះស្បើយ",
+        "ដោយ",
+        "របៀប",
+        "ណា",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូចគ្នានេះដែរ អ្នកជំងឺទឹកនោមផ្អែមគឺងាយនឹងឆ្លងមេរោគផ្សិតនៅជើងទាំងពីរ ដោយសារការថយចុះនៃភាពស៊ាំ។",
+      "tokens": [
+        "ដូចគ្នា",
+        "នេះ",
+        "ដែរ",
+        " ",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "គឺ",
+        "ងាយ",
+        "នឹង",
+        "ឆ្លង",
+        "មេរោគ",
+        "ផ្សិត",
+        "នៅ",
+        "ជើង",
+        "ទាំង",
+        "ពីរ",
+        " ",
+        "ដោយសារ",
+        "ការថយចុះ",
+        "នៃ",
+        "ភាពស៊ាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការឆ្លងមេរោគផ្សិតអាចបណ្តាលឲ្យរមាស់ជើង។",
+      "tokens": [
+        "ការឆ្លង",
+        "មេរោគ",
+        "ផ្សិត",
+        "អាច",
+        "បណ្តាលឲ្យ",
+        "រមាស់",
+        "ជើង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កាន់តែច្បាស់នៅថ្ងៃសើម ភ្លៀង ក្រចកជើងងាយប្រែពណ៌។",
+      "tokens": [
+        "កាន់តែ",
+        "ច្បាស់",
+        "នៅ",
+        "ថ្ងៃ",
+        "សើម",
+        " ",
+        "ភ្លៀង",
+        " ",
+        "ក្រចក",
+        "ជើង",
+        "ងាយ",
+        "ប្រែ",
+        "ពណ៌",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មិនមែនអ្នកជំងឺទឹកនោមផ្អែមទាំងអស់នឹងរមាស់ជើងនោះទេ។",
+      "tokens": [
+        "មិន",
+        "មែន",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ទាំងអស់",
+        "នឹង",
+        "រមាស់",
+        "ជើង",
+        "នោះ",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មនុស្សមួយចំនួនមិនរមាស់ និងមិនមានមេរោគផ្សិតនៅលើជើងរបស់ពួកគេ។",
+      "tokens": [
+        "មនុស្ស",
+        "មួយចំនួន",
+        "មិន",
+        "រមាស់",
+        " ",
+        "និង",
+        "មិន",
+        "មាន",
+        "មេរោគ",
+        "ផ្សិត",
+        "នៅលើ",
+        "ជើង",
+        "របស់",
+        "ពួកគេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លើកលែងតែជើង ប្រសិនបើអ្នកមានអារម្មណ៍រមាស់នៅតំបន់ផ្សេងទៀតនៃរាងកាយ សូមប្រយ័ត្នចំពោះជំងឺទឹកនោមផ្អែម។",
+      "tokens": [
+        "លើកលែងតែ",
+        "ជើង",
+        " ",
+        "ប្រសិនបើ",
+        "អ្នក",
+        "មានអារម្មណ៍",
+        "រមាស់",
+        "នៅ",
+        "តំបន់",
+        "ផ្សេង",
+        "ទៀត",
+        "នៃ",
+        "រាងកាយ",
+        " ",
+        "សូម",
+        "ប្រយ័ត្ន",
+        "ចំពោះ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកជំងឺទឹកនោមផ្អែមនឹងមានជាតិគ្លុយកូសក្នុងទឹកនោមដោយសារតែជាតិស្ករក្នុងឈាមឡើងខ្ពស់ ដែលនាំឲ្យកើត osmotic diuresis ។",
+      "tokens": [
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "នឹង",
+        "មាន",
+        "ជាតិ",
+        "គ្លុយកូស",
+        "ក្នុង",
+        "ទឹកនោម",
+        "ដោយសារតែ",
+        "ជាតិ",
+        "ស្ករ",
+        "ក្នុង",
+        "ឈាម",
+        "ឡើង",
+        "ខ្ពស់",
+        " ",
+        "ដែល",
+        "នាំឲ្យ",
+        "កើត",
+        " ",
+        "osmotic",
+        " ",
+        "diuresis",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រសិនបើបរិមាណទឹកនោមដែលបញ្ចេញច្រើនពេក អ្នកជំងឺទឹកនោមផ្អែមនឹងខ្សោះជាតិទឹក ហើយស្បែកកាន់តែស្ងួត រមាស់កាន់តែខ្លាំង។",
+      "tokens": [
+        "ប្រសិនបើ",
+        "បរិមាណ",
+        "ទឹកនោម",
+        "ដែល",
+        "បញ្ចេញ",
+        "ច្រើន",
+        "ពេក",
+        " ",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "នឹង",
+        "ខ្សោះ",
+        "ជាតិ",
+        "ទឹក",
+        " ",
+        "ហើយ",
+        "ស្បែក",
+        "កាន់តែ",
+        "ស្ងួត",
+        " ",
+        "រ",
+        "មាស់",
+        "កាន់តែ",
+        "ខ្លាំង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះ​គឺ​ស្រដៀង​នឹង​ការ​ងូត​ទឹក​ក្តៅ​ខ្លាំង​ពេក​ក្នុង​រដូវរងា​ដែល​នឹង​ធ្វើ​ឱ្យ​ស្បែក​កាន់តែ​រមាស់។",
+      "tokens": [
+        "នេះ",
+        "គឺ",
+        "ស្រដៀង",
+        "នឹង",
+        "ការងូតទឹក",
+        "ក្តៅ",
+        "ខ្លាំង",
+        "ពេក",
+        "ក្នុង",
+        "រដូវ",
+        "រងា",
+        "ដែល",
+        "នឹង",
+        "ធ្វើឱ្យ",
+        "ស្បែក",
+        "កាន់តែ",
+        "រមាស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លើសពីនេះ ស្បែកក៏ជារបាំងទីមួយរបស់រាងកាយប្រឆាំងនឹងការលុកលុយរបស់អតិសុខុមប្រាណខាងក្រៅផងដែរ។",
+      "tokens": [
+        "លើស",
+        "ពី",
+        "នេះ",
+        " ",
+        "ស្បែក",
+        "ក៏",
+        "ជា",
+        "របាំង",
+        "ទី",
+        "មួយ",
+        "របស់",
+        "រាងកាយ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ការលុកលុយ",
+        "របស់",
+        "អតិសុខុមប្រាណ",
+        "ខាងក្រៅ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅពេលដែលភាពស៊ាំត្រូវបានកាត់បន្ថយ ស្បែកងាយនឹងឆ្លងបាក់តេរី។",
+      "tokens": [
+        "នៅ",
+        "ពេល",
+        "ដែល",
+        "ភាពស៊ាំ",
+        "ត្រូវបាន",
+        "កាត់បន្ថយ",
+        " ",
+        "ស្បែក",
+        "ងាយ",
+        "នឹង",
+        "ឆ្លង",
+        "បាក់តេរី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះក៏អាចនាំឱ្យស្បែករមាស់ផងដែរ។",
+      "tokens": [
+        "នេះ",
+        "ក៏",
+        "អាច",
+        "នាំឱ្យ",
+        "ស្បែក",
+        "រមាស់",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការសិក្សាបង្ហាញថាការរមាស់ស្បែកចំពោះអ្នកជំងឺទឹកនោមផ្អែមគឺ ៧-៤៣% ខ្ពស់ជាងអ្នកជំងឺទឹកនោមផ្អែម ២.៧ ដង។",
+      "tokens": [
+        "ការសិក្សា",
+        "បង្ហាញ",
+        "ថា",
+        "ការរមាស់",
+        "ស្បែក",
+        "ចំពោះ",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "គឺ",
+        " ",
+        "៧-",
+        "៤៣%",
+        " ",
+        "ខ្ពស់",
+        "ជាង",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "២.៧",
+        " ",
+        "ដង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកជំងឺទឹកនោមផ្អែមជាច្រើនប្រហែលជាមិនមានរោគសញ្ញា “3 ច្រើន 1 តិច” ធម្មតាទេ ប៉ុន្តែការរមាស់ស្បែកគឺជារោគសញ្ញាដំបូង។",
+      "tokens": [
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ជាច្រើន",
+        "ប្រហែលជា",
+        "មិន",
+        "មាន",
+        "រោគសញ្ញា",
+        " ",
+        "“3",
+        " ",
+        "ច្រើន",
+        " ",
+        "1",
+        " ",
+        "តិច",
+        "”",
+        " ",
+        "ធម្មតា",
+        "ទេ",
+        " ",
+        "ប៉ុន្តែ",
+        "ការរមាស់",
+        "ស្បែក",
+        "គឺជា",
+        "រោគសញ្ញា",
+        "ដំបូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះហើយ អ្នកជំនាញបានណែនាំថា មនុស្សមិនគួរគិតថា វាជាជំងឺរលាកស្បែកប្រភេទ atopic dermatitis​ ធ្វើតេស្តឈាម និងពិនិត្យកម្រិតជាតិស្ករក្នុងឈាម ដើម្បីទទួលបានការធ្វើរោគវិនិច្ឆ័យត្រឹមត្រូវ និងទាន់ពេលវេលា៕",
+      "tokens": [
+        "ដូច្នេះហើយ",
+        " ",
+        "អ្នកជំនាញ",
+        "បាន",
+        "ណែនាំ",
+        "ថា",
+        " ",
+        "មនុស្ស",
+        "មិន",
+        "គួរ",
+        "គិត",
+        "ថា",
+        " ",
+        "វា",
+        "ជា",
+        "ជំងឺ",
+        "រលាក",
+        "ស្បែក",
+        "ប្រភេទ",
+        " ",
+        "atopic",
+        " ",
+        "dermatitis",
+        " ",
+        "ធ្វើតេស្ត",
+        "ឈាម",
+        " ",
+        "និង",
+        "ពិនិត្យ",
+        "កម្រិត",
+        "ជាតិ",
+        "ស្ករ",
+        "ក្នុង",
+        "ឈាម",
+        " ",
+        "ដើម្បី",
+        "ទទួលបាន",
+        "ការធ្វើ",
+        "រោគវិនិច្ឆ័យ",
+        "ត្រឹមត្រូវ",
+        " ",
+        "និង",
+        "ទាន់",
+        "ពេលវេលា",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4908 @@
+{
+  "id": 32135,
+  "annotations": [
+    {
+      "id": 3609,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 308,
+            "end": 341,
+            "text": "មន្ទីរ​ពេទ្យ​គន្ធ​បុប្ផា​ភ្នំពេញ​",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "w9FZRzuPqB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1442,
+            "end": 1469,
+            "text": "មន្ទីរ​ពេទ្យ​ជ័យវរ្ម័ន​ទី​៧",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9lkTVxQSBR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1732,
+            "end": 1770,
+            "text": "​ម​ន្ទី​ពេទ្យ​គន្ធ​បុប្ផា​ខេត្ត​សៀមរាប",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "94R55_O5hY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1638,
+            "end": 1662,
+            "text": "មន្ទី​ពេទ្យ​គន្ធ​បុប្ផា​",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7-17EqUNf-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 399,
+            "end": 418,
+            "text": "ជំងឺ​ទឹក​នោម​ផ្អែក​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "133c1610-2c86-453c-a3b2-56c204369084",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1897,
+            "end": 1916,
+            "text": "ជំងឺ​ទឹក​នោម​ផ្អែម​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7ef58f5d-b5e4-461c-8511-ae4cb401e6a6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2577,
+            "end": 2596,
+            "text": "ជំងឺ​ទឹកនោម​ផ្អែម​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "16f67617-3b4f-4920-bb0b-97808d3ce699",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 145,
+            "end": 164,
+            "text": "មន្ទីរពេទ្យ ភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0250a6f9-3caa-4ffd-beac-34c604c57906",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4686,
+            "end": 4705,
+            "text": "​៩​០​ ​៧​៦​៧​នាក់​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "s3jhfKL85p",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4796,
+            "end": 4815,
+            "text": "​៧​ ​៤​៤​៥​ ​នាក់​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "ToD6j6YHAe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3017,
+            "end": 3035,
+            "text": "ជំងឺ​ទឹក​នោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "FLAoVY20iq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4742,
+            "end": 4760,
+            "text": "ជំងឺ​ទឹក​នោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "nVairk3Hzt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3281,
+            "end": 3299,
+            "text": "ជំងឺ​ទឹកនោម​ផ្អែម​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "A8AWgIo9JO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4938,
+            "end": 4954,
+            "text": "៥​ ​៧​៤​០​នាក់​ ",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "9spMVMlwSH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 4601,
+            "end": 4619,
+            "text": "​៧​៥​ ​១​៩​៤​នាក់​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "8WSYSl_5Ys",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 101,
+            "end": 118,
+            "text": "ជំងឺ ទឹកនោម ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7f78ad04-19dd-4fd8-8991-61b56154eeb6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 895,
+            "end": 912,
+            "text": "ជំងឺ ទឹកនោម ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fa2936a2-5bb6-494d-8e93-e35818099df1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1093,
+            "end": 1110,
+            "text": "ជំងឺ ទឹកនោម ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a54ace75-8f43-4503-95c7-07ea0618e5ad",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1545,
+            "end": 1562,
+            "text": "ជំងឺ ទឹកនោម ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aa89db94-7d94-4ceb-9613-328f14773680",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1833,
+            "end": 1850,
+            "text": "ជំងឺ ទឹកនោម ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "44d826b5-7a1b-4f2a-a1bf-08f960bb0401",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2427,
+            "end": 2444,
+            "text": "ជំងឺ​ទឹកនោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "085353c3-e67d-464c-91fe-9c4d6e4a1325",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4485,
+            "end": 4502,
+            "text": "ជំងឺ ទឹកនោម ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3149ea74-d023-4abe-b14a-c6a56d713afb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 715,
+            "end": 732,
+            "text": "ជំងឺ​ទឹកនោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "qd8mT0kr3V",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4452,
+            "end": 4469,
+            "text": "​ឆ្នាំ​២​០​២​១​ ​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "10sUOdC3nS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 552,
+            "end": 569,
+            "text": "​ឆ្នាំ​១​៩​៩​៧​ ​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "mtYiEIGjcH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2830,
+            "end": 2847,
+            "text": "ជំងឺ​ទឹកនោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "VmUA4-dcxN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2099,
+            "end": 2116,
+            "text": "ជំងឺ​ទឹកនោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "xBGCHf3zfN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 880,
+            "end": 891,
+            "text": "​៧០០​នាក់​ ",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "mJnkpSBcbm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 4905,
+            "end": 4921,
+            "text": "​ឆ្នាំ​២​០​២​១​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "6fbwrAy1Hg",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 454,
+            "end": 470,
+            "text": "​ឆ្នាំ​២​០​២​៤​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "gUo7KEH8Sa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4844,
+            "end": 4860,
+            "text": "​៧​ ​៦​៩​០​នាក់​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "JQDa8LxCnb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4554,
+            "end": 4570,
+            "text": "៥​៦​ ​១​៥​២​នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "XxzER0HWm0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 377,
+            "end": 392,
+            "text": "​ជិត​៧​០​០​នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "YsIXU_LDRK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 85,
+            "end": 96,
+            "text": "៧​០​០​នាក់​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "LiMmXMi7Qd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 4623,
+            "end": 4638,
+            "text": "​ឆ្នាំ​២​០​១​៩​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "kyaZG_aOoZ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4660,
+            "end": 4675,
+            "text": "ឆ្នាំ​២​០​២​១​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "RPm91fni81",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 919,
+            "end": 934,
+            "text": "ឆ្នាំ​២​០​២​៤​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "bl5SNAKC7S",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4576,
+            "end": 4591,
+            "text": "ឆ្នាំ​២​០​១​៧​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "-v7hXAOf83",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4865,
+            "end": 4879,
+            "text": "ឆ្នាំ​២​០​១​៩​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "6-q_jO8RG1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1707,
+            "end": 1720,
+            "text": "៦​៩​៨​នាក់​ ​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "zPk3v9Mkzj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4041,
+            "end": 4053,
+            "text": "ទឹកនោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ddf48aa2-8f77-4d4a-a0af-c7e057fa2906",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 171,
+            "end": 183,
+            "text": "ខេត្ត សៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c5b9e654-03c4-4e5e-b0f1-7899654fc8c9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3410,
+            "end": 3422,
+            "text": "គាំង​បេះដូង​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "P-fnVcjlpj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 622,
+            "end": 633,
+            "text": "៧​០​០​នាក់​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "mU7FatftWV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1783,
+            "end": 1794,
+            "text": "៣​០​៩​នាក់​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "hxNi0BOWw9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4436,
+            "end": 4446,
+            "text": "ឆ្នាំ​២០១៧",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "4f855764-9808-45d9-9396-127263616a34",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 773,
+            "end": 782,
+            "text": "ជំងឺ ទូទៅ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b89a154a-0313-4b34-bb40-9f7ecc71b502",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1597,
+            "end": 1606,
+            "text": "២​០​ករណី​",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "TfvpJ16qZ-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4971,
+            "end": 4980,
+            "text": "​៦​៦​នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "NzPlL9gS58",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 38,
+            "end": 45,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cada21a0-e682-4cda-893b-b9a4e4fd41a2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4396,
+            "end": 4403,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2def89f8-d6b5-407d-95d2-cc300efc64ff",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3429,
+            "end": 3436,
+            "text": "​Stroke",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "91FjVgh-yQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "8ab698c9-5ebe-4340-8a80-12cfdfd3f9e3",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1669,
+            "end": 1678,
+            "text": "​ភ្នំពេញ​",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "eCrf9Jbsf5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1684,
+            "end": 1690,
+            "text": "សៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Z6c7myW_3K",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4818,
+            "end": 4833,
+            "text": "​ឆ្នាំ​២​០​១​៧​",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "y67c7_D1OL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.229077Z",
+      "updated_at": "2025-07-10T07:59:04.820272Z",
+      "draft_created_at": null,
+      "lead_time": 147.38,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "3736f28f-c0ec-4bcc-bb8e-2bcc340537b8",
+      "import_id": 1531,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32135,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "5bc64b2c-dc8b-4f2a-be84-0ab5d5a9aa9d",
+    "title": "​កុមារ​នៅ​កម្ពុជា​អាយុ​៤​-​១​៤​ឆ្នាំ​ ​ជិត​៧​០​០​នាក់​ ​កើតជំងឺ​ទឹកនោម​ផ្អែម​ប្រភេទ​១​",
+    "content": "​ក្នុងរយៈពេល​ជាង​២​០​ឆ្នាំ​ ​កុមារ​នៅ​កម្ពុជា​អាយុ​ចន្លោះ​ពី​៤​ ​ដល់​១​៤​ឆ្នាំ​ ​ជិត​៧​០​០​នាក់​ ​កើតជំងឺ​ទឹកនោម​ផ្អែម​ ​ប្រភេទ១​ ​ដែល​រក​ឃើញ​នៅ​មន្ទីរពេទ្យ​ភ្នំពេញ​ ​និង​ខេត្ត​សៀមរាប​ ​ដែល​ស្ថាប័ន​ពាក់ព័ន្ធ​បង្កើន​ការ​យកចិត្តទុកដាក់​ ​ចូលរួម​បង្ការ​ ​និង​ទប់​ស្កាត់​។​ ​សាស្ត្រាចារ្យ​ ​គី​ ​ស​ន់​ទី​ ​ប្រធានមន្ទីរ​ពេទ្យ​គន្ធ​បុប្ផា​ភ្នំពេញ​ ​បាន​ឱ្យ​ដឹង​ថា​ ​ករណី​រក​ឃើញ​កុមារ​ជិត​៧​០​០​នាក់​ ​កើត​ជំងឺ​ទឹក​នោម​ផ្អែក​ប្រភេទ​ទី​១​ ​គឺ​មិនមែន​រក​ឃើញ​ក្នុង​ឆ្នាំ​២​០​២​៤​ ​នេះ​ទេ​ ​ប៉ុន្តែ​ជា​ចំនួន​ដែល​បាន​មកពី​ការ​តាមដាន​ ​និង​កំពុង​បន្ត​ព្យាបាល​តាំងពី​ឆ្នាំ​១​៩​៩​៧​ ​ដល់​បច្ចុប្បន្ន​មាន​រយៈពេល​២​៧​ឆ្នាំ​ ​គឺ​រក​ឃើញ​ជិត​៧​០​០​នាក់​។​ ​ប្រធានមន្ទីរ​ពេទ្យ​ខាងលើ​បញ្ជាក់​ថា​ ​ក្នុង​មួយ​ឆ្នាំៗ​ករណី​ថ្មី​នៃ​កុមារ​មាន​ជំងឺ​ទឹកនោម​ផ្អែម​ប្រភេទ​ទី​១​ ​គឺ​មាន​តិចតួច​បើ​ប្រៀបធៀប​ជំងឺ​ទូទៅ​ ​ដែល​មក​សម្រាក​ព្យាបាល​នៅ​មន្ទីរពេទ្យ​។​ ​សាស្ត្រាចារ្យ​ស្នើ​កុំ​ឱ្យ​មានការ​យល់​ច្រឡំ​ថា​ ​ចំនួន​៧០០​នាក់​ ​កើតជំងឺ​ទឹកនោម​ផ្អែម​ក្នុង​ឆ្នាំ​២​០​២​៤​ ​ប៉ុន្តែ​ជា​ទិន្នន័យ​បូក​បញ្ចូល​គ្នា​ដែល​ទទួល​បាន​ពី​ការ​ព្យាបាល​ ​និង​តាមដាន​ជា​រៀងរាល់​ឆ្នាំ​។​ ​សាស្ត្រាចារ្យ​ ​គី​ ​ស​ន់​ទី​ ​បញ្ជាក់​ថា​៖​ ​«​ការ​ព្យាបាល​ជំងឺ​ទឹកនោម​ផ្អែម​ ​គឺ​ព្យាបាល​មួយ​ជីវិត​ ​ប្រើ​ថ្នាំ​មួយ​ជីវិត​ ​បើ​ប្រើប្រាស់​ត្រឹមត្រូវ​ទៀងទាត់​ទៅ​កុមារ​អាច​មាន​សុខភាព​ដូចគេដូចឯង​ដែរ​ ​អ្នកខ្លះ​អាច​ចេញទៅ​ប្រកបរបរ​ ​មាន​ប្ដី​ប្រពន្ធ​ក្រុម​គ្រួសារ​ធម្មតា​ ​ដល់​កុមារ​មាន​អាយុ​ដល់​២​០​ឆ្នាំ​ ​ពួកគេ​អាចប​ន្ត​ទៅ​ព្យាបាល​នៅ​មន្ទីរពេទ្យ​ផ្សេងៗ​ទៀត​បាន​»​។​ ​សាស្ត្រាចារ្យ​ ​ឃុន​ ​លាង​ឈុន​ ​អនុ​ប្រធានមន្ទីរ​ពេទ្យ​ជ័យវរ្ម័ន​ទី​៧​ ​បាន​ឱ្យ​ដឹង​ថា​ ​ក្នុងរយៈពេល​១​០​ឆ្នាំ​ចុង​ក្រោយ​នេះ​ ​គឺ​មានការ​កើន​ឡើង​ជំងឺ​ទឹកនោម​ផ្អែម​ ​ដែល​ក្នុង​មួយ​ឆ្នាំ​មាន​រហូតដល់​២​០​ករណី​។​ ​ជំងឺ​ប្រភេទ​នេះ​ ​គឺ​មាន​នៅ​មន្ទី​ពេទ្យ​គន្ធ​បុប្ផា​ទាំង​នៅ​ភ្នំពេញ​ ​និង​សៀមរាប​ ​កើន​ឡើង​ចំនួន​៦​៩​៨​នាក់​ ​ក្នុង​នោះ​នៅ​ម​ន្ទី​ពេទ្យ​គន្ធ​បុប្ផា​ខេត្ត​សៀមរាប​ ​មាន​ចំនួន​៣​០​៩​នាក់​។​ ​សាស្ត្រាចារ្យ​បន្ថែម​ថា​ ​ក្មេង​កើតជំងឺ​ទឹកនោម​ផ្អែម​ភាគច្រើន​មាន​អាយុ​ចន្លោះ​ពី​៤​-​១​៤​ឆ្នាំ​។​ ​ជំងឺ​ទឹក​នោម​ផ្អែម​ ​គឺជា​ជំងឺ​ដែល​បណ្តាលមកពី​ខ្វះខាត​អាំង​ស៊ុ​យ​លីន​ ​ឬ​លំពែង​មិន​ផលិត​អាំង​ស៊ុ​យ​លីន​គ្រប់គ្រាន់​។​ ​គេ​មិន​ទាន់​ដឹង​ច្បាស់​នៅឡើយ​ពី​មូលហេតុ​នៃ​ជំងឺ​នេះ​។​ ​សាស្ត្រាចារ្យ​បញ្ជាក់​ថា​ ​ជំងឺ​ទឹកនោម​ផ្អែម​ប្រភេទ​ទី​១​ ​គឺ​លេចចេញ​ជា​រោគសញ្ញា​នៅ​ពេល​អាំង​ស៊ុ​យ​លីន​ ​បំប្លែង​ទៅ​ក្នុង​ខ្លួន​អស់​លេចចេញ​រោគសញ្ញា​ភ្លាម​ៗ​ ​ហើយ​លឿន​បំផុត​នៅ​ពេល​ចេញ​រោគសញ្ញា​ហើយ​ ​ឪពុក​ម្តាយ​មិន​បាន​នាំមក​ពេទ្យ​ ​ឬ​ទៅ​ព្យាបាល​ភ្លាម​ៗ​នោះ​ទេ​ ​កូនក្មេង​វិវត្ត​ទៅ​ជា​សន្លប់​ ​ឬ​អាច​ស្លាប់​។​ ​សាស្ត្រាចារ្យ​ ​ឃុន​ ​លាង​ឈុន​ ​បន្ត​ថា​៖​ ​«​ជំងឺ​ទឹកនោម​ផ្អែម​ ​គឺជា​ជំងឺ​ដែល​បណ្តាលមកពី​ការ​ខ្វះខាត​អាំង​ស៊ុ​យ​លីន​ ​ឬ​លំពែង​មិន​ផលិត​អាំង​ស៊ុ​យ​លីន​គ្រប់គ្រាន់​»​។​ ​សាស្ត្រាចារ្យ​បន្ថែម​ថា​ ​ជំងឺ​ទឹកនោម​ផ្អែម​ ​ជា​ជំងឺ​ដែល​កើត​តាមរយៈ​ការ​កើន​ឡើងជា​តិ​ស្ករ​ខ្ពស់​នៅ​ក្នុង​ឈាម​ ​ដែល​បណ្តាលមកពី​ការ​ស៊ាំ​ជាមួយ​អក​ម៉ូ​ន​អាំង​ស៊ុ​យ​លីន​ ​និង​ការ​ផលិត​អក​ម៉ូ​ន​អាំង​ស៊ុ​យ​លីន​មិន​គ្រប់គ្រាន់​សម្រាប់​ការ​ប្រើប្រាស់​។​ ​សាស្ត្រាចារ្យ​បញ្ជាក់​ថា​៖​ ​«​ជំងឺ​ទឹកនោម​ផ្អែម​ប្រភេទ​ទី​១​ ​ត្រូវ​ការ​ព្យាបាល​ ​ដោយ​ថ្នាំ​តែមួយ​គត់​ ​គឺ​អាំង​ស៊ុ​យ​លីន​»​។​ ​វេជ្ជបណ្ឌិត​ គួ​ច​ ​ម៉េង​លី​ ​អ្នកជំនាញ​សុខភាព​សាធារណៈ​ ​បាន​ឱ្យ​ដឹង​ថា​ ​ការ​កើន​ឡើង​នៃ​ជំងឺ​ទឹក​នោម​ផ្អែម​ពី​មួយ​ឆ្នាំ​ទៅ​មួយ​ ​ភាគច្រើន​ប្រជាជន​មិន​សូវ​ទទួល​បាន​ការ​ណែនាំ​ ​និង​ពន្យល់​ពី​ក្រុម​គ្រូពេទ្យ​ជំនាញ​ ​ឬ​ស្ថាប័ន​ពាក់ព័ន្ធ​នោះ​ទេ​ ​ដែល​នាំ​ឱ្យ​អត្រា​អ្នកជំងឺ​កើន​ឡើង​ជាប្រចាំ​ ​និង​គួរ​ឱ្យ​កត់​សម្គាល់​។​ ​វេជ្ជបណ្ឌិត​បន្ត​ថា​៖​ ​«​បើ​សិន​កើតជំងឺ​ទឹកនោម​ផ្អែម​នេះ​ហើយ​ ​គឺ​ធ្វើ​ឱ្យ​យើង​ពិបាក​ក្នុង​ការរស់នៅ​ ​សុខភាព​ទន់​ខ្សោយ​ ​ជាទូទៅ​អ្នកជំងឺ​ប្រឈម​ទៅ​នឹង​ស្លាប់​ដោយសារ​គាំង​បេះដូង​ ​និង​ ​Stroke​ ​ព្រោះ​ធ្វើ​ឱ្យ​លំពែង​គាត់​ខូច​ ​អត់​ផលិត​ ​និង​អត់​ចាប់​ ​in​su​l​in​ ​បាន​ត្រឹមត្រូវ​ ​ហើយ​ការ​ចាប់ជាតិ​ស្ករ​ក្នុង​ឈាម​ក៏​អត់​ដំណើរការ​។​ ​លោក​បញ្ជាក់​ថា​ ​ភាគច្រើន​ពេទ្យ​មួយ​ចំនួន​ព្យាបាល​អ្នក​ជំងឺ​ពុំបាន​ដិតដល់​ ​បើ​ព្យាបាល​ពុំបាន​ដិតដល់​ ​គឺ​ធ្វើ​ឱ្យ​សរសៃ​ប្រសាទ​វិញ្ញាណ​ថែទាំ​ពុំបាន​ត្រឹមត្រូវ​ ​ដែល​ធ្វើ​ឱ្យ​អ្នកជំងឺ​ភាគច្រើន​ក្រហាយ​សាច់ដុំ​ ​សាច់​ ​និង​ជើង​ ​រហូត​ទាល់​តែ​ស្ពឹក​ ​ហើយ​អត់​ដឹង​ថា​ខ្លួន​ឈឺ​ ​ប៉ុន្តែ​នៅ​ពេល​មុត​អ្វី​មួយ​តែង​ធ្វើ​ឱ្យ​មាន​ដំបៅ​រហូត​អាច​ឈាន​ទៅ​កាត់​ដៃ​កាត់​ជើង​ចេញ​ក៏មាន​។​ ​លោក​ថ្លែង​ថា​ ​បញ្ហា​ខាងលើ​នេះ​បណ្ដាលមកពី​ផ្ដល់​ថ្នាំ​ពុំ​គ្រប់គ្រាន់​ ​ហើយ​ក្រុម​គ្រូពេទ្យ​ទឹកនោម​ផ្អែម​ភាគច្រើន​មិនបាន​បញ្ជូន​ទៅពេទ្យ​ផ្នែក​បេះដូង​ ​ដើម្បី​ការពារ​សុខភាព​ ​មើល​ខ្លាញ់​ក្នុង​បេះដូង​ ​ខ្លាញ់​ក្នុង​ខួរក្បាល​ ​ហើយ​ត្រូវ​បន្ត​បញ្ជូន​ទៅ​ផ្នែក​ថ្លើម​ ​ដើម្បី​ពិនិត្យមើល​រោគ​ថ្លើម​កុំ​ឱ្យ​ក្រិន​ ​និង​ត្រូវ​បញ្ជូន​ទៅពេទ្យ​ភ្នែក​មួយទៀត​ ​ដើម្បី​បង្ការ​កុំ​ឱ្យ​ខូចភ្នែក​ទាន់​។​ ​របាយការណ៍​សង្ខេប​ស្ដីពី​ ​សមិទ្ធផល​សំខាន់​ៗ​របស់​រដ្ឋាភិបាល​កម្ពុជា​រយៈពេល​៥​ឆ្នាំ​ ​ដែល​គិត​ចាប់ពី​ឆ្នាំ​២០១៧​ ​ដល់​ឆ្នាំ​២​០​២​១​ ​បង្ហាញ​ថា​ ​អ្នកជំងឺ​ទឹកនោម​ផ្អែម​ ​ដែល​បាន​មក​ពិនិត្យ​ពិគ្រោះ​ជំងឺ​បាន​កើន​ឡើង​ពី​ ​៥​៦​ ​១​៥​២​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៧​ ​កើន​ដល់​ ​៧​៥​ ​១​៩​៤​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៩​ ​និង​បន្ត​កើន​ឡើង​នៅ​ឆ្នាំ​២​០​២​១​ ​មាន​ចំនួន​ ​៩​០​ ​៧​៦​៧​នាក់​។​ ​របាយការណ៍​បន្ថែម​ថា​ ​ចំពោះ​អ្នក​ជំងឺ​ទឹក​នោម​ផ្អែម​ដែល​បាន​សម្រាក​ព្យាបាល​កើន​ឡើង​ពី​ ​៧​ ​៤​៤​៥​ ​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៧​ ​កើន​ដល់​ ​៧​ ​៦​៩​០​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៩​ ​ប៉ុន្តែ​ថយ​ចុះ​បន្តិច​នៅ​ឆ្នាំ​២​០​២​១​ ​ដែល​មាន​ចំនួន​ ​៥​ ​៧​៤​០​នាក់​ ​ក្នុង​នោះ​ស្លាប់​៦​៦​នាក់​៕​",
+    "datetime": "2024-07-04T07:00:00+07:00",
+    "domain": "khmertimeskh.com",
+    "url": "https://www.khmertimeskh.com/501517093/%E1%9E%80%E1%9E%98%E1%9E%9A%E1%9E%93%E1%9E%80%E1%9E%98%E1%9E%96%E1%9E%87%E1%9E%A2%E1%9E%99/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.922228Z",
+  "updated_at": "2025-07-10T07:59:04.820272Z",
+  "inner_id": 79,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "​ក្នុងរយៈពេល​ជាង​២​០​ឆ្នាំ​ ​កុមារ​នៅ​កម្ពុជា​អាយុ​ចន្លោះ​ពី​៤​ ​ដល់​១​៤​ឆ្នាំ​ ​ជិត​៧​០​០​នាក់​ ​កើតជំងឺ​ទឹកនោម​ផ្អែម​ ​ប្រភេទ១​ ​ដែល​រក​ឃើញ​នៅ​មន្ទីរពេទ្យ​ភ្នំពេញ​ ​និង​ខេត្ត​សៀមរាប​ ​ដែល​ស្ថាប័ន​ពាក់ព័ន្ធ​បង្កើន​ការ​យកចិត្តទុកដាក់​ ​ចូលរួម​បង្ការ​ ​និង​ទប់​ស្កាត់​។",
+      "tokens": [
+        "ក្នុង",
+        "រយៈពេល",
+        "ជាង",
+        "២០",
+        "ឆ្នាំ",
+        " ",
+        "កុមារ",
+        "នៅ",
+        "កម្ពុជា",
+        "អាយុ",
+        "ចន្លោះ",
+        "ពី",
+        "៤",
+        " ",
+        "ដល់",
+        "១៤",
+        "ឆ្នាំ",
+        " ",
+        "ជិត",
+        "៧០០",
+        "នាក់",
+        " ",
+        "កើត",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ប្រភេទ",
+        "១",
+        " ",
+        "ដែល",
+        "រកឃើញ",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "សៀមរាប",
+        " ",
+        "ដែល",
+        "ស្ថាប័ន",
+        "ពាក់ព័ន្ធ",
+        "បង្កើន",
+        "ការយកចិត្តទុកដាក់",
+        " ",
+        "ចូលរួម",
+        "បង្ការ",
+        " ",
+        "និង",
+        "ទប់ស្កាត់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​ ​គី​ ​ស​ន់​ទី​ ​ប្រធានមន្ទីរ​ពេទ្យ​គន្ធ​បុប្ផា​ភ្នំពេញ​ ​បាន​ឱ្យ​ដឹង​ថា​ ​ករណី​រក​ឃើញ​កុមារ​ជិត​៧​០​០​នាក់​ ​កើត​ជំងឺ​ទឹក​នោម​ផ្អែក​ប្រភេទ​ទី​១​ ​គឺ​មិនមែន​រក​ឃើញ​ក្នុង​ឆ្នាំ​២​០​២​៤​ ​នេះ​ទេ​ ​ប៉ុន្តែ​ជា​ចំនួន​ដែល​បាន​មកពី​ការ​តាមដាន​ ​និង​កំពុង​បន្ត​ព្យាបាល​តាំងពី​ឆ្នាំ​១​៩​៩​៧​ ​ដល់​បច្ចុប្បន្ន​មាន​រយៈពេល​២​៧​ឆ្នាំ​ ​គឺ​រក​ឃើញ​ជិត​៧​០​០​នាក់​។",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "គី",
+        " ",
+        "សន់",
+        "ទី",
+        " ",
+        "ប្រធាន",
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        "ភ្នំពេញ",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "ករណី",
+        "រកឃើញ",
+        "កុមារ",
+        "ជិត",
+        "៧០០",
+        "នាក់",
+        " ",
+        "កើត",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែក",
+        "ប្រភេទ",
+        "ទី១",
+        " ",
+        "គឺ",
+        "មិន",
+        "មែន",
+        "រកឃើញ",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "នេះ",
+        "ទេ",
+        " ",
+        "ប៉ុន្តែ",
+        "ជា",
+        "ចំនួន",
+        "ដែល",
+        "បាន",
+        "មកពី",
+        "ការតាមដាន",
+        " ",
+        "និង",
+        "កំពុង",
+        "បន្ត",
+        "ព្យាបាល",
+        "តាំងពី",
+        "ឆ្នាំ",
+        "១៩៩៧",
+        " ",
+        "ដល់",
+        "បច្ចុប្បន្ន",
+        "មាន",
+        "រយៈពេល",
+        "២៧",
+        "ឆ្នាំ",
+        " ",
+        "គឺ",
+        "រកឃើញ",
+        "ជិត",
+        "៧០០",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​ប្រធានមន្ទីរ​ពេទ្យ​ខាងលើ​បញ្ជាក់​ថា​ ​ក្នុង​មួយ​ឆ្នាំៗ",
+      "tokens": [
+        "ប្រធាន",
+        "មន្ទីរពេទ្យ",
+        "ខាងលើ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "មួយ",
+        "ឆ្នាំ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ករណី​ថ្មី​នៃ​កុមារ​មាន​ជំងឺ​ទឹកនោម​ផ្អែម​ប្រភេទ​ទី​១​ ​គឺ​មាន​តិចតួច​បើ​ប្រៀបធៀប​ជំងឺ​ទូទៅ​ ​ដែល​មក​សម្រាក​ព្យាបាល​នៅ​មន្ទីរពេទ្យ​។",
+      "tokens": [
+        "ករណី",
+        "ថ្មី",
+        "នៃ",
+        "កុមារ",
+        "មាន",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ប្រភេទ",
+        "ទី១",
+        " ",
+        "គឺ",
+        "មាន",
+        "តិចតួច",
+        "បើ",
+        "ប្រៀបធៀប",
+        "ជំងឺ",
+        "ទូទៅ",
+        " ",
+        "ដែល",
+        "មក",
+        "សម្រាក",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​ស្នើ​កុំ​ឱ្យ​មានការ​យល់​ច្រឡំ​ថា​ ​ចំនួន​៧០០​នាក់​ ​កើតជំងឺ​ទឹកនោម​ផ្អែម​ក្នុង​ឆ្នាំ​២​០​២​៤​ ​ប៉ុន្តែ​ជា​ទិន្នន័យ​បូក​បញ្ចូល​គ្នា​ដែល​ទទួល​បាន​ពី​ការ​ព្យាបាល​ ​និង​តាមដាន​ជា​រៀងរាល់​ឆ្នាំ​។",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        "ស្នើ",
+        "កុំ",
+        "ឱ្យ",
+        "មាន",
+        "ការយល់",
+        "ច្រឡំ",
+        "ថា",
+        " ",
+        "ចំនួន",
+        "៧០០",
+        "នាក់",
+        " ",
+        "កើត",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ប៉ុន្តែ",
+        "ជា",
+        "ទិន្នន័យ",
+        "បូក",
+        "បញ្ចូល",
+        "គ្នា",
+        "ដែល",
+        "ទទួលបាន",
+        "ពី",
+        "ការព្យាបាល",
+        " ",
+        "និង",
+        "តាមដាន",
+        "ជារៀងរាល់",
+        "ឆ្នាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​ ​គី​ ​ស​ន់​ទី​ ​បញ្ជាក់​ថា​៖",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "គី",
+        " ",
+        "សន់",
+        "ទី",
+        " ",
+        "បញ្ជាក់",
+        "ថា",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​«​ការ​ព្យាបាល​ជំងឺ​ទឹកនោម​ផ្អែម​ ​គឺ​ព្យាបាល​មួយ​ជីវិត​ ​ប្រើ​ថ្នាំ​មួយ​ជីវិត​ ​បើ​ប្រើប្រាស់​ត្រឹមត្រូវ​ទៀងទាត់​ទៅ​កុមារ​អាច​មាន​សុខភាព​ដូចគេដូចឯង​ដែរ​ ​អ្នកខ្លះ​អាច​ចេញទៅ​ប្រកបរបរ​ ​មាន​ប្ដី​ប្រពន្ធ​ក្រុម​គ្រួសារ​ធម្មតា​ ​ដល់​កុមារ​មាន​អាយុ​ដល់​២​០​ឆ្នាំ​ ​ពួកគេ​អាចប​ន្ត​ទៅ​ព្យាបាល​នៅ​មន្ទីរពេទ្យ​ផ្សេងៗ",
+      "tokens": [
+        "«",
+        "ការព្យាបាល",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "គឺ",
+        "ព្យាបាល",
+        "មួយ",
+        "ជីវិត",
+        " ",
+        "ប្រើ",
+        "ថ្នាំ",
+        "មួយ",
+        "ជីវិត",
+        " ",
+        "បើ",
+        "ប្រើប្រាស់",
+        "ត្រឹមត្រូវ",
+        "ទៀងទាត់",
+        "ទៅ",
+        "កុមារ",
+        "អាច",
+        "មាន",
+        "សុខភាព",
+        "ដូច",
+        "គេ",
+        "ដូច",
+        "ឯង",
+        "ដែរ",
+        " ",
+        "អ្នក",
+        "ខ្លះ",
+        "អាច",
+        "ចេញ",
+        "ទៅ",
+        "ប្រកបរបរ",
+        " ",
+        "មាន",
+        "ប្ដី",
+        "ប្រពន្ធ",
+        "ក្រុមគ្រួសារ",
+        "ធម្មតា",
+        " ",
+        "ដល់",
+        "កុមារ",
+        "មាន",
+        "អាយុ",
+        "ដល់",
+        "២០",
+        "ឆ្នាំ",
+        " ",
+        "ពួកគេ",
+        "អាច",
+        "បន្ត",
+        "ទៅ",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ទៀត​បាន​»​។",
+      "tokens": [
+        "ទៀត",
+        "បាន",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​ ​ឃុន​ ​លាង​ឈុន​ ​អនុ​ប្រធានមន្ទីរ​ពេទ្យ​ជ័យវរ្ម័ន​ទី​៧​ ​បាន​ឱ្យ​ដឹង​ថា​ ​ក្នុងរយៈពេល​១​០​ឆ្នាំ​ចុង​ក្រោយ​នេះ​ ​គឺ​មានការ​កើន​ឡើង​ជំងឺ​ទឹកនោម​ផ្អែម​ ​ដែល​ក្នុង​មួយ​ឆ្នាំ​មាន​រហូតដល់​២​០​ករណី​។",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ឃុន",
+        " ",
+        "លាង",
+        "ឈុន",
+        " ",
+        "អនុប្រធាន",
+        "មន្ទីរពេទ្យ",
+        "ជ័យ",
+        "វរ្ម័ន",
+        "ទី៧",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "រយៈពេល",
+        "១០",
+        "ឆ្នាំ",
+        "ចុងក្រោយ",
+        "នេះ",
+        " ",
+        "គឺ",
+        "មាន",
+        "ការកើនឡើង",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ដែល",
+        "ក្នុង",
+        "មួយ",
+        "ឆ្នាំ",
+        "មាន",
+        "រហូតដល់",
+        "២០",
+        "ករណី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​ជំងឺ​ប្រភេទ​នេះ​ ​គឺ​មាន​នៅ​មន្ទី​ពេទ្យ​គន្ធ​បុប្ផា​ទាំង​នៅ​ភ្នំពេញ​ ​និង​សៀមរាប​ ​កើន​ឡើង​ចំនួន​៦​៩​៨​នាក់​ ​ក្នុង​នោះ​នៅ​ម​ន្ទី​ពេទ្យ​គន្ធ​បុប្ផា​ខេត្ត​សៀមរាប​ ​មាន​ចំនួន​៣​០​៩​នាក់​។",
+      "tokens": [
+        "ជំងឺ",
+        "ប្រភេទ",
+        "នេះ",
+        " ",
+        "គឺ",
+        "មាន",
+        "នៅ",
+        "មន្ទីពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        "ទាំង",
+        "នៅ",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "សៀមរាប",
+        " ",
+        "កើនឡើង",
+        "ចំនួន",
+        "៦៩៨នាក់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "នៅ",
+        "មន្ទីពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        "ខេត្ត",
+        "សៀមរាប",
+        " ",
+        "មាន",
+        "ចំនួន",
+        "៣០",
+        "៩នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​បន្ថែម​ថា​ ​ក្មេង​កើតជំងឺ​ទឹកនោម​ផ្អែម​ភាគច្រើន​មាន​អាយុ​ចន្លោះ​ពី​៤​-​១​៤​ឆ្នាំ​។",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ក្មេង",
+        "កើត",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ភាគ",
+        "ច្រើន",
+        "មាន",
+        "អាយុ",
+        "ចន្លោះ",
+        "ពី",
+        "៤-",
+        "១៤ឆ្នាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​ជំងឺ​ទឹក​នោម​ផ្អែម​ ​គឺជា​ជំងឺ​ដែល​បណ្តាលមកពី​ខ្វះខាត​អាំង​ស៊ុ​យ​លីន​ ​ឬ​លំពែង​មិន​ផលិត​អាំង​ស៊ុ​យ​លីន​គ្រប់គ្រាន់​។",
+      "tokens": [
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "គឺជា",
+        "ជំងឺ",
+        "ដែល",
+        "បណ្តាល",
+        "មកពី",
+        "ខ្វះខាត",
+        "អាំងស៊ុយលីន",
+        " ",
+        "ឬ",
+        "លំពែង",
+        "មិន",
+        "ផលិត",
+        "អាំងស៊ុយលីន",
+        "គ្រប់គ្រាន់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​គេ​មិន​ទាន់​ដឹង​ច្បាស់​នៅឡើយ​ពី​មូលហេតុ​នៃ​ជំងឺ​នេះ​។",
+      "tokens": [
+        "គេ",
+        "មិន",
+        "ទាន់",
+        "ដឹង",
+        "ច្បាស់",
+        "នៅឡើយ",
+        "ពី",
+        "មូលហេតុ",
+        "នៃ",
+        "ជំងឺ",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​បញ្ជាក់​ថា​ ​ជំងឺ​ទឹកនោម​ផ្អែម​ប្រភេទ​ទី​១​ ​គឺ​លេចចេញ​ជា​រោគសញ្ញា​នៅ​ពេល​អាំង​ស៊ុ​យ​លីន​ ​បំប្លែង​ទៅ​ក្នុង​ខ្លួន​អស់​លេចចេញ​រោគសញ្ញា​ភ្លាម​ៗ",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ប្រភេទ",
+        "ទី១",
+        " ",
+        "គឺ",
+        "លេចចេញ",
+        "ជា",
+        "រោគសញ្ញា",
+        "នៅពេល",
+        "អាំងស៊ុយលីន",
+        " ",
+        "បំប្លែង",
+        "ទៅក្នុង",
+        "ខ្លួន",
+        "អស់",
+        "លេចចេញ",
+        "រោគសញ្ញា",
+        "ភ្លាម",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​ហើយ​លឿន​បំផុត​នៅ​ពេល​ចេញ​រោគសញ្ញា​ហើយ​ ​ឪពុក​ម្តាយ​មិន​បាន​នាំមក​ពេទ្យ​ ​ឬ​ទៅ​ព្យាបាល​ភ្លាម​ៗ",
+      "tokens": [
+        "ហើយ",
+        "លឿន",
+        "បំផុត",
+        "នៅពេល",
+        "ចេញ",
+        "រោគសញ្ញា",
+        "ហើយ",
+        " ",
+        "ឪពុក",
+        "ម្តាយ",
+        "មិន",
+        "បាន",
+        "នាំមក",
+        "ពេទ្យ",
+        " ",
+        "ឬ",
+        "ទៅ",
+        "ព្យាបាល",
+        "ភ្លាម",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​នោះ​ទេ​ ​កូនក្មេង​វិវត្ត​ទៅ​ជា​សន្លប់​ ​ឬ​អាច​ស្លាប់​។",
+      "tokens": [
+        "នោះ",
+        "ទេ",
+        " ",
+        "កូនក្មេង",
+        "វិវត្ត",
+        "ទៅជា",
+        "សន្លប់",
+        " ",
+        "ឬ",
+        "អាច",
+        "ស្លាប់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​ ​ឃុន​ ​លាង​ឈុន​ ​បន្ត​ថា​៖",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ឃុន",
+        " ",
+        "លាង",
+        "ឈុន",
+        " ",
+        "បន្ត",
+        "ថា",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​«​ជំងឺ​ទឹកនោម​ផ្អែម​ ​គឺជា​ជំងឺ​ដែល​បណ្តាលមកពី​ការ​ខ្វះខាត​អាំង​ស៊ុ​យ​លីន​ ​ឬ​លំពែង​មិន​ផលិត​អាំង​ស៊ុ​យ​លីន​គ្រប់គ្រាន់​»​។",
+      "tokens": [
+        "«",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "គឺជា",
+        "ជំងឺ",
+        "ដែល",
+        "បណ្តាល",
+        "មកពី",
+        "ការខ្វះខាត",
+        "អាំងស៊ុយលីន",
+        " ",
+        "ឬ",
+        "លំពែង",
+        "មិន",
+        "ផលិត",
+        "អាំងស៊ុយលីន",
+        "គ្រប់គ្រាន់",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​បន្ថែម​ថា​ ​ជំងឺ​ទឹកនោម​ផ្អែម​ ​ជា​ជំងឺ​ដែល​កើត​តាមរយៈ​ការ​កើន​ឡើងជា​តិ​ស្ករ​ខ្ពស់​នៅ​ក្នុង​ឈាម​ ​ដែល​បណ្តាលមកពី​ការ​ស៊ាំ​ជាមួយ​អក​ម៉ូ​ន​អាំង​ស៊ុ​យ​លីន​ ​និង​ការ​ផលិត​អក​ម៉ូ​ន​អាំង​ស៊ុ​យ​លីន​មិន​គ្រប់គ្រាន់​សម្រាប់​ការ​ប្រើប្រាស់​។",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ជា",
+        "ជំងឺ",
+        "ដែល",
+        "កើត",
+        "តាមរយៈ",
+        "ការកើនឡើង",
+        "ជាតិ",
+        "ស្ករ",
+        "ខ្ពស់",
+        "នៅក្នុង",
+        "ឈាម",
+        " ",
+        "ដែល",
+        "បណ្តាល",
+        "មកពី",
+        "ការស៊ាំ",
+        "ជាមួយ",
+        "អក",
+        "ម៉ូន",
+        "អាំងស៊ុយលីន",
+        " ",
+        "និង",
+        "ការផលិត",
+        "អកម៉ូន",
+        "អាំងស៊ុយលីន",
+        "មិន",
+        "គ្រប់គ្រាន់",
+        "សម្រាប់",
+        "ការប្រើប្រាស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​សាស្ត្រាចារ្យ​បញ្ជាក់​ថា​៖",
+      "tokens": [
+        "សាស្ត្រាចារ្យ",
+        "បញ្ជាក់",
+        "ថា",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​«​ជំងឺ​ទឹកនោម​ផ្អែម​ប្រភេទ​ទី​១​ ​ត្រូវ​ការ​ព្យាបាល​ ​ដោយ​ថ្នាំ​តែមួយ​គត់​ ​គឺ​អាំង​ស៊ុ​យ​លីន​»​។",
+      "tokens": [
+        "«",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ប្រភេទ",
+        "ទី១",
+        " ",
+        "ត្រូវការព្យាបាល",
+        " ",
+        "ដោយ",
+        "ថ្នាំ",
+        "តែ",
+        "មួយ",
+        "គត់",
+        " ",
+        "គឺ",
+        "អាំងស៊ុយលីន",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​វេជ្ជបណ្ឌិត​ គួ​ច​ ​ម៉េង​លី​ ​អ្នកជំនាញ​សុខភាព​សាធារណៈ​ ​បាន​ឱ្យ​ដឹង​ថា​ ​ការ​កើន​ឡើង​នៃ​ជំងឺ​ទឹក​នោម​ផ្អែម​ពី​មួយ​ឆ្នាំ​ទៅ​មួយ​ ​ភាគច្រើន​ប្រជាជន​មិន​សូវ​ទទួល​បាន​ការ​ណែនាំ​ ​និង​ពន្យល់​ពី​ក្រុម​គ្រូពេទ្យ​ជំនាញ​ ​ឬ​ស្ថាប័ន​ពាក់ព័ន្ធ​នោះ​ទេ​ ​ដែល​នាំ​ឱ្យ​អត្រា​អ្នកជំងឺ​កើន​ឡើង​ជាប្រចាំ​ ​និង​គួរ​ឱ្យ​កត់​សម្គាល់​។",
+      "tokens": [
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "គួច",
+        " ",
+        "ម៉េង",
+        "លី",
+        " ",
+        "អ្នកជំនាញ",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "ការកើនឡើង",
+        "នៃ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ពី",
+        "មួយ",
+        "ឆ្នាំ",
+        "ទៅ",
+        "មួយ",
+        " ",
+        "ភាគ",
+        "ច្រើន",
+        "ប្រជាជន",
+        "មិន",
+        "សូវ",
+        "ទទួលបាន",
+        "ការណែនាំ",
+        " ",
+        "និង",
+        "ពន្យល់",
+        "ពី",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ជំនាញ",
+        " ",
+        "ឬ",
+        "ស្ថាប័ន",
+        "ពាក់ព័ន្ធ",
+        "នោះ",
+        "ទេ",
+        " ",
+        "ដែល",
+        "នាំឱ្យ",
+        "អត្រា",
+        "អ្នកជំងឺ",
+        "កើនឡើង",
+        "ជាប្រចាំ",
+        " ",
+        "និង",
+        "គួរឱ្យ",
+        "កត់សម្គាល់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​វេជ្ជបណ្ឌិត​បន្ត​ថា​៖",
+      "tokens": [
+        "វេជ្ជបណ្ឌិត",
+        "បន្ត",
+        "ថា",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​«​បើ​សិន​កើតជំងឺ​ទឹកនោម​ផ្អែម​នេះ​ហើយ​ ​គឺ​ធ្វើ​ឱ្យ​យើង​ពិបាក​ក្នុង​ការរស់នៅ​ ​សុខភាព​ទន់​ខ្សោយ​ ​ជាទូទៅ​អ្នកជំងឺ​ប្រឈម​ទៅ​នឹង​ស្លាប់​ដោយសារ​គាំង​បេះដូង​ ​និង​ ​Stroke​ ​ព្រោះ​ធ្វើ​ឱ្យ​លំពែង​គាត់​ខូច​ ​អត់​ផលិត​ ​និង​អត់​ចាប់​ ​in​su​l​in​ ​បាន​ត្រឹមត្រូវ​ ​ហើយ​ការ​ចាប់ជាតិ​ស្ករ​ក្នុង​ឈាម​ក៏​អត់​ដំណើរការ​។",
+      "tokens": [
+        "«",
+        "បើសិន",
+        "កើត",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "នេះ",
+        "ហើយ",
+        " ",
+        "គឺ",
+        "ធ្វើឱ្យ",
+        "យើង",
+        "ពិបាក",
+        "ក្នុង",
+        "ការរស់",
+        "នៅ",
+        " ",
+        "សុខភាព",
+        "ទន់ខ្សោយ",
+        " ",
+        "ជាទូទៅ",
+        "អ្នកជំងឺ",
+        "ប្រឈម",
+        "ទៅនឹង",
+        "ស្លាប់",
+        "ដោយសារ",
+        "គាំង",
+        "បេះដូង",
+        " ",
+        "និង",
+        " ",
+        "Stroke",
+        " ",
+        "ព្រោះ",
+        "ធ្វើឱ្យ",
+        "លំពែង",
+        "គាត់",
+        "ខូច",
+        " ",
+        "អត់",
+        "ផលិត",
+        " ",
+        "និង",
+        "អត់",
+        "ចាប់",
+        " ",
+        "insu",
+        "l",
+        "in",
+        " ",
+        "បាន",
+        "ត្រឹមត្រូវ",
+        " ",
+        "ហើយ",
+        "ការចាប់",
+        "ជាតិ",
+        "ស្ករ",
+        "ក្នុង",
+        "ឈាម",
+        "ក៏",
+        "អត់",
+        "ដំណើរការ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​លោក​បញ្ជាក់​ថា​ ​ភាគច្រើន​ពេទ្យ​មួយ​ចំនួន​ព្យាបាល​អ្នក​ជំងឺ​ពុំបាន​ដិតដល់​ ​បើ​ព្យាបាល​ពុំបាន​ដិតដល់​ ​គឺ​ធ្វើ​ឱ្យ​សរសៃ​ប្រសាទ​វិញ្ញាណ​ថែទាំ​ពុំបាន​ត្រឹមត្រូវ​ ​ដែល​ធ្វើ​ឱ្យ​អ្នកជំងឺ​ភាគច្រើន​ក្រហាយ​សាច់ដុំ​ ​សាច់​ ​និង​ជើង​ ​រហូត​ទាល់​តែ​ស្ពឹក​ ​ហើយ​អត់​ដឹង​ថា​ខ្លួន​ឈឺ​ ​ប៉ុន្តែ​នៅ​ពេល​មុត​អ្វី​មួយ​តែង​ធ្វើ​ឱ្យ​មាន​ដំបៅ​រហូត​អាច​ឈាន​ទៅ​កាត់​ដៃ​កាត់​ជើង​ចេញ​ក៏មាន​។",
+      "tokens": [
+        "លោក",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ភាគ",
+        "ច្រើន",
+        "ពេទ្យ",
+        "មួយចំនួន",
+        "ព្យាបាល",
+        "អ្នកជំងឺ",
+        "ពុំ",
+        "បាន",
+        "ដិតដល់",
+        " ",
+        "បើ",
+        "ព្យាបាល",
+        "ពុំ",
+        "បាន",
+        "ដិតដល់",
+        " ",
+        "គឺ",
+        "ធ្វើឱ្យ",
+        "សរសៃ",
+        "ប្រសាទ",
+        "វិញ្ញាណ",
+        "ថែទាំ",
+        "ពុំ",
+        "បាន",
+        "ត្រឹមត្រូវ",
+        " ",
+        "ដែល",
+        "ធ្វើឱ្យ",
+        "អ្នកជំងឺ",
+        "ភាគ",
+        "ច្រើន",
+        "ក្រហាយ",
+        "សាច់ដុំ",
+        " ",
+        "សាច់",
+        " ",
+        "និង",
+        "ជើង",
+        " ",
+        "រហូត",
+        "ទាល់តែ",
+        "ស្ពឹក",
+        " ",
+        "ហើយ",
+        "អត់",
+        "ដឹង",
+        "ថា",
+        "ខ្លួន",
+        "ឈឺ",
+        " ",
+        "ប៉ុន្តែ",
+        "នៅ",
+        "ពេល",
+        "មុត",
+        "អ្វី",
+        "មួយ",
+        "តែង",
+        "ធ្វើឱ្យ",
+        "មាន",
+        "ដំបៅ",
+        "រហូត",
+        "អាច",
+        "ឈាន",
+        "ទៅ",
+        "កាត់",
+        "ដៃ",
+        "កាត់",
+        "ជើង",
+        "ចេញ",
+        "ក៏",
+        "មាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​លោក​ថ្លែង​ថា​ ​បញ្ហា​ខាងលើ​នេះ​បណ្ដាលមកពី​ផ្ដល់​ថ្នាំ​ពុំ​គ្រប់គ្រាន់​ ​ហើយ​ក្រុម​គ្រូពេទ្យ​ទឹកនោម​ផ្អែម​ភាគច្រើន​មិនបាន​បញ្ជូន​ទៅពេទ្យ​ផ្នែក​បេះដូង​ ​ដើម្បី​ការពារ​សុខភាព​ ​មើល​ខ្លាញ់​ក្នុង​បេះដូង​ ​ខ្លាញ់​ក្នុង​ខួរក្បាល​ ​ហើយ​ត្រូវ​បន្ត​បញ្ជូន​ទៅ​ផ្នែក​ថ្លើម​ ​ដើម្បី​ពិនិត្យមើល​រោគ​ថ្លើម​កុំ​ឱ្យ​ក្រិន​ ​និង​ត្រូវ​បញ្ជូន​ទៅពេទ្យ​ភ្នែក​មួយទៀត​ ​ដើម្បី​បង្ការ​កុំ​ឱ្យ​ខូចភ្នែក​ទាន់​។",
+      "tokens": [
+        "លោក",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "បញ្ហា",
+        "ខាងលើ",
+        "នេះ",
+        "បណ្ដាល",
+        "មកពី",
+        "ផ្ដល់",
+        "ថ្នាំ",
+        "ពុំ",
+        "គ្រប់គ្រាន់",
+        " ",
+        "ហើយ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ភាគ",
+        "ច្រើន",
+        "មិន",
+        "បាន",
+        "បញ្ជូន",
+        "ទៅ",
+        "ពេទ្យ",
+        "ផ្នែក",
+        "បេះដូង",
+        " ",
+        "ដើម្បី",
+        "ការពារ",
+        "សុខភាព",
+        " ",
+        "មើល",
+        "ខ្លាញ់",
+        "ក្នុង",
+        "បេះដូង",
+        " ",
+        "ខ្លាញ់",
+        "ក្នុង",
+        "ខួរក្បាល",
+        " ",
+        "ហើយ",
+        "ត្រូវ",
+        "បន្ត",
+        "បញ្ជូន",
+        "ទៅ",
+        "ផ្នែក",
+        "ថ្លើម",
+        " ",
+        "ដើម្បី",
+        "ពិនិត្យមើល",
+        "រោគ",
+        "ថ្លើម",
+        "កុំ",
+        "ឱ្យ",
+        "ក្រិន",
+        " ",
+        "និង",
+        "ត្រូវ",
+        "បញ្ជូន",
+        "ទៅ",
+        "ពេទ្យ",
+        "ភ្នែក",
+        "មួយ",
+        "ទៀត",
+        " ",
+        "ដើម្បី",
+        "បង្ការ",
+        "កុំ",
+        "ឱ្យ",
+        "ខូច",
+        "ភ្នែក",
+        "ទាន់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​របាយការណ៍​សង្ខេប​ស្ដីពី​ ​សមិទ្ធផល​សំខាន់​ៗ",
+      "tokens": [
+        "របាយការណ៍",
+        "សង្ខេប",
+        "ស្ដីពី",
+        " ",
+        "សមិទ្ធផល",
+        "សំខាន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​របស់​រដ្ឋាភិបាល​កម្ពុជា​រយៈពេល​៥​ឆ្នាំ​ ​ដែល​គិត​ចាប់ពី​ឆ្នាំ​២០១៧​ ​ដល់​ឆ្នាំ​២​០​២​១​ ​បង្ហាញ​ថា​ ​អ្នកជំងឺ​ទឹកនោម​ផ្អែម​ ​ដែល​បាន​មក​ពិនិត្យ​ពិគ្រោះ​ជំងឺ​បាន​កើន​ឡើង​ពី​ ​៥​៦​ ​១​៥​២​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៧​ ​កើន​ដល់​ ​៧​៥​ ​១​៩​៤​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៩​ ​និង​បន្ត​កើន​ឡើង​នៅ​ឆ្នាំ​២​០​២​១​ ​មាន​ចំនួន​ ​៩​០​ ​៧​៦​៧​នាក់​។",
+      "tokens": [
+        "របស់",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        "រយៈពេល",
+        "៥",
+        "ឆ្នាំ",
+        " ",
+        "ដែល",
+        "គិត",
+        "ចាប់ពី",
+        "ឆ្នាំ",
+        "២០១៧",
+        " ",
+        "ដល់",
+        "ឆ្នាំ",
+        "២០២១",
+        " ",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ដែល",
+        "បាន",
+        "មក",
+        "ពិនិត្យ",
+        "ពិគ្រោះ",
+        "ជំងឺ",
+        "បាន",
+        "កើនឡើង",
+        "ពី",
+        " ",
+        "៥៦",
+        " ",
+        "១៥២នាក់",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០១៧",
+        " ",
+        "កើន",
+        "ដល់",
+        " ",
+        "៧៥",
+        " ",
+        "១៩៤នាក់",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០១៩",
+        " ",
+        "និង",
+        "បន្ត",
+        "កើនឡើង",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២១",
+        " ",
+        "មាន",
+        "ចំនួន",
+        " ",
+        "៩០",
+        " ",
+        "៧៦៧នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ​របាយការណ៍​បន្ថែម​ថា​ ​ចំពោះ​អ្នក​ជំងឺ​ទឹក​នោម​ផ្អែម​ដែល​បាន​សម្រាក​ព្យាបាល​កើន​ឡើង​ពី​ ​៧​ ​៤​៤​៥​ ​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៧​ ​កើន​ដល់​ ​៧​ ​៦​៩​០​នាក់​ ​នៅ​ឆ្នាំ​២​០​១​៩​ ​ប៉ុន្តែ​ថយ​ចុះ​បន្តិច​នៅ​ឆ្នាំ​២​០​២​១​ ​ដែល​មាន​ចំនួន​ ​៥​ ​៧​៤​០​នាក់​ ​ក្នុង​នោះ​ស្លាប់​៦​៦​នាក់​៕",
+      "tokens": [
+        "របាយការណ៍",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ចំពោះ",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "ដែល",
+        "បាន",
+        "សម្រាក",
+        "ព្យាបាល",
+        "កើនឡើង",
+        "ពី",
+        " ",
+        "៧",
+        " ",
+        "៤៤៥",
+        " ",
+        "នាក់",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០១៧",
+        " ",
+        "កើន",
+        "ដល់",
+        " ",
+        "៧",
+        " ",
+        "៦៩០",
+        "នាក់",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០១៩",
+        " ",
+        "ប៉ុន្តែ",
+        "ថយចុះ",
+        "បន្តិច",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២១",
+        " ",
+        "ដែល",
+        "មាន",
+        "ចំនួន",
+        " ",
+        "៥",
+        " ",
+        "៧៤០",
+        "នាក់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ស្លាប់",
+        "៦៦នាក់",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​",
+      "tokens": [],
+      "bio_tags": []
+    }
+  ]
+}

@@ -1,0 +1,3739 @@
+{
+  "id": 32469,
+  "annotations": [
+    {
+      "id": 3943,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 2196,
+            "end": 2226,
+            "text": "មនី្ទរពេទ្យមិត្តភាពខ្មែរសូវៀត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "bp7jwzmKQH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 894,
+            "end": 917,
+            "text": "សាកលវិទ្យាល័យ ម៉ាហ៊ីដុល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "uE52KPkbeK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2279,
+            "end": 2301,
+            "text": "មនី្ទរពេទ្យបង្អែកខេត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9Yu-q-q5H1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2588,
+            "end": 2609,
+            "text": "តំបន់អាស៊ីប៉ាស៊ីហ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "odxgD5VwYc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2227,
+            "end": 2247,
+            "text": "មនី្ទរពេទ្យកុមារជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "wMvrSpvwmU",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 19,
+            "text": "មន្ទីរពេទ្យកាល់ម៉ែត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "54e7daf5-f1bb-4c36-b940-ec443df57985",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 191,
+            "end": 210,
+            "text": "មន្ទីរពេទ្យកាល់ម៉ែត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "f48ce207-87aa-426c-9ee2-49a7e38c8275",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 872,
+            "end": 891,
+            "text": "មនី្ទរពេទ្យសិរីរ៉ាត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "mflR70bWrY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1400,
+            "end": 1419,
+            "text": "មនី្ទរពេទ្យកាល់ម៉ែត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "FKa0zz0qPi",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2044,
+            "end": 2063,
+            "text": "មនី្ទរពេទ្យកាល់ម៉ែត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "r3xA0alTLl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1989,
+            "end": 2025,
+            "text": "សមាគមវះកាត់រោគស្រី្តអាស៊ីប៉ាស៊ីហ្វិច",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Y820_8Ujnk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 470,
+            "end": 486,
+            "text": "អាស៊ីប៉ាស៊ីហ្វិច",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "oY9zNvosA9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1604,
+            "end": 1619,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ba166b68-7e7e-4f8d-824a-c13f218ba217",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2702,
+            "end": 2717,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4f108cd7-66ab-41cf-8549-8d8991b3f915",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 105,
+            "end": 118,
+            "text": "ជំងឺ រោគ ស្ត្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e25fb732-8980-438a-a0a6-13664366df14",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 165,
+            "end": 178,
+            "text": "ជំងឺ រោគ ស្ដ្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "93e7ec3e-e6ff-4c01-a706-fce0749a986e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 698,
+            "end": 738,
+            "text": "សមាគមគ្រូពេទ្យវះកាត់ចោះរោគស្រី្តប្រទេសថៃ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "FCgTkokFro",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 560,
+            "end": 569,
+            "text": "រោគស្រី្ត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5f3RZB05Cd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2360,
+            "end": 2369,
+            "text": "រោគស្រី្ត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a1f-tDrI-f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 448,
+            "end": 457,
+            "text": "រោគស្រី្ត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "M_9WNusUSs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 23,
+            "end": 59,
+            "text": "សមាគមវះកាត់រោគស្ត្រីអាស៊ីប៉ាស៊ីហ្វិច",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7j2KjPgFxu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2550,
+            "end": 2559,
+            "text": "រោគស្ត្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "GoM8PaoZB6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1722,
+            "end": 1731,
+            "text": "រោគស្ត្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "LUDwRabgjl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2467,
+            "end": 2476,
+            "text": "រោគស្ត្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "iE2LV97HCK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 141,
+            "end": 148,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1a49e600-6aab-484d-8989-28421e6701d7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1573,
+            "end": 1580,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5ca99267-3a69-4b20-b4d4-b19b2b0ee7b8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2869,
+            "end": 2876,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "257a4026-6101-49c5-ab3e-b917b13025c9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2967,
+            "end": 2974,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "956fd90c-fdab-46c7-8619-78ba0946b5e2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2159,
+            "end": 2164,
+            "text": "ជប៉ុន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "002b2029-5dbd-46e6-9f1d-994be443a981",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2149,
+            "end": 2154,
+            "text": "ឥណ្ឌា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fe4d7001-b18e-4c99-9851-6712dbc3be66",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2155,
+            "end": 2158,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ca499961-60e8-4189-a303-dc561ffb2848",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "e6763ea7-8d09-4295-867a-7f68e72dfb9b",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 232,
+            "end": 257,
+            "text": "ថ្ងៃ២៩ ខែកក្កដា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "v77st5P5RL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 340,
+            "end": 359,
+            "text": "មនី្ទរពេទ្យកាល់ម៉ែត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "pgv-16Kdip",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 602,
+            "end": 614,
+            "text": "ទីក្រុងបាងកក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "33cbtPthtQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 615,
+            "end": 623,
+            "text": "ប្រទេសថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "kYd3OTroli",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 800,
+            "end": 869,
+            "text": "មជ្ឈមណ្ឌលវិទ្យាសាស្រ្តវេជ្ជសាស្រ្តព្យាបាលអីមុយណូឡូហ្សី និងផ្សាំកោសិកា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "YNZrPlyWRr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1623,
+            "end": 1636,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "wOL7u8JNC0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2247,
+            "end": 2275,
+            "text": " មជ្ឈមណ្ឌលគាំពារមាតា និងទារក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7gRgkDaHc4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1390,
+            "end": 1400,
+            "text": "រោគស្រី្ត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "nIVJ787naU",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3215,
+            "end": 3228,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "QijPyORt49",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2764,
+            "end": 2778,
+            "text": "រាជរដ្ឋាភិបាល ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "N4aZQyJE9B",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1946,
+            "end": 1966,
+            "text": "មនី្ទរពេទ្យកាល់ម៉ែត ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "HnVX4kT_aE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "e07ce636-2582-49c2-8b04-81f5c343e092",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3134,
+            "end": 3140,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.043595Z"
+        },
+        {
+          "id": "8888d375-c67e-4f7b-8ad1-67faf8baadd5",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1529,
+            "end": 1538,
+            "text": "រោគស្ត្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "e27afbc0-16de-4763-b582-8d025ce3b02f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2140,
+            "end": 2148,
+            "text": "ប្រទេសថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.432288Z",
+      "updated_at": "2025-07-10T07:59:04.829962Z",
+      "draft_created_at": null,
+      "lead_time": 186.064,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "d7c53641-624b-4959-82b7-cf3c7c067c71",
+      "import_id": 1839,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32469,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "51cd42ed-596c-4aa6-8b43-5b478f682730",
+    "title": "មន្ទីរពេទ្យកាល់ម៉ែត សហការជាមួយសមាគមវះកាត់រោគស្ត្រីអាស៊ីប៉ាស៊ីហ្វិច បង្រៀនគ្រូពេទ្យកម្ពុជាលើជំនាញវះកាត់ចោះជំងឺរោគស្ដ្រី",
+    "content": "មន្ទីរពេទ្យកាល់ម៉ែត និងសមាគមវះកាត់រោគស្ត្រីអាស៊ីប៉ាស៊ីហ្វិច បានបើកសន្និសីទអន្តរជាតិស្តីពី «ជំនាញវះកាត់ចោះជំងឺរោគស្ត្រី» ដើម្បីបង្រៀនគ្រូពេទ្យកម្ពុជា លើជំនាញវះកាត់ចោះជំងឺរោគស្ដ្រី ដែលធ្វើឡើងនៅមន្ទីរពេទ្យកាល់ម៉ែត មានរយៈពេល៥ថ្ងៃ ចាប់ពីថ្ងៃ២៩ ខែកក្កដា ឆ្នាំ២០២៤តទៅ។ សន្និសីទអន្តរជាតិ បានធ្វើឡើងក្រោមអធិបតីភាព លោកសាស្រ្តាចារ្យ គង់ សន្យា អគ្គនាយកមនី្ទរពេទ្យកាល់ម៉ែត និងមានការអញ្ជើញចូលរួមពីលោកស្រី សាស្រ្តាចារ្យ យីង ជី វ៉ង (Ying-Chi Wang) តំណាងសមាគមវះកាត់រោគស្រី្តអង់ដូស្កុបពី អាស៊ីប៉ាស៊ីហ្វិច, លោកសាស្រ្តាចារ្យ ថិចទី កន វ៉ានីច កុល (Thiti korn Wanich kul) ជំនាញវះកាត់រោគស្រី្តអង់ដូស្កុបពី និងការបង្កកំណើត មកពីទីក្រុងបាងកក ប្រទេសថៃ, លោកសាស្រ្តាចារ្យ វីប៊ូន កាមូល ផលវិចិត្រ (Wiboon Kamolpornwijit) អនុប្រធានសមាគមគ្រូពេទ្យវះកាត់ចោះរោគស្រី្តប្រទេសថៃ, លោកសាស្រ្តាចារ្យ ណាតាវាត អនឡាម៉ូត (Nattawat Onlamoon) ប្រធានមជ្ឈមណ្ឌលវិទ្យាសាស្រ្តវេជ្ជសាស្រ្តព្យាបាលអីមុយណូឡូហ្សី និងផ្សាំកោសិកា នៃមនី្ទរពេទ្យសិរីរ៉ាត នៃសាកលវិទ្យាល័យ ម៉ាហ៊ីដុល។ លោកសាស្រ្តាចារ្យ គង់ សន្យា បានថ្លែងថា ការវះកាត់ដោយចោះនេះ កំពុងតែត្រូវបានអនុវត្ដន៍នៅក្នុងប្រទេសជឿលឿននៅលើសកលលោក ព្រោះការវះកាត់ដោយចោះនេះ វាធ្វើឱ្យមានស្នាមនៅលើស្បែកតូចបំផុត មានរុនពីរ ឬបី ប៉ុណ្ណោះ ហើយចំណុចសំខាន់មួយទៀត គឺឆាប់ជាសះស្បើយ អាចត្រលប់ទៅផ្ទះវិញ អ្នកជំងឺអាចសម្រាកពេទ្យតែ១ ឬ២ថ្ងៃប៉ុណ្ណោះ។ ជាងនេះទៅទៀត ការវះកាត់ដោយចោះ បានកាត់បន្ថយផលវិបាកជាច្រើន ដែលកើតឡើងដោយការវះកាត់បើកពោះធំ។ លោកសាស្រ្តាចារ្យ គង់ សន្យា បានថ្លែងទៀតថា ។ តាមការបញ្ជាក់របស់លោកវេជ្ជបណ្ឌិត គាន់ អូន ប្រធានផ្នែករោគស្រី្ត មនី្ទរពេទ្យកាល់ម៉ែត បានឲ្យដឹងថា សន្និសីទនាថ្ងៃនេះ ប្រារព្ធឡើងដើម្បីចូលរួមក្នុងការបង្កើនចំណេះដឹងដល់វេជ្ជបណ្ឌិតឯកទេសផ្នែក សម្ភព និងរោគស្ត្រីក៏ដូចជាការលើកកម្ពស់សុខមាលភាពប្រជាជនកម្ពុជា ស្របតាមយុទ្ធសាស្ត្ររបស់ក្រសួងសុខាភិបាល និងរាជរដ្ឋាភិបាល។ សន្និសីទថ្ងៃ នេះជាព្រឹត្តិការណ៍ដ៏មានសារៈសំខាន់ សម្រាប់វេជ្ជបណ្ឌិតឯកទេសផ្នែកសម្ភព និងរោគស្ត្រី ទាំងអស់ក្នុងការអភិវឌ្ឍន៍ជំនាញវះកាត់ចោះ ដោយប្រើបច្ចេកទេស ទាន់ជំនាន់ និងបច្ចុប្បន្នភាពស្របតាមការវិវត្តន៍ផ្នែកវេជ្ជសាស្ត្រក្នុងតំបន់ និងអន្តរជាតិ។ លោកវេជ្ជបណ្ឌិត គាន់ អូន ។ នាឱកាសនោះលោកសាស្រ្តាចារ្យ គង់ សន្យា អគ្គនាយកមនី្ទរពេទ្យកាល់ម៉ែត ក៏បានវាយតម្លៃខ្ពស់ចំពោះសមាគមវះកាត់រោគស្រី្តអាស៊ីប៉ាស៊ីហ្វិច និងក្រុមការងាររបស់មនី្ទរពេទ្យកាល់ម៉ែត ដែលបានខិតខំសហការគ្នារៀបចំសន្និសីទអន្តរជាតិនាពេលនេះ ដោយមានអ្នកជំនាញចូលរួមមកពីប្រទេសថៃ ឥណ្ឌា ចិន ជប៉ុន រួមទាំងគ្រូពេទ្យអញ្ជើញមកពីបណ្តាមនី្ទរពេទ្យមិត្តភាពខ្មែរ-សូវៀត មនី្ទរពេទ្យកុមារជាតិ មជ្ឈមណ្ឌលគាំពារមាតា និងទារក និងមនី្ទរពេទ្យបង្អែកខេត្ត ដើម្បីលើកកម្ពស់សមត្ថភាពប្រកបវិជ្ជាជីវៈរបស់វេជ្ជបណ្ឌិតជំនាញរោគស្រី្តឈានទៅលំដាប់ខ្ពស់ថ្មីមួយកម្រិតទៀត។ លោកសាស្រ្តាចារ្យបានបញ្ជាក់ថា ការជួបជុំគ្នារវាងអ្នកជំនាញវះកាត់ចោះរោគស្ត្រីនាពេលនេះ គឺជាការដកស្រង់បទពិសោធន៍ និងរបកគំហើញថ្មីៗក្នុងបច្ចេកទេសវះកាត់ផ្នែករោគស្ត្រី រវាងអ្នកជំនាញមកពីប្រទេសក្នុងតំបន់អាស៊ីប៉ាស៊ីហ្វិក ដែលនឹងផ្តល់អត្ថប្រយោជន៍យ៉ាងច្រើនក្នុងការលើកកម្ពស់សុខុមាលភាពស្រ្តី។ នេះគឺស្របតាមគោលនយោបាយរបស់ក្រសួងសុខាភិបាល និងស្របតាមយុទ្ធសាស្ត្របញ្ចកោណដំណាក់កាលទី១ របស់រាជរដ្ឋាភិបាល នីតិកាលទី៧ ដើម្បីឈានទៅសម្រេចគោលដៅនៃការផ្តល់សេវាថែទាំសុខភាពឆ្ពោះទៅការគ្របដណ្តប់សុខភាពជាសកលនៅកម្ពុជា ក្រោមការដឹកនាំដ៏ឈ្លាសវៃប្រកបដោយគតិបណ្ឌិត របស់សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីកម្ពុជា ដែលបន្តកំណត់យកមនុស្សជាអាទិភាព និងបន្តជំរុញការកសាងប្រព័ន្ធគាំពារសង្គមឱ្យ មានលក្ខណៈប្រមូលផ្តុំ សង្គតិភាព ប្រសិទ្ធភាព និងចីរភាព ដោយឈរលើស្មារតី «មិនបោះបង់ ពលរដ្ឋណាម្នាក់» ឬមានន័យថា នៅពេលមានតម្រូវការពលរដ្ឋគ្រប់រូបសុទ្ធ តែត្រូវបានទទួលការគាំពារដោយរាជរដ្ឋាភិបាល៕",
+    "datetime": "2024-07-30T15:36:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/350695-2024-07-30-01-36-55.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.075442Z",
+  "updated_at": "2025-07-10T07:59:04.829962Z",
+  "inner_id": 413,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "មន្ទីរពេទ្យកាល់ម៉ែត និងសមាគមវះកាត់រោគស្ត្រីអាស៊ីប៉ាស៊ីហ្វិច បានបើកសន្និសីទអន្តរជាតិស្តីពី «ជំនាញវះកាត់ចោះជំងឺរោគស្ត្រី» ដើម្បីបង្រៀនគ្រូពេទ្យកម្ពុជា លើជំនាញវះកាត់ចោះជំងឺរោគស្ដ្រី ដែលធ្វើឡើងនៅមន្ទីរពេទ្យកាល់ម៉ែត មានរយៈពេល៥ថ្ងៃ ចាប់ពីថ្ងៃ២៩ ខែកក្កដា ឆ្នាំ២០២៤តទៅ។",
+      "tokens": [
+        "មន្ទីរពេទ្យ",
+        "កាល់ម៉ែត",
+        " ",
+        "និង",
+        "សមាគម",
+        "វះកាត់",
+        "រោគ",
+        "ស្ត្រី",
+        "អាស៊ី",
+        "ប៉ាស៊ីហ្វិច",
+        " ",
+        "បាន",
+        "បើក",
+        "សន្និសីទ",
+        "អន្តរជាតិ",
+        "ស្តីពី",
+        " ",
+        "«",
+        "ជំនាញ",
+        "វះកាត់",
+        "ចោះ",
+        "ជំងឺ",
+        "រោគ",
+        "ស្ត្រី",
+        "»",
+        " ",
+        "ដើម្បី",
+        "បង្រៀន",
+        "គ្រូពេទ្យ",
+        "កម្ពុជា",
+        " ",
+        "លើ",
+        "ជំនាញ",
+        "វះកាត់",
+        "ចោះ",
+        "ជំងឺ",
+        "រោគ",
+        "ស្ដ្រី",
+        " ",
+        "ដែល",
+        "ធ្វើឡើង",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "កាល់ម៉ែត",
+        " ",
+        "មាន",
+        "រយៈពេល",
+        "៥",
+        "ថ្ងៃ",
+        " ",
+        "ចាប់ពី",
+        "ថ្ងៃ",
+        "២៩",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤ត",
+        "ទៅ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សន្និសីទអន្តរជាតិ បានធ្វើឡើងក្រោមអធិបតីភាព លោកសាស្រ្តាចារ្យ គង់ សន្យា អគ្គនាយកមនី្ទរពេទ្យកាល់ម៉ែត និងមានការអញ្ជើញចូលរួមពីលោកស្រី សាស្រ្តាចារ្យ យីង ជី វ៉ង (Ying-Chi Wang) តំណាងសមាគមវះកាត់រោគស្រី្តអង់ដូស្កុបពី អាស៊ីប៉ាស៊ីហ្វិច, លោកសាស្រ្តាចារ្យ ថិចទី កន វ៉ានីច កុល (Thiti korn Wanich kul) ជំនាញវះកាត់រោគស្រី្តអង់ដូស្កុបពី និងការបង្កកំណើត មកពីទីក្រុងបាងកក ប្រទេសថៃ, លោកសាស្រ្តាចារ្យ វីប៊ូន កាមូល ផលវិចិត្រ (Wiboon Kamolpornwijit) អនុប្រធានសមាគមគ្រូពេទ្យវះកាត់ចោះរោគស្រី្តប្រទេសថៃ, លោកសាស្រ្តាចារ្យ ណាតាវាត អនឡាម៉ូត (Nattawat Onlamoon) ប្រធានមជ្ឈមណ្ឌលវិទ្យាសាស្រ្តវេជ្ជសាស្រ្តព្យាបាលអីមុយណូឡូហ្សី និងផ្សាំកោសិកា នៃមនី្ទរពេទ្យសិរីរ៉ាត នៃសាកលវិទ្យាល័យ ម៉ាហ៊ីដុល។",
+      "tokens": [
+        "សន្និសីទ",
+        "អន្តរជាតិ",
+        " ",
+        "បាន",
+        "ធ្វើឡើង",
+        "ក្រោម",
+        "អធិបតីភាព",
+        " ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "គង់",
+        " ",
+        "សន្យា",
+        " ",
+        "អគ្គ",
+        "នាយក",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "កាល់ម៉ែត",
+        " ",
+        "និង",
+        "មាន",
+        "ការអញ្ជើញ",
+        "ចូលរួម",
+        "ពី",
+        "លោកស្រី",
+        " ",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "យីង",
+        " ",
+        "ជី",
+        " ",
+        "វ៉ង",
+        " ",
+        "(Ying-Chi",
+        " ",
+        "Wang)",
+        " ",
+        "តំណាង",
+        "សមាគម",
+        "វះកាត់",
+        "រោគ",
+        "ស្រី្ត",
+        "អង់ដូស្កុប",
+        "ពី",
+        " ",
+        "អាស៊ី",
+        "ប៉ាស៊ីហ្វិច",
+        ",",
+        " ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "ថិច",
+        "ទី",
+        " ",
+        "ក",
+        "ន",
+        " ",
+        "វ៉ានីច",
+        " ",
+        "កុល",
+        " ",
+        "(Thiti",
+        " ",
+        "korn",
+        " ",
+        "Wanich",
+        " ",
+        "kul)",
+        " ",
+        "ជំនាញ",
+        "វះកាត់",
+        "រោគ",
+        "ស្រី្ត",
+        "អង់ដូស្កុប",
+        "ពី",
+        " ",
+        "និង",
+        "ការបង្កកំណើត",
+        " ",
+        "មកពី",
+        "ទីក្រុង",
+        "បាងកក",
+        " ",
+        "ប្រទេស",
+        "ថៃ",
+        ",",
+        " ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "វីប៊ូន",
+        " ",
+        "កាមូល",
+        " ",
+        "ផល",
+        "វិចិត្រ",
+        " ",
+        "(Wiboon",
+        " ",
+        "Kamolpornwijit)",
+        " ",
+        "អនុប្រធាន",
+        "សមាគម",
+        "គ្រូពេទ្យ",
+        "វះកាត់",
+        "ចោះ",
+        "រោគ",
+        "ស្រី្ត",
+        "ប្រទេស",
+        "ថៃ",
+        ",",
+        " ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "ណា",
+        "តា",
+        "វាត",
+        " ",
+        "អនឡា",
+        "ម៉ូត",
+        " ",
+        "(Nattawat",
+        " ",
+        "Onlamoon)",
+        " ",
+        "ប្រធាន",
+        "មជ្ឈមណ្ឌល",
+        "វិទ្យាសាស្រ្ត",
+        "វេជ្ជសាស្រ្ត",
+        "ព្យាបាល",
+        "អី",
+        "មុយ",
+        "ណូឡូហ្សី",
+        " ",
+        "និង",
+        "ផ្សាំ",
+        "កោសិកា",
+        " ",
+        "នៃ",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "សិរីរ៉ាត",
+        " ",
+        "នៃ",
+        "សាកលវិទ្យាល័យ",
+        " ",
+        "ម៉ាហ៊ីដុល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្រ្តាចារ្យ គង់ សន្យា បានថ្លែងថា ការវះកាត់ដោយចោះនេះ កំពុងតែត្រូវបានអនុវត្ដន៍នៅក្នុងប្រទេសជឿលឿននៅលើសកលលោក ព្រោះការវះកាត់ដោយចោះនេះ វាធ្វើឱ្យមានស្នាមនៅលើស្បែកតូចបំផុត មានរុនពីរ ឬបី ប៉ុណ្ណោះ ហើយចំណុចសំខាន់មួយទៀត គឺឆាប់ជាសះស្បើយ អាចត្រលប់ទៅផ្ទះវិញ អ្នកជំងឺអាចសម្រាកពេទ្យតែ១ ឬ២ថ្ងៃប៉ុណ្ណោះ។",
+      "tokens": [
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "គង់",
+        " ",
+        "សន្យា",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "ការវះកាត់",
+        "ដោយ",
+        "ចោះ",
+        "នេះ",
+        " ",
+        "កំពុងតែ",
+        "ត្រូវបាន",
+        "អនុវត្ដន៍",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "ជឿ",
+        "លឿន",
+        "នៅលើ",
+        "សកលលោក",
+        " ",
+        "ព្រោះ",
+        "ការវះកាត់",
+        "ដោយ",
+        "ចោះ",
+        "នេះ",
+        " ",
+        "វា",
+        "ធ្វើឱ្យ",
+        "មាន",
+        "ស្នាម",
+        "នៅលើ",
+        "ស្បែក",
+        "តូច",
+        "បំផុត",
+        " ",
+        "មាន",
+        "រុន",
+        "ពីរ",
+        " ",
+        "ឬ",
+        "បី",
+        " ",
+        "ប៉ុណ្ណោះ",
+        " ",
+        "ហើយ",
+        "ចំណុច",
+        "សំខាន់",
+        "មួយ",
+        "ទៀត",
+        " ",
+        "គឺ",
+        "ឆាប់",
+        "ជាសះស្បើយ",
+        " ",
+        "អាច",
+        "ត្រលប់",
+        "ទៅ",
+        "ផ្ទះ",
+        "វិញ",
+        " ",
+        "អ្នកជំងឺ",
+        "អាច",
+        "សម្រាក",
+        "ពេទ្យ",
+        "តែ១",
+        " ",
+        "ឬ",
+        "២",
+        "ថ្ងៃ",
+        "ប៉ុណ្ណោះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាងនេះទៅទៀត ការវះកាត់ដោយចោះ បានកាត់បន្ថយផលវិបាកជាច្រើន ដែលកើតឡើងដោយការវះកាត់បើកពោះធំ។",
+      "tokens": [
+        "ជាង",
+        "នេះ",
+        "ទៅ",
+        "ទៀត",
+        " ",
+        "ការវះកាត់",
+        "ដោយ",
+        "ចោះ",
+        " ",
+        "បាន",
+        "កាត់បន្ថយ",
+        "ផលវិបាក",
+        "ជាច្រើន",
+        " ",
+        "ដែល",
+        "កើតឡើង",
+        "ដោយ",
+        "ការវះកាត់",
+        "បើក",
+        "ពោះ",
+        "ធំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្រ្តាចារ្យ គង់ សន្យា បានថ្លែងទៀតថា ។",
+      "tokens": [
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "គង់",
+        " ",
+        "សន្យា",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ទៀត",
+        "ថា",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមការបញ្ជាក់របស់លោកវេជ្ជបណ្ឌិត គាន់ អូន ប្រធានផ្នែករោគស្រី្ត មនី្ទរពេទ្យកាល់ម៉ែត បានឲ្យដឹងថា សន្និសីទនាថ្ងៃនេះ ប្រារព្ធឡើងដើម្បីចូលរួមក្នុងការបង្កើនចំណេះដឹងដល់វេជ្ជបណ្ឌិតឯកទេសផ្នែក សម្ភព និងរោគស្ត្រីក៏ដូចជាការលើកកម្ពស់សុខមាលភាពប្រជាជនកម្ពុជា ស្របតាមយុទ្ធសាស្ត្ររបស់ក្រសួងសុខាភិបាល និងរាជរដ្ឋាភិបាល។",
+      "tokens": [
+        "តាម",
+        "ការបញ្ជាក់",
+        "របស់",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "គាន់",
+        " ",
+        "អូន",
+        " ",
+        "ប្រធាន",
+        "ផ្នែក",
+        "រោគ",
+        "ស្រី្ត",
+        " ",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "កាល់ម៉ែត",
+        " ",
+        "បាន",
+        "ឲ្យដឹង",
+        "ថា",
+        " ",
+        "សន្និសីទ",
+        "នា",
+        "ថ្ងៃ",
+        "នេះ",
+        " ",
+        "ប្រារព្ធ",
+        "ឡើង",
+        "ដើម្បី",
+        "ចូលរួម",
+        "ក្នុង",
+        "ការបង្កើន",
+        "ចំណេះដឹង",
+        "ដល់",
+        "វេជ្ជបណ្ឌិត",
+        "ឯកទេស",
+        "ផ្នែក",
+        " ",
+        "សម្ភព",
+        " ",
+        "និង",
+        "រោគ",
+        "ស្ត្រី",
+        "ក៏",
+        "ដូចជា",
+        "ការលើកកម្ពស់",
+        "សុខ",
+        "មាលភាព",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        " ",
+        "ស្រប",
+        "តាម",
+        "យុទ្ធសាស្ត្រ",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សន្និសីទថ្ងៃ នេះជាព្រឹត្តិការណ៍ដ៏មានសារៈសំខាន់ សម្រាប់វេជ្ជបណ្ឌិតឯកទេសផ្នែកសម្ភព និងរោគស្ត្រី ទាំងអស់ក្នុងការអភិវឌ្ឍន៍ជំនាញវះកាត់ចោះ ដោយប្រើបច្ចេកទេស ទាន់ជំនាន់ និងបច្ចុប្បន្នភាពស្របតាមការវិវត្តន៍ផ្នែកវេជ្ជសាស្ត្រក្នុងតំបន់ និងអន្តរជាតិ។",
+      "tokens": [
+        "សន្និសីទ",
+        "ថ្ងៃ",
+        " ",
+        "នេះ",
+        "ជា",
+        "ព្រឹត្តិការណ៍",
+        "ដ៏",
+        "មាន",
+        "សារៈសំខាន់",
+        " ",
+        "សម្រាប់",
+        "វេជ្ជបណ្ឌិត",
+        "ឯកទេស",
+        "ផ្នែក",
+        "សម្ភព",
+        " ",
+        "និង",
+        "រោគ",
+        "ស្ត្រី",
+        " ",
+        "ទាំងអស់",
+        "ក្នុង",
+        "ការអភិវឌ្ឍន៍",
+        "ជំនាញ",
+        "វះកាត់",
+        "ចោះ",
+        " ",
+        "ដោយ",
+        "ប្រើ",
+        "បច្ចេកទេស",
+        " ",
+        "ទាន់",
+        "ជំនាន់",
+        " ",
+        "និង",
+        "បច្ចុប្បន្នភាព",
+        "ស្រប",
+        "តាម",
+        "ការវិវត្តន៍",
+        "ផ្នែក",
+        "វេជ្ជសាស្ត្រ",
+        "ក្នុង",
+        "តំបន់",
+        " ",
+        "និង",
+        "អន្តរជាតិ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត គាន់ អូន ។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "គាន់",
+        " ",
+        "អូន",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាឱកាសនោះលោកសាស្រ្តាចារ្យ គង់ សន្យា អគ្គនាយកមនី្ទរពេទ្យកាល់ម៉ែត ក៏បានវាយតម្លៃខ្ពស់ចំពោះសមាគមវះកាត់រោគស្រី្តអាស៊ីប៉ាស៊ីហ្វិច និងក្រុមការងាររបស់មនី្ទរពេទ្យកាល់ម៉ែត ដែលបានខិតខំសហការគ្នារៀបចំសន្និសីទអន្តរជាតិនាពេលនេះ ដោយមានអ្នកជំនាញចូលរួមមកពីប្រទេសថៃ ឥណ្ឌា ចិន ជប៉ុន រួមទាំងគ្រូពេទ្យអញ្ជើញមកពីបណ្តាមនី្ទរពេទ្យមិត្តភាពខ្មែរ-សូវៀត មនី្ទរពេទ្យកុមារជាតិ មជ្ឈមណ្ឌលគាំពារមាតា និងទារក និងមនី្ទរពេទ្យបង្អែកខេត្ត ដើម្បីលើកកម្ពស់សមត្ថភាពប្រកបវិជ្ជាជីវៈរបស់វេជ្ជបណ្ឌិតជំនាញរោគស្រី្តឈានទៅលំដាប់ខ្ពស់ថ្មីមួយកម្រិតទៀត។",
+      "tokens": [
+        "នា",
+        "ឱកាស",
+        "នោះ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "គង់",
+        " ",
+        "សន្យា",
+        " ",
+        "អគ្គ",
+        "នាយក",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "កាល់ម៉ែត",
+        " ",
+        "ក៏",
+        "បាន",
+        "វាយតម្លៃ",
+        "ខ្ពស់",
+        "ចំពោះ",
+        "សមាគម",
+        "វះកាត់",
+        "រោគ",
+        "ស្រី្ត",
+        "អាស៊ី",
+        "ប៉ាស៊ីហ្វិច",
+        " ",
+        "និង",
+        "ក្រុមការងារ",
+        "របស់",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "កាល់ម៉ែត",
+        " ",
+        "ដែល",
+        "បាន",
+        "ខិតខំ",
+        "សហការ",
+        "គ្នា",
+        "រៀបចំ",
+        "សន្និសីទ",
+        "អន្តរជាតិ",
+        "នា",
+        "ពេលនេះ",
+        " ",
+        "ដោយ",
+        "មាន",
+        "អ្នកជំនាញ",
+        "ចូលរួម",
+        "មកពី",
+        "ប្រទេស",
+        "ថៃ",
+        " ",
+        "ឥណ្ឌា",
+        " ",
+        "ចិន",
+        " ",
+        "ជប៉ុន",
+        " ",
+        "រួមទាំង",
+        "គ្រូពេទ្យ",
+        "អញ្ជើញ",
+        "មកពី",
+        "បណ្តា",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "មិត្តភាព",
+        "ខ្មែរ",
+        "-",
+        "សូវៀត",
+        " ",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "កុមារ",
+        "ជាតិ",
+        " ",
+        "មជ្ឈមណ្ឌល",
+        "គាំពារ",
+        "មាតា",
+        " ",
+        "និង",
+        "ទារក",
+        " ",
+        "និង",
+        "មនី្ទរ",
+        "ពេទ្យ",
+        "បង្អែក",
+        "ខេត្ត",
+        " ",
+        "ដើម្បី",
+        "លើកកម្ពស់",
+        "សមត្ថភាព",
+        "ប្រកប",
+        "វិជ្ជាជីវៈ",
+        "របស់",
+        "វេជ្ជបណ្ឌិត",
+        "ជំនាញ",
+        "រោគ",
+        "ស្រី្ត",
+        "ឈាន",
+        "ទៅ",
+        "លំដាប់",
+        "ខ្ពស់",
+        "ថ្មី",
+        "មួយ",
+        "កម្រិត",
+        "ទៀត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្រ្តាចារ្យបានបញ្ជាក់ថា ការជួបជុំគ្នារវាងអ្នកជំនាញវះកាត់ចោះរោគស្ត្រីនាពេលនេះ គឺជាការដកស្រង់បទពិសោធន៍ និងរបកគំហើញថ្មីៗ",
+      "tokens": [
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ការជួបជុំគ្នា",
+        "រវាង",
+        "អ្នកជំនាញ",
+        "វះកាត់",
+        "ចោះ",
+        "រោគ",
+        "ស្ត្រី",
+        "នា",
+        "ពេលនេះ",
+        " ",
+        "គឺជា",
+        "ការដកស្រង់",
+        "បទពិសោធន៍",
+        " ",
+        "និង",
+        "របកគំហើញ",
+        "ថ្មី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងបច្ចេកទេសវះកាត់ផ្នែករោគស្ត្រី រវាងអ្នកជំនាញមកពីប្រទេសក្នុងតំបន់អាស៊ីប៉ាស៊ីហ្វិក ដែលនឹងផ្តល់អត្ថប្រយោជន៍យ៉ាងច្រើនក្នុងការលើកកម្ពស់សុខុមាលភាពស្រ្តី។",
+      "tokens": [
+        "ក្នុង",
+        "បច្ចេកទេស",
+        "វះកាត់",
+        "ផ្នែក",
+        "រោគ",
+        "ស្ត្រី",
+        " ",
+        "រវាង",
+        "អ្នកជំនាញ",
+        "មកពី",
+        "ប្រទេស",
+        "ក្នុង",
+        "តំបន់",
+        "អាស៊ី",
+        "ប៉ាស៊ីហ្វិក",
+        " ",
+        "ដែល",
+        "នឹង",
+        "ផ្តល់",
+        "អត្ថប្រយោជន៍",
+        "យ៉ាង",
+        "ច្រើន",
+        "ក្នុង",
+        "ការលើកកម្ពស់",
+        "សុខុមាលភាព",
+        "ស្រ្តី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះគឺស្របតាមគោលនយោបាយរបស់ក្រសួងសុខាភិបាល និងស្របតាមយុទ្ធសាស្ត្របញ្ចកោណដំណាក់កាលទី១ របស់រាជរដ្ឋាភិបាល នីតិកាលទី៧ ដើម្បីឈានទៅសម្រេចគោលដៅនៃការផ្តល់សេវាថែទាំសុខភាពឆ្ពោះទៅការគ្របដណ្តប់សុខភាពជាសកលនៅកម្ពុជា ក្រោមការដឹកនាំដ៏ឈ្លាសវៃប្រកបដោយគតិបណ្ឌិត របស់សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីកម្ពុជា ដែលបន្តកំណត់យកមនុស្សជាអាទិភាព និងបន្តជំរុញការកសាងប្រព័ន្ធគាំពារសង្គមឱ្យ មានលក្ខណៈប្រមូលផ្តុំ សង្គតិភាព ប្រសិទ្ធភាព និងចីរភាព ដោយឈរលើស្មារតី «មិនបោះបង់ ពលរដ្ឋណាម្នាក់» ឬមានន័យថា នៅពេលមានតម្រូវការពលរដ្ឋគ្រប់រូបសុទ្ធ តែត្រូវបានទទួលការគាំពារដោយរាជរដ្ឋាភិបាល៕",
+      "tokens": [
+        "នេះ",
+        "គឺ",
+        "ស្រប",
+        "តាម",
+        "គោល",
+        "នយោបាយ",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "ស្រប",
+        "តាម",
+        "យុទ្ធសាស្ត្រ",
+        "បញ្ចកោណ",
+        "ដំណាក់កាល",
+        "ទី១",
+        " ",
+        "របស់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "នីតិកាល",
+        "ទី៧",
+        " ",
+        "ដើម្បី",
+        "ឈានទៅ",
+        "សម្រេច",
+        "គោលដៅ",
+        "នៃ",
+        "ការផ្តល់",
+        "សេវា",
+        "ថែទាំ",
+        "សុខភាព",
+        "ឆ្ពោះ",
+        "ទៅការគ្របដណ្តប់",
+        "សុខភាព",
+        "ជា",
+        "សកល",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        "ដ៏",
+        "ឈ្លាសវៃ",
+        "ប្រកបដោយ",
+        "គតិបណ្ឌិត",
+        " ",
+        "របស់",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "បន្ត",
+        "កំណត់",
+        "យកមនុស្ស",
+        "ជា",
+        "អាទិភាព",
+        " ",
+        "និង",
+        "បន្ត",
+        "ជំរុញ",
+        "ការកសាង",
+        "ប្រព័ន្ធ",
+        "គាំពារ",
+        "សង្គម",
+        "ឱ្យ",
+        " ",
+        "មាន",
+        "លក្ខណៈ",
+        "ប្រមូលផ្តុំ",
+        " ",
+        "សង្គតិភាព",
+        " ",
+        "ប្រសិទ្ធភាព",
+        " ",
+        "និង",
+        "ចីរភាព",
+        " ",
+        "ដោយ",
+        "ឈរ",
+        "លើ",
+        "ស្មារតី",
+        " ",
+        "«",
+        "មិន",
+        "បោះបង់",
+        " ",
+        "ពលរដ្ឋ",
+        "ណា",
+        "ម្នាក់",
+        "»",
+        " ",
+        "ឬ",
+        "មាន",
+        "ន័យ",
+        "ថា",
+        " ",
+        "នៅពេល",
+        "មាន",
+        "តម្រូវការ",
+        "ពលរដ្ឋ",
+        "គ្រប់",
+        "រូប",
+        "សុទ្ធ",
+        " ",
+        "តែ",
+        "ត្រូវបាន",
+        "ទទួល",
+        "ការគាំពារ",
+        "ដោយ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

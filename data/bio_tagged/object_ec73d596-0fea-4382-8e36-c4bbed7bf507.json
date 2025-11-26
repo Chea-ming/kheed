@@ -1,0 +1,228 @@
+{
+  "id": 32463,
+  "annotations": [
+    {
+      "id": 3937,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 51,
+            "end": 66,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "e6a5c6e1-f406-496a-96e0-eafc1f5bf5bb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "0cb2c2be-196a-44f5-adc0-2a3e4adacdcd",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.431984Z",
+      "updated_at": "2025-07-10T07:47:12.431987Z",
+      "draft_created_at": null,
+      "lead_time": 16.027,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "a02eb429-caad-4a6d-9a49-6f7ecf5ece67",
+      "import_id": 1833,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32463,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "ec73d596-0fea-4382-8e36-c4bbed7bf507",
+    "title": "ក្រសួងសុខាភិបាល នឹងចាត់វិធានការតាមច្បាប់ ចំពោះការផ្សាយមិនពិត​ របស់គណនី “ព្យាបាលជាសះស្បើយ ជំងឺទឹកនោមផ្អែមនៅផ្ទះ”",
+    "content": "ដោយក្រសួងអះអាងថា ជាព័ត៌មានក្លែងក្លាយ។ ជាមួយគ្នានេះ ក្រសួងសុខាភិបាល ស្នើសុំឲ្យម្ចាស់គណនីត្រូវធ្វើការលុបជាបន្ទាន់ និងចាត់វិធានការតាមផ្លូវច្បាប់ផងដែរ ៕",
+    "datetime": "2024-06-27T20:33:00+07:00",
+    "domain": "dap-news.com",
+    "url": "https://dap-news.com/national/2024/06/27/426076/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.075248Z",
+  "updated_at": "2025-07-10T07:47:12.075266Z",
+  "inner_id": 407,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ដោយក្រសួងអះអាងថា ជាព័ត៌មានក្លែងក្លាយ។",
+      "tokens": [
+        "ដោយ",
+        "ក្រសួង",
+        "អះអាង",
+        "ថា",
+        " ",
+        "ជា",
+        "ព័ត៌មាន",
+        "ក្លែងក្លាយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានេះ ក្រសួងសុខាភិបាល ស្នើសុំឲ្យម្ចាស់គណនីត្រូវធ្វើការលុបជាបន្ទាន់ និងចាត់វិធានការតាមផ្លូវច្បាប់ផងដែរ ៕",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នេះ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ស្នើសុំ",
+        "ឲ្យ",
+        "ម្ចាស់",
+        "គណនី",
+        "ត្រូវ",
+        "ធ្វើ",
+        "ការលុប",
+        "ជាបន្ទាន់",
+        " ",
+        "និង",
+        "ចាត់",
+        "វិធានការ",
+        "តាម",
+        "ផ្លូវ",
+        "ច្បាប់",
+        "ផងដែរ",
+        " ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

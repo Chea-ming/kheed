@@ -1,0 +1,1214 @@
+{
+  "id": 32524,
+  "annotations": [
+    {
+      "id": 3998,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 517,
+            "end": 532,
+            "text": "ថ្ងៃទី១ខែមិថុនា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "553412a9-aed4-47b0-9c9e-b766873acda1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 500,
+            "end": 514,
+            "text": "ថ្ងៃទី២៦ខែឧសភា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "4c3eee31-d8c5-4f8e-b27d-0f1c8218c2cc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 381,
+            "end": 390,
+            "text": "៨ខែមិថុនា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "c391e376-64dc-4729-ba34-c73b7ef16a9e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 70,
+            "end": 78,
+            "text": "ប្រទេស ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "df4f5e4e-51db-4fb4-b696-b7fa66e16393",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 203,
+            "end": 214,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "400e4042-323c-4394-92c1-fd1cb4565d01",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 725,
+            "end": 736,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0a073234-1fcc-48cc-ae25-892820893a56",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 289,
+            "end": 296,
+            "text": "៩០០ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "2a58b0ca-a458-4195-8ecf-fe8929add118",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 483,
+            "end": 490,
+            "text": "៣៩៥ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "2b7eb496-3c9a-4efc-815c-97a193f3a3c2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 604,
+            "end": 611,
+            "text": "២៦៦នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "33f4433f-71f9-48aa-a6cc-3cb897043529",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 371,
+            "end": 378,
+            "text": "ថ្ងៃទី២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "g1JpwrdAEG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 640,
+            "end": 646,
+            "text": "ខែមករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "cc7f7606-eade-4dfb-9a99-524ad72baefe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "44cedfa9-ca49-4898-b981-e6a9ed2dc5bc",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 24,
+            "end": 46,
+            "text": "ថ្ងៃអង្គារទី១១ខែមិថុនា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "2Nq_Ea5dPR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 57,
+            "end": 68,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "mRs_JKTkZv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 414,
+            "end": 423,
+            "text": "១ ៧៦២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Ppt86unyfe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 398,
+            "end": 407,
+            "text": "ជំងឺកូវីដ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "yGxon5K_Lf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 586,
+            "end": 595,
+            "text": "១ ៨៦៣នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "3Jf2R7pmRW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 681,
+            "end": 691,
+            "text": "២៣ ២៤៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "0PUiRA5QWM",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 772,
+            "end": 779,
+            "text": "១៣៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "cSzuJXg82D",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "dbdc30dc-496d-4ffd-b348-87832649ba60",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 320,
+            "end": 326,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.048008Z"
+        },
+        {
+          "id": "e187c6eb-411f-4e7d-b5dc-bc5233460a67",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 252,
+            "end": 261,
+            "text": "ជំងឺកូវីដ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.452563Z",
+      "updated_at": "2025-07-10T07:59:04.831141Z",
+      "draft_created_at": null,
+      "lead_time": 44.827,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "7da10ee1-650a-429a-972f-1c43a79de269",
+      "import_id": 1892,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32524,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "bb6d2fdc-ec26-4a88-94be-509e3f4f8803",
+    "title": "កូវីដ នៅថៃ ឆ្លងខ្លាំងឈានដល់កម្រិតព្រួយបារម្ភ ខណៈមានអ្នកស្លាប់ រាល់ថ្ងៃ",
+    "content": "សារព័ត៌មាន បានរាយការណ៍នៅថ្ងៃអង្គារទី១១ខែមិថុនាថា ករណីឆ្លងជំងឺកូវីដ១៩នៅប្រទេសថៃ កំពុងហក់ឡើងក្នុងកម្រិតគួរឲ្យព្រួយបារម្ភ ហើយអ្វីដែលជាកង្វល់គឺថា មានអ្នកជំងឺស្លាប់ជារៀងរាល់ថ្ងៃ។ តាមទិន្នន័យពីមជ្ឈមណ្ឌលព័ត៌មានជំងឺកូវីដ១៩ ក្រោមនាយកដ្ឋានទំនាក់ទំនងសាធារណៈ, ករណីជំងឺកូវីដកាលពីសប្តាហ៍មុន បានហក់ឡើងដល់៩០០ករណី ហើយមួយថ្ងៃមានអ្នកស្លាប់ម្នាក់។ តាមទិន្នន័យ, ក្នុងរយៈពេលមួយសប្តាហ៍គិតចាប់ពីថ្ងៃទី២ដល់៨ខែមិថុនា មានអ្នកជំងឺកូវីដ​ចំនួន ១ ៧៦២នាក់ បានចូលសម្រាកក្នុងមន្ទីរពេទ្យ ពោលជាមធ្យម មួយថ្ងៃមានអ្នកឆ្លង ៣៩៥ករណី។ បើធៀបនឹងថ្ងៃទី២៦ខែឧសភាដល់ថ្ងៃទី១ខែមិថុនា, តួលេខនេះមានការកើនឡើង ៤៨.៣% ពោលគឺមានអ្នកជំងឺចូលពេទ្យ ១ ៨៦៣នាក់ ស្មើនឹង ២៦៦នាក់ក្នុងមួយថ្ងៃ។ បើគិតចាប់តាំងពីខែមករាដើមឆ្នាំនេះមក មានអ្នកជំងឺរហូតដល់ទៅ ២៣ ២៤៥នាក់ ត្រូវបញ្ជូនចូលមន្ទីរពេទ្យ ព្យាបាលជំងឺកូវីដ១៩ ហើយសរុបមកទល់ពេលនេះ មានមនុស្សស្លាប់ ១៣៧នាក់ហើយ៕ ចុចអាន៖",
+    "datetime": "2024-06-11T15:31:00+07:00",
+    "domain": "kampucheathmey.com",
+    "url": "https://www.kampucheathmey.com/global-news/718853"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.103968Z",
+  "updated_at": "2025-07-10T07:59:04.831141Z",
+  "inner_id": 468,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "សារព័ត៌មាន បានរាយការណ៍នៅថ្ងៃអង្គារទី១១ខែមិថុនាថា ករណីឆ្លងជំងឺកូវីដ១៩នៅប្រទេសថៃ កំពុងហក់ឡើងក្នុងកម្រិតគួរឲ្យព្រួយបារម្ភ ហើយអ្វីដែលជាកង្វល់គឺថា មានអ្នកជំងឺស្លាប់ជារៀងរាល់ថ្ងៃ។",
+      "tokens": [
+        "សារព័ត៌មាន",
+        " ",
+        "បាន",
+        "រាយការណ៍",
+        "នៅ",
+        "ថ្ងៃអង្គារ",
+        "ទី",
+        "១១",
+        "ខែមិថុនា",
+        "ថា",
+        " ",
+        "ករណី",
+        "ឆ្លង",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        "នៅ",
+        "ប្រទេស",
+        "ថៃ",
+        " ",
+        "កំពុង",
+        "ហក់",
+        "ឡើង",
+        "ក្នុង",
+        "កម្រិត",
+        "គួរឲ្យ",
+        "ព្រួយបារម្ភ",
+        " ",
+        "ហើយ",
+        "អ្វី",
+        "ដែល",
+        "ជា",
+        "កង្វល់",
+        "គឺ",
+        "ថា",
+        " ",
+        "មាន",
+        "អ្នកជំងឺ",
+        "ស្លាប់",
+        "ជារៀងរាល់",
+        "ថ្ងៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមទិន្នន័យពីមជ្ឈមណ្ឌលព័ត៌មានជំងឺកូវីដ១៩ ក្រោមនាយកដ្ឋានទំនាក់ទំនងសាធារណៈ, ករណីជំងឺកូវីដកាលពីសប្តាហ៍មុន បានហក់ឡើងដល់៩០០ករណី ហើយមួយថ្ងៃមានអ្នកស្លាប់ម្នាក់។",
+      "tokens": [
+        "តាម",
+        "ទិន្នន័យ",
+        "ពី",
+        "មជ្ឈមណ្ឌល",
+        "ព័ត៌មាន",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        " ",
+        "ក្រោម",
+        "នាយកដ្ឋាន",
+        "ទំនាក់ទំនង",
+        "សាធារណៈ",
+        ",",
+        " ",
+        "ករណី",
+        "ជំងឺ",
+        "កូវីដ",
+        "កាលពី",
+        "សប្តាហ៍",
+        "មុន",
+        " ",
+        "បាន",
+        "ហក់",
+        "ឡើង",
+        "ដល់",
+        "៩០០",
+        "ករណី",
+        " ",
+        "ហើយ",
+        "មួយ",
+        "ថ្ងៃ",
+        "មាន",
+        "អ្នកស្លាប់",
+        "ម្នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមទិន្នន័យ, ក្នុងរយៈពេលមួយសប្តាហ៍គិតចាប់ពីថ្ងៃទី២ដល់៨ខែមិថុនា មានអ្នកជំងឺកូវីដ​ចំនួន ១ ៧៦២នាក់ បានចូលសម្រាកក្នុងមន្ទីរពេទ្យ ពោលជាមធ្យម មួយថ្ងៃមានអ្នកឆ្លង ៣៩៥ករណី។",
+      "tokens": [
+        "តាម",
+        "ទិន្នន័យ",
+        ",",
+        " ",
+        "ក្នុង",
+        "រយៈពេល",
+        "មួយ",
+        "សប្តាហ៍",
+        "គិត",
+        "ចាប់ពី",
+        "ថ្ងៃទី",
+        "២ដល់",
+        "៨",
+        "ខែមិថុនា",
+        " ",
+        "មាន",
+        "អ្នកជំងឺ",
+        "កូវីដ",
+        "ចំនួន",
+        " ",
+        "១",
+        " ",
+        "៧៦២",
+        "នាក់",
+        " ",
+        "បាន",
+        "ចូល",
+        "សម្រាក",
+        "ក្នុង",
+        "មន្ទីរពេទ្យ",
+        " ",
+        "ពោល",
+        "ជា",
+        "មធ្យម",
+        " ",
+        "មួយ",
+        "ថ្ងៃ",
+        "មាន",
+        "អ្នក",
+        "ឆ្លង",
+        " ",
+        "៣៩៥",
+        "ករណី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បើធៀបនឹងថ្ងៃទី២៦ខែឧសភាដល់ថ្ងៃទី១ខែមិថុនា, តួលេខនេះមានការកើនឡើង ៤៨.៣% ពោលគឺមានអ្នកជំងឺចូលពេទ្យ ១ ៨៦៣នាក់ ស្មើនឹង ២៦៦នាក់ក្នុងមួយថ្ងៃ។",
+      "tokens": [
+        "បើ",
+        "ធៀប",
+        "នឹង",
+        "ថ្ងៃទី",
+        "២៦",
+        "ខែឧសភា",
+        "ដល់",
+        "ថ្ងៃទី",
+        "១",
+        "ខែមិថុនា",
+        ",",
+        " ",
+        "តួលេខ",
+        "នេះ",
+        "មាន",
+        "ការកើនឡើង",
+        " ",
+        "៤៨.៣%",
+        " ",
+        "ពោល",
+        "គឺ",
+        "មាន",
+        "អ្នកជំងឺ",
+        "ចូល",
+        "ពេទ្យ",
+        " ",
+        "១",
+        " ",
+        "៨៦៣",
+        "នាក់",
+        " ",
+        "ស្មើនឹង",
+        " ",
+        "២៦៦",
+        "នាក់",
+        "ក្នុង",
+        "មួយ",
+        "ថ្ងៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បើគិតចាប់តាំងពីខែមករាដើមឆ្នាំនេះមក មានអ្នកជំងឺរហូតដល់ទៅ ២៣ ២៤៥នាក់ ត្រូវបញ្ជូនចូលមន្ទីរពេទ្យ ព្យាបាលជំងឺកូវីដ១៩ ហើយសរុបមកទល់ពេលនេះ មានមនុស្សស្លាប់ ១៣៧នាក់ហើយ៕",
+      "tokens": [
+        "បើ",
+        "គិត",
+        "ចាប់តាំងពី",
+        "ខែមករា",
+        "ដើម",
+        "ឆ្នាំ",
+        "នេះ",
+        "មក",
+        " ",
+        "មាន",
+        "អ្នកជំងឺ",
+        "រហូតដល់ទៅ",
+        " ",
+        "២៣",
+        " ",
+        "២៤៥",
+        "នាក់",
+        " ",
+        "ត្រូវ",
+        "បញ្ជូន",
+        "ចូល",
+        "មន្ទីរពេទ្យ",
+        " ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        " ",
+        "ហើយ",
+        "សរុប",
+        "មកទល់",
+        "ពេលនេះ",
+        " ",
+        "មាន",
+        "មនុស្ស",
+        "ស្លាប់",
+        " ",
+        "១៣៧",
+        "នាក់",
+        "ហើយ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចុចអាន៖",
+      "tokens": [
+        "ចុច",
+        "អាន៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

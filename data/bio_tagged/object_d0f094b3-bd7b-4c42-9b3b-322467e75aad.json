@@ -1,0 +1,4565 @@
+{
+  "id": 32228,
+  "annotations": [
+    {
+      "id": 3702,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 796,
+            "end": 819,
+            "text": "មន្ទីរ សុខាភិបាល ស្វាយរៀង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "394bbcd4-14a3-4d53-badb-8485c51e1ae7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 69,
+            "end": 88,
+            "text": "ក្រសួង មុខងារ សាធារណៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a534a9af-8a1d-46bc-8b63-20983adb7e83",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 657,
+            "end": 674,
+            "text": "ក្រសួង អធិការកិច្ច",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "f5d6af92-cb92-4d2c-8cfc-227a783ef663",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1825,
+            "end": 1841,
+            "text": "ជំងឺ សន្លាក់ ឆ្អឹង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "808a3660-ac8d-48ce-ba81-713e397c902b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1749,
+            "end": 1764,
+            "text": "ជំងឺផ្លូវដង្ហើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "827a1918-fd73-433b-bae3-c59dfedf8fc2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1920,
+            "end": 1935,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c2be0cce-0dc1-41ed-a482-004af4e2faed",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1809,
+            "end": 1824,
+            "text": "ជំងឺ ស្លេកស្លាំង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1e6fbfa1-00bc-4121-b82a-3d13f69206be",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 303,
+            "end": 344,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តមន្ទីរសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "eb6c8d9e-1e28-45a0-81e0-a23e15c4fa79",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1066,
+            "end": 1107,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តមន្ទីរសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9993f3de-77e7-4168-a0b5-c1f06575eb8c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1668,
+            "end": 1682,
+            "text": "ជំងឺ ផ្លូវចិត្ត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f97887d3-1bc3-4687-b966-b0250ecdbe73",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 432,
+            "end": 446,
+            "text": "ស្រុក ស្វាយ ជ្រំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "852f5a12-bd2c-4718-94ee-d91ff65a81bf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 713,
+            "end": 727,
+            "text": "ស្រុក ស្វាយ ជ្រំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "169e0be0-fb84-4f90-bedb-f59b035feee7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 923,
+            "end": 937,
+            "text": "ស្រុក ស្វាយ ជ្រំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a896fe2d-e100-4fe8-94dc-92c74c44c11e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1372,
+            "end": 1386,
+            "text": "ស្រុក ស្វាយ ជ្រំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "55df6cf5-3f3e-437f-b149-f55d5bba42d4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2951,
+            "end": 2965,
+            "text": "ស្រុក ស្វាយ ជ្រំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1f2c1cf2-6b5d-4101-8c21-016fb8a3942d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1842,
+            "end": 1855,
+            "text": "ជំងឺរលាកថ្លើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bf9fe9f6-f694-488a-9656-0ec8cd2d05bc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1867,
+            "end": 1880,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "90a8528c-557d-4b5f-9e71-78f4bc4b7f4d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1702,
+            "end": 1715,
+            "text": "ជំងឺ រោគ ស្ត្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6db29b03-e869-48ca-9a23-f79252f480e4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1130,
+            "end": 1143,
+            "text": "ចំនួន ៣៥៤នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "ce9ddf7c-d955-427d-8259-0ad1b2ba7911",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 941,
+            "end": 954,
+            "text": "អាជ្ញាធរដែនដី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "iQZZoUDws2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1881,
+            "end": 1893,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2ca37e66-9769-4ea3-a08e-b819158e1bc4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1979,
+            "end": 1991,
+            "text": "ជំងឺ កម្រងនោម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f25116a8-ed6e-4aec-ab01-81ba95edb765",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 175,
+            "end": 187,
+            "text": "ក្រសួង ផែនការ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "bc9236dc-4be3-4c20-a946-0f94430d966a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1936,
+            "end": 1946,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "dcd38cd5-17aa-43be-905d-af1755db6d64",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1954,
+            "end": 1964,
+            "text": "ជំងឺ ត្រចៀក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c4f63684-fcab-4803-8242-f78def8bcefa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1799,
+            "end": 1808,
+            "text": "ជំងឺ ព្រូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a9d5b692-3d9d-42b3-a6f2-cb9bc2b866dc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1894,
+            "end": 1903,
+            "text": "ជំងឺ ភ្នែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "14591f12-9ccc-489d-a177-d115f28550d2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 422,
+            "end": 431,
+            "text": "ឃុំ បាសាក់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fc0023dd-bc29-4f32-b14e-ce81b283a27d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 703,
+            "end": 712,
+            "text": "ឃុំ បាសាក់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a06f1822-6fe3-4d7c-b974-89973a84dfe7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1362,
+            "end": 1371,
+            "text": "ឃុំ បាសាក់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "554e48c8-ca67-4d70-be51-fbb39fcdd650",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1387,
+            "end": 1400,
+            "text": "ខេត្តស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5d6fd80c-529f-4a60-b5a8-f1872e3a487e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1716,
+            "end": 1727,
+            "text": "ជំងឺឬដូងបាត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "45c67b94-c0a1-43b6-95cf-4b17edf7874c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1787,
+            "end": 1798,
+            "text": "ជំងឺសើស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e4bae447-f18f-4cb8-8f0a-2a336e642d73",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1158,
+            "end": 1165,
+            "text": "១២០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "0787059b-2353-4f83-b02d-59e7397cbd09",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1426,
+            "end": 1433,
+            "text": "៦១២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "4e2955e5-8bc8-481e-8737-bdb47f53c578",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1947,
+            "end": 1953,
+            "text": "លើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "y69m_eI5os",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "4f9bfafe-3b9e-4271-bd6a-942e9a49137e",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1409,
+            "end": 1419,
+            "text": " ៥,២៣៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "dSgB3zNyWV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 490,
+            "end": 499,
+            "text": "៣,៦១២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "7D7je5q6iq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 466,
+            "end": 475,
+            "text": "៥,២៣៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "o5qwrcqLBG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2294,
+            "end": 2305,
+            "text": "៥៧៨,៤១២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "vTTcB3JzaD",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2329,
+            "end": 2340,
+            "text": "៣០៣,៧៩៨នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "lihNvwv9Z8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1110,
+            "end": 1130,
+            "text": "រដ្ឋបាលខេត្តស្វាយរៀង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "EC3fhXMDUk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1179,
+            "end": 1192,
+            "text": "អាជ្ញាធរដែនដី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "hVM_LLKbyU",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1196,
+            "end": 1220,
+            "text": "សហភាពសហព័ន្ធយុវជនកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "rZ9Wrg0_I-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1571,
+            "end": 1614,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "kZAcndt10X",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1647,
+            "end": 1655,
+            "text": "ជំងឺទូទៅ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6tQC1-LmRy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2864,
+            "end": 2901,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "IwmUzZjY5T",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 108,
+            "end": 145,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "di9S2dv1ri",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 207,
+            "end": 239,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "BHAz3hDLA2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2366,
+            "end": 2412,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "kItlg60qG7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 256,
+            "end": 299,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "09GafNNUwX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 347,
+            "end": 367,
+            "text": "រដ្ឋបាលខេត្តស្វាយរៀង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "-1wwLJ4T_q",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 447,
+            "end": 460,
+            "text": "ខេត្តស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b9ERAIsNr0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 751,
+            "end": 764,
+            "text": "ខេត្តស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "i9X3lTj2GT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 841,
+            "end": 887,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "t2lT5NlS2_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 892,
+            "end": 905,
+            "text": "ខេត្តស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "MfGIPPq4Zc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1016,
+            "end": 1062,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "51dcXbmHrJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1499,
+            "end": 1545,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Lx9Vx1jl_R",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1728,
+            "end": 1748,
+            "text": "ជំងឺសួត ក្រពះ ពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ArLA1dwcEg",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1765,
+            "end": 1786,
+            "text": "ជំងឺប្រដាប់រំលាយអាហារ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ehKyhvzrBn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1683,
+            "end": 1701,
+            "text": "ជំងឺទូទៅផ្នែកកុមារ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aaiZksDbcO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1856,
+            "end": 1866,
+            "text": "ជំងឺកាមរោគ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "PZp4-Q57fF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2019,
+            "end": 2029,
+            "text": "មេរោគក្រពះ",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "Nkk2McY_Lb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3009,
+            "end": 3050,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត លោក ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "iwdjxZK1Q6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "8ac1277e-87c5-483c-b231-6ee099866543",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3682,
+            "end": 3695,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.982698Z"
+        },
+        {
+          "id": "91deea5f-5bec-4407-89e7-a8522073d66a",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 23,
+            "end": 36,
+            "text": "ខេត្តស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.982745Z"
+        },
+        {
+          "id": "2780a5c3-7827-4e2b-b953-01e0817b92c9",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2166,
+            "end": 2179,
+            "text": "ខេត្តស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.982756Z"
+        },
+        {
+          "id": "91e40c02-8154-42ce-a746-331f02d0db37",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2180,
+            "end": 2217,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.324590Z",
+      "updated_at": "2025-07-10T07:59:04.823517Z",
+      "draft_created_at": null,
+      "lead_time": 305.94,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "fc1f35ed-18ac-4d3c-a977-289f0bd07f22",
+      "import_id": 1624,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32228,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "d0f094b3-bd7b-4c42-9b3b-322467e75aad",
+    "title": "ពលរដ្ឋជាង ៥,០០០នាក់ នៅស្រុកស្វាយជ្រំ ទទួលការពិនិត្យ និងព្យាបាលជំងឺឥតគិតថ្លៃ ពីក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី",
+    "content": "លោក ប៉េង ពោធិ៍សា អភិបាលខេត្តស្វាយរៀង​ តំណាងលោក ហ៊ុន ម៉ានី រដ្ឋមន្ត្រីក្រសួងមុខងារសាធារណៈ និងជាប្រធានកិត្តិយសក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី និងលោក លេង ផាលី រដ្ឋលេខាធិការក្រសួងផែនការ និងប្រធានប្រតិបត្តិក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត បានអញ្ជេីញដឹកនាំក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី និងក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តមន្ទីរសុខាភិបាល នៃរដ្ឋបាលខេត្តស្វាយរៀង ចុះពិនិត្យ និងព្យាបាលជំងឺដោយឥតគិតថ្លៃជូនប្រជាពលរដ្ឋ នៅឃុំបាសាក់ ស្រុកស្វាយជ្រំ ខេត្តស្វាយរៀង ចំនួន៥,២៣៥នាក់ ក្នុងនោះស្ត្រី៣,៦១២នាក់ ដែលជាការគិតគូរ និងឧបត្ថម្ភគាំទ្រថ្នាំពេទ្យរបស់លោក ហ៊ុន ម៉ានី ប្រធានកិត្តិយសក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត។ ពិធីនេះក៏មានការចូលរួមពីលោកស្រី វង់ មយូរា រដ្ឋលេខាធិការក្រសួងអធិការកិច្ច និងជាប្រធានក្រុមការងារចុះជួយឃុំបាសាក់ ស្រុកស្វាយជ្រំ, លោក ញ៉ែម សារី អភិបាលរងខេត្តស្វាយរៀង លោកវេជ្ជបណ្ឌិត គុជ ស៊ីថា ប្រធានមន្ទីរសុខាភិបាលស្វាយរៀង និងជាប្រធានប្រតិបត្តិក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី សាខាខេត្តស្វាយរៀង ព្រមទាំងលោកអភិបាលស្រុកស្វាយជ្រំ និងអាជ្ញាធរដែនដីជាច្រើននាក់ផងដែរ។ លោកវេជ្ជបណ្ឌិត គុជ ស៊ីថា បានឱ្យដឹងថា ថ្ងៃនេះក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី និងក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តមន្ទីរសុខាភិបាល នៃរដ្ឋបាលខេត្តស្វាយរៀងចំនួន ៣៥៤នាក់ ក្នុងនោះស្ត្រី១២០នាក់ បានសហការជាមួយអាជ្ញាធរដែនដី និងសហភាពសហព័ន្ធយុវជនកម្ពុជា សិស្សានុសិស្ស បានចុះអប់រំផ្សព្វផ្សាយ វគ្គសង្គ្រោះបឋម ព្រមទាំងពិនិត្យសុខភាព និងចែកថ្នាំពេទ្យជូនប្រជាពលរដ្ឋ ផ្តល់សេវាដោយឥតគិតថ្លៃ នៅវត្តបាយ៉ាប ឃុំបាសាក់ ស្រុកស្វាយជ្រំ ខេត្តស្វាយរៀង បានចំនួន ៥,២៣៥នាក់ ស្រី៣,៦១២នាក់ ជាអំណោយដ៏ថ្លៃថ្លារបស់ឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី ប្រធានកិត្តិយស ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី។ លោកវេជ្ជបណ្ឌិតបានបន្តថា ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី បានពិនិត្យនិងព្យាបាលជំងឺរួមមាន៖ ជំងឺទូទៅ អប់រំសុខភាព ជំងឺផ្លូវចិត្ត ជំងឺទូទៅផ្នែកកុមារ ជំងឺរោគស្ត្រី ជំងឺឬដូងបាត ជំងឺសួត ក្រពះ ពោះវៀន ជំងឺផ្លូវដង្ហើម ជំងឺប្រដាប់រំលាយអាហារ ជំងឺសើស្បែក ជំងឺព្រូន ជំងឺស្លេកស្លាំង ជំងឺសន្លាក់ឆ្អឹង ជំងឺរលាកថ្លើម ជំងឺកាមរោគ ជំងឺគ្រុនចាញ់ ជំងឺគ្រុនឈាម ជំងឺភ្នែក សុខភាពមាត់ធ្មេញ ជំងឺទឹកនោមផ្អែម ជំងឺបេះដូង លើសឈាម ជំងឺត្រចៀក ច្រមុះ បំពង់ក ជំងឺកម្រងនោម អេកូសាស្ត្រ ម៉ាស៊ីនផ្លុំរក មេរោគក្រពះតាមរយះខ្យល់ដង្ហើម វាស់ចង្វាក់បេះដូង មន្ទីរពិសោធន៍ (វិភាគឈាម) វះកាត់តូចនិងព្យាបាលរបួសជាដើម។ លោកវេជ្ជបណ្ឌិត គុជ សុីថា បានគូសបញ្ជាក់ថា ក្នុងខេត្តស្វាយរៀង ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានីបានពិនិត្យ និងព្យាបាលជូនប្រជាពលរដ្ឋចំនួន ៦៩លើក សរុបមានប្រជាពលរដ្ឋចូលរួមចំនួន ៥៧៨,៤១២នាក់ ក្នុងនោះស្ត្រីមានចំនួន ៣០៣,៧៩៨នាក់។ លោក លេង ផាលី បានថ្លែងថា ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី បានចុះពិនិត្យ និងព្យាបាលជំងឺជូនប្រជាពលរដ្ឋ គឺជាស្មារតីមនុស្សធម៌សុទ្ធសាធដែលស្តែងចេញពីសេចក្តីស្រឡាញ់បងប្អូនប្រជាពលរដ្ឋក្នុងនាមជាឈាមជ័រខ្មែរដូចគ្នា ខ្មែរស្រឡាញ់ខ្មែរ ខ្មែររួបរួមគ្នាតែមួយអនាគតតែមួយ ពោលគឺការព្យាបាលមិនប្រកាន់បក្ខពួក សាសនា ឬនិន្នាការនយោបាយណាមួយឡើយ សំដៅចូលរួមកាត់បន្ថយភាពក្រីក្ររបស់ប្រជាពលរដ្ឋ និងបង្កើនភាពសុខដុមរមនាក្នុងសហគមន៍ តាមរយៈការផ្ដល់សេវាសុខភាពសាធារណៈដោយឥតគិតថ្លៃ។ លោក ប៉េង ពោធិ៍សា បានថ្លែងថា ក្នុងនាមរដ្ឋបាលខេត្ត សូមថ្លែងអំណរគុណចំពោះក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី ដែលបានចុះមកពិនិត្យ និងព្យាបាលជំងឺជូនប្រជាពលរដ្ឋនៅស្រុកស្វាយជ្រំ ដោយឥតគិតថ្លៃនាពេលនេះ ដែលបានបញ្ជាក់ឱ្យឃើញថា ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត លោក ហ៊ុន ម៉ានី តែងតែចុះព្យាបាលជំងឺជូនប្រជាពលរដ្ឋនៅទូទាំងប្រទេស ដើម្បីលើកម្ពស់សុខមាលភាព ជូនប្រជាពលរដ្ឋឱ្យកាន់តែល្អប្រសើរ នៅតាមមូលដ្ឋាន ហើយបានរួមចំណែកជាមួយរដ្ឋាភិបាល ក្នុងការចូលរួមកាត់បន្ថយភាពក្រីក្រជូនប្រជាពលរដ្ឋ តាមរយៈការផ្ដល់សេវាសុខាភិបាលដោយឥតគិតថ្លៃនេះផងដែរ។ លោកបានបញ្ជាក់ថា ក្នុងអាណត្តិទី៧ ដែលដឹកនាំដោយសម្ដេចបវរធិបតី ហ៊ុន ម៉ាណែត ជានាយករដ្ឋមន្ត្រីបានដាក់ចេញនៅគោលនយោបាយបញ្ចកោណដំណាក់កាលទី១ បានផ្តោតសំខាន់ទៅលើជីវភាពរស់នៅរបស់ប្រជាពលរដ្ឋ ដូចជាកាត់បន្ថយការខ្វះខាតរបស់ប្រជាពលរដ្ឋ គិតគូរទាំងសុខភាព ការអប់រំ ផ្តល់ការងារធ្វើជូនប្រជាពលរដ្ឋ និងគោលនយោបាយ ទឹក ភ្លើង ផ្លូវ មនុស្ស និងបច្ចេកវិទ្យា ឌីជីថលជាដើម ដែលទាំងអស់នេះជាការគិតគូរយកចិត្តទុកដាក់ខ្ពស់ពីប្រមុខរាជរដ្ឋាភិបាល៕",
+    "datetime": "2024-11-24T19:28:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/366043-2024-11-24-05-28-03.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.944522Z",
+  "updated_at": "2025-07-10T07:59:04.823517Z",
+  "inner_id": 172,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "លោក ប៉េង ពោធិ៍សា អភិបាលខេត្តស្វាយរៀង​ តំណាងលោក ហ៊ុន ម៉ានី រដ្ឋមន្ត្រីក្រសួងមុខងារសាធារណៈ និងជាប្រធានកិត្តិយសក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី និងលោក លេង ផាលី រដ្ឋលេខាធិការក្រសួងផែនការ និងប្រធានប្រតិបត្តិក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត បានអញ្ជេីញដឹកនាំក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី និងក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តមន្ទីរសុខាភិបាល នៃរដ្ឋបាលខេត្តស្វាយរៀង ចុះពិនិត្យ និងព្យាបាលជំងឺដោយឥតគិតថ្លៃជូនប្រជាពលរដ្ឋ នៅឃុំបាសាក់ ស្រុកស្វាយជ្រំ ខេត្តស្វាយរៀង ចំនួន៥,២៣៥នាក់ ក្នុងនោះស្ត្រី៣,៦១២នាក់ ដែលជាការគិតគូរ និងឧបត្ថម្ភគាំទ្រថ្នាំពេទ្យរបស់លោក ហ៊ុន ម៉ានី ប្រធានកិត្តិយសក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ប៉េង",
+        " ",
+        "ពោធិ៍សា",
+        " ",
+        "អភិបាល",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "តំណាង",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "មុខងារ",
+        "សាធារណៈ",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "កិត្តិយស",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "និង",
+        "លោក",
+        " ",
+        "លេង",
+        " ",
+        "ផាលី",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "ផែនការ",
+        " ",
+        "និង",
+        "ប្រធាន",
+        "ប្រតិបត្តិ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "បាន",
+        "អញ្ជេីញ",
+        "ដឹកនាំ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "និង",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        " ",
+        "នៃ",
+        "រដ្ឋបាល",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "ចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "នៅ",
+        "ឃុំ",
+        "បាសាក់",
+        " ",
+        "ស្រុក",
+        "ស្វាយ",
+        "ជ្រំ",
+        " ",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "ចំនួន",
+        "៥,",
+        "២៣៥នាក់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ស្ត្រី",
+        "៣,",
+        "៦១២នាក់",
+        " ",
+        "ដែល",
+        "ជា",
+        "ការគិតគូរ",
+        " ",
+        "និង",
+        "ឧបត្ថម្ភ",
+        "គាំទ្រ",
+        "ថ្នាំ",
+        "ពេទ្យ",
+        "របស់",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "ប្រធាន",
+        "កិត្តិយស",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិធីនេះក៏មានការចូលរួមពីលោកស្រី វង់ មយូរា រដ្ឋលេខាធិការក្រសួងអធិការកិច្ច និងជាប្រធានក្រុមការងារចុះជួយឃុំបាសាក់ ស្រុកស្វាយជ្រំ, លោក ញ៉ែម សារី អភិបាលរងខេត្តស្វាយរៀង លោកវេជ្ជបណ្ឌិត គុជ ស៊ីថា ប្រធានមន្ទីរសុខាភិបាលស្វាយរៀង និងជាប្រធានប្រតិបត្តិក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី សាខាខេត្តស្វាយរៀង ព្រមទាំងលោកអភិបាលស្រុកស្វាយជ្រំ និងអាជ្ញាធរដែនដីជាច្រើននាក់ផងដែរ។",
+      "tokens": [
+        "ពិធី",
+        "នេះ",
+        "ក៏",
+        "មាន",
+        "ការចូលរួម",
+        "ពី",
+        "លោកស្រី",
+        " ",
+        "វង់",
+        " ",
+        "ម",
+        "យូរា",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "អធិការកិច្ច",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "បាសាក់",
+        " ",
+        "ស្រុក",
+        "ស្វាយ",
+        "ជ្រំ",
+        ",",
+        " ",
+        "លោក",
+        " ",
+        "ញ៉ែ",
+        "ម",
+        " ",
+        "សារី",
+        " ",
+        "អភិបាល",
+        "រង",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "គុជ",
+        " ",
+        "ស៊ី",
+        "ថា",
+        " ",
+        "ប្រធាន",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "ស្វាយរៀង",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ប្រតិបត្តិ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "សាខា",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "ព្រមទាំង",
+        "លោក",
+        "អភិបាល",
+        "ស្រុក",
+        "ស្វាយ",
+        "ជ្រំ",
+        " ",
+        "និង",
+        "អាជ្ញាធរដែនដី",
+        "ជាច្រើន",
+        "នាក់",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត គុជ ស៊ីថា បានឱ្យដឹងថា ថ្ងៃនេះក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី និងក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តមន្ទីរសុខាភិបាល នៃរដ្ឋបាលខេត្តស្វាយរៀងចំនួន ៣៥៤នាក់ ក្នុងនោះស្ត្រី១២០នាក់ បានសហការជាមួយអាជ្ញាធរដែនដី និងសហភាពសហព័ន្ធយុវជនកម្ពុជា សិស្សានុសិស្ស បានចុះអប់រំផ្សព្វផ្សាយ វគ្គសង្គ្រោះបឋម ព្រមទាំងពិនិត្យសុខភាព និងចែកថ្នាំពេទ្យជូនប្រជាពលរដ្ឋ ផ្តល់សេវាដោយឥតគិតថ្លៃ នៅវត្តបាយ៉ាប ឃុំបាសាក់ ស្រុកស្វាយជ្រំ ខេត្តស្វាយរៀង បានចំនួន ៥,២៣៥នាក់ ស្រី៣,៦១២នាក់ ជាអំណោយដ៏ថ្លៃថ្លារបស់ឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី ប្រធានកិត្តិយស ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "គុជ",
+        " ",
+        "ស៊ី",
+        "ថា",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "ថ្ងៃ",
+        "នេះ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "និង",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        " ",
+        "នៃ",
+        "រដ្ឋបាល",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        "ចំនួន",
+        " ",
+        "៣៥៤",
+        "នាក់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ស្ត្រី",
+        "១២០",
+        "នាក់",
+        " ",
+        "បាន",
+        "សហការ",
+        "ជាមួយ",
+        "អាជ្ញាធរដែនដី",
+        " ",
+        "និង",
+        "សហភាព",
+        "សហព័ន្ធ",
+        "យុវជន",
+        "កម្ពុជា",
+        " ",
+        "សិស្សានុសិស្ស",
+        " ",
+        "បាន",
+        "ចុះ",
+        "អប់រំ",
+        "ផ្សព្វផ្សាយ",
+        " ",
+        "វគ្គ",
+        "សង្គ្រោះ",
+        "បឋម",
+        " ",
+        "ព្រមទាំង",
+        "ពិនិត្យ",
+        "សុខភាព",
+        " ",
+        "និង",
+        "ចែក",
+        "ថ្នាំ",
+        "ពេទ្យ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ផ្តល់",
+        "សេវា",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "នៅ",
+        "វត្ត",
+        "បាយ៉ាប",
+        " ",
+        "ឃុំ",
+        "បាសាក់",
+        " ",
+        "ស្រុក",
+        "ស្វាយ",
+        "ជ្រំ",
+        " ",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "បាន",
+        "ចំនួន",
+        " ",
+        "៥,២៣៥នាក់",
+        " ",
+        "ស្រី",
+        "៣,",
+        "៦១២នាក់",
+        " ",
+        "ជា",
+        "អំណោយ",
+        "ដ៏",
+        "ថ្លៃថ្លា",
+        "របស់",
+        "ឧប",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "ប្រធាន",
+        "កិត្តិយស",
+        " ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិតបានបន្តថា ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី បានពិនិត្យនិងព្យាបាលជំងឺរួមមាន៖",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        "បាន",
+        "បន្ត",
+        "ថា",
+        " ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "បាន",
+        "ពិនិត្យ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "រួម",
+        "មាន៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺទូទៅ អប់រំសុខភាព ជំងឺផ្លូវចិត្ត ជំងឺទូទៅផ្នែកកុមារ ជំងឺរោគស្ត្រី ជំងឺឬដូងបាត ជំងឺសួត ក្រពះ ពោះវៀន ជំងឺផ្លូវដង្ហើម ជំងឺប្រដាប់រំលាយអាហារ ជំងឺសើស្បែក ជំងឺព្រូន ជំងឺស្លេកស្លាំង ជំងឺសន្លាក់ឆ្អឹង ជំងឺរលាកថ្លើម ជំងឺកាមរោគ ជំងឺគ្រុនចាញ់ ជំងឺគ្រុនឈាម ជំងឺភ្នែក សុខភាពមាត់ធ្មេញ ជំងឺទឹកនោមផ្អែម ជំងឺបេះដូង លើសឈាម ជំងឺត្រចៀក ច្រមុះ បំពង់ក ជំងឺកម្រងនោម អេកូសាស្ត្រ ម៉ាស៊ីនផ្លុំរក មេរោគក្រពះតាមរយះខ្យល់ដង្ហើម វាស់ចង្វាក់បេះដូង មន្ទីរពិសោធន៍ (វិភាគឈាម) វះកាត់តូចនិងព្យាបាលរបួសជាដើម។",
+      "tokens": [
+        "ជំងឺ",
+        "ទូទៅ",
+        " ",
+        "អប់រំ",
+        "សុខភាព",
+        " ",
+        "ជំងឺ",
+        "ផ្លូវចិត្ត",
+        " ",
+        "ជំងឺ",
+        "ទូទៅ",
+        "ផ្នែក",
+        "កុមារ",
+        " ",
+        "ជំងឺ",
+        "រោគ",
+        "ស្ត្រី",
+        " ",
+        "ជំងឺ",
+        "ឬ",
+        "ដូង",
+        "បាត",
+        " ",
+        "ជំងឺ",
+        "សួត",
+        " ",
+        "ក្រពះ",
+        " ",
+        "ពោះវៀន",
+        " ",
+        "ជំងឺ",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        " ",
+        "ជំងឺ",
+        "ប្រដាប់",
+        "រំលាយ",
+        "អាហារ",
+        " ",
+        "ជំងឺ",
+        "សើស្បែក",
+        " ",
+        "ជំងឺ",
+        "ព្រូន",
+        " ",
+        "ជំងឺ",
+        "ស្លេកស្លាំង",
+        " ",
+        "ជំងឺ",
+        "សន្លាក់",
+        "ឆ្អឹង",
+        " ",
+        "ជំងឺ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "ជំងឺ",
+        "កាមរោគ",
+        " ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        "ភ្នែក",
+        " ",
+        "សុខភាព",
+        "មាត់",
+        "ធ្មេញ",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ជំងឺ",
+        "បេះដូង",
+        " ",
+        "លើស",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        "ត្រចៀក",
+        " ",
+        "ច្រមុះ",
+        " ",
+        "បំពង់",
+        "ក",
+        " ",
+        "ជំងឺ",
+        "កម្រងនោម",
+        " ",
+        "អេកូសាស្ត្រ",
+        " ",
+        "ម៉ាស៊ីន",
+        "ផ្លុំ",
+        "រក",
+        " ",
+        "មេរោគ",
+        "ក្រពះ",
+        "តាម",
+        "រយះ",
+        "ខ្យល់",
+        "ដង្ហើម",
+        " ",
+        "វាស់",
+        "ចង្វាក់",
+        "បេះដូង",
+        " ",
+        "មន្ទីរពិសោធន៍",
+        " ",
+        "(",
+        "វិភាគ",
+        "ឈាម",
+        ")",
+        " ",
+        "វះកាត់",
+        "តូច",
+        "និង",
+        "ព្យាបាល",
+        "របួស",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត គុជ សុីថា បានគូសបញ្ជាក់ថា ក្នុងខេត្តស្វាយរៀង ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានីបានពិនិត្យ និងព្យាបាលជូនប្រជាពលរដ្ឋចំនួន ៦៩លើក សរុបមានប្រជាពលរដ្ឋចូលរួមចំនួន ៥៧៨,៤១២នាក់ ក្នុងនោះស្ត្រីមានចំនួន ៣០៣,៧៩៨នាក់។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "គុជ",
+        " ",
+        "សុី",
+        "ថា",
+        " ",
+        "បាន",
+        "គូសបញ្ជាក់",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        "បាន",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "ចំនួន",
+        " ",
+        "៦៩",
+        "លើក",
+        " ",
+        "សរុប",
+        "មាន",
+        "ប្រជាពលរដ្ឋ",
+        "ចូលរួម",
+        "ចំនួន",
+        " ",
+        "៥៧៨,",
+        "៤១២នាក់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ស្ត្រី",
+        "មាន",
+        "ចំនួន",
+        " ",
+        "៣០៣,",
+        "៧៩៨នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក លេង ផាលី បានថ្លែងថា ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី បានចុះពិនិត្យ និងព្យាបាលជំងឺជូនប្រជាពលរដ្ឋ គឺជាស្មារតីមនុស្សធម៌សុទ្ធសាធដែលស្តែងចេញពីសេចក្តីស្រឡាញ់បងប្អូនប្រជាពលរដ្ឋក្នុងនាមជាឈាមជ័រខ្មែរដូចគ្នា ខ្មែរស្រឡាញ់ខ្មែរ ខ្មែររួបរួមគ្នាតែមួយអនាគតតែមួយ ពោលគឺការព្យាបាលមិនប្រកាន់បក្ខពួក សាសនា ឬនិន្នាការនយោបាយណាមួយឡើយ សំដៅចូលរួមកាត់បន្ថយភាពក្រីក្ររបស់ប្រជាពលរដ្ឋ និងបង្កើនភាពសុខដុមរមនាក្នុងសហគមន៍ តាមរយៈការផ្ដល់សេវាសុខភាពសាធារណៈដោយឥតគិតថ្លៃ។",
+      "tokens": [
+        "លោក",
+        " ",
+        "លេង",
+        " ",
+        "ផាលី",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "បាន",
+        "ចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "គឺជា",
+        "ស្មារតី",
+        "មនុស្សធម៌",
+        "សុទ្ធសាធ",
+        "ដែល",
+        "ស្តែង",
+        "ចេញពី",
+        "សេចក្តីស្រឡាញ់",
+        "បងប្អូន",
+        "ប្រជាពលរដ្ឋ",
+        "ក្នុង",
+        "នាម",
+        "ជា",
+        "ឈាម",
+        "ជ័រ",
+        "ខ្មែរ",
+        "ដូចគ្នា",
+        " ",
+        "ខ្មែរ",
+        "ស្រឡាញ់",
+        "ខ្មែរ",
+        " ",
+        "ខ្មែរ",
+        "រួបរួម",
+        "គ្នា",
+        "តែ",
+        "មួយ",
+        "អនាគត",
+        "តែ",
+        "មួយ",
+        " ",
+        "ពោលគឺ",
+        "ការព្យាបាល",
+        "មិន",
+        "ប្រកាន់",
+        "បក្ខពួក",
+        " ",
+        "សាសនា",
+        " ",
+        "ឬ",
+        "និន្នាការ",
+        "នយោបាយ",
+        "ណាមួយ",
+        "ឡើយ",
+        " ",
+        "សំដៅ",
+        "ចូលរួម",
+        "កាត់បន្ថយ",
+        "ភាពក្រីក្រ",
+        "របស់",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "និង",
+        "បង្កើន",
+        "ភាពសុខដុមរមនា",
+        "ក្នុង",
+        "សហគមន៍",
+        " ",
+        "តាមរយៈ",
+        "ការផ្ដល់",
+        "សេវា",
+        "សុខភាព",
+        "សាធារណៈ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ប៉េង ពោធិ៍សា បានថ្លែងថា ក្នុងនាមរដ្ឋបាលខេត្ត សូមថ្លែងអំណរគុណចំពោះក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ហ៊ុន ម៉ានី ដែលបានចុះមកពិនិត្យ និងព្យាបាលជំងឺជូនប្រជាពលរដ្ឋនៅស្រុកស្វាយជ្រំ ដោយឥតគិតថ្លៃនាពេលនេះ ដែលបានបញ្ជាក់ឱ្យឃើញថា ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត លោក ហ៊ុន ម៉ានី តែងតែចុះព្យាបាលជំងឺជូនប្រជាពលរដ្ឋនៅទូទាំងប្រទេស ដើម្បីលើកម្ពស់សុខមាលភាព ជូនប្រជាពលរដ្ឋឱ្យកាន់តែល្អប្រសើរ នៅតាមមូលដ្ឋាន ហើយបានរួមចំណែកជាមួយរដ្ឋាភិបាល ក្នុងការចូលរួមកាត់បន្ថយភាពក្រីក្រជូនប្រជាពលរដ្ឋ តាមរយៈការផ្ដល់សេវាសុខាភិបាលដោយឥតគិតថ្លៃនេះផងដែរ។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ប៉េង",
+        " ",
+        "ពោធិ៍សា",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "នាម",
+        "រដ្ឋបាល",
+        "ខេត្ត",
+        " ",
+        "សូម",
+        "ថ្លែងអំណរគុណ",
+        "ចំពោះ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "ដែល",
+        "បាន",
+        "ចុះ",
+        "មក",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "ស្រុក",
+        "ស្វាយ",
+        "ជ្រំ",
+        " ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "នា",
+        "ពេលនេះ",
+        " ",
+        "ដែល",
+        "បាន",
+        "បញ្ជាក់",
+        "ឱ្យ",
+        "ឃើញ",
+        "ថា",
+        " ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "តែងតែ",
+        "ចុះ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "ទូទាំង",
+        "ប្រទេស",
+        " ",
+        "ដើម្បី",
+        "លើ",
+        "កម្ពស់",
+        "សុខ",
+        "មាលភាព",
+        " ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "ឱ្យ",
+        "កាន់តែ",
+        "ល្អ",
+        "ប្រសើរ",
+        " ",
+        "នៅ",
+        "តាម",
+        "មូលដ្ឋាន",
+        " ",
+        "ហើយ",
+        "បាន",
+        "រួមចំណែក",
+        "ជាមួយ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ក្នុង",
+        "ការចូលរួម",
+        "កាត់បន្ថយ",
+        "ភាពក្រីក្រ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "តាមរយៈ",
+        "ការផ្ដល់",
+        "សេវា",
+        "សុខាភិបាល",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "នេះ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានបញ្ជាក់ថា ក្នុងអាណត្តិទី៧ ដែលដឹកនាំដោយសម្ដេចបវរធិបតី ហ៊ុន ម៉ាណែត ជានាយករដ្ឋមន្ត្រីបានដាក់ចេញនៅគោលនយោបាយបញ្ចកោណដំណាក់កាលទី១ បានផ្តោតសំខាន់ទៅលើជីវភាពរស់នៅរបស់ប្រជាពលរដ្ឋ ដូចជាកាត់បន្ថយការខ្វះខាតរបស់ប្រជាពលរដ្ឋ គិតគូរទាំងសុខភាព ការអប់រំ ផ្តល់ការងារធ្វើជូនប្រជាពលរដ្ឋ និងគោលនយោបាយ ទឹក ភ្លើង ផ្លូវ មនុស្ស និងបច្ចេកវិទ្យា ឌីជីថលជាដើម ដែលទាំងអស់នេះជាការគិតគូរយកចិត្តទុកដាក់ខ្ពស់ពីប្រមុខរាជរដ្ឋាភិបាល៕",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "អាណត្តិ",
+        "ទី៧",
+        " ",
+        "ដែល",
+        "ដឹកនាំ",
+        "ដោយ",
+        "សម្ដេច",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "ជា",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "បាន",
+        "ដាក់ចេញ",
+        "នៅ",
+        "គោល",
+        "នយោបាយ",
+        "បញ្ចកោណ",
+        "ដំណាក់កាល",
+        "ទី១",
+        " ",
+        "បាន",
+        "ផ្តោត",
+        "សំខាន់",
+        "ទៅ",
+        "លើ",
+        "ជីវភាព",
+        "រស់",
+        "នៅ",
+        "របស់",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ដូចជា",
+        "កាត់បន្ថយ",
+        "ការខ្វះខាត",
+        "របស់",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "គិតគូរ",
+        "ទាំង",
+        "សុខភាព",
+        " ",
+        "ការអប់រំ",
+        " ",
+        "ផ្តល់",
+        "ការងារ",
+        "ធ្វើ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "និង",
+        "គោល",
+        "នយោបាយ",
+        " ",
+        "ទឹក",
+        " ",
+        "ភ្លើង",
+        " ",
+        "ផ្លូវ",
+        " ",
+        "មនុស្ស",
+        " ",
+        "និង",
+        "បច្ចេកវិទ្យា",
+        " ",
+        "ឌីជីថល",
+        "ជាដើម",
+        " ",
+        "ដែល",
+        "ទាំងអស់",
+        "នេះ",
+        "ជា",
+        "ការគិតគូរ",
+        "យកចិត្តទុកដាក់",
+        "ខ្ពស់",
+        "ពី",
+        "ប្រមុខ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

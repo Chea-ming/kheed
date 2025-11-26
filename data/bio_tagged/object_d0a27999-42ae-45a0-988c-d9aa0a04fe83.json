@@ -1,0 +1,624 @@
+{
+  "id": 32514,
+  "annotations": [
+    {
+      "id": 3988,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 172,
+            "end": 197,
+            "text": "មន្ទីរពេទ្យ ខេត្ត ព្រះសីហនុ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "b7d26263-96e6-4197-97ea-d1960610dd25",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 38,
+            "end": 62,
+            "text": "ថ្ងៃទី៦ ខែមករា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "843a65c3-c4e9-44b6-9312-3e1489d1620b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 145,
+            "end": 157,
+            "text": "ក្រុង កោះ រ៉ុង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5139d667-fd93-4ff6-b339-01f0e2b83ae7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 7,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6bdc2b09-b0ec-4e68-8bc1-6a93d5f01b9a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "1089cd4a-fc50-494d-a829-f2b6b06c6ae3",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 303,
+            "end": 317,
+            "text": "ក្រុងព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "vSMQ-ZMp88",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 358,
+            "end": 372,
+            "text": "ក្រមហ៊ុន GTVC ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "IXuZ6JYCGT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 91,
+            "end": 106,
+            "text": "ក្រុមហ៊ុន GTVC ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0DNuBn5uzz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 426,
+            "end": 440,
+            "text": "ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "TmriGJJ4Gu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.452106Z",
+      "updated_at": "2025-07-10T07:47:12.452109Z",
+      "draft_created_at": null,
+      "lead_time": 30.78,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "b550d8b2-80d2-4a2f-9d36-92fe573f5aff",
+      "import_id": 1882,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32514,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "d0a27999-42ae-45a0-988c-d9aa0a04fe83",
+    "title": "អ្នកឧកញ៉ា ទៀ វិចិត្រ បញ្ជូនអូប័រល្បឿនលឿន​ GTVC​ ជួយយកពលរដ្ឋម្នាក់ មានជំងឺពីកោះរ៉ុង យកមកសង្គ្រោះនៅមន្ទីរពេទ្យខេត្តព្រះសីហនុ​",
+    "content": "ភ្នំពេញ៖​ អ្នកឧកញ៉ា ទៀ វិចិត្រ នៅព្រឹកថ្ងៃទី៦ ខែមករា ឆ្នាំ២០២៥ បានបញ្ជូនអូប័រល្បឿនលឿន​ របស់ក្រុមហ៊ុន GTVC ទៅទទួលយកប្រជាពលរដ្ឋមួយរូប ដែលមានជំងឺ នៅក្រុងកោះរ៉ុង យកមកសង្គ្រោះនៅមន្ទីរពេទ្យខេត្តព្រះសីហនុ​ ដោយសុវត្ថិភាព ។ ប្រជាពលរដ្ឋខាងលើ ត្រូវបានក្រុមការងារ របស់អ្នកឧកញ៉ា បញ្ជូនតាមអូប័រ មកកាន់កំពង់ផែទេសចរណ៍​ ក្រុងព្រះសីហនុដោយសុវត្ថិភាព នឹងបន្តដឹកតាមរថយន្តសង្គ្រោះក្រមហ៊ុន GTVC របស់អ្នកឧកញ៉ា យកទៅសង្គ្រោះបន្ទាន់​ នៅមន្ទីរពេទ្យ ក្នុងខេត្តព្រះសីហនុ៕",
+    "datetime": "2025-01-07T03:05:00+07:00",
+    "domain": "dap-news.com",
+    "url": "https://dap-news.com/national/2025/01/06/478822/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.076745Z",
+  "updated_at": "2025-07-10T07:47:12.076748Z",
+  "inner_id": 458,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ភ្នំពេញ៖",
+      "tokens": [
+        "ភ្នំពេញ៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ អ្នកឧកញ៉ា ទៀ វិចិត្រ នៅព្រឹកថ្ងៃទី៦ ខែមករា ឆ្នាំ២០២៥ បានបញ្ជូនអូប័រល្បឿនលឿន​ របស់ក្រុមហ៊ុន GTVC ទៅទទួលយកប្រជាពលរដ្ឋមួយរូប ដែលមានជំងឺ នៅក្រុងកោះរ៉ុង យកមកសង្គ្រោះនៅមន្ទីរពេទ្យខេត្តព្រះសីហនុ​ ដោយសុវត្ថិភាព ។",
+      "tokens": [
+        "អ្នក",
+        "ឧកញ៉ា",
+        " ",
+        "ទៀ",
+        " ",
+        "វិចិត្រ",
+        " ",
+        "នៅ",
+        "ព្រឹក",
+        "ថ្ងៃទី",
+        "៦",
+        " ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "បាន",
+        "បញ្ជូន",
+        "អូប័រ",
+        "ល្បឿន",
+        "លឿន",
+        " ",
+        "របស់",
+        "ក្រុមហ៊ុន",
+        " ",
+        "GTVC",
+        " ",
+        "ទៅ",
+        "ទទួលយក",
+        "ប្រជាពលរដ្ឋ",
+        "មួយ",
+        "រូប",
+        " ",
+        "ដែល",
+        "មាន",
+        "ជំងឺ",
+        " ",
+        "នៅ",
+        "ក្រុង",
+        "កោះ",
+        "រ៉ុង",
+        " ",
+        "យកមក",
+        "សង្គ្រោះ",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        " ",
+        "ដោយ",
+        "សុវត្ថិភាព",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រជាពលរដ្ឋខាងលើ ត្រូវបានក្រុមការងារ របស់អ្នកឧកញ៉ា បញ្ជូនតាមអូប័រ មកកាន់កំពង់ផែទេសចរណ៍​ ក្រុងព្រះសីហនុដោយសុវត្ថិភាព នឹងបន្តដឹកតាមរថយន្តសង្គ្រោះក្រមហ៊ុន GTVC របស់អ្នកឧកញ៉ា យកទៅសង្គ្រោះបន្ទាន់​ នៅមន្ទីរពេទ្យ ក្នុងខេត្តព្រះសីហនុ៕",
+      "tokens": [
+        "ប្រជាពលរដ្ឋ",
+        "ខាងលើ",
+        " ",
+        "ត្រូវបាន",
+        "ក្រុមការងារ",
+        " ",
+        "របស់",
+        "អ្នក",
+        "ឧកញ៉ា",
+        " ",
+        "បញ្ជូន",
+        "តាម",
+        "អូប័រ",
+        " ",
+        "មកកាន់",
+        "កំពង់ផែ",
+        "ទេសចរណ៍",
+        " ",
+        "ក្រុង",
+        "ព្រះសីហនុ",
+        "ដោយ",
+        "សុវត្ថិភាព",
+        " ",
+        "នឹង",
+        "បន្ត",
+        "ដឹក",
+        "តាម",
+        "រថយន្ត",
+        "សង្គ្រោះ",
+        "ក្រមហ៊ុន",
+        " ",
+        "GTVC",
+        " ",
+        "របស់",
+        "អ្នក",
+        "ឧកញ៉ា",
+        " ",
+        "យក",
+        "ទៅ",
+        "សង្គ្រោះ",
+        "បន្ទាន់",
+        " ",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        " ",
+        "ក្នុង",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2129 @@
+{
+  "id": 32094,
+  "annotations": [
+    {
+      "id": 3568,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 317,
+            "end": 347,
+            "text": "សាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0elA_SJM5g",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 8,
+            "end": 28,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "aaf4992a-dd46-4094-95fb-0270cadab0a1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 880,
+            "end": 894,
+            "text": "ប្រទេស ប៊ូរុន ឌី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "70dc0905-63c6-48b6-a3ef-3df224c00592",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 71,
+            "end": 85,
+            "text": "ទ្វីបអាហ្រ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Dwi-zzCchi",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1002,
+            "end": 1014,
+            "text": "ចំនួន៥២៤នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "d3e3bf96-50ae-4e6a-98de-504cedab1e05",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1160,
+            "end": 1172,
+            "text": "ហើមកូនកណ្តុរ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "lcHFmke_zy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 914,
+            "end": 924,
+            "text": "អ៊ូហ្គង់ដា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Y2-wPARCcN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1173,
+            "end": 1182,
+            "text": "ឈឺសាច់ដុំ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "1cab5ed7-f787-453d-b37c-dadf66d2a582",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 406,
+            "end": 415,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "59374dd2-46c1-4190-9144-ae2790d39d8b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1280,
+            "end": 1289,
+            "text": "ឆ្នាំ១៩៥០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "6782ecf2-bafe-400a-90b2-a7629d87ac8f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1348,
+            "end": 1357,
+            "text": "ឆ្នាំ១៩៧០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "10571725-3ef0-478f-8860-8c9743335af5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 250,
+            "end": 259,
+            "text": "Monkeypox",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "SNq2LNgU0a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1192,
+            "end": 1201,
+            "text": "ក្តៅខ្លួន",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "S2yw7x9NG8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 959,
+            "end": 968,
+            "text": "ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "p0yeZiftR7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 902,
+            "end": 910,
+            "text": "រវ៉ាន់ដា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ZC_5fEEGxy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1211,
+            "end": 1218,
+            "text": "ឈឺក្បាល",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "bb50acca-da5a-4cf2-8695-2ccb320b4023",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 564,
+            "end": 571,
+            "text": "ថ្ងៃពុធ",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "eafc495a-b7ec-4146-a800-805f33706de6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1146,
+            "end": 1152,
+            "text": "កន្ទួល",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "16c6770f-698c-4824-a89a-380f0c869d09",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1153,
+            "end": 1159,
+            "text": "ឈឺខ្នង",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "BBHpjwA5U1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 895,
+            "end": 901,
+            "text": "កេនយ៉ា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "D0nrinc9bc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 417,
+            "end": 421,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "YWD6KuTTFY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1299,
+            "end": 1303,
+            "text": "W HO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "f-yNIyuUeW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 466,
+            "end": 470,
+            "text": "Mpox",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "SSJVNVchQo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 582,
+            "end": 586,
+            "text": "Mpox",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "CTyI8YeA6l",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 30,
+            "end": 33,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ZCIPHEsmvX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 547,
+            "end": 550,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "-aJjhkrDT0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 801,
+            "end": 804,
+            "text": "CDC",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Otj4NuKWUR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 933,
+            "end": 936,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "A7sIqhtm0m",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 349,
+            "end": 352,
+            "text": "DRC",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "TFpHgqhyRm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 601,
+            "end": 604,
+            "text": "DRC",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ALoBXEYKDr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "00c31854-cf99-43af-9c46-286cad254f3a",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 183,
+            "end": 216,
+            "text": "ថ្ងៃព្រហស្បតិ៍ទី១៥ខែសីហាឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "HuOg9CUWXT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 287,
+            "end": 307,
+            "text": "តំបន់អាហ្វ្រិកកណ្តាល",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0QAKVzG8Ve",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 759,
+            "end": 799,
+            "text": "មជ្ឈមណ្ឌលគ្រប់គ្រងនិងបង្ការជំងឺអាហ្រ្វិក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "lWz8gOfYaF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 973,
+            "end": 983,
+            "text": "១៤ ០០០ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Axoj7geuhI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 632,
+            "end": 646,
+            "text": "ទ្វីបអាហ្រ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "leX-z3eXFn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "7193d880-c039-4df6-80a6-43289264d33d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 64,
+            "end": 68,
+            "text": "Mpox",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.146731Z",
+      "updated_at": "2025-07-10T07:59:04.818800Z",
+      "draft_created_at": null,
+      "lead_time": 81.83,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "edaf6380-b3a0-43bb-a0ce-b90ea5ff5147",
+      "import_id": 1490,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32094,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "014f8a42-78bf-4e17-970b-c74bbb61a812",
+    "title": "WHO ប្រកាសអាសន្នជាសកល ចំពោះជំងឺ Mpox",
+    "content": "ទីបំផុត អង្គការសុខភាពពិភពលោក (WHO) បានប្រកាសហើយថា ការផ្ទុះមេរោគ Mpox នៅទ្វីបអាហ្រ្វិក គឺជាអាសន្នផ្នែកសុខភាពជាសកល និងជំរុញឲ្យបើកយុទ្ធនាការចាក់វ៉ាក់សាំងផងដែរ។ នេះបើតាមការចុះផ្សាយរបស់ នៅថ្ងៃព្រហស្បតិ៍ទី១៥ខែសីហាឆ្នាំ២០២៤។ តាមពិតទៅ មេរោគនេះដែលមានឈ្មោះដើម Monkeypox គឺរីករាលដាលជាយូរណាស់មកហើយនៅតំបន់អាហ្វ្រិកកណ្តាល ជាពិសេសនៅសាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ (DRC) ​តែម្តង ហើយនៅពេលវាចាប់ផ្តើមឆ្លងរាលដាលជាលើកដំបូងនៅចុងឆ្នាំ២០២២, WHO ក៏ប្រកាសអាសន្នផងដែរ និងប្តូរឈ្មោះជំងឺនេះទៅជា Mpox ដើម្បីចៀសវាង ការមាក់ងាយ។ លោកវេជ្ជបណ្ឌិត Tedros Adhanom Ghebreyesus អគ្គនាយក WHO បាននិយាយកាលពីថ្ងៃពុធថា «ដោយសារ Mpox ផ្ទុះខ្លាំងនៅ DRC និងបណ្តាប្រទេសផ្សេងទៀតក្នុងទ្វីបអាហ្រ្វិក វាច្បាស់ណាស់ថា ការឆ្លើយតបរួមគ្នាជាអន្តរជាតិ គឺចាំបាច់បំផុតដើម្បីបញ្ឈប់ការរីករាលដាល និងជួយសង្គ្រោះជីវិត»។ មុននេះ មជ្ឈមណ្ឌលគ្រប់គ្រងនិងបង្ការជំងឺអាហ្រ្វិក (CDC) ក៏បានប្រកាសអាសន្នផ្នែកសុខភាពរួចហើយដែរ ដោយលើកឡើងពីការរីករាលដាលនៃមេរោគទៅកាន់ប្រទេសប៊ូរុនឌី កេនយ៉ា រវ៉ាន់ដា និងអ៊ូហ្គង់ដា។ យោងតាម WHO នៅឆ្នាំនេះ មានករណីឆ្លងជំងឺ Mpox ជាង ១៤ ០០០ករណី និងការស្លាប់មនុស្សចំនួន៥២៤នាក់ ត្រូវបានរាយការណ៍នៅឆ្នាំនេះ ពោលគឺច្រើនជាងចំនួនសរុបកាលពីឆ្នាំមុន។ សូមបញ្ជាក់ថា ជំងឺនេះឆ្លងតាមស្បែកនិងភ្នាសរំអិល ហើយរោគសញ្ញារួមមាន ឡើងកន្ទួល ឈឺខ្នង ហើមកូនកណ្តុរ ឈឺសាច់ដុំនិងរាងកាយ ក្តៅខ្លួនខ្លាំង និងឈឺក្បាល។ មេរោគនេះត្រូវបានគេរកឃើញជាលើកដំបូងក្នុងសត្វស្វា នៅចុងទសវត្សរ៍ឆ្នាំ១៩៥០។ ក្រោយមក W HO ក៏បានចុះបញ្ជីករណីឆ្លងលើមនុស្សជាលើកដំបូងក្នុងឆ្នាំ១៩៧០ ដែលពេលនោះ គេហៅថា ជំងឺ Zaire៕ ចុចអាន៖",
+    "datetime": "2024-08-15T14:25:00+07:00",
+    "domain": "kampucheathmey.com",
+    "url": "https://www.kampucheathmey.com/global-news/755671"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.874852Z",
+  "updated_at": "2025-07-10T07:59:04.818800Z",
+  "inner_id": 38,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ទីបំផុត អង្គការសុខភាពពិភពលោក (WHO) បានប្រកាសហើយថា ការផ្ទុះមេរោគ Mpox នៅទ្វីបអាហ្រ្វិក គឺជាអាសន្នផ្នែកសុខភាពជាសកល និងជំរុញឲ្យបើកយុទ្ធនាការចាក់វ៉ាក់សាំងផងដែរ។",
+      "tokens": [
+        "ទីបំផុត",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "(WHO)",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "ហើយ",
+        "ថា",
+        " ",
+        "ការផ្ទុះ",
+        "មេរោគ",
+        " ",
+        "Mpox",
+        " ",
+        "នៅ",
+        "ទ្វីប",
+        "អាហ្រ្វិក",
+        " ",
+        "គឺជា",
+        "អាសន្ន",
+        "ផ្នែក",
+        "សុខភាព",
+        "ជា",
+        "សកល",
+        " ",
+        "និង",
+        "ជំរុញ",
+        "ឲ្យ",
+        "បើក",
+        "យុទ្ធនាការ",
+        "ចាក់",
+        "វ៉ាក់សាំង",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះបើតាមការចុះផ្សាយរបស់ នៅថ្ងៃព្រហស្បតិ៍ទី១៥ខែសីហាឆ្នាំ២០២៤។",
+      "tokens": [
+        "នេះ",
+        "បើ",
+        "តាម",
+        "ការចុះផ្សាយ",
+        "របស់",
+        " ",
+        "នៅ",
+        "ថ្ងៃព្រហស្បតិ៍",
+        "ទី",
+        "១៥",
+        "ខែសីហា",
+        "ឆ្នាំ",
+        "២០២៤",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមពិតទៅ មេរោគនេះដែលមានឈ្មោះដើម Monkeypox គឺរីករាលដាលជាយូរណាស់មកហើយនៅតំបន់អាហ្វ្រិកកណ្តាល ជាពិសេសនៅសាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ (DRC) ​តែម្តង ហើយនៅពេលវាចាប់ផ្តើមឆ្លងរាលដាលជាលើកដំបូងនៅចុងឆ្នាំ២០២២, WHO ក៏ប្រកាសអាសន្នផងដែរ និងប្តូរឈ្មោះជំងឺនេះទៅជា Mpox ដើម្បីចៀសវាង ការមាក់ងាយ។",
+      "tokens": [
+        "តាមពិត",
+        "ទៅ",
+        " ",
+        "មេរោគ",
+        "នេះ",
+        "ដែល",
+        "មាន",
+        "ឈ្មោះ",
+        "ដើម",
+        " ",
+        "Monkeypox",
+        " ",
+        "គឺ",
+        "រីករាលដាល",
+        "ជា",
+        "យូរ",
+        "ណាស់",
+        "មកហើយ",
+        "នៅ",
+        "តំបន់",
+        "អាហ្វ្រិក",
+        "កណ្តាល",
+        " ",
+        "ជាពិសេស",
+        "នៅ",
+        "សាធារណរដ្ឋ",
+        "ប្រជាធិបតេយ្យ",
+        "កុងហ្គោ",
+        " ",
+        "(DRC)",
+        " ",
+        "តែម្តង",
+        " ",
+        "ហើយ",
+        "នៅពេល",
+        "វា",
+        "ចាប់ផ្តើម",
+        "ឆ្លង",
+        "រាលដាល",
+        "ជា",
+        "លើក",
+        "ដំបូង",
+        "នៅ",
+        "ចុង",
+        "ឆ្នាំ",
+        "២០២២,",
+        " ",
+        "WHO",
+        " ",
+        "ក៏",
+        "ប្រកាស",
+        "អាសន្ន",
+        "ផងដែរ",
+        " ",
+        "និង",
+        "ប្តូរ",
+        "ឈ្មោះ",
+        "ជំងឺ",
+        "នេះ",
+        "ទៅជា",
+        " ",
+        "Mpox",
+        " ",
+        "ដើម្បី",
+        "ចៀសវាង",
+        " ",
+        "ការមាក់ងាយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត Tedros Adhanom Ghebreyesus អគ្គនាយក WHO បាននិយាយកាលពីថ្ងៃពុធថា «ដោយសារ Mpox ផ្ទុះខ្លាំងនៅ DRC និងបណ្តាប្រទេសផ្សេងទៀតក្នុងទ្វីបអាហ្រ្វិក វាច្បាស់ណាស់ថា ការឆ្លើយតបរួមគ្នាជាអន្តរជាតិ គឺចាំបាច់បំផុតដើម្បីបញ្ឈប់ការរីករាលដាល និងជួយសង្គ្រោះជីវិត»។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "Tedros",
+        " ",
+        "Adhanom",
+        " ",
+        "Ghebreyesus",
+        " ",
+        "អគ្គ",
+        "នាយក",
+        " ",
+        "WHO",
+        " ",
+        "បាន",
+        "និយាយ",
+        "កាលពី",
+        "ថ្ងៃពុធ",
+        "ថា",
+        " ",
+        "«",
+        "ដោយសារ",
+        " ",
+        "Mpox",
+        " ",
+        "ផ្ទុះ",
+        "ខ្លាំង",
+        "នៅ",
+        " ",
+        "DRC",
+        " ",
+        "និង",
+        "បណ្តា",
+        "ប្រទេស",
+        "ផ្សេង",
+        "ទៀត",
+        "ក្នុង",
+        "ទ្វីប",
+        "អាហ្រ្វិក",
+        " ",
+        "វា",
+        "ច្បាស់",
+        "ណាស់",
+        "ថា",
+        " ",
+        "ការឆ្លើយតប",
+        "រួម",
+        "គ្នា",
+        "ជា",
+        "អន្តរជាតិ",
+        " ",
+        "គឺ",
+        "ចាំបាច់",
+        "បំផុត",
+        "ដើម្បី",
+        "បញ្ឈប់",
+        "ការរីករាលដាល",
+        " ",
+        "និង",
+        "ជួយសង្គ្រោះ",
+        "ជីវិត",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មុននេះ មជ្ឈមណ្ឌលគ្រប់គ្រងនិងបង្ការជំងឺអាហ្រ្វិក (CDC) ក៏បានប្រកាសអាសន្នផ្នែកសុខភាពរួចហើយដែរ ដោយលើកឡើងពីការរីករាលដាលនៃមេរោគទៅកាន់ប្រទេសប៊ូរុនឌី កេនយ៉ា រវ៉ាន់ដា និងអ៊ូហ្គង់ដា។",
+      "tokens": [
+        "មុន",
+        "នេះ",
+        " ",
+        "មជ្ឈមណ្ឌល",
+        "គ្រប់គ្រង",
+        "និង",
+        "បង្ការ",
+        "ជំងឺ",
+        "អាហ្រ្វិក",
+        " ",
+        "(CDC)",
+        " ",
+        "ក៏",
+        "បាន",
+        "ប្រកាស",
+        "អាសន្ន",
+        "ផ្នែក",
+        "សុខភាព",
+        "រួចហើយ",
+        "ដែរ",
+        " ",
+        "ដោយ",
+        "លើកឡើង",
+        "ពី",
+        "ការរីករាលដាល",
+        "នៃ",
+        "មេរោគ",
+        "ទៅកាន់",
+        "ប្រទេស",
+        "ប៊ូរុន",
+        "ឌី",
+        " ",
+        "កេន",
+        "យ៉ា",
+        " ",
+        "រវ៉ាន់",
+        "ដា",
+        " ",
+        "និង",
+        "អ៊ូហ្គង់",
+        "ដា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យោងតាម WHO នៅឆ្នាំនេះ មានករណីឆ្លងជំងឺ Mpox ជាង ១៤ ០០០ករណី និងការស្លាប់មនុស្សចំនួន៥២៤នាក់ ត្រូវបានរាយការណ៍នៅឆ្នាំនេះ ពោលគឺច្រើនជាងចំនួនសរុបកាលពីឆ្នាំមុន។",
+      "tokens": [
+        "យោង",
+        "តាម",
+        " ",
+        "WHO",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "នេះ",
+        " ",
+        "មាន",
+        "ករណី",
+        "ឆ្លង",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        " ",
+        "ជាង",
+        " ",
+        "១៤",
+        " ",
+        "០០០",
+        "ករណី",
+        " ",
+        "និង",
+        "ការស្លាប់",
+        "មនុស្ស",
+        "ចំនួន",
+        "៥២៤",
+        "នាក់",
+        " ",
+        "ត្រូវបាន",
+        "រាយការណ៍",
+        "នៅ",
+        "ឆ្នាំ",
+        "នេះ",
+        " ",
+        "ពោលគឺ",
+        "ច្រើន",
+        "ជាង",
+        "ចំនួន",
+        "សរុប",
+        "កាលពី",
+        "ឆ្នាំ",
+        "មុន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមបញ្ជាក់ថា ជំងឺនេះឆ្លងតាមស្បែកនិងភ្នាសរំអិល ហើយរោគសញ្ញារួមមាន ឡើងកន្ទួល ឈឺខ្នង ហើមកូនកណ្តុរ ឈឺសាច់ដុំនិងរាងកាយ ក្តៅខ្លួនខ្លាំង និងឈឺក្បាល។",
+      "tokens": [
+        "សូម",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "នេះ",
+        "ឆ្លង",
+        "តាម",
+        "ស្បែក",
+        "និង",
+        "ភ្នាស",
+        "រំអិល",
+        " ",
+        "ហើយ",
+        "រោគសញ្ញា",
+        "រួម",
+        "មាន",
+        " ",
+        "ឡើង",
+        "កន្ទួល",
+        " ",
+        "ឈឺ",
+        "ខ្នង",
+        " ",
+        "ហើម",
+        "កូន",
+        "កណ្តុរ",
+        " ",
+        "ឈឺ",
+        "សាច់ដុំ",
+        "និង",
+        "រាងកាយ",
+        " ",
+        "ក្តៅ",
+        "ខ្លួន",
+        "ខ្លាំង",
+        " ",
+        "និង",
+        "ឈឺ",
+        "ក្បាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មេរោគនេះត្រូវបានគេរកឃើញជាលើកដំបូងក្នុងសត្វស្វា នៅចុងទសវត្សរ៍ឆ្នាំ១៩៥០។",
+      "tokens": [
+        "មេរោគ",
+        "នេះ",
+        "ត្រូវបាន",
+        "គេ",
+        "រកឃើញ",
+        "ជា",
+        "លើក",
+        "ដំបូង",
+        "ក្នុង",
+        "សត្វ",
+        "ស្វា",
+        " ",
+        "នៅ",
+        "ចុង",
+        "ទសវត្សរ៍",
+        "ឆ្នាំ",
+        "១៩៥០",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រោយមក W HO ក៏បានចុះបញ្ជីករណីឆ្លងលើមនុស្សជាលើកដំបូងក្នុងឆ្នាំ១៩៧០ ដែលពេលនោះ គេហៅថា ជំងឺ Zaire៕",
+      "tokens": [
+        "ក្រោយមក",
+        " ",
+        "W",
+        " ",
+        "HO",
+        " ",
+        "ក៏",
+        "បាន",
+        "ចុះបញ្ជី",
+        "ករណី",
+        "ឆ្លង",
+        "លើ",
+        "មនុស្ស",
+        "ជា",
+        "លើក",
+        "ដំបូង",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "១៩៧០",
+        " ",
+        "ដែល",
+        "ពេល",
+        "នោះ",
+        " ",
+        "គេ",
+        "ហៅ",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        " ",
+        "Zaire",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចុចអាន៖",
+      "tokens": [
+        "ចុច",
+        "អាន៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1813 @@
+{
+  "id": 32123,
+  "annotations": [
+    {
+      "id": 3597,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 761,
+            "end": 791,
+            "text": "សាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fIn1vXbhJm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 630,
+            "end": 650,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "d04c054d-22dc-44ab-bcf7-b6183d0955ab",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 504,
+            "end": 522,
+            "text": "ខែកក្កដា ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "512bc21f-87c7-41d5-b71f-75d0dbdc4a5e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 146,
+            "end": 162,
+            "text": "ខែធ្នូ ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "02212d76-3472-4afe-8371-94d341de1c4a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 14,
+            "end": 29,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "753a5cc1-21ab-4660-844c-fb8d2e7a07d3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 31,
+            "end": 46,
+            "text": "ប្រទេស ហ្វីលីពីន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3e8cb3e1-a6f0-4b8a-b25c-e66dd28afb4e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1171,
+            "end": 1178,
+            "text": "ម្នាក់ ",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "v9S-ZzciLa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 794,
+            "end": 808,
+            "text": "ទ្វីបអាហ្រ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ntaF3x87Pz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1010,
+            "end": 1024,
+            "text": "ទ្វីបអាហ្រ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "TtqJpxA6oJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1110,
+            "end": 1120,
+            "text": "ប៉ាគីស្ថាន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ZMWN573Ptr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1089,
+            "end": 1098,
+            "text": "ថ្ងៃសុក្រ",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "76f70aa1-871f-4f5d-9c8c-5680adadcdc2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 273,
+            "end": 282,
+            "text": "ហ្វីលីពីន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Lw68Mjxu0U",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 362,
+            "end": 371,
+            "text": "ជំងឺ mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "kYvKKbYstc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 412,
+            "end": 421,
+            "text": "ហ្វីលីពីន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "kykY9pJ9fk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 459,
+            "end": 468,
+            "text": "ហ្វីលីពីន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "CIO5sHtruq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 664,
+            "end": 673,
+            "text": "ជំងឺ mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "dhIWR37Vml",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 896,
+            "end": 905,
+            "text": "ជំងឺ mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "75nXgisRGt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 968,
+            "end": 977,
+            "text": "ជំងឺ mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "asV_zbDXEI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2,
+            "end": 10,
+            "text": "ថ្ងៃចន្ទ",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8abe51bf-bd0e-4c89-8d36-0616edfd641d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 937,
+            "end": 945,
+            "text": "ស៊ុយអែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "LtPspOF6X-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 612,
+            "end": 619,
+            "text": "ថ្ងៃពុធ",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "88ad4778-6580-4b82-b1aa-4701fc189483",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 88,
+            "end": 95,
+            "text": "អុតស្វា",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "k1cdElaevi",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1155,
+            "end": 1160,
+            "text": "១ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "eb894f1c-2cf5-4ed6-89f2-854f18ec14ff",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1143,
+            "end": 1148,
+            "text": "mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "zBPLPp-bBq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 651,
+            "end": 654,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "uUP9YQEWDI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 852,
+            "end": 855,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "O0V2JJ0tKE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "6c575811-2d98-4e6e-9a39-8c9c8eec8651",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 77,
+            "end": 86,
+            "text": "ជំងឺ mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "kAy7PR8SSk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 216,
+            "end": 246,
+            "text": "ថ្ងៃចន្ទ ទី១៩ ខែសីហា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "kIV6M0xvuC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 397,
+            "end": 412,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "rd0DxWaBt3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 532,
+            "end": 541,
+            "text": "ជំងឺ mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "Zmh1JiSnNx",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 912,
+            "end": 922,
+            "text": "ព្រហស្បតិ៍",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "5rtGI9Tg2M",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1203,
+            "end": 1222,
+            "text": "តំបន់ឈូងសមុទ្រពែរ្ស",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "28nsQOFKhO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.228303Z",
+      "updated_at": "2025-07-10T07:59:04.819878Z",
+      "draft_created_at": null,
+      "lead_time": 91.217,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "3548e2b3-0e9a-4b22-ad9f-52ae3d4561eb",
+      "import_id": 1519,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32123,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "a4b0cd4f-5a6c-4136-9020-10d24c5b01bc",
+    "title": "ហ្វីលីពីនប្រកាសរកឃើញ ករណីជំងឺ mpox ឬអុតស្វា ជាលើកដំបូង គិតចាប់តាំងពីចុងឆ្នាំ២០២៣ (Video inside)",
+    "content": "នៅថ្ងៃចន្ទនេះ ក្រសួងសុខាភិបាលនៃប្រទេសហ្វីលីពីន បានប្រកាសពីការរកឃើញករណីដំបូងនៃជំងឺ mpox ឬអុតស្វា នៅក្នុងប្រទេសរបស់ខ្លួន ដែលជាលើកដំបូង គិតចាប់តាំងពីខែធ្នូ ឆ្នាំ២០២៣។ នេះបើតាមការចេញផ្សាយដោយ ទីភ្នាក់ងារព័ត៌មាន Reuters នាថ្ងៃចន្ទ ទី១៩ ខែសីហា ឆ្នាំ២០២៤។ អ្នកជំងឺខាងលើជាបុរសជនជាតិហ្វីលីពីនផ្ទាល់ អាយុ៣៣ឆ្នាំ ដែលមិនមានប្រវត្តិធ្លាប់ធ្វើដំណើរចេញក្រៅប្រទេសឡើយ។ វាគឺជា​ករណីជំងឺ mpox ទី១០ ដែលត្រូវបានរកឃើញ ដោយក្រសួងសុខាភិបាលហ្វីលីពីន ហើយត្រូវបានផ្ទៀងផ្ទាត់នៅមន្ទីរពិសោធ។ ហ្វីលីពីនបានរកឃើញ ករណីជំងឺនេះដំបូងបំផុត កាលពីខែកក្កដា ឆ្នាំ២០២២។ ស្ថានភាពជំងឺ mpox ជាទូទៅមានកម្រិតស្រាល ប៉ុន្តែវាអាចឆក់យកអាយុជីវិតបាន។ គួរបញ្ជាក់ថា កាលពីថ្ងៃពុធសប្តាហ៍មុន អង្គការសុខភាពពិភពលោក WHO បានប្រកាសជំងឺ mpox ជាភាពអាសន្នសុខាភិបាលសាធារណៈសកល ដែលជាកម្រិតប្រកាសអាសន្នខ្ពស់បំផុត ក្រោយការឆ្លងជំងឺនេះនៅឯសាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ នៃទ្វីបអាហ្រ្វិក បានរាលដាលដល់ប្រទេសជិតខាង។ វាគឺជាលើកទី២ ដែល WHO បានប្រកាសអាសន្នកម្រិតខ្ពស់បែបនេះ សម្រាប់ជំងឺ mpox។ កាលពីព្រហស្បតិ៍សប្តាហ៍កន្លងទៅ ស៊ុយអែត បានប្រកាសពីការរកឃើញករណីជំងឺ mpox ហើយបានភ្ជាប់វាទៅជាមួយការរាលដាលនៅទ្វីបអាហ្រ្វិក និងជាសញ្ញាដំបូង ដែលបង្ហាញថា វាបានឆ្លងចេញក្រៅទ្វីបនេះ។ ក្រោយមក នៅថ្ងៃសុក្រសប្តាហ៍ដដែល ប៉ាគីស្ថាន ក៏បានប្រកាសពីការរកឃើញ mpox យ៉ាងហោច១ករណី លើអ្នកជំងឺម្នាក់ ដែលត្រឡប់មកពីប្រទេសមួយ នៅតំបន់ឈូងសមុទ្រពែរ្ស៕",
+    "datetime": "2024-08-19T21:19:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/internationalnews/353865-2024-08-19-07-19-53.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.921892Z",
+  "updated_at": "2025-07-10T07:59:04.819878Z",
+  "inner_id": 67,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "នៅថ្ងៃចន្ទនេះ ក្រសួងសុខាភិបាលនៃប្រទេសហ្វីលីពីន បានប្រកាសពីការរកឃើញករណីដំបូងនៃជំងឺ mpox ឬអុតស្វា នៅក្នុងប្រទេសរបស់ខ្លួន ដែលជាលើកដំបូង គិតចាប់តាំងពីខែធ្នូ ឆ្នាំ២០២៣។",
+      "tokens": [
+        "នៅ",
+        "ថ្ងៃចន្ទ",
+        "នេះ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "នៃ",
+        "ប្រទេស",
+        "ហ្វីលីពីន",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "ពី",
+        "ការរកឃើញ",
+        "ករណី",
+        "ដំបូង",
+        "នៃ",
+        "ជំងឺ",
+        " ",
+        "mpox",
+        " ",
+        "ឬ",
+        "អុត",
+        "ស្វា",
+        " ",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "របស់",
+        "ខ្លួន",
+        " ",
+        "ដែល",
+        "ជា",
+        "លើក",
+        "ដំបូង",
+        " ",
+        "គិត",
+        "ចាប់តាំងពី",
+        "ខែធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះបើតាមការចេញផ្សាយដោយ ទីភ្នាក់ងារព័ត៌មាន Reuters នាថ្ងៃចន្ទ ទី១៩ ខែសីហា ឆ្នាំ២០២៤។",
+      "tokens": [
+        "នេះ",
+        "បើ",
+        "តាម",
+        "ការចេញផ្សាយ",
+        "ដោយ",
+        " ",
+        "ទីភ្នាក់ងារ",
+        "ព័ត៌មាន",
+        " ",
+        "Reuters",
+        " ",
+        "នា",
+        "ថ្ងៃចន្ទ",
+        " ",
+        "ទី១៩",
+        " ",
+        "ខែសីហា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកជំងឺខាងលើជាបុរសជនជាតិហ្វីលីពីនផ្ទាល់ អាយុ៣៣ឆ្នាំ ដែលមិនមានប្រវត្តិធ្លាប់ធ្វើដំណើរចេញក្រៅប្រទេសឡើយ។",
+      "tokens": [
+        "អ្នកជំងឺ",
+        "ខាងលើ",
+        "ជា",
+        "បុរស",
+        "ជនជាតិ",
+        "ហ្វីលីពីន",
+        "ផ្ទាល់",
+        " ",
+        "អាយុ",
+        "៣៣",
+        "ឆ្នាំ",
+        " ",
+        "ដែល",
+        "មិន",
+        "មាន",
+        "ប្រវត្តិ",
+        "ធ្លាប់",
+        "ធ្វើដំណើរ",
+        "ចេញ",
+        "ក្រៅ",
+        "ប្រទេស",
+        "ឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វាគឺជា​ករណីជំងឺ mpox ទី១០ ដែលត្រូវបានរកឃើញ ដោយក្រសួងសុខាភិបាលហ្វីលីពីន ហើយត្រូវបានផ្ទៀងផ្ទាត់នៅមន្ទីរពិសោធ។",
+      "tokens": [
+        "វា",
+        "គឺជា",
+        "ករណី",
+        "ជំងឺ",
+        " ",
+        "mpox",
+        " ",
+        "ទី១០",
+        " ",
+        "ដែល",
+        "ត្រូវបាន",
+        "រកឃើញ",
+        " ",
+        "ដោយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ហ្វីលីពីន",
+        " ",
+        "ហើយ",
+        "ត្រូវបាន",
+        "ផ្ទៀងផ្ទាត់",
+        "នៅ",
+        "មន្ទីរពិសោធ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ហ្វីលីពីនបានរកឃើញ ករណីជំងឺនេះដំបូងបំផុត កាលពីខែកក្កដា ឆ្នាំ២០២២។",
+      "tokens": [
+        "ហ្វីលីពីន",
+        "បាន",
+        "រកឃើញ",
+        " ",
+        "ករណី",
+        "ជំងឺ",
+        "នេះ",
+        "ដំបូង",
+        "បំផុត",
+        " ",
+        "កាលពី",
+        "ខែកក្កដា",
+        " ",
+        "ឆ្នាំ",
+        "២០២២",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ស្ថានភាពជំងឺ mpox ជាទូទៅមានកម្រិតស្រាល ប៉ុន្តែវាអាចឆក់យកអាយុជីវិតបាន។",
+      "tokens": [
+        "ស្ថានភាព",
+        "ជំងឺ",
+        " ",
+        "mpox",
+        " ",
+        "ជាទូទៅ",
+        "មាន",
+        "កម្រិត",
+        "ស្រាល",
+        " ",
+        "ប៉ុន្តែ",
+        "វា",
+        "អាច",
+        "ឆក់",
+        "យក",
+        "អាយុជីវិត",
+        "បាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គួរបញ្ជាក់ថា កាលពីថ្ងៃពុធសប្តាហ៍មុន អង្គការសុខភាពពិភពលោក WHO បានប្រកាសជំងឺ mpox ជាភាពអាសន្នសុខាភិបាលសាធារណៈសកល ដែលជាកម្រិតប្រកាសអាសន្នខ្ពស់បំផុត ក្រោយការឆ្លងជំងឺនេះនៅឯសាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ នៃទ្វីបអាហ្រ្វិក បានរាលដាលដល់ប្រទេសជិតខាង។",
+      "tokens": [
+        "គួរ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "កាលពី",
+        "ថ្ងៃពុធ",
+        "សប្តាហ៍",
+        "មុន",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "WHO",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "ជំងឺ",
+        " ",
+        "mpox",
+        " ",
+        "ជា",
+        "ភាពអាសន្ន",
+        "សុខាភិបាល",
+        "សាធារណៈ",
+        "សកល",
+        " ",
+        "ដែល",
+        "ជា",
+        "កម្រិត",
+        "ប្រកាស",
+        "អាសន្ន",
+        "ខ្ពស់",
+        "បំផុត",
+        " ",
+        "ក្រោយ",
+        "ការឆ្លង",
+        "ជំងឺ",
+        "នេះ",
+        "នៅឯ",
+        "សាធារណរដ្ឋ",
+        "ប្រជាធិបតេយ្យ",
+        "កុងហ្គោ",
+        " ",
+        "នៃ",
+        "ទ្វីប",
+        "អាហ្រ្វិក",
+        " ",
+        "បាន",
+        "រាលដាល",
+        "ដល់",
+        "ប្រទេស",
+        "ជិតខាង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វាគឺជាលើកទី២ ដែល WHO បានប្រកាសអាសន្នកម្រិតខ្ពស់បែបនេះ សម្រាប់ជំងឺ mpox។",
+      "tokens": [
+        "វា",
+        "គឺជា",
+        "លើក",
+        "ទី២",
+        " ",
+        "ដែល",
+        " ",
+        "WHO",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "អាសន្ន",
+        "កម្រិត",
+        "ខ្ពស់",
+        "បែប",
+        "នេះ",
+        " ",
+        "សម្រាប់",
+        "ជំងឺ",
+        " ",
+        "mpox",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កាលពីព្រហស្បតិ៍សប្តាហ៍កន្លងទៅ ស៊ុយអែត បានប្រកាសពីការរកឃើញករណីជំងឺ mpox ហើយបានភ្ជាប់វាទៅជាមួយការរាលដាលនៅទ្វីបអាហ្រ្វិក និងជាសញ្ញាដំបូង ដែលបង្ហាញថា វាបានឆ្លងចេញក្រៅទ្វីបនេះ។",
+      "tokens": [
+        "កាលពី",
+        "ព្រហស្បតិ៍",
+        "សប្តាហ៍",
+        "កន្លងទៅ",
+        " ",
+        "ស៊ុយអែត",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "ពី",
+        "ការរកឃើញ",
+        "ករណី",
+        "ជំងឺ",
+        " ",
+        "mpox",
+        " ",
+        "ហើយ",
+        "បាន",
+        "ភ្ជាប់",
+        "វា",
+        "ទៅ",
+        "ជាមួយ",
+        "ការរាលដាល",
+        "នៅ",
+        "ទ្វីប",
+        "អាហ្រ្វិក",
+        " ",
+        "និង",
+        "ជា",
+        "សញ្ញា",
+        "ដំបូង",
+        " ",
+        "ដែល",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "វា",
+        "បាន",
+        "ឆ្លង",
+        "ចេញ",
+        "ក្រៅ",
+        "ទ្វីប",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រោយមក នៅថ្ងៃសុក្រសប្តាហ៍ដដែល ប៉ាគីស្ថាន ក៏បានប្រកាសពីការរកឃើញ mpox យ៉ាងហោច១ករណី លើអ្នកជំងឺម្នាក់ ដែលត្រឡប់មកពីប្រទេសមួយ នៅតំបន់ឈូងសមុទ្រពែរ្ស៕",
+      "tokens": [
+        "ក្រោយមក",
+        " ",
+        "នៅ",
+        "ថ្ងៃសុក្រ",
+        "សប្តាហ៍",
+        "ដដែល",
+        " ",
+        "ប៉ាគីស្ថាន",
+        " ",
+        "ក៏",
+        "បាន",
+        "ប្រកាស",
+        "ពី",
+        "ការរកឃើញ",
+        " ",
+        "mpox",
+        " ",
+        "យ៉ាងហោច១ករណី",
+        " ",
+        "លើ",
+        "អ្នកជំងឺ",
+        "ម្នាក់",
+        " ",
+        "ដែល",
+        "ត្រឡប់",
+        "មកពី",
+        "ប្រទេស",
+        "មួយ",
+        " ",
+        "នៅ",
+        "តំបន់",
+        "ឈូង",
+        "សមុទ្រ",
+        "ពែរ្ស",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

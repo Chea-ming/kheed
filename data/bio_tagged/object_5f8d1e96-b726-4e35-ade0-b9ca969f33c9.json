@@ -1,0 +1,4572 @@
+{
+  "id": 32085,
+  "annotations": [
+    {
+      "id": 3559,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 471,
+            "end": 500,
+            "text": "វិទ្យាល័យអនុវិទ្យាល័យមន្ត្រី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "wNvvHthrsr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 271,
+            "end": 296,
+            "text": "សម្ព័ន្ធគ្រូពេទ្យ សសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "fdmERpvDCQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 144,
+            "end": 168,
+            "text": "សម្ព័ន្ធគ្រូពេទ្យសសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "YixYAx0QAm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 80,
+            "end": 99,
+            "text": "ក្រសួង មុខងារ សាធារណ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cddaa36f-5413-4ee0-a11d-686c40dfd00d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2005,
+            "end": 2020,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6b707b6a-b19c-46c1-9187-e959ad0f3338",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1194,
+            "end": 1209,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9b473206-bc8a-4830-9147-697d631f6a92",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3407,
+            "end": 3422,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ff1cbc81-a46b-4e08-ab4d-04e461c2013d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1632,
+            "end": 1646,
+            "text": "ជំងឺ មនុស្ស ចាស់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9f015540-b05c-4893-9cbf-e59b897faff5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1915,
+            "end": 1929,
+            "text": "ជំងឺ ផ្លូវចិត្ត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "85f27b4a-d8ae-4826-a268-423f933da643",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1787,
+            "end": 1800,
+            "text": "ជំងឺ វះកាត់ តូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b3027c5f-19e2-49eb-8648-03b147bde9d4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 510,
+            "end": 523,
+            "text": "ឃុំព្រៃ វិហារ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "jzqfpW7Tk5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1747,
+            "end": 1759,
+            "text": "ជំងឺ សើរ ស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "216d7abc-ff55-4905-a976-606252b998af",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1300,
+            "end": 1312,
+            "text": "ក្រសួង ផែនការ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "43d9a3e4-8369-4ca3-9129-67e861d06fe6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 799,
+            "end": 811,
+            "text": "ឃុំ ព្រៃ វិហារ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5ef16ad4-5f56-44a3-8818-a20d507167e9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2492,
+            "end": 2504,
+            "text": "ឃុំ ស្នំ ក្រពើ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f1b477ed-bf34-4dda-a8d4-92442d8ebfd1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 524,
+            "end": 535,
+            "text": "ស្រុក គងពិសី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ceab80c6-f965-45f4-94e3-f3550141ba9f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 732,
+            "end": 743,
+            "text": "ស្រុក គងពិសី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fe7a6de6-9032-41a0-bdb1-39bba2755e1d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2645,
+            "end": 2655,
+            "text": "ឃុំ និពាន្វ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "11db21c1-b857-4df5-906e-fb94a06d951f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1804,
+            "end": 1814,
+            "text": "រោគសន្លាក់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "PTuQDDdnoX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1773,
+            "end": 1782,
+            "text": "ជំងឺ កុមារ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "37a1da99-f863-445f-80a1-20346ad4afc5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2701,
+            "end": 2710,
+            "text": "ឃុំ ជង្រុក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "db33c068-a29f-4b4e-a773-ea88372be0ae",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2759,
+            "end": 2768,
+            "text": "ឃុំ រកា កោះ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c1a08cea-3ba0-4002-a0c2-555f74809925",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1721,
+            "end": 1730,
+            "text": "ជំងឺភ្នែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "TeW-kbOEJ_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2547,
+            "end": 2555,
+            "text": "ឃុំ ស្រង់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0243219a-81ce-48e9-a70a-ca9ef5e79fbb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2596,
+            "end": 2604,
+            "text": "ឃុំ ស្ដុក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2956bbac-60dc-44a3-95e2-a9c8adfd255e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 251,
+            "end": 259,
+            "text": "សសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "vYuwM-8YR1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3104,
+            "end": 3111,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c9c4fc01-2c59-4979-894e-8ac1b5b95b18",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 112,
+            "end": 119,
+            "text": "សសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "V1CMepVKQz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 885,
+            "end": 892,
+            "text": "សសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5p4ZZjk7DB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1235,
+            "end": 1259,
+            "text": "សម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ANhp4NuW_Q",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2190,
+            "end": 2197,
+            "text": "សសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "owXLzB4632",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2250,
+            "end": 2257,
+            "text": "សសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "kYPqY4TJm-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1134,
+            "end": 1141,
+            "text": "សសយក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "BztzG3ahP3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1763,
+            "end": 1769,
+            "text": "កាមរោគ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b43145e4-ea06-4265-acfa-6279e7c86782",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 244,
+            "end": 250,
+            "text": "កណ្តាល",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "60aa2062-8ffd-43b5-9a87-82f996657752",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "637ba700-be21-4fcb-8250-d6abab1b71a8",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 7,
+            "end": 32,
+            "text": "ថ្ងៃទី១៦ ខែមីនា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "hWIc2AwwCK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 174,
+            "end": 181,
+            "text": "៣០៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "4HJnalfZje",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 848,
+            "end": 864,
+            "text": "អាជ្ញាធរមូលដ្ឋាន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "l8qdB6eDnd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 820,
+            "end": 833,
+            "text": "អាជ្ញាធរខេត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "eHbOmbV3UO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 834,
+            "end": 847,
+            "text": "អាជ្ញាធរស្រុក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9i8-gFfTfy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1327,
+            "end": 1351,
+            "text": "សម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "gtb9HHdpEv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1581,
+            "end": 1589,
+            "text": "ជំងឺទូទៅ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "gxCKUvbgmW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1593,
+            "end": 1614,
+            "text": "ជំងឺបេះដូង និងសរសៃឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "-fbyQ7bz-_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1650,
+            "end": 1661,
+            "text": "ជំងឺ ត្រចៀក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bttBT3b-wT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1710,
+            "end": 1717,
+            "text": "គ-ថ្លង់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "xP-i-HeB4D",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1819,
+            "end": 1833,
+            "text": "ជំងឺមាត់ ធ្មេញ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "uuJwrNQXUo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1987,
+            "end": 1998,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "n2xBG5ein1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 536,
+            "end": 550,
+            "text": "ខេត្តកំពង់ស្ពឺ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8Mq3rzKsAm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 639,
+            "end": 697,
+            "text": "ក្រសួងឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និងនវានុវត្តន៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Gimt4TxA-E",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 970,
+            "end": 984,
+            "text": "ខេត្តកំពង់ស្ពឺ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "SSZduGzc7a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "be3a13e0-6855-4f03-9d75-fe724ce45e94",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3183,
+            "end": 3197,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.966317Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.146286Z",
+      "updated_at": "2025-07-10T07:59:04.814208Z",
+      "draft_created_at": null,
+      "lead_time": 168.337,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "699908d5-7a9b-4e1c-bdba-1405351cdf34",
+      "import_id": 1481,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32085,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "5f8d1e96-b726-4e35-ade0-b9ca969f33c9",
+    "title": "ពលរដ្ឋជាង៣ពាន់នាក់ នៅស្រុកគងពិសី ថ្លែងអំណរគុណឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី ដែលបញ្ជូន និងសម្របសម្រួលក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ស.ស.យ.ក មកពិនិត្យ និងព្យាបាលជំងឺដោយឥតគិតថ្លៃ",
+    "content": "នៅព្រឹកថ្ងៃទី១៦ ខែមីនា ឆ្នាំ២០២៥នេះ លោក ហ៊ុន ម៉ានី ឧបនាយករដ្ឋមន្ត្រី រដ្ឋមន្ត្រីក្រសួងមុខងារសាធារណ: និងជាប្រធាន ស.ស.យ.ក និងលោកស្រី បានចាត់បញ្ជូនសម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក ចំនួន៣០៥នាក់ ដឹកនាំដោយលោកបណ្ឌិត ហេង សុខគង់ សមាជិកអចិន្ត្រៃយ៍នៃគណៈកម្មាធិការកណ្តាល ស.ស.យ.ក. និងជាប្រធានសម្ព័ន្ធគ្រូពេទ្យ ស.ស.យ.កបានចុះទៅពិនិត្យ និងព្យាបាលជំងឺ ជូនប្រជាពលរដ្ឋ លោកគ្រូ អ្នកគ្រូ កម្មករ កម្មការិនី សិស្សានុសិស្ស និងយុវជនដោយឥតគិតថ្លៃ និងផ្តល់ វីតាមីនបំប៉នជូនដល់សិស្សានុសិស្ស ស្ថិតនៅក្នុងបរិវេណវិទ្យាល័យអនុវិទ្យាល័យមន្ត្រី ស្ថិតក្នុងឃុំព្រៃ វិហារ ស្រុកគងពិសី ខេត្តកំពង់ស្ពឺ។ កម្មវិធីនេះប្រព្រឹត្តទៅក្រោមកិច្ចសហការ និងដឹកនាំសម្របសម្រួល ដោយលោក ជួន វន រដ្ឋលេខាធិការក្រសួងឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និងនវានុវត្តន៍ និងជា ប្រធានក្រុមការងារចុះមូលដ្ឋានស្រុកគងពិសី លោកសាស្ត្រាចារ្យស៊ុំ សត្ថា ប្រធានក្រុមការងារចុះមូលដ្ឋានឃុំព្រៃវិហារ រួមជាមួយអាជ្ញាធរខេត្ត អាជ្ញាធរស្រុក អាជ្ញាធរមូលដ្ឋានគ្រប់លំដាប់ថ្នាក់ និងស.ស.យ.ក ស្រុកផងដែរ។ ពិធីនេះប្រព្រឹត្តទៅក្រោមអធិបតីភាព លោកបណ្ឌិត ជាម ច័ន្ទសោភ័ណ អភិបាលខេត្តកំពង់ស្ពឺ និងជាតំណាងឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី ព្រមទាំងមានការអញ្ជើញចូលរួមពីលោក យឹម សុខុម ប្រធានក្រុមប្រឹក្សាខេត្ត, លោក ស្រ៊ុន ស្រាន់ អភិបាលរងខេត្តនិងជាប្រធានស.ស.យ.កខេត្ត, លោកវេជ្ជបណ្ឌិត ស្រូយ អាដុល្លា អនុរដ្ឋលេខាធិការក្រសួងសុខាភិបាល និងជាអនុប្រធានអចិន្ត្រៃយ៍សម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក., លោក លី ចាន់សុភក្តី អនុរដ្ឋលេខាធិការ នៃក្រសួងផែនការ និងជាអនុប្រធានសម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក, អភិបាលស្រុក លោកមេឃុំ ព្រមទាំងវត្តមាន លោក លោកស្រី និងក្រុមការងារជាច្រើនរូបទៀតក៏បានចូលរួមក្នុងឱកាសនេះផងដែរ។ ការពិនិត្យ និងព្យាបាលជំងឺក្នុងរយៈពេលពេញថ្ងៃនេះ សរុបបានចំនួន៣,៦៦៩ករណី/នាក់ ដោយផ្តល់ជូននូវសេវាពិនិត្យ និងព្យាបាលមានដូចជា៖ ១៖ជំងឺទូទៅ, ២៖ជំងឺបេះដូង និងសរសៃឈាម, ៣៖អេកូបេះដូង, ៤៖ជំងឺមនុស្សចាស់, ៥៖ជំងឺ ត្រចៀក ច្រមុះ បំពង់ក, ៦៖បំពាក់ឧបករណ៍សម្លេងសម្រាប់មនុស្សគ-ថ្លង់, ៧៖ជំងឺភ្នែក និងចែកវ៉ែនតា, ៨៖ជំងឺសើរស្បែក និងកាមរោគ, ៩៖ជំងឺកុមារ, ១០៖ជំងឺវះកាត់តូច និងរោគសន្លាក់, ១១៖ជំងឺមាត់ ធ្មេញ, ១២៖ពិនិត្យអេកូសាស្ត្រ, ១៣៖រោគស្ត្រី និងពិនិត្យផ្ទៃពោះ, ១៤៖មន្ទីរពិសោធន៍ចល័ត, ១៥៖ជំងឺផ្លូវចិត្ត, ១៦៖ពិនិត្យបឋម និងវាស់សំពាធឈាម, ១៧៖អប់រំសុខភាពសាធារណ: និងជំងឺមិនឆ្លង និង១៨៖ជំងឺទឹកនោមផ្អែម និងក្រពេញអង់ដូគ្រីន។ ប្រជាពលរដ្ឋដែលបានចូលរួមទាំងអស់ក្នុងពិធីនេះ មានសេចក្ដីអំណរសាទរ និងបានថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅបំផុត ចំពោះលោក ហ៊ុន ម៉ានី ឧបនាយករដ្ឋមន្ត្រី និងជាប្រធានស.ស.យ.ក និងលោកស្រី យឹម ឆៃលីន ប្រធានកិត្តិយសសម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក ដែលបានចាត់បញ្ចូនសុទ្ធតែក្រុមគ្រូពេទ្យ ជំនាញៗមកក្នុងថ្ងៃនេះ និងសូមថ្លែងអំណរគុណដល់លោក ជួន វន ប្រធានក្រុមការងារចុះមូលដ្ឋាន ស្រុកគងពិសី លោកសាស្ត្រាចារ្យ ស៊ុំ សត្ថា ប្រធានក្រុមការងារចុះជួយឃុំព្រៃវិហារ លោក លី ណាវុឌ្ឍ ប្រធានក្រុមការងារចុះជួយឃុំស្នំក្រពើ លោក ច័ន្ទថេត ថោនរៈ ប្រធានក្រុមការងារចុះជួយឃុំស្រង់ លោកស្រី វន វត្តី ប្រធានក្រុមការងារចុះជួយឃុំស្ដុក ឯកឧត្តម គឹម ជាតិ ប្រធានក្រុមការងារចុះជួយឃុំនិពាន្វ លោក ស៊ុម ប៉ុណ្ណារិទ្ធ ប្រធានក្រុមការងារចុះជួយឃុំជង្រុក លោក ស៊ុម ពុទ្ធាឬទ្ធី អនុប្រធានក្រុមការងារ ចុះជួយឃុំរកាកោះ ព្រមទាំងក្រុមការងារទាំងអស់ ជាពិសេសលោកបណ្ឌិតអភិបាលខេត្ត ដែលបានសហការសម្របសម្រួល និងដែលតែងយកចិត្តទុកដាក់ដល់សុខទុក្ខប្រជាពលរដ្ឋនៅមូលដ្ឋាន ជាពិសេសដែលរស់នៅឆ្ងាយពីសេវាសុខាភិបាល ក្នុងយុគសម័យដែលប្រទេសជាតិយើងកាន់តែសម្បូរសប្បាយ រីក ចម្រើន និងរស់ក្រោមម្លប់នៃសុខសន្តិភាព ក្រោមការដឹកនាំប្រកបដោយចក្ខុវិស័យរបស់សម្ដេចធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា។ ជាក់ស្ដែងថ្ងៃនេះក្រុមគ្រូពេទ្យជំនាញៗ ដែលមកពីស្ទើរគ្រប់មន្ទីរពេទ្យធំៗនៅរាជធានីភ្នំពេញ បានយកចិត្តទុកដាក់ពិនិត្យ និងព្យាបាលប្រជាពលរដ្ឋអម ជាមួយឧបករណ៍វេជ្ជសាស្ត្រទំនើបៗ និងក្រមសីលធម៌វិជ្ជាជីវៈខ្ពស់ផ្តល់នូវជំនឿ និងទំនុកចិត្ត និងប្រសិទ្ធភាពខ្ពស់សម្រាប់ប្រជាពលរដ្ឋ ដែលជាការចូលរួមចំណែកមួយយ៉ាងសំខាន់ជាមួយក្រសួងសុខាភិបាលក្នុងការលើកកម្ពស់សុខុមាលភាពប្រជាពលរដ្ឋនៅទីជនបទ បងប្អូនបានសំណូមពរយ៉ាងទទូចដល់ក្រុមការងារដើម្បីបន្តកម្មវិធីពិនិត្យ និងព្យាបាលនេះឲ្យបានញឹកញាប់នាពេលខាងមុខបន្តទៀតផងដែរ៕",
+    "datetime": "2025-03-17T04:18:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/380303-2025-03-16-14-18-21.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.874612Z",
+  "updated_at": "2025-07-10T07:59:04.814208Z",
+  "inner_id": 29,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "នៅព្រឹកថ្ងៃទី១៦ ខែមីនា ឆ្នាំ២០២៥នេះ លោក ហ៊ុន ម៉ានី ឧបនាយករដ្ឋមន្ត្រី រដ្ឋមន្ត្រីក្រសួងមុខងារសាធារណ: និងជាប្រធាន ស.ស.យ.ក និងលោកស្រី បានចាត់បញ្ជូនសម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក ចំនួន៣០៥នាក់ ដឹកនាំដោយលោកបណ្ឌិត ហេង សុខគង់ សមាជិកអចិន្ត្រៃយ៍នៃគណៈកម្មាធិការកណ្តាល ស.ស.យ.ក. និងជាប្រធានសម្ព័ន្ធគ្រូពេទ្យ ស.ស.យ.កបានចុះទៅពិនិត្យ និងព្យាបាលជំងឺ ជូនប្រជាពលរដ្ឋ លោកគ្រូ អ្នកគ្រូ កម្មករ កម្មការិនី សិស្សានុសិស្ស និងយុវជនដោយឥតគិតថ្លៃ និងផ្តល់ វីតាមីនបំប៉នជូនដល់សិស្សានុសិស្ស ស្ថិតនៅក្នុងបរិវេណវិទ្យាល័យអនុវិទ្យាល័យមន្ត្រី ស្ថិតក្នុងឃុំព្រៃ វិហារ ស្រុកគងពិសី ខេត្តកំពង់ស្ពឺ។",
+      "tokens": [
+        "នៅ",
+        "ព្រឹក",
+        "ថ្ងៃទី",
+        "១៦",
+        " ",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "ឧប",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "មុខងារ",
+        "សាធារណ:",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        " ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".",
+        "ក",
+        " ",
+        "និង",
+        "លោកស្រី",
+        " ",
+        "បាន",
+        "ចាត់",
+        "បញ្ជូន",
+        "សម្ព័ន្ធ",
+        "គ្រូពេទ្យ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".",
+        "ក",
+        " ",
+        "ចំនួន",
+        "៣០៥",
+        "នាក់",
+        " ",
+        "ដឹកនាំ",
+        "ដោយ",
+        "លោក",
+        "បណ្ឌិត",
+        " ",
+        "ហេង",
+        " ",
+        "សុខ",
+        "គង់",
+        " ",
+        "សមាជិក",
+        "អចិន្ត្រៃយ៍",
+        "នៃ",
+        "គណៈកម្មាធិការ",
+        "កណ្តាល",
+        " ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".ក",
+        ".",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "សម្ព័ន្ធ",
+        "គ្រូពេទ្យ",
+        " ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".ក",
+        "បាន",
+        "ចុះ",
+        "ទៅ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        " ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "លោកគ្រូ",
+        " ",
+        "អ្នកគ្រូ",
+        " ",
+        "កម្មករ",
+        " ",
+        "កម្ម",
+        "ការិនី",
+        " ",
+        "សិស្សានុសិស្ស",
+        " ",
+        "និង",
+        "យុវជន",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "និង",
+        "ផ្តល់",
+        " ",
+        "វីតាមីន",
+        "បំប៉ន",
+        "ជូន",
+        "ដល់",
+        "សិស្សានុសិស្ស",
+        " ",
+        "ស្ថិត",
+        "នៅក្នុង",
+        "បរិវេណ",
+        "វិទ្យាល័យ",
+        "អនុវិទ្យាល័យ",
+        "មន្ត្រី",
+        " ",
+        "ស្ថិត",
+        "ក្នុង",
+        "ឃុំ",
+        "ព្រៃ",
+        " ",
+        "វិហារ",
+        " ",
+        "ស្រុក",
+        "គងពិសី",
+        " ",
+        "ខេត្ត",
+        "កំពង់ស្ពឺ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កម្មវិធីនេះប្រព្រឹត្តទៅក្រោមកិច្ចសហការ និងដឹកនាំសម្របសម្រួល ដោយលោក ជួន វន រដ្ឋលេខាធិការក្រសួងឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និងនវានុវត្តន៍ និងជា ប្រធានក្រុមការងារចុះមូលដ្ឋានស្រុកគងពិសី លោកសាស្ត្រាចារ្យស៊ុំ សត្ថា ប្រធានក្រុមការងារចុះមូលដ្ឋានឃុំព្រៃវិហារ រួមជាមួយអាជ្ញាធរខេត្ត អាជ្ញាធរស្រុក អាជ្ញាធរមូលដ្ឋានគ្រប់លំដាប់ថ្នាក់ និងស.ស.យ.ក ស្រុកផងដែរ។",
+      "tokens": [
+        "កម្មវិធី",
+        "នេះ",
+        "ប្រព្រឹត្តទៅ",
+        "ក្រោម",
+        "កិច្ចសហការ",
+        " ",
+        "និង",
+        "ដឹកនាំ",
+        "សម្របសម្រួល",
+        " ",
+        "ដោយ",
+        "លោក",
+        " ",
+        "ជួន",
+        " ",
+        "វន",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "ឧស្សាហកម្ម",
+        " ",
+        "វិទ្យាសាស្ត្រ",
+        " ",
+        "បច្ចេកវិទ្យា",
+        " ",
+        "និង",
+        "ន",
+        "វានុវត្តន៍",
+        " ",
+        "និង",
+        "ជា",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ស្រុក",
+        "គងពិសី",
+        " ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        "ស៊ុំ",
+        " ",
+        "សត្ថា",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ឃុំ",
+        "ព្រៃ",
+        "វិហារ",
+        " ",
+        "រួម",
+        "ជាមួយ",
+        "អាជ្ញាធរ",
+        "ខេត្ត",
+        " ",
+        "អាជ្ញាធរ",
+        "ស្រុក",
+        " ",
+        "អាជ្ញាធរ",
+        "មូលដ្ឋាន",
+        "គ្រប់",
+        "លំដាប់ថ្នាក់",
+        " ",
+        "និង",
+        "ស.ស",
+        ".យ",
+        ".",
+        "ក",
+        " ",
+        "ស្រុក",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិធីនេះប្រព្រឹត្តទៅក្រោមអធិបតីភាព លោកបណ្ឌិត ជាម ច័ន្ទសោភ័ណ អភិបាលខេត្តកំពង់ស្ពឺ និងជាតំណាងឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី ព្រមទាំងមានការអញ្ជើញចូលរួមពីលោក យឹម សុខុម ប្រធានក្រុមប្រឹក្សាខេត្ត, លោក ស្រ៊ុន ស្រាន់ អភិបាលរងខេត្តនិងជាប្រធានស.ស.យ.កខេត្ត, លោកវេជ្ជបណ្ឌិត ស្រូយ អាដុល្លា អនុរដ្ឋលេខាធិការក្រសួងសុខាភិបាល និងជាអនុប្រធានអចិន្ត្រៃយ៍សម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក., លោក លី ចាន់សុភក្តី អនុរដ្ឋលេខាធិការ នៃក្រសួងផែនការ និងជាអនុប្រធានសម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក, អភិបាលស្រុក លោកមេឃុំ ព្រមទាំងវត្តមាន លោក លោកស្រី និងក្រុមការងារជាច្រើនរូបទៀតក៏បានចូលរួមក្នុងឱកាសនេះផងដែរ។",
+      "tokens": [
+        "ពិធី",
+        "នេះ",
+        "ប្រព្រឹត្តទៅ",
+        "ក្រោម",
+        "អធិបតីភាព",
+        " ",
+        "លោក",
+        "បណ្ឌិត",
+        " ",
+        "ជា",
+        "ម",
+        " ",
+        "ច័ន្ទ",
+        "សោភ័ណ",
+        " ",
+        "អភិបាល",
+        "ខេត្ត",
+        "កំពង់ស្ពឺ",
+        " ",
+        "និង",
+        "ជា",
+        "តំណាង",
+        "ឧប",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "ព្រមទាំង",
+        "មាន",
+        "ការអញ្ជើញ",
+        "ចូលរួម",
+        "ពី",
+        "លោក",
+        " ",
+        "យឹម",
+        " ",
+        "សុខុម",
+        " ",
+        "ប្រធាន",
+        "ក្រុមប្រឹក្សា",
+        "ខេត្ត",
+        ",",
+        " ",
+        "លោក",
+        " ",
+        "ស្រ៊ុន",
+        " ",
+        "ស្រាន់",
+        " ",
+        "អភិបាល",
+        "រង",
+        "ខេត្ត",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ស.ស",
+        ".យ",
+        ".ក",
+        "ខេត្ត",
+        ",",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ស្រូយ",
+        " ",
+        "អាដុល្លា",
+        " ",
+        "អនុ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "ជា",
+        "អនុប្រធាន",
+        "អចិន្ត្រៃយ៍",
+        "សម្ព័ន្ធ",
+        "គ្រូពេទ្យ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".ក",
+        ".",
+        ",",
+        " ",
+        "លោក",
+        " ",
+        "លី",
+        " ",
+        "ចាន់",
+        "សុភក្តី",
+        " ",
+        "អនុ",
+        "រដ្ឋលេខាធិការ",
+        " ",
+        "នៃ",
+        "ក្រសួង",
+        "ផែនការ",
+        " ",
+        "និង",
+        "ជា",
+        "អនុប្រធាន",
+        "សម្ព័ន្ធ",
+        "គ្រូពេទ្យ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".ក",
+        ",",
+        " ",
+        "អភិបាល",
+        "ស្រុក",
+        " ",
+        "លោក",
+        "មេឃុំ",
+        " ",
+        "ព្រមទាំង",
+        "វត្តមាន",
+        " ",
+        "លោក",
+        " ",
+        "លោកស្រី",
+        " ",
+        "និង",
+        "ក្រុមការងារ",
+        "ជាច្រើន",
+        "រូប",
+        "ទៀត",
+        "ក៏",
+        "បាន",
+        "ចូលរួម",
+        "ក្នុង",
+        "ឱកាស",
+        "នេះ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការពិនិត្យ និងព្យាបាលជំងឺក្នុងរយៈពេលពេញថ្ងៃនេះ សរុបបានចំនួន៣,៦៦៩ករណី/នាក់ ដោយផ្តល់ជូននូវសេវាពិនិត្យ និងព្យាបាលមានដូចជា៖",
+      "tokens": [
+        "ការពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ក្នុង",
+        "រយៈពេល",
+        "ពេញ",
+        "ថ្ងៃ",
+        "នេះ",
+        " ",
+        "សរុប",
+        "បាន",
+        "ចំនួន",
+        "៣,",
+        "៦៦៩ករណី",
+        "/",
+        "នាក់",
+        " ",
+        "ដោយ",
+        "ផ្តល់",
+        "ជូន",
+        "នូវ",
+        "សេវា",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "មាន",
+        "ដូច",
+        "ជា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "១៖",
+      "tokens": [
+        "១៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺទូទៅ, ២៖",
+      "tokens": [
+        "ជំងឺ",
+        "ទូទៅ",
+        ",",
+        " ",
+        "២៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺបេះដូង និងសរសៃឈាម, ៣៖",
+      "tokens": [
+        "ជំងឺ",
+        "បេះដូង",
+        " ",
+        "និង",
+        "សរសៃ",
+        "ឈាម",
+        ",",
+        " ",
+        "៣៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អេកូបេះដូង, ៤៖",
+      "tokens": [
+        "អេកូ",
+        "បេះដូង",
+        ",",
+        " ",
+        "៤៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺមនុស្សចាស់, ៥៖",
+      "tokens": [
+        "ជំងឺ",
+        "មនុស្ស",
+        "ចាស់",
+        ",",
+        " ",
+        "៥៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺ ត្រចៀក ច្រមុះ បំពង់ក, ៦៖",
+      "tokens": [
+        "ជំងឺ",
+        " ",
+        "ត្រចៀក",
+        " ",
+        "ច្រមុះ",
+        " ",
+        "បំពង់",
+        "ក",
+        ",",
+        " ",
+        "៦៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បំពាក់ឧបករណ៍សម្លេងសម្រាប់មនុស្សគ-ថ្លង់, ៧៖",
+      "tokens": [
+        "បំពាក់",
+        "ឧបករណ៍",
+        "សម្លេង",
+        "សម្រាប់",
+        "មនុស្ស",
+        "គ",
+        "-",
+        "ថ្លង់",
+        ",",
+        " ",
+        "៧៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺភ្នែក និងចែកវ៉ែនតា, ៨៖",
+      "tokens": [
+        "ជំងឺ",
+        "ភ្នែក",
+        " ",
+        "និង",
+        "ចែក",
+        "វ៉ែនតា",
+        ",",
+        " ",
+        "៨៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺសើរស្បែក និងកាមរោគ, ៩៖",
+      "tokens": [
+        "ជំងឺ",
+        "សើរ",
+        "ស្បែក",
+        " ",
+        "និង",
+        "កាមរោគ",
+        ",",
+        " ",
+        "៩៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺកុមារ, ១០៖",
+      "tokens": [
+        "ជំងឺ",
+        "កុមារ",
+        ",",
+        " ",
+        "១០៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺវះកាត់តូច និងរោគសន្លាក់, ១១៖",
+      "tokens": [
+        "ជំងឺ",
+        "វះកាត់",
+        "តូច",
+        " ",
+        "និង",
+        "រោគសន្លាក់",
+        ",",
+        " ",
+        "១១៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺមាត់ ធ្មេញ, ១២៖",
+      "tokens": [
+        "ជំងឺ",
+        "មាត់",
+        " ",
+        "ធ្មេញ",
+        ",",
+        " ",
+        "១២៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិនិត្យអេកូសាស្ត្រ, ១៣៖",
+      "tokens": [
+        "ពិនិត្យ",
+        "អេកូសាស្ត្រ",
+        ",",
+        " ",
+        "១៣៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រោគស្ត្រី និងពិនិត្យផ្ទៃពោះ, ១៤៖",
+      "tokens": [
+        "រោគ",
+        "ស្ត្រី",
+        " ",
+        "និង",
+        "ពិនិត្យ",
+        "ផ្ទៃពោះ",
+        ",",
+        " ",
+        "១៤៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មន្ទីរពិសោធន៍ចល័ត, ១៥៖",
+      "tokens": [
+        "មន្ទីរពិសោធន៍",
+        "ចល័ត",
+        ",",
+        " ",
+        "១៥៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺផ្លូវចិត្ត, ១៦៖",
+      "tokens": [
+        "ជំងឺ",
+        "ផ្លូវចិត្ត",
+        ",",
+        " ",
+        "១៦៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិនិត្យបឋម និងវាស់សំពាធឈាម, ១៧៖",
+      "tokens": [
+        "ពិនិត្យ",
+        "បឋម",
+        " ",
+        "និង",
+        "វាស់",
+        "សំពាធ",
+        "ឈាម",
+        ",",
+        " ",
+        "១៧៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អប់រំសុខភាពសាធារណ: និងជំងឺមិនឆ្លង និង១៨៖",
+      "tokens": [
+        "អប់រំ",
+        "សុខភាព",
+        "សាធារណ:",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "និង",
+        "១៨៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺទឹកនោមផ្អែម និងក្រពេញអង់ដូគ្រីន។",
+      "tokens": [
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ក្រពេញ",
+        "អង់ដូគ្រីន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រជាពលរដ្ឋដែលបានចូលរួមទាំងអស់ក្នុងពិធីនេះ មានសេចក្ដីអំណរសាទរ និងបានថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅបំផុត ចំពោះលោក ហ៊ុន ម៉ានី ឧបនាយករដ្ឋមន្ត្រី និងជាប្រធានស.ស.យ.ក និងលោកស្រី យឹម ឆៃលីន ប្រធានកិត្តិយសសម្ព័ន្ធគ្រូពេទ្យស.ស.យ.ក ដែលបានចាត់បញ្ចូនសុទ្ធតែក្រុមគ្រូពេទ្យ ជំនាញៗ",
+      "tokens": [
+        "ប្រជាពលរដ្ឋ",
+        "ដែល",
+        "បាន",
+        "ចូលរួម",
+        "ទាំងអស់",
+        "ក្នុង",
+        "ពិធី",
+        "នេះ",
+        " ",
+        "មាន",
+        "សេចក្ដីអំណរ",
+        "សាទរ",
+        " ",
+        "និង",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        "យ៉ាង",
+        "ជ្រាលជ្រៅ",
+        "បំផុត",
+        " ",
+        "ចំពោះ",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "ឧប",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ស.ស",
+        ".យ",
+        ".",
+        "ក",
+        " ",
+        "និង",
+        "លោកស្រី",
+        " ",
+        "យឹម",
+        " ",
+        "ឆៃលីន",
+        " ",
+        "ប្រធាន",
+        "កិត្តិយស",
+        "សម្ព័ន្ធ",
+        "គ្រូពេទ្យ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".",
+        "ក",
+        " ",
+        "ដែល",
+        "បាន",
+        "ចាត់",
+        "បញ្ចូន",
+        "សុទ្ធតែ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        " ",
+        "ជំនាញ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មកក្នុងថ្ងៃនេះ និងសូមថ្លែងអំណរគុណដល់លោក ជួន វន ប្រធានក្រុមការងារចុះមូលដ្ឋាន ស្រុកគងពិសី លោកសាស្ត្រាចារ្យ ស៊ុំ សត្ថា ប្រធានក្រុមការងារចុះជួយឃុំព្រៃវិហារ លោក លី ណាវុឌ្ឍ ប្រធានក្រុមការងារចុះជួយឃុំស្នំក្រពើ លោក ច័ន្ទថេត ថោនរៈ ប្រធានក្រុមការងារចុះជួយឃុំស្រង់ លោកស្រី វន វត្តី ប្រធានក្រុមការងារចុះជួយឃុំស្ដុក ឯកឧត្តម គឹម ជាតិ ប្រធានក្រុមការងារចុះជួយឃុំនិពាន្វ លោក ស៊ុម ប៉ុណ្ណារិទ្ធ ប្រធានក្រុមការងារចុះជួយឃុំជង្រុក លោក ស៊ុម ពុទ្ធាឬទ្ធី អនុប្រធានក្រុមការងារ ចុះជួយឃុំរកាកោះ ព្រមទាំងក្រុមការងារទាំងអស់ ជាពិសេសលោកបណ្ឌិតអភិបាលខេត្ត ដែលបានសហការសម្របសម្រួល និងដែលតែងយកចិត្តទុកដាក់ដល់សុខទុក្ខប្រជាពលរដ្ឋនៅមូលដ្ឋាន ជាពិសេសដែលរស់នៅឆ្ងាយពីសេវាសុខាភិបាល ក្នុងយុគសម័យដែលប្រទេសជាតិយើងកាន់តែសម្បូរសប្បាយ រីក ចម្រើន និងរស់ក្រោមម្លប់នៃសុខសន្តិភាព ក្រោមការដឹកនាំប្រកបដោយចក្ខុវិស័យរបស់សម្ដេចធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា។",
+      "tokens": [
+        "មក",
+        "ក្នុង",
+        "ថ្ងៃ",
+        "នេះ",
+        " ",
+        "និង",
+        "សូម",
+        "ថ្លែងអំណរគុណ",
+        "ដល់",
+        "លោក",
+        " ",
+        "ជួន",
+        " ",
+        "វន",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        " ",
+        "ស្រុក",
+        "គងពិសី",
+        " ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ស៊ុំ",
+        " ",
+        "សត្ថា",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "ព្រៃ",
+        "វិហារ",
+        " ",
+        "លោក",
+        " ",
+        "លី",
+        " ",
+        "ណា",
+        "វុឌ្ឍ",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "ស្នំ",
+        "ក្រពើ",
+        " ",
+        "លោក",
+        " ",
+        "ច័ន្ទ",
+        "ថេត",
+        " ",
+        "ថោនរៈ",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "ស្រង់",
+        " ",
+        "លោកស្រី",
+        " ",
+        "វន",
+        " ",
+        "វត្តី",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "ស្ដុក",
+        " ",
+        "ឯកឧត្តម",
+        " ",
+        "គឹម",
+        " ",
+        "ជាតិ",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "និពាន្វ",
+        " ",
+        "លោក",
+        " ",
+        "ស៊ុម",
+        " ",
+        "ប៉ុណ្ណា",
+        "រិទ្ធ",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "ជង្រុក",
+        " ",
+        "លោក",
+        " ",
+        "ស៊ុម",
+        " ",
+        "ពុទ្ធា",
+        "ឬ",
+        "ទ្ធី",
+        " ",
+        "អនុប្រធាន",
+        "ក្រុមការងារ",
+        " ",
+        "ចុះ",
+        "ជួយ",
+        "ឃុំ",
+        "រកា",
+        "កោះ",
+        " ",
+        "ព្រមទាំង",
+        "ក្រុមការងារ",
+        "ទាំងអស់",
+        " ",
+        "ជាពិសេស",
+        "លោក",
+        "បណ្ឌិត",
+        "អភិបាល",
+        "ខេត្ត",
+        " ",
+        "ដែល",
+        "បាន",
+        "សហការ",
+        "សម្របសម្រួល",
+        " ",
+        "និង",
+        "ដែល",
+        "តែង",
+        "យកចិត្តទុកដាក់",
+        "ដល់",
+        "សុខ",
+        "ទុក្ខ",
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "មូលដ្ឋាន",
+        " ",
+        "ជាពិសេស",
+        "ដែល",
+        "រស់",
+        "នៅ",
+        "ឆ្ងាយ",
+        "ពី",
+        "សេវា",
+        "សុខាភិបាល",
+        " ",
+        "ក្នុង",
+        "យុគសម័យ",
+        "ដែល",
+        "ប្រទេសជាតិ",
+        "យើង",
+        "កាន់តែ",
+        "សម្បូរសប្បាយ",
+        " ",
+        "រីក",
+        " ",
+        "ចម្រើន",
+        " ",
+        "និង",
+        "រស់",
+        "ក្រោម",
+        "ម្លប់",
+        "នៃ",
+        "សុខ",
+        "សន្តិភាព",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        "ប្រកបដោយ",
+        "ចក្ខុវិស័យ",
+        "របស់",
+        "សម្ដេច",
+        "ធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "នៃ",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាក់ស្ដែងថ្ងៃនេះក្រុមគ្រូពេទ្យជំនាញៗ",
+      "tokens": [
+        "ជាក់ស្ដែង",
+        "ថ្ងៃ",
+        "នេះ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ជំនាញ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលមកពីស្ទើរគ្រប់មន្ទីរពេទ្យធំៗ",
+      "tokens": [
+        "ដែល",
+        "មកពី",
+        "ស្ទើរ",
+        "គ្រប់",
+        "មន្ទីរពេទ្យ",
+        "ធំ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅរាជធានីភ្នំពេញ បានយកចិត្តទុកដាក់ពិនិត្យ និងព្យាបាលប្រជាពលរដ្ឋអម ជាមួយឧបករណ៍វេជ្ជសាស្ត្រទំនើបៗ",
+      "tokens": [
+        "នៅ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "បាន",
+        "យកចិត្តទុកដាក់",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ប្រជាពលរដ្ឋ",
+        "អម",
+        " ",
+        "ជាមួយ",
+        "ឧបករណ៍",
+        "វេជ្ជសាស្ត្រ",
+        "ទំនើប",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "និងក្រមសីលធម៌វិជ្ជាជីវៈខ្ពស់ផ្តល់នូវជំនឿ និងទំនុកចិត្ត និងប្រសិទ្ធភាពខ្ពស់សម្រាប់ប្រជាពលរដ្ឋ ដែលជាការចូលរួមចំណែកមួយយ៉ាងសំខាន់ជាមួយក្រសួងសុខាភិបាលក្នុងការលើកកម្ពស់សុខុមាលភាពប្រជាពលរដ្ឋនៅទីជនបទ បងប្អូនបានសំណូមពរយ៉ាងទទូចដល់ក្រុមការងារដើម្បីបន្តកម្មវិធីពិនិត្យ និងព្យាបាលនេះឲ្យបានញឹកញាប់នាពេលខាងមុខបន្តទៀតផងដែរ៕",
+      "tokens": [
+        "និង",
+        "ក្រមសីលធម៌",
+        "វិជ្ជាជីវៈ",
+        "ខ្ពស់",
+        "ផ្តល់",
+        "នូវ",
+        "ជំនឿ",
+        " ",
+        "និង",
+        "ទំនុកចិត្ត",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        "ខ្ពស់",
+        "សម្រាប់",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ដែល",
+        "ជា",
+        "ការចូលរួម",
+        "ចំណែក",
+        "មួយ",
+        "យ៉ាង",
+        "សំខាន់",
+        "ជាមួយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ក្នុង",
+        "ការលើកកម្ពស់",
+        "សុខុមាលភាព",
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "ទី",
+        "ជនបទ",
+        " ",
+        "បងប្អូន",
+        "បាន",
+        "សំណូមពរ",
+        "យ៉ាង",
+        "ទទូច",
+        "ដល់",
+        "ក្រុមការងារ",
+        "ដើម្បី",
+        "បន្ត",
+        "កម្មវិធី",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "នេះ",
+        "ឲ្យបាន",
+        "ញឹកញាប់",
+        "នា",
+        "ពេល",
+        "ខាងមុខ",
+        "បន្ត",
+        "ទៀត",
+        "ផងដែរ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

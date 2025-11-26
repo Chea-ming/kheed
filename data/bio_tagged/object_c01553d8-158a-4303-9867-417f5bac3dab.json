@@ -1,0 +1,567 @@
+{
+  "id": 32436,
+  "annotations": [
+    {
+      "id": 3910,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 190,
+            "end": 214,
+            "text": "ថ្ងៃទី៤ ខែមីនា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "641f362c-2699-4c5b-8cf6-81e5c6d4e56a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 15,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "04106751-b5da-40f4-aa7b-d11102ae389b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 174,
+            "end": 189,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "c4cd6367-f88b-4ddd-8f74-c21e22a58d78",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 215,
+            "end": 222,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e1dbe06a-7cc9-4734-a632-5db4de0dab30",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 103,
+            "end": 110,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "jybeSEsc5G",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "81abb1d1-ec2f-4c3f-b6e7-dcc770ea256f",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 293,
+            "end": 304,
+            "text": "១៣៦,២៧១នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Se2crPgj1e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 257,
+            "end": 268,
+            "text": "១៣៩,៣២៨នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "HhX8h9psVY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 322,
+            "end": 331,
+            "text": "៣,០៥៦នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "VAf7RQ_py6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 18,
+            "end": 41,
+            "text": "ថ្ងៃទី៤ ខែមីនាឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "0HrNFL3hKI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "0df5119b-5842-4a61-9540-719716e3d6e2",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 235,
+            "end": 246,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.040924Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.430670Z",
+      "updated_at": "2025-07-10T07:59:04.829196Z",
+      "draft_created_at": null,
+      "lead_time": 34.37,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "3023d3a7-da62-4438-a93f-aa8562330d63",
+      "import_id": 1806,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32436,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "c01553d8-158a-4303-9867-417f5bac3dab",
+    "title": "TOP NEWS: ក្រសួងសុខាភិបាល៖ ថ្ងៃនេះមិនមានរកឃើញអ្នកឆ្លងជំងឺកូវីដ១៩នោះទេ ខណៈអ្នកជាសះស្បើយគ្មាន",
+    "content": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី៤ ខែមីនាឆ្នាំ២០២៥នេះ បានចេញសេចក្តីប្រកាសព័ត៌មាន បញ្ជាក់ពីការមិនមានរកឃើញអ្នកឆ្លងកូវីដ១៩នោះទេ ខណៈជាអ្នកជាសះស្បើយគ្មាន។ សូមជម្រាបថា គិតត្រឹមការប្រកាសរបស់ក្រសួងសុខាភិបាល ថ្ងៃទី៤ ខែមីនា ឆ្នាំ២០២៥ កម្ពុជារកឃើញអ្នកឆ្លងជំងឺកូវីដ១៩៖ សរុបចំនួន១៣៩,៣២៨នាក់, អ្នកជាសះស្បើយសរុបចំនួន ១៣៦,២៧១នាក់, ស្លាប់សរុបចំនួន ៣,០៥៦នាក់៕",
+    "datetime": "2025-03-04T20:40:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/378708-2025-03-04-06-40-26.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.055939Z",
+  "updated_at": "2025-07-10T07:59:04.829196Z",
+  "inner_id": 380,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី៤ ខែមីនាឆ្នាំ២០២៥នេះ បានចេញសេចក្តីប្រកាសព័ត៌មាន បញ្ជាក់ពីការមិនមានរកឃើញអ្នកឆ្លងកូវីដ១៩នោះទេ ខណៈជាអ្នកជាសះស្បើយគ្មាន។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "៤",
+        " ",
+        "ខែមីនា",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "បាន",
+        "ចេញ",
+        "សេចក្តីប្រកាស",
+        "ព័ត៌មាន",
+        " ",
+        "បញ្ជាក់",
+        "ពី",
+        "ការ",
+        "មិន",
+        "មាន",
+        "រកឃើញ",
+        "អ្នក",
+        "ឆ្លង",
+        "កូវីដ១៩",
+        "នោះ",
+        "ទេ",
+        " ",
+        "ខណៈ",
+        "ជា",
+        "អ្នក",
+        "ជាសះស្បើយ",
+        "គ្មាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមជម្រាបថា គិតត្រឹមការប្រកាសរបស់ក្រសួងសុខាភិបាល ថ្ងៃទី៤ ខែមីនា ឆ្នាំ២០២៥ កម្ពុជារកឃើញអ្នកឆ្លងជំងឺកូវីដ១៩៖",
+      "tokens": [
+        "សូម",
+        "ជម្រាប",
+        "ថា",
+        " ",
+        "គិត",
+        "ត្រឹម",
+        "ការប្រកាស",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ថ្ងៃទី",
+        "៤",
+        " ",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "កម្ពុជា",
+        "រកឃើញ",
+        "អ្នក",
+        "ឆ្លង",
+        "ជំងឺ",
+        "កូវីដ",
+        "១៩៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សរុបចំនួន១៣៩,៣២៨នាក់, អ្នកជាសះស្បើយសរុបចំនួន ១៣៦,២៧១នាក់, ស្លាប់សរុបចំនួន ៣,០៥៦នាក់៕",
+      "tokens": [
+        "សរុប",
+        "ចំនួន",
+        "១៣៩,",
+        "៣២៨នាក់",
+        ",",
+        " ",
+        "អ្នក",
+        "ជាសះស្បើយ",
+        "សរុប",
+        "ចំនួន",
+        " ",
+        "១៣៦,",
+        "២៧១នាក់",
+        ",",
+        " ",
+        "ស្លាប់",
+        "សរុប",
+        "ចំនួន",
+        " ",
+        "៣,០៥៦នាក់",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

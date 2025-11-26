@@ -1,0 +1,5142 @@
+{
+  "id": 32261,
+  "annotations": [
+    {
+      "id": 3735,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 3392,
+            "end": 3406,
+            "text": "ខេត្តបាត់ដំបូង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fc823362-c2a7-4af4-bb35-fe2b57bf5a5f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 608,
+            "end": 628,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "c791d66d-6d3a-4189-9f0a-6ee3ba033420",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2566,
+            "end": 2586,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "52f69356-eb63-4e87-b4ce-b061e1921256",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3761,
+            "end": 3781,
+            "text": "រាជរដ្ឋាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "83e660b4-dea3-472c-9127-2890c0151aae",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2386,
+            "end": 2402,
+            "text": "ជំងឺ ផ្លូវចិត្ត នៅ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "eaa86dc9-1a56-4904-bda7-b61567c2f68e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1659,
+            "end": 1674,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3612e1d6-5fe0-46fc-be3f-a5645e6e2c7f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1727,
+            "end": 1742,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "40345641-05ef-448b-9d30-2cd6ee85b628",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2348,
+            "end": 2363,
+            "text": "មហារីកមាត់ស្បូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b65aebfc-2af1-4df5-899e-1e9d88d458bb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 35,
+            "end": 50,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2d630b00-acee-4a92-a252-e0646ea78330",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 221,
+            "end": 236,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "02af5873-49fd-4b22-9f36-1e5a95a15995",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 397,
+            "end": 412,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4dd2fbc9-7025-4d0a-bf88-924bb6cab029",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 454,
+            "end": 469,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "bc75111e-18c9-4ff3-994d-4a14634b34f7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 544,
+            "end": 559,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "45509244-8377-4662-820b-401bfd6b0f9f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1088,
+            "end": 1101,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bb7e1183-1311-4c9e-b6c1-6563a5f2658b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1165,
+            "end": 1178,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d72a3b8d-884b-4ccc-b61c-b39de4abd8f6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2723,
+            "end": 2736,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "15cb0019-2d72-49b1-9166-9f0f54174c4a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2834,
+            "end": 2847,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b3354a27-2784-49c6-bfd3-b5f084d7f17b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3009,
+            "end": 3022,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5eed9ede-aff8-4fdb-9706-18c1a6cb280a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3164,
+            "end": 3177,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "77293da5-95a8-47a1-99eb-ea7ae39f7497",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2328,
+            "end": 2339,
+            "text": "មហារីកសុដន់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "94bc859e-3c4e-435c-be43-d97ca49887fa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2182,
+            "end": 2192,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "66a8f6a6-4752-420f-ac6d-d0ddb2dc9113",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2294,
+            "end": 2304,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "57d7bcdb-73c2-4494-b620-a9bc249155e5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2018,
+            "end": 2028,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5931220b-8175-404d-9331-0331fbcbbafb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1771,
+            "end": 1781,
+            "text": "១៧៥៣៤នាក់",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3OurmrcwIN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1373,
+            "end": 1382,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d3aada25-414c-400e-bb98-a13b73121fa0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 832,
+            "end": 841,
+            "text": "គ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3dd441c8-a4ef-4b08-9fe3-22e6254885e9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3472,
+            "end": 3481,
+            "text": "ព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d8ee1743-c0ab-4e6e-8d46-a42661247862",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 56,
+            "end": 65,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "zY_pbeHPzu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 90,
+            "end": 99,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "35k39-487t",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 989,
+            "end": 998,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "X7fgNA_gHj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1221,
+            "end": 1230,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "Bjr2IDjbaN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1205,
+            "end": 1214,
+            "text": "ឆ្នាំ២០១៨",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8eDlEiWDsY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 965,
+            "end": 974,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "OlBWXgvzqo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1491,
+            "end": 1500,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "fiBIoDWcI7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1883,
+            "end": 1892,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "WwiuepLvan",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1991,
+            "end": 2000,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "xVFkzxVq8J",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2402,
+            "end": 2411,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "wUp6fuPZ7M",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2521,
+            "end": 2530,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "fAuheUZF3a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2706,
+            "end": 2715,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "rpd5hiQTOX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3027,
+            "end": 3036,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "pO891j2lAZ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1676,
+            "end": 1685,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "ZWnEK4rMro",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1428,
+            "end": 1437,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "tjQgg3ITib",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 823,
+            "end": 831,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fa4d5bc1-055a-41d4-b5dc-2131c35a73ad",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 907,
+            "end": 915,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8a56e0f5-c2ba-43b3-bc0c-8cb23337df61",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1017,
+            "end": 1025,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2b84b0db-6133-4919-923e-6155e4e45540",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3061,
+            "end": 3069,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "72f60f2a-4264-4715-be19-c4b5acfcbbfc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3199,
+            "end": 3207,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3a901769-60bb-4b53-bd7d-a73114647749",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 842,
+            "end": 850,
+            "text": "គ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d886b45a-a02e-4521-8ecf-0b5c2a4535a5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 487,
+            "end": 494,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d54180f8-7ace-42e3-888e-19328671f0c6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 634,
+            "end": 641,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cbf4a8ef-f4d3-4a6d-85f3-ab9576fff85c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2592,
+            "end": 2599,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "aa2c57e4-27a6-43d1-92bd-7b03b70b46df",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2762,
+            "end": 2769,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "714dda29-0d56-42d8-89e0-83d7e3fa632d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2950,
+            "end": 2957,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ac7ae3c4-dec2-416c-b67a-c6984489a722",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3071,
+            "end": 3078,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6b90833b-7269-4cb8-8662-07dc2f96c4b2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3485,
+            "end": 3491,
+            "text": "សៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "56622496-7b53-486c-a593-1ddfdcc7084f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "3faa10a2-c4ae-4a64-a27b-6e2b880c9779",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2742,
+            "end": 2749,
+            "text": "៣០០ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "45tlT7MQO_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2066,
+            "end": 2076,
+            "text": "១៣.៧១៦ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Tdt9IERL2h",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1961,
+            "end": 1971,
+            "text": "៣៤.៧៩២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Wg7I6ofyyz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1901,
+            "end": 1914,
+            "text": "៤.០០១.៩៣៦ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "3dBe80y3lr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2141,
+            "end": 2150,
+            "text": "១.០៧៤នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "jVPxrHnmLV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2113,
+            "end": 2123,
+            "text": "២២.២១៨នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "-a3PeTwxUE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2230,
+            "end": 2240,
+            "text": "៣១.៥១៨នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "mCEj7zpMGE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2272,
+            "end": 2279,
+            "text": "១២៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "V7Qr3KoEAK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2419,
+            "end": 2430,
+            "text": "២៨២.៦១៥ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "BV7szL0dqp",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2491,
+            "end": 2500,
+            "text": "៨.៧៩២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "l4W6QMJpsG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1694,
+            "end": 1705,
+            "text": "២៣០.២៧៩ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "e2-DwlWdsv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1461,
+            "end": 1471,
+            "text": "៦៩.៦៩៤នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "DX0-t48tD6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1448,
+            "end": 1458,
+            "text": "៦៧.៧១៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "owydjExIgl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1248,
+            "end": 1260,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "VlWJAJXiex",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1135,
+            "end": 1142,
+            "text": "៣៥៥ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Zp4PQnNlbd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 118,
+            "end": 126,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "oEi-BS_zaF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 287,
+            "end": 298,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "cMqbKqAg2Q",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 809,
+            "end": 817,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "-Q1cEms3I_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 929,
+            "end": 935,
+            "text": "២៣នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "L-3XQ789BZ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 952,
+            "end": 963,
+            "text": "១០០ពាន់នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "iDFFp5wV-a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 981,
+            "end": 987,
+            "text": "២១នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "OMdwYNPBfo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1115,
+            "end": 1124,
+            "text": "១.៣៨៤ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "_VmZnzqm_F",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1563,
+            "end": 1574,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "uqvhiWhUap",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1802,
+            "end": 1811,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "UGU6ZqGvMz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3308,
+            "end": 3319,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "jqnjEnT7im",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3878,
+            "end": 3889,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "GdbUk6lcgu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1416,
+            "end": 1426,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "HhNIAmoao0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "4158672a-4ce8-48a6-9703-a2274bc25bdd",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 265,
+            "end": 273,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.985047Z"
+        },
+        {
+          "id": "592fd17c-7246-4c39-aa9d-a8b5bd46cac1",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 780,
+            "end": 788,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.985053Z"
+        },
+        {
+          "id": "3293cbe5-286a-4715-bc0c-0b1db78dd7a8",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2680,
+            "end": 2688,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.985060Z"
+        },
+        {
+          "id": "4320183e-8fa2-4813-954e-7993ad1f9066",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3376,
+            "end": 3389,
+            "text": "ខេត្តកំពង់ចាម",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.985107Z"
+        },
+        {
+          "id": "76d9c836-4f50-4652-979f-0f649a2aea9c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3462,
+            "end": 3471,
+            "text": "ខេត្តកំពត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.985136Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.340639Z",
+      "updated_at": "2025-07-10T07:59:04.824548Z",
+      "draft_created_at": null,
+      "lead_time": 253.30100000000002,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "d5a7deb8-4019-48dc-9951-64027b235768",
+      "import_id": 1657,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32261,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "3cea3574-36c3-4a77-bbd5-1a470f41758c",
+    "title": "របាយការណ៍បង្ហាញពីករណីថយចុះជំងឺឆ្លងសំខាន់ៗ ខណៈជំងឺមិនឆ្លងបង្ហាញករណីកើនឡើងនៅកម្ពុជា",
+    "content": "របាយការណ៍សង្ខេបពីសមិទ្ធផលការងាររបស់ក្រសួងសុខាភិបាលប្រចាំឆ្នាំ២០២៤ និងលើកទិសដៅការងារសម្រាប់ឆ្នាំ២០២៥ បានបង្ហាញថា ប្រភេទជំងឺឆ្លងមួយចំនួនមានការធ្លាក់ចុះគួរកត់សម្គាល់។ លទ្ធផលដ៏ល្អនេះបានឆ្លុះបញ្ចាំងអំពីកិច្ចខិតខំប្រឹងប្រែងរបស់ក្រសួងសុខាភិបាលចំពោះការបង្ការនិងការគ្រប់គ្រងជំងឺឆ្លង ប៉ុន្តែប្រភេទជំងឺមិនឆ្លងដែលបង្ហាញដោយរបាយការណ៍បានឆ្លុះបញ្ចាំងពីទំនោរកើនឡើង។ របាយការណ៍នេះអានដោយលោក ឡូ វាសនាគិរី រដ្ឋលេខាធិការក្រសួងសុខាភិបាលនៅក្នុងពិធីបើកសន្និបាតសុខាភិបាលលើកទី៤៤របស់ក្រសួងសុខាភិបាល ដែលប្រព្រឹត្តទៅនៅភ្នំពេញកាលពីម្សិលមិញក្រោមអធិបតីភាពលោក ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល និងការចូលរួមពីលោកស្រី Jaana Marianna Trias តំណាងអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជានិងជាតំណាងដៃគូអភិវឌ្ឍន៍សុខាភិបាល និងភាគីពាក់ព័ន្ធជាតិនិងអន្តរជាតិផងដែរ។ លោក ឡូ វាសនាគិរី បានបង្ហាញរបាយការណ៍សមិទ្ធផលការងារបង្ការនិងគ្រប់គ្រងជំងឺឆ្លងថា នៅក្នុងចំណោមប្រភេទជំងឺឆ្លង ដូចជាជំងឺរបេង គ្រុនចាញ់ គ្រុនឈាម មានការធ្លាក់ចុះគួរជាទីមោទនៈ ដែលនៅក្នុងនោះអត្រាសម្លាប់ដោយជំងឺរបេងបានធ្លាក់ចុះពី២៣នាក់ក្នុងចំណោមប្រជាជន១០០ពាន់នាក់នៅឆ្នាំ២០២២មកត្រឹម២១នាក់នៅឆ្នាំ២០២៣។ ចំណែកអត្រាព្យាបាលជំងឺរបេងនៅរក្សាបានខ្ពស់លើស៩០%ក្នុងរយៈពេល២៤ឆ្នាំជាប់គ្នា។ លោកបន្តថា ករណីជំងឺគ្រុនចាញ់បានធ្លាក់ចុះពី១.៣៨៤ករណីមកនៅត្រឹមនៅ៣៥៥ករណី។ ចំណែកករណីស្លាប់ដោយសារជំងឺគ្រុនចាញ់បានធ្លាក់ដល់សូន្យករណីចាប់ពីឆ្នាំ២០១៨រហូតដល់ឆ្នាំ២០២៥។ លោកបន្ថែមថា ករណីជំងឺគ្រុនឈាមបានថយចុះប្រហែលបួនដងនៃចំនួនដែលបានព្យាករដោយសារភាពបុរេសកម្មក្នុងការធ្វើអន្តរាគមន៍និងការទប់ស្កាត់ទុកជាមុន។ ដោយឡែកអ្នកជំងឺអេដស៍ដែលកំពុងសម្រាកព្យាបាលដោយឱសថប្រឆាំងមេរោគអេដស៍នៅឆ្នាំ២០២៤បានកើនឡើងពី៦៧.៧១៧នាក់ដល់៦៩.៦៩៤នាក់ ឬកើនឡើង៣.៣៦% ធៀបនឹងឆ្នាំ២០២៣។ ជាមួយនឹងគ្នានោះ លោក ឡូ វាសនាគិរី ក៏បានបង្ហាញពីការងារគ្រប់គ្រងជំងឺមិនឆ្លងនិងបញ្ហាសុខភាពសាធារណៈផងដែរ។ លោកបាននិយាយថា ករណីថ្មីប្រើប្រាស់សេវាសុខាភិបាលពាក់ព័ន្ធនឹងជំងឺទឹកនោមផ្អែមនៅឆ្នាំ២០២៤ មានចំនួន២៣០.២៧៩ករណី ឬកើនឡើង៥៩.១៨% ហើយអ្នកជំងឺទឹកនោមផ្អែមបានសម្រាកព្យាបាលនៅមន្ទីរពេទ្យ១៧.៥៣៤នាក់ ឬកើនឡើង៤៣.២៥% ធៀបនឹងឆ្នាំ២០២៣។ លោកបន្តថា ករណីថ្មីប្រើប្រាស់សេវាសុខាភិបាលពាក់ព័ន្ធនឹងការឡើងសម្ពាធឈាមនៅឆ្នាំ២០២៤ មានចំនួន៤.០០១.៩៣៦ករណី ឬកើនឡើង២១.៤៤% ហើយអ្នកជំងឺសម្រាកព្យាបាលមានចំនួន៣៤.៧៩២នាក់ ឬកើនឡើ២៩.៥៣% ធៀបនឹងឆ្នាំ២០២៣។ លោកបន្ថែមថា អ្នកជំងឺបេះដូងសរសៃឈាមបានមកពិនិត្យពិគ្រោះជំងឺមានចំនួន១៣.៧១៦ករណីនិងសម្រាកព្យាបាលនៅមន្ទីរពេទ្យមានចំនួន២២.២១៨នាក់។ ក្នុងនោះអ្នកជំងឺ១.០៧៤នាក់បានទទួលមរណភាព។ លោកបន្តទៀតថា អ្នកជំងឺមហារីកបានទទួលការព្យាបាលនៅមន្ទីរពេទ្យមានចំនួន៣១.៥១៨នាក់ ឬកើនឡើង៨៧.៤២%។ ក្នុងនោះអ្នកជំងឺ១២៧នាក់បានទទួលមរណភាព។ ជំងឺមហារីកដែលជួបប្រទះច្រើនជាងគេ គឺមហារីកសុដន់២០.៤% និងមហារីកមាត់ស្បូន១១.៥%។ ចំណែកករណីពិនិត្យជំងឺផ្លូវចិត្តនៅឆ្នាំ២០២៤មានចំនួន២៨២.៦១៥ករណី ឬកើនឡើង១៩៧.៨២% និងអ្នកជំងឺសម្រាកព្យាបាលនៅមន្ទីរពេទ្យមានចំនួន៨.៧៩២នាក់ ឬកើនឡើង២៨.៥២% ធៀបនឹងឆ្នាំ២០២៣។ លោកស្រី Jaana Marianna Trias តំណាងអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជាបានថ្លែងចំណាប់អារម្មណ៍ក្នុងពិធីនោះថា វឌ្ឍនភាពជាបន្ត គឺបានឡើងឆ្ពោះទៅរកការលុបបំបាត់ជំងឺឆ្លងសំខាន់ៗទាំងឡាយ។ នៅឆ្នាំ២០២៤ ការឆ្លងជំងឺគ្រុនចាញ់ប្រមាណ៣០០ករណីបានរាយការណ៍នៅកម្ពុជាដោយគ្មានករណី Plasmodium falciparum នោះឡើយ។ នៅខែមករា ឆ្នាំនេះ ករណីជំងឺគ្រុនចាញ់តែបីករណីប៉ុណ្ណោះត្រូវបានរាយការណ៍ ដែលតំណាងឱ្យប្រមាណ៩៨% នៃការធ្លាក់ចុះ ធៀបនឹងឆ្នាំមុន។ លោកស្រីបាននិយាយថា កម្ពុជាស្ថិតលើផ្លូវត្រឹមត្រូវចំពោះការលុបបំបាត់គ្រប់ទម្រង់នៃជំងឺគ្រុនចាញ់ត្រឹមឆ្នាំ២០២៥។ លោកស្រីបានបញ្ជាក់ដែរថា ជំងឺរបេងនៅកម្ពុជាបានធ្លាក់ចុះប្រមាណ៥០% នេះព្រឹត្តិការណ៍ដ៏សំខាន់មួយឆ្លុះបញ្ចាំងនូវកិច្ចខិតខំប្រឹងបែងរបស់ប្រទេសកម្ពុជា ដើម្បីប្រយុទ្ធប្រឆាំងជំងឺរបេង ហើយអត្រាប្រើប្រាស់ថ្នាំបង្ការនៅតែរក្សាបាននូវកម្រិតខ្ពស់សម្រាប់កុមារ។ លោកស្រីបាននិយាយថា៖ «ការដោះស្រាយជំងឺមិនឆ្លង ក៏ដូចជាការប្រើប្រាស់បរិការណ៍អំណោយផលក្នុងវិស័យសុខាភិបាល។ ខេត្តកំពង់ចាមនិងខេត្តបាត់ដំបូងត្រូវបានចាត់ទុក ជាទីក្រុងទេសចរណ៍គ្មានផ្សែងបារី រួមបញ្ចូលខេត្តកំពត ព្រះសីហនុ និងសៀមរាបទៅក្នុងគំនិតផ្ដួចផ្ដើមនេះផងដែរ។ នេះគឺបញ្ជាក់ពីកិច្ចខិតខំប្រឹងប្រែងរបស់ប្រទេសនេះចំពោះទេសចរណ៍ដែលកាន់តែមានផាសុកភាព»។ លោកស្រីបន្ថែមថា៖ «កិច្ចខិតខំប្រឹងប្រែងកាត់បន្ថយជាតិអំបិល ស្ករ និងខ្លាញ់ក្នុងម្ហូបអាហារ ក៏កំពុងតែត្រូវអនុវត្តផងដែរនៅក្នុងរាជធានីខេត្តទាំង២៥។ យើងអបអរសាទរចំពោះរាជរដ្ឋាភិបាលកម្ពុជាចំពោះអន្តរាគមន៍ចំគោលដៅរបស់ខ្លួន ក៏ដូចជាយុទ្ធសាស្ត្រដែលអាចអនុវត្តបាន ដើម្បីទប់ទល់នឹងកត្តាហានិភ័យនៃជំងឺមិនឆ្លង»៕",
+    "datetime": "2025-03-04T07:00:00+07:00",
+    "domain": "khmertimeskh.com",
+    "url": "https://www.khmertimeskh.com/501648511/%E1%9E%9A%E1%9E%94%E1%9E%99%E1%9E%80%E1%9E%9A%E1%9E%8E%E1%9E%94%E1%9E%84%E1%9E%A0%E1%9E%89%E1%9E%96%E1%9E%80%E1%9E%9A%E1%9E%8E%E1%9E%90/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.976418Z",
+  "updated_at": "2025-07-10T07:59:04.824548Z",
+  "inner_id": 205,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "របាយការណ៍សង្ខេបពីសមិទ្ធផលការងាររបស់ក្រសួងសុខាភិបាលប្រចាំឆ្នាំ២០២៤ និងលើកទិសដៅការងារសម្រាប់ឆ្នាំ២០២៥ បានបង្ហាញថា ប្រភេទជំងឺឆ្លងមួយចំនួនមានការធ្លាក់ចុះគួរកត់សម្គាល់។",
+      "tokens": [
+        "របាយការណ៍",
+        "សង្ខេប",
+        "ពី",
+        "សមិទ្ធផល",
+        "ការងារ",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ប្រចាំ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "និង",
+        "លើក",
+        "ទិសដៅ",
+        "ការងារ",
+        "សម្រាប់",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "បាន",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "ឆ្លង",
+        "មួយចំនួន",
+        "មាន",
+        "ការធ្លាក់ចុះ",
+        "គួរ",
+        "កត់សម្គាល់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លទ្ធផលដ៏ល្អនេះបានឆ្លុះបញ្ចាំងអំពីកិច្ចខិតខំប្រឹងប្រែងរបស់ក្រសួងសុខាភិបាលចំពោះការបង្ការនិងការគ្រប់គ្រងជំងឺឆ្លង ប៉ុន្តែប្រភេទជំងឺមិនឆ្លងដែលបង្ហាញដោយរបាយការណ៍បានឆ្លុះបញ្ចាំងពីទំនោរកើនឡើង។",
+      "tokens": [
+        "លទ្ធផល",
+        "ដ៏",
+        "ល្អ",
+        "នេះ",
+        "បាន",
+        "ឆ្លុះបញ្ចាំង",
+        "អំពី",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ចំពោះ",
+        "ការបង្ការ",
+        "និង",
+        "ការគ្រប់គ្រង",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "ប៉ុន្តែ",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "ដែល",
+        "បង្ហាញ",
+        "ដោយ",
+        "របាយការណ៍",
+        "បាន",
+        "ឆ្លុះបញ្ចាំង",
+        "ពី",
+        "ទំនោរ",
+        "កើនឡើង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "របាយការណ៍នេះអានដោយលោក ឡូ វាសនាគិរី រដ្ឋលេខាធិការក្រសួងសុខាភិបាលនៅក្នុងពិធីបើកសន្និបាតសុខាភិបាលលើកទី៤៤របស់ក្រសួងសុខាភិបាល ដែលប្រព្រឹត្តទៅនៅភ្នំពេញកាលពីម្សិលមិញក្រោមអធិបតីភាពលោក ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល និងការចូលរួមពីលោកស្រី Jaana Marianna Trias តំណាងអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជានិងជាតំណាងដៃគូអភិវឌ្ឍន៍សុខាភិបាល និងភាគីពាក់ព័ន្ធជាតិនិងអន្តរជាតិផងដែរ។",
+      "tokens": [
+        "របាយការណ៍",
+        "នេះ",
+        "អាន",
+        "ដោយ",
+        "លោក",
+        " ",
+        "ឡូ",
+        " ",
+        "វាសនា",
+        "គិរី",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "នៅក្នុង",
+        "ពិធី",
+        "បើក",
+        "សន្និបាត",
+        "សុខាភិបាល",
+        "លើក",
+        "ទី៤៤",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ដែល",
+        "ប្រព្រឹត្តទៅ",
+        "នៅ",
+        "ភ្នំពេញ",
+        "កាលពី",
+        "ម្សិលមិញ",
+        "ក្រោម",
+        "អធិបតីភាព",
+        "លោក",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "ការចូលរួម",
+        "ពី",
+        "លោកស្រី",
+        " ",
+        "Jaana",
+        " ",
+        "Marianna",
+        " ",
+        "Trias",
+        " ",
+        "តំណាង",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        "និង",
+        "ជា",
+        "តំណាង",
+        "ដៃគូ",
+        "អភិវឌ្ឍន៍",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "ភាគី",
+        "ពាក់ព័ន្ធ",
+        "ជាតិ",
+        "និង",
+        "អន្តរជាតិ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ឡូ វាសនាគិរី បានបង្ហាញរបាយការណ៍សមិទ្ធផលការងារបង្ការនិងគ្រប់គ្រងជំងឺឆ្លងថា នៅក្នុងចំណោមប្រភេទជំងឺឆ្លង ដូចជាជំងឺរបេង គ្រុនចាញ់ គ្រុនឈាម មានការធ្លាក់ចុះគួរជាទីមោទនៈ ដែលនៅក្នុងនោះអត្រាសម្លាប់ដោយជំងឺរបេងបានធ្លាក់ចុះពី២៣នាក់ក្នុងចំណោមប្រជាជន១០០ពាន់នាក់នៅឆ្នាំ២០២២មកត្រឹម២១នាក់នៅឆ្នាំ២០២៣។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ឡូ",
+        " ",
+        "វាសនា",
+        "គិរី",
+        " ",
+        "បាន",
+        "បង្ហាញ",
+        "របាយការណ៍",
+        "សមិទ្ធផល",
+        "ការងារ",
+        "បង្ការ",
+        "និង",
+        "គ្រប់គ្រង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ថា",
+        " ",
+        "នៅក្នុង",
+        "ចំណោម",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "ដូចជា",
+        "ជំងឺ",
+        "របេង",
+        " ",
+        "គ្រុនចាញ់",
+        " ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "មាន",
+        "ការធ្លាក់ចុះ",
+        "គួរ",
+        "ជា",
+        "ទី",
+        "មោទនៈ",
+        " ",
+        "ដែល",
+        "នៅក្នុង",
+        "នោះ",
+        "អត្រា",
+        "សម្លាប់",
+        "ដោយ",
+        "ជំងឺ",
+        "របេង",
+        "បាន",
+        "ធ្លាក់ចុះ",
+        "ពី",
+        "២៣",
+        "នាក់",
+        "ក្នុង",
+        "ចំណោម",
+        "ប្រជាជន",
+        "១០០",
+        "ពាន់",
+        "នាក់",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២២មក",
+        "ត្រឹម",
+        "២១",
+        "នាក់",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែកអត្រាព្យាបាលជំងឺរបេងនៅរក្សាបានខ្ពស់លើស៩០%ក្នុងរយៈពេល២៤ឆ្នាំជាប់គ្នា។",
+      "tokens": [
+        "ចំណែក",
+        "អត្រា",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "របេង",
+        "នៅ",
+        "រក្សា",
+        "បាន",
+        "ខ្ពស់",
+        "លើស",
+        "៩០",
+        "%",
+        "ក្នុង",
+        "រយៈពេល",
+        "២៤",
+        "ឆ្នាំ",
+        "ជាប់",
+        "គ្នា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្តថា ករណីជំងឺគ្រុនចាញ់បានធ្លាក់ចុះពី១.៣៨៤ករណីមកនៅត្រឹមនៅ៣៥៥ករណី។",
+      "tokens": [
+        "លោក",
+        "បន្ត",
+        "ថា",
+        " ",
+        "ករណី",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "បាន",
+        "ធ្លាក់ចុះ",
+        "ពី",
+        "១.",
+        "៣៨៤",
+        "ករណី",
+        "មក",
+        "នៅ",
+        "ត្រឹម",
+        "នៅ",
+        "៣៥៥",
+        "ករណី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែកករណីស្លាប់ដោយសារជំងឺគ្រុនចាញ់បានធ្លាក់ដល់សូន្យករណីចាប់ពីឆ្នាំ២០១៨រហូតដល់ឆ្នាំ២០២៥។",
+      "tokens": [
+        "ចំណែក",
+        "ករណី",
+        "ស្លាប់",
+        "ដោយសារ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "បាន",
+        "ធ្លាក់",
+        "ដល់",
+        "សូន្យ",
+        "ករណី",
+        "ចាប់ពី",
+        "ឆ្នាំ",
+        "២០១៨",
+        "រហូតដល់",
+        "ឆ្នាំ",
+        "២០២៥",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ថែមថា ករណីជំងឺគ្រុនឈាមបានថយចុះប្រហែលបួនដងនៃចំនួនដែលបានព្យាករដោយសារភាពបុរេសកម្មក្នុងការធ្វើអន្តរាគមន៍និងការទប់ស្កាត់ទុកជាមុន។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ករណី",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "បាន",
+        "ថយចុះ",
+        "ប្រហែល",
+        "បួន",
+        "ដង",
+        "នៃ",
+        "ចំនួន",
+        "ដែល",
+        "បាន",
+        "ព្យាករ",
+        "ដោយសារ",
+        "ភាព",
+        "បុរេសកម្ម",
+        "ក្នុង",
+        "ការធ្វើអន្តរាគមន៍",
+        "និង",
+        "ការទប់ស្កាត់",
+        "ទុក",
+        "ជាមុន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយឡែកអ្នកជំងឺអេដស៍ដែលកំពុងសម្រាកព្យាបាលដោយឱសថប្រឆាំងមេរោគអេដស៍នៅឆ្នាំ២០២៤បានកើនឡើងពី៦៧.៧១៧នាក់ដល់៦៩.៦៩៤នាក់ ឬកើនឡើង៣.៣៦% ធៀបនឹងឆ្នាំ២០២៣។",
+      "tokens": [
+        "ដោយឡែក",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "ដែល",
+        "កំពុង",
+        "សម្រាក",
+        "ព្យាបាល",
+        "ដោយ",
+        "ឱសថ",
+        "ប្រឆាំង",
+        "មេរោគ",
+        "អេដស៍",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "បាន",
+        "កើនឡើង",
+        "ពី",
+        "៦៧.",
+        "៧១៧",
+        "នាក់",
+        "ដល់",
+        "៦៩.",
+        "៦៩៤",
+        "នាក់",
+        " ",
+        "ឬ",
+        "កើនឡើង៣.",
+        "៣៦%",
+        " ",
+        "ធៀប",
+        "នឹង",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយនឹងគ្នានោះ លោក ឡូ វាសនាគិរី ក៏បានបង្ហាញពីការងារគ្រប់គ្រងជំងឺមិនឆ្លងនិងបញ្ហាសុខភាពសាធារណៈផងដែរ។",
+      "tokens": [
+        "ជាមួយនឹង",
+        "គ្នា",
+        "នោះ",
+        " ",
+        "លោក",
+        " ",
+        "ឡូ",
+        " ",
+        "វាសនា",
+        "គិរី",
+        " ",
+        "ក៏",
+        "បាន",
+        "បង្ហាញ",
+        "ពី",
+        "ការងារ",
+        "គ្រប់គ្រង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "និង",
+        "បញ្ហា",
+        "សុខភាព",
+        "សាធារណៈ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបាននិយាយថា ករណីថ្មីប្រើប្រាស់សេវាសុខាភិបាលពាក់ព័ន្ធនឹងជំងឺទឹកនោមផ្អែមនៅឆ្នាំ២០២៤ មានចំនួន២៣០.២៧៩ករណី ឬកើនឡើង៥៩.១៨% ហើយអ្នកជំងឺទឹកនោមផ្អែមបានសម្រាកព្យាបាលនៅមន្ទីរពេទ្យ១៧.៥៣៤នាក់ ឬកើនឡើង៤៣.២៥% ធៀបនឹងឆ្នាំ២០២៣។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "និយាយ",
+        "ថា",
+        " ",
+        "ករណី",
+        "ថ្មី",
+        "ប្រើប្រាស់",
+        "សេវា",
+        "សុខាភិបាល",
+        "ពាក់ព័ន្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "មាន",
+        "ចំនួន",
+        "២៣០.",
+        "២៧៩",
+        "ករណី",
+        " ",
+        "ឬ",
+        "កើនឡើង",
+        "៥៩.",
+        "១៨%",
+        " ",
+        "ហើយ",
+        "អ្នកជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        "បាន",
+        "សម្រាក",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "១៧.",
+        "៥៣៤",
+        "នាក់",
+        " ",
+        "ឬ",
+        "កើនឡើង",
+        "៤៣.",
+        "២៥%",
+        " ",
+        "ធៀប",
+        "នឹង",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្តថា ករណីថ្មីប្រើប្រាស់សេវាសុខាភិបាលពាក់ព័ន្ធនឹងការឡើងសម្ពាធឈាមនៅឆ្នាំ២០២៤ មានចំនួន៤.០០១.៩៣៦ករណី ឬកើនឡើង២១.៤៤% ហើយអ្នកជំងឺសម្រាកព្យាបាលមានចំនួន៣៤.៧៩២នាក់ ឬកើនឡើ២៩.៥៣% ធៀបនឹងឆ្នាំ២០២៣។",
+      "tokens": [
+        "លោក",
+        "បន្ត",
+        "ថា",
+        " ",
+        "ករណី",
+        "ថ្មី",
+        "ប្រើប្រាស់",
+        "សេវា",
+        "សុខាភិបាល",
+        "ពាក់ព័ន្ធ",
+        "នឹង",
+        "ការឡើង",
+        "សម្ពាធ",
+        "ឈាម",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "មាន",
+        "ចំនួន",
+        "៤.",
+        "០០១.",
+        "៩៣៦",
+        "ករណី",
+        " ",
+        "ឬ",
+        "កើនឡើង",
+        "២១.",
+        "៤៤",
+        "%",
+        " ",
+        "ហើយ",
+        "អ្នកជំងឺ",
+        "សម្រាក",
+        "ព្យាបាល",
+        "មាន",
+        "ចំនួន",
+        "៣៤.",
+        "៧៩២",
+        "នាក់",
+        " ",
+        "ឬ",
+        "កើនឡើ២៩.",
+        "៥៣%",
+        " ",
+        "ធៀប",
+        "នឹង",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ថែមថា អ្នកជំងឺបេះដូងសរសៃឈាមបានមកពិនិត្យពិគ្រោះជំងឺមានចំនួន១៣.៧១៦ករណីនិងសម្រាកព្យាបាលនៅមន្ទីរពេទ្យមានចំនួន២២.២១៨នាក់។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "អ្នកជំងឺ",
+        "បេះដូង",
+        "សរសៃ",
+        "ឈាម",
+        "បាន",
+        "មក",
+        "ពិនិត្យ",
+        "ពិគ្រោះ",
+        "ជំងឺ",
+        "មាន",
+        "ចំនួន",
+        "១៣.",
+        "៧១៦",
+        "ករណី",
+        "និង",
+        "សម្រាក",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "មាន",
+        "ចំនួន",
+        "២២.",
+        "២១៨",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងនោះអ្នកជំងឺ១.០៧៤នាក់បានទទួលមរណភាព។",
+      "tokens": [
+        "ក្នុង",
+        "នោះ",
+        "អ្នកជំងឺ",
+        "១.",
+        "០៧៤",
+        "នាក់",
+        "បាន",
+        "ទទួលមរណភាព",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្តទៀតថា អ្នកជំងឺមហារីកបានទទួលការព្យាបាលនៅមន្ទីរពេទ្យមានចំនួន៣១.៥១៨នាក់ ឬកើនឡើង៨៧.៤២%។",
+      "tokens": [
+        "លោក",
+        "បន្ត",
+        "ទៀត",
+        "ថា",
+        " ",
+        "អ្នកជំងឺ",
+        "មហារីក",
+        "បាន",
+        "ទទួល",
+        "ការព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "មាន",
+        "ចំនួន",
+        "៣១.",
+        "៥១៨",
+        "នាក់",
+        " ",
+        "ឬ",
+        "កើនឡើង",
+        "៨៧.",
+        "៤២%",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងនោះអ្នកជំងឺ១២៧នាក់បានទទួលមរណភាព។",
+      "tokens": [
+        "ក្នុង",
+        "នោះ",
+        "អ្នកជំងឺ",
+        "១២៧",
+        "នាក់",
+        "បាន",
+        "ទទួលមរណភាព",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺមហារីកដែលជួបប្រទះច្រើនជាងគេ គឺមហារីកសុដន់២០.៤% និងមហារីកមាត់ស្បូន១១.៥%។",
+      "tokens": [
+        "ជំងឺ",
+        "មហារីក",
+        "ដែល",
+        "ជួបប្រទះ",
+        "ច្រើន",
+        "ជាង",
+        "គេ",
+        " ",
+        "គឺ",
+        "មហារីក",
+        "សុដន់",
+        "២០.",
+        "៤%",
+        " ",
+        "និង",
+        "មហារីក",
+        "មាត់",
+        "ស្បូន",
+        "១១.",
+        "៥%",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែកករណីពិនិត្យជំងឺផ្លូវចិត្តនៅឆ្នាំ២០២៤មានចំនួន២៨២.៦១៥ករណី ឬកើនឡើង១៩៧.៨២% និងអ្នកជំងឺសម្រាកព្យាបាលនៅមន្ទីរពេទ្យមានចំនួន៨.៧៩២នាក់ ឬកើនឡើង២៨.៥២% ធៀបនឹងឆ្នាំ២០២៣។",
+      "tokens": [
+        "ចំណែក",
+        "ករណី",
+        "ពិនិត្យ",
+        "ជំងឺ",
+        "ផ្លូវចិត្ត",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "មាន",
+        "ចំនួន",
+        "២៨២.",
+        "៦១៥",
+        "ករណី",
+        " ",
+        "ឬ",
+        "កើនឡើង",
+        "១៩៧.",
+        "៨២%",
+        " ",
+        "និង",
+        "អ្នកជំងឺ",
+        "សម្រាក",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "មាន",
+        "ចំនួន",
+        "៨.",
+        "៧៩២",
+        "នាក់",
+        " ",
+        "ឬ",
+        "កើនឡើង",
+        "២៨.",
+        "៥២%",
+        " ",
+        "ធៀប",
+        "នឹង",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រី Jaana Marianna Trias តំណាងអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជាបានថ្លែងចំណាប់អារម្មណ៍ក្នុងពិធីនោះថា វឌ្ឍនភាពជាបន្ត គឺបានឡើងឆ្ពោះទៅរកការលុបបំបាត់ជំងឺឆ្លងសំខាន់ៗ",
+      "tokens": [
+        "លោកស្រី",
+        " ",
+        "Jaana",
+        " ",
+        "Marianna",
+        " ",
+        "Trias",
+        " ",
+        "តំណាង",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        "បាន",
+        "ថ្លែង",
+        "ចំណាប់អារម្មណ៍",
+        "ក្នុង",
+        "ពិធី",
+        "នោះ",
+        "ថា",
+        " ",
+        "វឌ្ឍនភាព",
+        "ជា",
+        "បន្ត",
+        " ",
+        "គឺ",
+        "បាន",
+        "ឡើង",
+        "ឆ្ពោះ",
+        "ទៅរក",
+        "ការលុបបំបាត់",
+        "ជំងឺ",
+        "ឆ្លង",
+        "សំខាន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទាំងឡាយ។",
+      "tokens": [
+        "ទាំងឡាយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅឆ្នាំ២០២៤ ការឆ្លងជំងឺគ្រុនចាញ់ប្រមាណ៣០០ករណីបានរាយការណ៍នៅកម្ពុជាដោយគ្មានករណី Plasmodium falciparum នោះឡើយ។",
+      "tokens": [
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ការឆ្លង",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "ប្រមាណ",
+        "៣០០",
+        "ករណី",
+        "បាន",
+        "រាយការណ៍",
+        "នៅ",
+        "កម្ពុជា",
+        "ដោយ",
+        "គ្មាន",
+        "ករណី",
+        " ",
+        "Plasmodium",
+        " ",
+        "falciparum",
+        " ",
+        "នោះ",
+        "ឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅខែមករា ឆ្នាំនេះ ករណីជំងឺគ្រុនចាញ់តែបីករណីប៉ុណ្ណោះត្រូវបានរាយការណ៍ ដែលតំណាងឱ្យប្រមាណ៩៨% នៃការធ្លាក់ចុះ ធៀបនឹងឆ្នាំមុន។",
+      "tokens": [
+        "នៅ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "នេះ",
+        " ",
+        "ករណី",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "តែ",
+        "បី",
+        "ករណី",
+        "ប៉ុណ្ណោះ",
+        "ត្រូវបាន",
+        "រាយការណ៍",
+        " ",
+        "ដែល",
+        "តំណាង",
+        "ឱ្យ",
+        "ប្រមាណ",
+        "៩៨",
+        "%",
+        " ",
+        "នៃ",
+        "ការធ្លាក់ចុះ",
+        " ",
+        "ធៀប",
+        "នឹង",
+        "ឆ្នាំ",
+        "មុន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីបាននិយាយថា កម្ពុជាស្ថិតលើផ្លូវត្រឹមត្រូវចំពោះការលុបបំបាត់គ្រប់ទម្រង់នៃជំងឺគ្រុនចាញ់ត្រឹមឆ្នាំ២០២៥។",
+      "tokens": [
+        "លោកស្រី",
+        "បាន",
+        "និយាយ",
+        "ថា",
+        " ",
+        "កម្ពុជា",
+        "ស្ថិត",
+        "លើ",
+        "ផ្លូវ",
+        "ត្រឹមត្រូវ",
+        "ចំពោះ",
+        "ការលុបបំបាត់",
+        "គ្រប់",
+        "ទម្រង់",
+        "នៃ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "ត្រឹម",
+        "ឆ្នាំ",
+        "២០២៥",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីបានបញ្ជាក់ដែរថា ជំងឺរបេងនៅកម្ពុជាបានធ្លាក់ចុះប្រមាណ៥០% នេះព្រឹត្តិការណ៍ដ៏សំខាន់មួយឆ្លុះបញ្ចាំងនូវកិច្ចខិតខំប្រឹងបែងរបស់ប្រទេសកម្ពុជា ដើម្បីប្រយុទ្ធប្រឆាំងជំងឺរបេង ហើយអត្រាប្រើប្រាស់ថ្នាំបង្ការនៅតែរក្សាបាននូវកម្រិតខ្ពស់សម្រាប់កុមារ។",
+      "tokens": [
+        "លោកស្រី",
+        "បាន",
+        "បញ្ជាក់",
+        "ដែរ",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "របេង",
+        "នៅ",
+        "កម្ពុជា",
+        "បាន",
+        "ធ្លាក់ចុះ",
+        "ប្រមាណ",
+        "៥០",
+        "%",
+        " ",
+        "នេះ",
+        "ព្រឹត្តិការណ៍",
+        "ដ៏",
+        "សំខាន់",
+        "មួយ",
+        "ឆ្លុះបញ្ចាំង",
+        "នូវ",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹង",
+        "បែង",
+        "របស់",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "ដើម្បី",
+        "ប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "ជំងឺ",
+        "របេង",
+        " ",
+        "ហើយ",
+        "អត្រា",
+        "ប្រើប្រាស់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "នៅតែ",
+        "រក្សា",
+        "បាន",
+        "នូវ",
+        "កម្រិត",
+        "ខ្ពស់",
+        "សម្រាប់",
+        "កុមារ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីបាននិយាយថា៖",
+      "tokens": [
+        "លោកស្រី",
+        "បាន",
+        "និយាយ",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«ការដោះស្រាយជំងឺមិនឆ្លង ក៏ដូចជាការប្រើប្រាស់បរិការណ៍អំណោយផលក្នុងវិស័យសុខាភិបាល។",
+      "tokens": [
+        "«",
+        "ការដោះស្រាយ",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "ការប្រើប្រាស់",
+        "បរិការណ៍",
+        "អំណោយផល",
+        "ក្នុង",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ខេត្តកំពង់ចាមនិងខេត្តបាត់ដំបូងត្រូវបានចាត់ទុក ជាទីក្រុងទេសចរណ៍គ្មានផ្សែងបារី រួមបញ្ចូលខេត្តកំពត ព្រះសីហនុ និងសៀមរាបទៅក្នុងគំនិតផ្ដួចផ្ដើមនេះផងដែរ។",
+      "tokens": [
+        "ខេត្ត",
+        "កំពង់ចាម",
+        "និង",
+        "ខេត្ត",
+        "បាត់ដំបូង",
+        "ត្រូវបាន",
+        "ចាត់ទុក",
+        " ",
+        "ជា",
+        "ទីក្រុង",
+        "ទេសចរណ៍",
+        "គ្មាន",
+        "ផ្សែង",
+        "បារី",
+        " ",
+        "រួមបញ្ចូល",
+        "ខេត្ត",
+        "កំពត",
+        " ",
+        "ព្រះសីហនុ",
+        " ",
+        "និង",
+        "សៀមរាប",
+        "ទៅក្នុង",
+        "គំនិត",
+        "ផ្ដួច",
+        "ផ្ដើម",
+        "នេះ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះគឺបញ្ជាក់ពីកិច្ចខិតខំប្រឹងប្រែងរបស់ប្រទេសនេះចំពោះទេសចរណ៍ដែលកាន់តែមានផាសុកភាព»។",
+      "tokens": [
+        "នេះ",
+        "គឺ",
+        "បញ្ជាក់",
+        "ពី",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "របស់",
+        "ប្រទេស",
+        "នេះ",
+        "ចំពោះ",
+        "ទេសចរណ៍",
+        "ដែល",
+        "កាន់តែ",
+        "មាន",
+        "ផាសុកភាព",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីបន្ថែមថា៖",
+      "tokens": [
+        "លោកស្រី",
+        "បន្ថែម",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«កិច្ចខិតខំប្រឹងប្រែងកាត់បន្ថយជាតិអំបិល ស្ករ និងខ្លាញ់ក្នុងម្ហូបអាហារ ក៏កំពុងតែត្រូវអនុវត្តផងដែរនៅក្នុងរាជធានីខេត្តទាំង២៥។",
+      "tokens": [
+        "«",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "កាត់បន្ថយ",
+        "ជាតិ",
+        "អំបិល",
+        " ",
+        "ស្ករ",
+        " ",
+        "និង",
+        "ខ្លាញ់",
+        "ក្នុង",
+        "ម្ហូប",
+        "អាហារ",
+        " ",
+        "ក៏",
+        "កំពុងតែ",
+        "ត្រូវ",
+        "អនុវត្ត",
+        "ផងដែរ",
+        "នៅក្នុង",
+        "រាជធានី",
+        "ខេត្ត",
+        "ទាំង",
+        "២៥",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យើងអបអរសាទរចំពោះរាជរដ្ឋាភិបាលកម្ពុជាចំពោះអន្តរាគមន៍ចំគោលដៅរបស់ខ្លួន ក៏ដូចជាយុទ្ធសាស្ត្រដែលអាចអនុវត្តបាន ដើម្បីទប់ទល់នឹងកត្តាហានិភ័យនៃជំងឺមិនឆ្លង»៕",
+      "tokens": [
+        "យើង",
+        "អបអរសាទរ",
+        "ចំពោះ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        "ចំពោះ",
+        "អន្តរាគមន៍",
+        "ចំ",
+        "គោលដៅ",
+        "របស់",
+        "ខ្លួន",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "យុទ្ធសាស្ត្រ",
+        "ដែល",
+        "អាច",
+        "អនុវត្ត",
+        "បាន",
+        " ",
+        "ដើម្បី",
+        "ទប់ទល់",
+        "នឹង",
+        "កត្តា",
+        "ហានិភ័យ",
+        "នៃ",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "»៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3826 @@
+{
+  "id": 32332,
+  "annotations": [
+    {
+      "id": 3806,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 1507,
+            "end": 1531,
+            "text": "ក្រសួង សុខាភិបាល កម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "34ae2f71-26a5-4af6-93a2-6d94c6848192",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1945,
+            "end": 1969,
+            "text": "ក្រសួង សុខាភិបាល កម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "60d637b3-1b6c-49cb-9660-c5a5a4bfd04b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1292,
+            "end": 1313,
+            "text": "ក្រសួង សុខភាព សាធារណៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2f746d97-3610-4a94-9e82-f4e26891c0f2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2114,
+            "end": 2135,
+            "text": "ក្រសួង សុខភាព សាធារណៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "041cc84f-bbbf-467d-86f0-f5ed329f674a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2973,
+            "end": 2994,
+            "text": "ក្រសួង សុខភាព សាធារណៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "b146188a-c13c-46ae-9076-c6b9253bd0fc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2843,
+            "end": 2862,
+            "text": "​ជំងឺ​ទឹក​នោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "PkRgvXRlvz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2582,
+            "end": 2600,
+            "text": "ជំងឺ​ទឹក​នោម​ផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "nOKBjjq7I-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1885,
+            "end": 1902,
+            "text": "​រដ្ឋាភិបាល​គុយបា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "o8jIWaqMTe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 537,
+            "end": 553,
+            "text": "ក្រសួង សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "eebce2ad-4406-46e9-b3e0-c9b8b7acbcf6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1415,
+            "end": 1431,
+            "text": "ក្រសួង សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cf5fcc8b-5a7f-4660-99ed-c4805ade5e30",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 16,
+            "text": "រដ្ឋាភិបាល​គុយបា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7Bu2yhD1SN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1341,
+            "end": 1357,
+            "text": "រដ្ឋាភិបាល​គុយបា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "LMhcDD2oFR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2500,
+            "end": 2515,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "98cce141-84c9-4e1f-8a28-65f1b36f019c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2945,
+            "end": 2960,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "28326626-4a8d-41fb-a214-24e8493f1e61",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3291,
+            "end": 3302,
+            "text": "ប្រទេស ដៃ គូ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b0351b91-f4cb-48b2-a338-80eda6745ac5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 576,
+            "end": 587,
+            "text": "ថ្ងៃ​អង្គារ",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "ik46jNkjfd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 99,
+            "end": 109,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "446c3a36-e63e-4d45-b7a4-1cd040c4bcb2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2339,
+            "end": 2349,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e13e06ff-6581-4e02-b987-d7137f3857b1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2571,
+            "end": 2581,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5ac5ac1d-1894-4db4-ad50-aa71e0c37b35",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 284,
+            "end": 293,
+            "text": "ឆ្នាំ២០៣៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "6152d748-4beb-483e-8b55-b995655f139e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 830,
+            "end": 839,
+            "text": "ឆ្នាំ១៩៧៩",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "b492f740-c9f0-458e-868a-885b1f40af56",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1253,
+            "end": 1262,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "da7ba64d-a52d-4921-9a23-f3013d6091fa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1669,
+            "end": 1678,
+            "text": "ឆ្នាំ២០៣៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "4d45f92b-3364-4e00-985a-aec5148cd802",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3008,
+            "end": 3017,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "c7424e80-1524-40f3-845a-ccdf9cc8940b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 45,
+            "end": 52,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c709cf4c-b85f-41e5-a562-dd45ae5e4b37",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 180,
+            "end": 187,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2adacd0b-7158-4bee-9071-ca595bd8a6fe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 237,
+            "end": 244,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f37f7def-b59b-4100-a24a-db6f04ecd1d1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 438,
+            "end": 445,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c3d27661-2a95-4e1c-9054-9cbe57a90826",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 516,
+            "end": 523,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1f87a328-9c55-48bf-81b4-560c593f9095",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 805,
+            "end": 812,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8801772a-64ea-4e61-839b-05b2cff47760",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 844,
+            "end": 851,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "04c7478b-15fc-406b-9195-a9634945504a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1026,
+            "end": 1033,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e1c27b84-1302-4f72-a286-a5e6915f3180",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1570,
+            "end": 1577,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "812b2220-f7d7-4daf-aba7-0bd2f77c89f0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1616,
+            "end": 1623,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "20f4dd16-0b20-4e5a-ba58-25b62b3bdd32",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1808,
+            "end": 1815,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b59d0a7b-2b4e-43aa-b57b-f22fe485cabc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2246,
+            "end": 2253,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f795514a-08b4-44a0-b5aa-88304776efb8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2292,
+            "end": 2299,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "eefe4abd-9d37-47ea-b6aa-6c442ff5a6ee",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2410,
+            "end": 2417,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e82e566c-ddfa-4add-b1a2-9f201f5eda1c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2440,
+            "end": 2447,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "67bea45e-7139-471d-9aac-838315394451",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2671,
+            "end": 2678,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ad7f6f76-8a87-426c-9bdd-e102ca2b47a0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2961,
+            "end": 2968,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2e9aeb5e-ec31-4c2e-9b6b-83ecbdb3102f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3112,
+            "end": 3119,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "db11d78d-8bb3-4a8f-8846-de4a03e27553",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3222,
+            "end": 3229,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "542c59eb-65a1-4e37-b1f4-9054d2afb695",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3377,
+            "end": 3384,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "29cc356b-d549-4520-ba22-cbdebfd302ba",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3688,
+            "end": 3695,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b694e9e5-c865-4c54-99a0-a93a75afe056",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2359,
+            "end": 2366,
+            "text": "​គុយបា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "GMCtHi28gT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 503,
+            "end": 509,
+            "text": "គុយបា​",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "zh4MHuSXWV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 655,
+            "end": 661,
+            "text": "គុយបា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f7I3BrArqF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2995,
+            "end": 3001,
+            "text": "គុយបា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "VNI5BB_-4R",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1314,
+            "end": 1319,
+            "text": "គុយបា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "W7DQjj8d8z",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 929,
+            "end": 934,
+            "text": "គុយបា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Ohg0Oh-alQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2418,
+            "end": 2423,
+            "text": "គុយបា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "DfFnAqBr82",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2448,
+            "end": 2453,
+            "text": "គុយបា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "NicjhNvG1y",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "824cf198-4ed2-4e92-ba5b-5d02c3a92364",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "id": "82996666-b9bc-4fab-a996-f0acaae4e345",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 562,
+            "end": 569,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.993672Z"
+        },
+        {
+          "id": "4a7231a4-0eff-4980-965c-d6a1ca17f45c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 422,
+            "end": 437,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.363739Z",
+      "updated_at": "2025-07-10T07:47:12.363742Z",
+      "draft_created_at": null,
+      "lead_time": 8.902,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "15e54966-329d-4dab-83ef-1397e1e4b8ad",
+      "import_id": 1710,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32332,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "b918108b-e414-4073-9b2c-559db2b17e10",
+    "title": "គុយបា​ឯកភាព​ផ្ដល់​ការបណ្ដុះបណ្ដាល​ជំនាញ​ជំងឺមហារីក និង​ទឹកនោមផ្អែម​តាម​មន្ទីរពេទ្យ​នៅ​កម្ពុជា",
+    "content": "រដ្ឋាភិបាល​គុយបា​តាមរយៈ​ឯកអគ្គរដ្ឋទូត​ប្រចាំ​កម្ពុជា បាន​ឯកភាព​ផ្ដល់​ការបណ្ដុះបណ្ដាល​ជំនាញ​ព្យាបាល​ជំងឺមហារីក ជំងឺ​ទឹកនោមផ្អែម និង​ជំងឺផ្សេងៗមួយចំនួន​នៅតាម​មន្ទីរពេទ្យ​ក្នុងប្រទេស​កម្ពុជា ដើម្បី​លើកកម្ពស់​សុខុមាលភាព​ប្រជាជន និង​រួមចំណែក​កម្ពុជា​សម្រេចបាន​ការ​គ្របដណ្តប់​សុខ​ភាពជា​សកល​ឆ្នាំ២០៣៥ ស្របតាម​យុទ្ធសាស្ត្រ​បញ្ច​កោណ ដំណាក់កាល​ទី១។ ការឯកភាព​ខាងលើនេះ ធ្វើឡើង​ក្នុង​ជំនួប​ពិភាក្សា​ការងារ​រវាង​លោក ឈាង រ៉ា រដ្ឋមន្ត្រី​ក្រសួងសុខាភិបាល​កម្ពុជា និង​លោកស្រី Milena Caridad Zaldivar Piedra ឯកអគ្គរដ្ឋទូត​គុយបា​ប្រចាំ​កម្ពុជា នៅ​ទីស្ដីការ​ក្រសួង​សុខាភិបាល រាជធានី​ភ្នំពេញ កាលពី​ថ្ងៃ​អង្គារ។ ក្នុងជំនួប​ខាងលើនេះ លោក ឈាង រ៉ា បាន​ស្វាគមន៍ និង​ថ្លែងអំណរគុណ​ដល់​គុយបា ដែល​តែង​គាំទ្រ និង​រួម​ចំណែក​លើកកម្ពស់​សេវា​សុខាភិបាល តាមរយៈ​បញ្ជូន​ក្រុមគ្រូពេទ្យ​ស្ម័គ្រចិត្ត​មក​ផ្តល់​សេវា​ថែទាំ និង​ព្យាបាល​ជំងឺ​ជូន​ពលរដ្ឋ​កម្ពុជា ចាប់តាំងពី​ក្រោយ​ឆ្នាំ១៩៧៩ ដែល​កម្ពុជា​ទើបតែ​រំដោះខ្លួន​ពីរ​បប​ខ្មែរក្រហម។ លោក​បន្ថែមថា ក្រុមគ្រូពេទ្យ​ស្ម័គ្រចិត្ត​គុយបា បាន​ជួយ​បណ្តុះ​បណ្តាល និង​បង្ហាត់បង្ហាញ​ជំនាញ​វេជ្ជសាស្ត្រ​ដល់​គ្រូពេទ្យ និង​និស្សិត​ពេទ្យ​កម្ពុជា ព្រមទាំង​បានផ្តល់​អាហា​រូបករណ៍​អភិវឌ្ឍន៍​ធនធានមនុស្ស​ក្នុង​វិស័យ​សុខាភិបាល​ជា​បន្តបន្ទាប់​រហូត​បច្ចុប្បន្ន។ លោក ឈាង រ៉ា បាន​សម្ដែង​ក្តី​រីករាយ​ក្នុងឱកាស​ចូល​រួម​មហាសន្និបាត​សុខភាព​ប្រចាំឆ្នាំ ដែល​គ្រោង​ប្រព្រឹត្ត​ក្នុង​ឆ្នាំ២០២៥ ខាងមុខ​តប​តាម​ការអញ្ជើញ​របស់​ក្រសួង​សុខភាព​សាធារណៈ​គុយបា។ រដ្ឋមន្ត្រី​បានស្នើ​រដ្ឋាភិបាល​គុយបា បន្ត​ព​ង្រឹ​ក​កិច្ច​សហប្រតិបត្តិការ​ដែល​មាន​ស្រាប់​ជាមួយ​ក្រសួង​សុខាភិបាល ដែល​បញ្ជាក់​ជំហរ​បន្ត​គាំទ្រ​រួមចំណែក​ជាមួយនឹង​កិច្ចខិតខំ​ប្រឹងប្រែង​រប​ស់​ក្រសួង​សុខាភិបាល​កម្ពុជា សម្រាប់​លើក​កម្ពស់​សុខុមាលភាព​ប្រជាជន​កម្ពុជា និង​ដើម្បី​រួម​ចំណែក​ជាមួយ​រដ្ឋាភិបាល​កម្ពុជា​ឈានទៅ​សម្រេចបាន​គ្រប​ដណ្តប់​សុខភាព​ជាស​កល​នា​ឆ្នាំ២០៣៥ ស្របតាម​យុទ្ធសាស្ត្រ​បញ្ច​កោណដំណាក់​កាល​ទី១ របស់​រដ្ឋាភិបាល​អាណ​ត្តិ​ទី៧ ក្រោម​ការ​ដឹកនាំ​របស់​លោក ហ៊ុន ម៉ា​ណែ​ត នាយករដ្ឋមន្ត្រី​កម្ពុជា។ លោកស្រី Milena Caridad Zaldívar Piedra បញ្ជាក់​ជំហរ​យ៉ាង​មុតមាំ​របស់​រដ្ឋាភិបាល​គុយបា ក្នុង​ការបន្ត​កិច្ច​សហប្រតិបត្តិការ​ជាមួយ​ក្រសួង​សុខាភិបាល​កម្ពុជា ជាពិសេស​បន្ត​ផ្តល់​អាហារូបករណ៍​ថ្នាក់​វេជ្ជបណ្ឌិត​ទូទៅ និង​ឈាន់​ដល់​ថ្នាក់​វេជ្ជបណ្ឌិត​ជំនាញ ព្រមទាំង​ការធ្វើ​ទស្សនកិច្ច​សិក្សា​របស់​ប្រតិភូ​នៃ​ក្រសួង​សុខភាព​សាធារណៈ ក្នុង​គោល​បំណង​សិក្សា​ស្វែងយល់​និង​ផ្លាស់ប្តូរ​ចំណេះដឹង និង​បទពិសោធ​លើ​ប្រព័ន្ធ​គាំពារ​សុខភាព​បឋម​ក្នុងប្រទេស​កម្ពុជា។ លោកស្រី​ក៏បាន​ឯកភាព​ទទួល​វេជ្ជបណ្ឌិត​កម្ពុជា១០នាក់ ដើម្បី​បន្ត​សិក្សា​ជំនាញ​ព្យាបាល​ជំងឺមហារីក​បន្ថែម​នៅ​គុយបា ក្រោម​កិច្ចសហប្រតិបត្តិការ​រ​វាង​រដ្ឋាភិបាល​កម្ពុជា-គុយបា។ ក្នុងជំនួប​នេះ កម្ពុជា-គុយបា បញ្ជាក់​ជំហរ​បន្ត​កិច្ច​សហប្រតិបត្តិការ​រ​វាង​ក្រសួងសុខាភិបាល​ប្រទេស​ទាំង​ពីរ​លើ​ការបញ្ជូន​វេជ្ជបណ្ឌិត​ជំនាញ​ព្យាបាល​ជំងឺមហារីក ជំងឺ​ទឹក​នោម​ផ្អែម និង​ជំនាញផ្សេងៗទៀត​មកជួយ​បណ្តុះ​បណ្តាល​នៅ​តាម​មន្ទីរពេទ្យ​ក្នុងប្រទេស​កម្ពុជា ព្រមទាំង​ជំរុញ​ធុរកិច្ច​ឱសថ វ៉ាក់សាំង និង​បរិក្ខារ​ពេទ្យ ស្របតាម​លិខិតបទដ្ឋាន​គតិយុត្តិ​ជា​ធរមាន។ ភាគី​ទាំងពីរ​ក៏បាន​ឯកភាព​ជំរុញ​ការន​ាំ​យក​ឱសថ​ព្យាបាល​ដំបៅ​បង្កដោយ​ជំងឺ​ទឹក​នោម​ផ្អែម និង​វិសាលភាព​កិច្ច​សហប្រតិបត្តិការផ្សេងៗបន្ថែម ក្រោម​ការចុះ​អនុស្សរណៈ​យោគយល់​រវាង​ក្រសួងសុខាភិបាល កម្ពុជា និង​ក្រសួង​សុខភាព​សាធារណៈ​គុយបា ចាប់ពី​ឆ្នាំ២០២២។ វេជ្ជបណ្ឌិត គួច ម៉េង​លី អ្នក​ជំនាញ​សុខភាព​សាធារណៈ បាន​ឱ្យ​ដឹង​ថា បច្ចុប្បន្ន​វិស័យ​សុខាភិបាល​កម្ពុជា​មាន​ភា​ព​ល្អប្រសើរ​ជាង១០ឆ្នាំមុន ព្រោះ​កាល​ពី១០ឆ្នាំ​មុន វិស័យ​សុខាភិបាល​នៅមានកម្រិត និង​ទន់ខ្សោយ​ដែល​កម្ពុជា​ត្រូវ​ការ​ពង្រឹង និង​ពង្រីក​កិច្ចសហប្រតិបត្តិការ​ជាមួយ​បណ្ដា​ប្រទេស​ដៃគូ​អភិវឌ្ឍ និង​គ្រប់ភាគី​ពាក់ព័ន្ធ។ លោក​បន្ថែមថា បច្ចុប្បន្ន​វិស័យ​សុខាភិបាល​កម្ពុជា ចាប​់​ផ្ដើម​មាន​ភាពល្អប្រសើ​រទាំង​ផ្នែក​សមត្ថភាព ចំណេះ ជំនាញ និង​បទពិសោធ​របស់​ក្រុមគ្រូពេទ្យ ព្រមទាំង​មាន​ភាពល្អ​ច្រើន​លើ​ហេដ្ឋារចនាសម្ព័ន្ធ សម្ភារៈ និង​ឧបករណ៍​បម្រើឱ្យ​ការ​ពិនិត្យ និង​ព្យាបាល​ជំងឺ​នៅតាម​មន្ទីរពេទ្យ​មួយចំនួន។ លោក​បញ្ជាក់ថា ទោះ​បច្ចុប្បន្ន​វិស័យ​សុខាភិបាល​មាន​ស្ថានភាព​ល្អប្រសើរ ប៉ុន្តែ​កម្ពុជា​នៅតែ​ត្រូវការ​បណ្ដា​ប្រទេស​ដៃគូ​ទាំង​ក្នុង​តំបន់ និង​ក្រៅ​តំបន់​ដែល​ពាក់ព័ន្ធ​នឹង​ការ​អភិវឌ្ឍ​វិស័យ​សុខាភិបាល ដើម្បី​គាំទ្រ​និង​ជំរុញ​វិស័យ​សុខាភិបាល​បន្ថែម​ឱ្យ​កាន់តែ​រីកចម្រើន ជឿនលឿន មាន​គុណ​ភាព និង​ប្រសិទ្ធភាព៕​",
+    "datetime": "2024-08-29T07:00:00+07:00",
+    "domain": "khmertimeskh.com",
+    "url": "https://www.khmertimeskh.com/501549582/%E1%9E%82%E1%9E%99%E1%9E%94%E1%9E%AF%E1%9E%80%E1%9E%97%E1%9E%96%E1%9E%95%E1%9E%8A%E1%9E%9B%E1%9E%80%E1%9E%9A%E1%9E%94/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.000582Z",
+  "updated_at": "2025-07-10T07:47:12.000585Z",
+  "inner_id": 276,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "រដ្ឋាភិបាល​គុយបា​តាមរយៈ​ឯកអគ្គរដ្ឋទូត​ប្រចាំ​កម្ពុជា បាន​ឯកភាព​ផ្ដល់​ការបណ្ដុះបណ្ដាល​ជំនាញ​ព្យាបាល​ជំងឺមហារីក ជំងឺ​ទឹកនោមផ្អែម និង​ជំងឺផ្សេងៗ",
+      "tokens": [
+        "រដ្ឋាភិបាល",
+        "គុយ",
+        "បា",
+        "តាមរយៈ",
+        "ឯក",
+        "អគ្គ",
+        "រដ្ឋទូត",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "ឯកភាព",
+        "ផ្ដល់",
+        "ការបណ្ដុះបណ្ដាល",
+        "ជំនាញ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មួយចំនួន​នៅតាម​មន្ទីរពេទ្យ​ក្នុងប្រទេស​កម្ពុជា ដើម្បី​លើកកម្ពស់​សុខុមាលភាព​ប្រជាជន និង​រួមចំណែក​កម្ពុជា​សម្រេចបាន​ការ​គ្របដណ្តប់​សុខ​ភាពជា​សកល​ឆ្នាំ២០៣៥ ស្របតាម​យុទ្ធសាស្ត្រ​បញ្ច​កោណ ដំណាក់កាល​ទី១។",
+      "tokens": [
+        "មួយចំនួន",
+        "នៅ",
+        "តាម",
+        "មន្ទីរពេទ្យ",
+        "ក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "ដើម្បី",
+        "លើកកម្ពស់",
+        "សុខុមាលភាព",
+        "ប្រជាជន",
+        " ",
+        "និង",
+        "រួមចំណែក",
+        "កម្ពុជា",
+        "សម្រេចបាន",
+        "ការគ្របដណ្តប់",
+        "សុខភាព",
+        "ជា",
+        "សកល",
+        "ឆ្នាំ",
+        "២០៣៥",
+        " ",
+        "ស្រប",
+        "តាម",
+        "យុទ្ធសាស្ត្រ",
+        "បញ្ចកោណ",
+        " ",
+        "ដំណាក់កាល",
+        "ទី១",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការឯកភាព​ខាងលើនេះ ធ្វើឡើង​ក្នុង​ជំនួប​ពិភាក្សា​ការងារ​រវាង​លោក ឈាង រ៉ា រដ្ឋមន្ត្រី​ក្រសួងសុខាភិបាល​កម្ពុជា និង​លោកស្រី Milena Caridad Zaldivar Piedra ឯកអគ្គរដ្ឋទូត​គុយបា​ប្រចាំ​កម្ពុជា នៅ​ទីស្ដីការ​ក្រសួង​សុខាភិបាល រាជធានី​ភ្នំពេញ កាលពី​ថ្ងៃ​អង្គារ។",
+      "tokens": [
+        "ការឯកភាព",
+        "ខាងលើ",
+        "នេះ",
+        " ",
+        "ធ្វើឡើង",
+        "ក្នុង",
+        "ជំនួប",
+        "ពិភាក្សា",
+        "ការងារ",
+        "រវាង",
+        "លោក",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "លោកស្រី",
+        " ",
+        "Milena",
+        " ",
+        "Caridad",
+        " ",
+        "Zaldivar",
+        " ",
+        "Piedra",
+        " ",
+        "ឯក",
+        "អគ្គ",
+        "រដ្ឋទូត",
+        "គុយ",
+        "បា",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "នៅ",
+        "ទីស្ដីការ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "កាលពី",
+        "ថ្ងៃអង្គារ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងជំនួប​ខាងលើនេះ លោក ឈាង រ៉ា បាន​ស្វាគមន៍ និង​ថ្លែងអំណរគុណ​ដល់​គុយបា ដែល​តែង​គាំទ្រ និង​រួម​ចំណែក​លើកកម្ពស់​សេវា​សុខាភិបាល តាមរយៈ​បញ្ជូន​ក្រុមគ្រូពេទ្យ​ស្ម័គ្រចិត្ត​មក​ផ្តល់​សេវា​ថែទាំ និង​ព្យាបាល​ជំងឺ​ជូន​ពលរដ្ឋ​កម្ពុជា ចាប់តាំងពី​ក្រោយ​ឆ្នាំ១៩៧៩ ដែល​កម្ពុជា​ទើបតែ​រំដោះខ្លួន​ពីរ​បប​ខ្មែរក្រហម។",
+      "tokens": [
+        "ក្នុង",
+        "ជំនួប",
+        "ខាងលើ",
+        "នេះ",
+        " ",
+        "លោក",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "បាន",
+        "ស្វាគមន៍",
+        " ",
+        "និង",
+        "ថ្លែងអំណរគុណ",
+        "ដល់",
+        "គុយ",
+        "បា",
+        " ",
+        "ដែល",
+        "តែង",
+        "គាំទ្រ",
+        " ",
+        "និង",
+        "រួមចំណែក",
+        "លើកកម្ពស់",
+        "សេវា",
+        "សុខាភិបាល",
+        " ",
+        "តាមរយៈ",
+        "បញ្ជូន",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "មក",
+        "ផ្តល់",
+        "សេវា",
+        "ថែទាំ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ជូន",
+        "ពលរដ្ឋ",
+        "កម្ពុជា",
+        " ",
+        "ចាប់តាំងពី",
+        "ក្រោយ",
+        "ឆ្នាំ",
+        "១៩៧៩",
+        " ",
+        "ដែល",
+        "កម្ពុជា",
+        "ទើបតែ",
+        "រំដោះ",
+        "ខ្លួន",
+        "ពីរ",
+        "បប",
+        "ខ្មែរ",
+        "ក្រហម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បន្ថែមថា ក្រុមគ្រូពេទ្យ​ស្ម័គ្រចិត្ត​គុយបា បាន​ជួយ​បណ្តុះ​បណ្តាល និង​បង្ហាត់បង្ហាញ​ជំនាញ​វេជ្ជសាស្ត្រ​ដល់​គ្រូពេទ្យ និង​និស្សិត​ពេទ្យ​កម្ពុជា ព្រមទាំង​បានផ្តល់​អាហា​រូបករណ៍​អភិវឌ្ឍន៍​ធនធានមនុស្ស​ក្នុង​វិស័យ​សុខាភិបាល​ជា​បន្តបន្ទាប់​រហូត​បច្ចុប្បន្ន។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "គុយ",
+        "បា",
+        " ",
+        "បាន",
+        "ជួយ",
+        "បណ្តុះបណ្តាល",
+        " ",
+        "និង",
+        "បង្ហាត់",
+        "បង្ហាញ",
+        "ជំនាញ",
+        "វេជ្ជសាស្ត្រ",
+        "ដល់",
+        "គ្រូពេទ្យ",
+        " ",
+        "និង",
+        "និស្សិត",
+        "ពេទ្យ",
+        "កម្ពុជា",
+        " ",
+        "ព្រមទាំង",
+        "បាន",
+        "ផ្តល់",
+        "អាហារូបករណ៍",
+        "អភិវឌ្ឍន៍",
+        "ធនធាន",
+        "មនុស្ស",
+        "ក្នុង",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "ជា",
+        "បន្តបន្ទាប់",
+        "រហូត",
+        "បច្ចុប្បន្ន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ឈាង រ៉ា បាន​សម្ដែង​ក្តី​រីករាយ​ក្នុងឱកាស​ចូល​រួម​មហាសន្និបាត​សុខភាព​ប្រចាំឆ្នាំ ដែល​គ្រោង​ប្រព្រឹត្ត​ក្នុង​ឆ្នាំ២០២៥ ខាងមុខ​តប​តាម​ការអញ្ជើញ​របស់​ក្រសួង​សុខភាព​សាធារណៈ​គុយបា។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "បាន",
+        "សម្ដែង",
+        "ក្តីរីករាយ",
+        "ក្នុង",
+        "ឱកាស",
+        "ចូលរួម",
+        "មហាសន្និបាត",
+        "សុខភាព",
+        "ប្រចាំ",
+        "ឆ្នាំ",
+        " ",
+        "ដែល",
+        "គ្រោង",
+        "ប្រព្រឹត្ត",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "ខាងមុខ",
+        "តប",
+        "តាម",
+        "ការអញ្ជើញ",
+        "របស់",
+        "ក្រសួង",
+        "សុខភាព",
+        "សាធារណៈ",
+        "គុយ",
+        "បា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រដ្ឋមន្ត្រី​បានស្នើ​រដ្ឋាភិបាល​គុយបា បន្ត​ព​ង្រឹ​ក​កិច្ច​សហប្រតិបត្តិការ​ដែល​មាន​ស្រាប់​ជាមួយ​ក្រសួង​សុខាភិបាល ដែល​បញ្ជាក់​ជំហរ​បន្ត​គាំទ្រ​រួមចំណែក​ជាមួយនឹង​កិច្ចខិតខំ​ប្រឹងប្រែង​រប​ស់​ក្រសួង​សុខាភិបាល​កម្ពុជា សម្រាប់​លើក​កម្ពស់​សុខុមាលភាព​ប្រជាជន​កម្ពុជា និង​ដើម្បី​រួម​ចំណែក​ជាមួយ​រដ្ឋាភិបាល​កម្ពុជា​ឈានទៅ​សម្រេចបាន​គ្រប​ដណ្តប់​សុខភាព​ជាស​កល​នា​ឆ្នាំ២០៣៥ ស្របតាម​យុទ្ធសាស្ត្រ​បញ្ច​កោណដំណាក់​កាល​ទី១ របស់​រដ្ឋាភិបាល​អាណ​ត្តិ​ទី៧ ក្រោម​ការ​ដឹកនាំ​របស់​លោក ហ៊ុន ម៉ា​ណែ​ត នាយករដ្ឋមន្ត្រី​កម្ពុជា។",
+      "tokens": [
+        "រដ្ឋមន្ត្រី",
+        "បាន",
+        "ស្នើ",
+        "រដ្ឋាភិបាល",
+        "គុយ",
+        "បា",
+        " ",
+        "បន្ត",
+        "ពង្រឹក",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "ដែល",
+        "មាន",
+        "ស្រាប់",
+        "ជាមួយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ដែល",
+        "បញ្ជាក់",
+        "ជំហរ",
+        "បន្ត",
+        "គាំទ្រ",
+        "រួមចំណែក",
+        "ជាមួយនឹង",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "សម្រាប់",
+        "លើក",
+        "កម្ពស់",
+        "សុខុមាលភាព",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ដើម្បី",
+        "រួមចំណែក",
+        "ជាមួយ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        "ឈានទៅ",
+        "សម្រេចបាន",
+        "គ្របដណ្តប់",
+        "សុខភាព",
+        "ជា",
+        "សកល",
+        "នា",
+        "ឆ្នាំ",
+        "២០៣៥",
+        " ",
+        "ស្រប",
+        "តាម",
+        "យុទ្ធសាស្ត្រ",
+        "បញ្ចកោណ",
+        "ដំណាក់កាល",
+        "ទី១",
+        " ",
+        "របស់",
+        "រដ្ឋាភិបាល",
+        "អាណត្តិ",
+        "ទី៧",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        "របស់",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រី Milena Caridad Zaldívar Piedra បញ្ជាក់​ជំហរ​យ៉ាង​មុតមាំ​របស់​រដ្ឋាភិបាល​គុយបា ក្នុង​ការបន្ត​កិច្ច​សហប្រតិបត្តិការ​ជាមួយ​ក្រសួង​សុខាភិបាល​កម្ពុជា ជាពិសេស​បន្ត​ផ្តល់​អាហារូបករណ៍​ថ្នាក់​វេជ្ជបណ្ឌិត​ទូទៅ និង​ឈាន់​ដល់​ថ្នាក់​វេជ្ជបណ្ឌិត​ជំនាញ ព្រមទាំង​ការធ្វើ​ទស្សនកិច្ច​សិក្សា​របស់​ប្រតិភូ​នៃ​ក្រសួង​សុខភាព​សាធារណៈ ក្នុង​គោល​បំណង​សិក្សា​ស្វែងយល់​និង​ផ្លាស់ប្តូរ​ចំណេះដឹង និង​បទពិសោធ​លើ​ប្រព័ន្ធ​គាំពារ​សុខភាព​បឋម​ក្នុងប្រទេស​កម្ពុជា។",
+      "tokens": [
+        "លោកស្រី",
+        " ",
+        "Milena",
+        " ",
+        "Caridad",
+        " ",
+        "Zaldívar",
+        " ",
+        "Piedra",
+        " ",
+        "បញ្ជាក់",
+        "ជំហរ",
+        "យ៉ាង",
+        "មុតមាំ",
+        "របស់",
+        "រដ្ឋាភិបាល",
+        "គុយ",
+        "បា",
+        " ",
+        "ក្នុង",
+        "ការបន្ត",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "ជាមួយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "ជាពិសេស",
+        "បន្ត",
+        "ផ្តល់",
+        "អាហារូបករណ៍",
+        "ថ្នាក់",
+        "វេជ្ជបណ្ឌិត",
+        "ទូទៅ",
+        " ",
+        "និង",
+        "ឈាន់",
+        "ដល់",
+        "ថ្នាក់",
+        "វេជ្ជបណ្ឌិត",
+        "ជំនាញ",
+        " ",
+        "ព្រមទាំង",
+        "ការធ្វើ",
+        "ទស្សនកិច្ច",
+        "សិក្សា",
+        "របស់",
+        "ប្រតិភូ",
+        "នៃ",
+        "ក្រសួង",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "ក្នុង",
+        "គោលបំណង",
+        "សិក្សា",
+        "ស្វែងយល់",
+        "និង",
+        "ផ្លាស់ប្តូរ",
+        "ចំណេះដឹង",
+        " ",
+        "និង",
+        "បទពិសោធ",
+        "លើ",
+        "ប្រព័ន្ធ",
+        "គាំពារ",
+        "សុខភាព",
+        "បឋម",
+        "ក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រី​ក៏បាន​ឯកភាព​ទទួល​វេជ្ជបណ្ឌិត​កម្ពុជា១០នាក់ ដើម្បី​បន្ត​សិក្សា​ជំនាញ​ព្យាបាល​ជំងឺមហារីក​បន្ថែម​នៅ​គុយបា ក្រោម​កិច្ចសហប្រតិបត្តិការ​រ​វាង​រដ្ឋាភិបាល​កម្ពុជា-គុយបា។",
+      "tokens": [
+        "លោកស្រី",
+        "ក៏",
+        "បាន",
+        "ឯកភាព",
+        "ទទួល",
+        "វេជ្ជបណ្ឌិត",
+        "កម្ពុជា",
+        "១០នាក់",
+        " ",
+        "ដើម្បី",
+        "បន្ត",
+        "សិក្សា",
+        "ជំនាញ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មហារីក",
+        "បន្ថែម",
+        "នៅ",
+        "គុយ",
+        "បា",
+        " ",
+        "ក្រោម",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "រវាង",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        "-",
+        "គុយ",
+        "បា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងជំនួប​នេះ កម្ពុជា-គុយបា បញ្ជាក់​ជំហរ​បន្ត​កិច្ច​សហប្រតិបត្តិការ​រ​វាង​ក្រសួងសុខាភិបាល​ប្រទេស​ទាំង​ពីរ​លើ​ការបញ្ជូន​វេជ្ជបណ្ឌិត​ជំនាញ​ព្យាបាល​ជំងឺមហារីក ជំងឺ​ទឹក​នោម​ផ្អែម និង​ជំនាញផ្សេងៗ",
+      "tokens": [
+        "ក្នុង",
+        "ជំនួប",
+        "នេះ",
+        " ",
+        "កម្ពុជា",
+        "-",
+        "គុយ",
+        "បា",
+        " ",
+        "បញ្ជាក់",
+        "ជំហរ",
+        "បន្ត",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "រវាង",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ប្រទេស",
+        "ទាំង",
+        "ពីរ",
+        "លើ",
+        "ការបញ្ជូន",
+        "វេជ្ជបណ្ឌិត",
+        "ជំនាញ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ជំនាញ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទៀត​មកជួយ​បណ្តុះ​បណ្តាល​នៅ​តាម​មន្ទីរពេទ្យ​ក្នុងប្រទេស​កម្ពុជា ព្រមទាំង​ជំរុញ​ធុរកិច្ច​ឱសថ វ៉ាក់សាំង និង​បរិក្ខារ​ពេទ្យ ស្របតាម​លិខិតបទដ្ឋាន​គតិយុត្តិ​ជា​ធរមាន។",
+      "tokens": [
+        "ទៀត",
+        "មក",
+        "ជួយ",
+        "បណ្តុះបណ្តាល",
+        "នៅ",
+        "តាម",
+        "មន្ទីរពេទ្យ",
+        "ក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "ព្រមទាំង",
+        "ជំរុញ",
+        "ធុរកិច្ច",
+        "ឱសថ",
+        " ",
+        "វ៉ាក់សាំង",
+        " ",
+        "និង",
+        "បរិក្ខារ",
+        "ពេទ្យ",
+        " ",
+        "ស្រប",
+        "តាម",
+        "លិខិត",
+        "បទដ្ឋាន",
+        "គតិយុត្តិ",
+        "ជាធរមាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ភាគី​ទាំងពីរ​ក៏បាន​ឯកភាព​ជំរុញ​ការន​ាំ​យក​ឱសថ​ព្យាបាល​ដំបៅ​បង្កដោយ​ជំងឺ​ទឹក​នោម​ផ្អែម និង​វិសាលភាព​កិច្ច​សហប្រតិបត្តិការផ្សេងៗ",
+      "tokens": [
+        "ភាគី",
+        "ទាំង",
+        "ពីរ",
+        "ក៏",
+        "បាន",
+        "ឯកភាព",
+        "ជំរុញ",
+        "ការនាំ",
+        "យក",
+        "ឱសថ",
+        "ព្យាបាល",
+        "ដំបៅ",
+        "បង្ក",
+        "ដោយ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "វិសាលភាព",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បន្ថែម ក្រោម​ការចុះ​អនុស្សរណៈ​យោគយល់​រវាង​ក្រសួងសុខាភិបាល កម្ពុជា និង​ក្រសួង​សុខភាព​សាធារណៈ​គុយបា ចាប់ពី​ឆ្នាំ២០២២។",
+      "tokens": [
+        "បន្ថែម",
+        " ",
+        "ក្រោម",
+        "ការចុះអនុស្សរណៈ",
+        "យោគយល់",
+        "រវាង",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ក្រសួង",
+        "សុខភាព",
+        "សាធារណៈ",
+        "គុយ",
+        "បា",
+        " ",
+        "ចាប់ពី",
+        "ឆ្នាំ",
+        "២០២២",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វេជ្ជបណ្ឌិត គួច ម៉េង​លី អ្នក​ជំនាញ​សុខភាព​សាធារណៈ បាន​ឱ្យ​ដឹង​ថា បច្ចុប្បន្ន​វិស័យ​សុខាភិបាល​កម្ពុជា​មាន​ភា​ព​ល្អប្រសើរ​ជាង១០ឆ្នាំមុន ព្រោះ​កាល​ពី១០ឆ្នាំ​មុន វិស័យ​សុខាភិបាល​នៅមានកម្រិត និង​ទន់ខ្សោយ​ដែល​កម្ពុជា​ត្រូវ​ការ​ពង្រឹង និង​ពង្រីក​កិច្ចសហប្រតិបត្តិការ​ជាមួយ​បណ្ដា​ប្រទេស​ដៃគូ​អភិវឌ្ឍ និង​គ្រប់ភាគី​ពាក់ព័ន្ធ។",
+      "tokens": [
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "គួច",
+        " ",
+        "ម៉េង",
+        "លី",
+        " ",
+        "អ្នកជំនាញ",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "បច្ចុប្បន្ន",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        "មាន",
+        "ភាពល្អ",
+        "ប្រសើរ",
+        "ជាង",
+        "១០ឆ្នាំ",
+        "មុន",
+        " ",
+        "ព្រោះ",
+        "កាលពី",
+        "១០ឆ្នាំ",
+        "មុន",
+        " ",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "នៅ",
+        "មាន",
+        "កម្រិត",
+        " ",
+        "និង",
+        "ទន់ខ្សោយ",
+        "ដែល",
+        "កម្ពុជា",
+        "ត្រូវការ",
+        "ពង្រឹង",
+        " ",
+        "និង",
+        "ពង្រីក",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "ជាមួយ",
+        "បណ្ដា",
+        "ប្រទេស",
+        "ដៃ",
+        "គូ",
+        "អភិវឌ្ឍ",
+        " ",
+        "និង",
+        "គ្រប់",
+        "ភាគី",
+        "ពាក់ព័ន្ធ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បន្ថែមថា បច្ចុប្បន្ន​វិស័យ​សុខាភិបាល​កម្ពុជា ចាប​់​ផ្ដើម​មាន​ភាពល្អប្រសើ​រទាំង​ផ្នែក​សមត្ថភាព ចំណេះ ជំនាញ និង​បទពិសោធ​របស់​ក្រុមគ្រូពេទ្យ ព្រមទាំង​មាន​ភាពល្អ​ច្រើន​លើ​ហេដ្ឋារចនាសម្ព័ន្ធ សម្ភារៈ និង​ឧបករណ៍​បម្រើឱ្យ​ការ​ពិនិត្យ និង​ព្យាបាល​ជំងឺ​នៅតាម​មន្ទីរពេទ្យ​មួយចំនួន។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "បច្ចុប្បន្ន",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "ចាប",
+        "់",
+        "ផ្ដើម",
+        "មាន",
+        "ភាពល្អ",
+        "ប្រសើរ",
+        "ទាំង",
+        "ផ្នែក",
+        "សមត្ថភាព",
+        " ",
+        "ចំណេះ",
+        " ",
+        "ជំនាញ",
+        " ",
+        "និង",
+        "បទពិសោធ",
+        "របស់",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        " ",
+        "ព្រមទាំង",
+        "មាន",
+        "ភាព",
+        "ល្អ",
+        "ច្រើន",
+        "លើ",
+        "ហេដ្ឋារចនាសម្ព័ន្ធ",
+        " ",
+        "សម្ភារៈ",
+        " ",
+        "និង",
+        "ឧបករណ៍",
+        "បម្រើ",
+        "ឱ្យ",
+        "ការពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "នៅ",
+        "តាម",
+        "មន្ទីរពេទ្យ",
+        "មួយចំនួន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បញ្ជាក់ថា ទោះ​បច្ចុប្បន្ន​វិស័យ​សុខាភិបាល​មាន​ស្ថានភាព​ល្អប្រសើរ ប៉ុន្តែ​កម្ពុជា​នៅតែ​ត្រូវការ​បណ្ដា​ប្រទេស​ដៃគូ​ទាំង​ក្នុង​តំបន់ និង​ក្រៅ​តំបន់​ដែល​ពាក់ព័ន្ធ​នឹង​ការ​អភិវឌ្ឍ​វិស័យ​សុខាភិបាល ដើម្បី​គាំទ្រ​និង​ជំរុញ​វិស័យ​សុខាភិបាល​បន្ថែម​ឱ្យ​កាន់តែ​រីកចម្រើន ជឿនលឿន មាន​គុណ​ភាព និង​ប្រសិទ្ធភាព៕",
+      "tokens": [
+        "លោក",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ទោះ",
+        "បច្ចុប្បន្ន",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "មាន",
+        "ស្ថានភាពល្អ",
+        "ប្រសើរ",
+        " ",
+        "ប៉ុន្តែ",
+        "កម្ពុជា",
+        "នៅតែ",
+        "ត្រូវការ",
+        "បណ្ដា",
+        "ប្រទេស",
+        "ដៃគូ",
+        "ទាំង",
+        "ក្នុង",
+        "តំបន់",
+        " ",
+        "និង",
+        "ក្រៅ",
+        "តំបន់",
+        "ដែល",
+        "ពាក់ព័ន្ធ",
+        "នឹង",
+        "ការអភិវឌ្ឍ",
+        "វិស័យ",
+        "សុខាភិបាល",
+        " ",
+        "ដើម្បី",
+        "គាំទ្រ",
+        "និង",
+        "ជំរុញ",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "បន្ថែម",
+        "ឱ្យ",
+        "កាន់តែ",
+        "រីកចម្រើន",
+        " ",
+        "ជឿនលឿន",
+        " ",
+        "មាន",
+        "គុណភាព",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​",
+      "tokens": [],
+      "bio_tags": []
+    }
+  ]
+}

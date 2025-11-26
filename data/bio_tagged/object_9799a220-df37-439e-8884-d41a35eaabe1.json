@@ -1,0 +1,3234 @@
+{
+  "id": 32102,
+  "annotations": [
+    {
+      "id": 3576,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 870,
+            "end": 892,
+            "text": "អាជ្ញាធរ រាជធានី ភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5390c72d-a734-44a8-a385-a06f0eaf3c3d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 515,
+            "end": 536,
+            "text": "ព្រះរាជាណាចក្រកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e1f5ce4d-191e-4b94-bfd6-29938c14cfa4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1604,
+            "end": 1625,
+            "text": "អាជ្ញាធរ ខណ្ឌ ពាក់ព័ន្ធ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "8d368f9d-b410-4889-97fd-0c4cb74fb984",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 903,
+            "end": 924,
+            "text": "កងកម្លាំងកងពលតូចលេខ៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4FPsZf7_Yd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 609,
+            "end": 627,
+            "text": "សាលា រាជធានី ភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a856bbdb-4ec5-4782-9f5c-98c91c5f880f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1254,
+            "end": 1270,
+            "text": "រាជធានី ក្នុង ឱកាស",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "73fc8aee-ccb0-4391-91c7-46ba867e8cc3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2256,
+            "end": 2268,
+            "text": "អាជ្ញាធរខណ្ឌ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "aa0b6eb9-c75b-4f8d-9376-93886fbd3b3b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 588,
+            "end": 603,
+            "text": "ថ្ងៃទី១៤ ខែមករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "-hjN9hxLVx",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2371,
+            "end": 2385,
+            "text": "ខណ្ឌពោធិសែនជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ovDy-IqTSF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2386,
+            "end": 2398,
+            "text": "ខណ្ឌឬស្សីកែវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "zn0tzVoj33",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2411,
+            "end": 2423,
+            "text": "ខណ្ឌបឹងកេងកង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "XCJjbSNpz6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2346,
+            "end": 2357,
+            "text": "ខណ្ឌមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "GhIhDKeCPR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2359,
+            "end": 2369,
+            "text": "ខណ្ឌសែនសុខ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "yYO9Avt7dT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2399,
+            "end": 2409,
+            "text": "ខណ្ឌទួលគោក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "VD1KxaBrK6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2426,
+            "end": 2436,
+            "text": "ខណ្ឌដូនពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "gy8tGzRRw7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 25,
+            "end": 34,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "0cc2cbb5-cdd2-4a32-81fb-f4f9e58852a0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 38,
+            "end": 47,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "2c50536c-74c5-4bfb-ab6e-99c2e97c17e2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 731,
+            "end": 740,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "2dddbba6-ee0b-4239-b013-eb0bab5f4955",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 7,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "457e7839-b71d-440b-8c77-d348c3fec9ce",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "a99f85eb-d0ff-4f31-9fba-89eab1041bb4",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 203,
+            "end": 224,
+            "text": "កងកម្លាំងកងពលតូចលេខ៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7ksm1ItHws",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 225,
+            "end": 228,
+            "text": "ង៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "xbjujManNA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 96,
+            "end": 108,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "SKodj1hpI8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 170,
+            "end": 199,
+            "text": "មន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cRp9MMqssf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 367,
+            "end": 381,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "KbyFdI5ZrD",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 407,
+            "end": 428,
+            "text": "កងកម្លាំងកងពលតូចលេខ៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "wms9TKvAR5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 428,
+            "end": 432,
+            "text": "(ង៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cVQwM8d8Yl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 925,
+            "end": 928,
+            "text": "ង៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "de89uXmla5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 439,
+            "end": 445,
+            "text": "២៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "_a-NHnoN1x",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1883,
+            "end": 1890,
+            "text": "២៥នាក់ ",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Xgv5oK7h-n",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1725,
+            "end": 1737,
+            "text": "កងពលតូចលេខ៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "J9vxls0ay3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1861,
+            "end": 1873,
+            "text": "កងពលតូចលេខ៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "BdNytJrv7-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1874,
+            "end": 1877,
+            "text": "ង៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "nThC9b-YTa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1738,
+            "end": 1741,
+            "text": "ង៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "x3zCdzLd-0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2229,
+            "end": 2241,
+            "text": "កងពលតូចលេខ៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "xHY9FKjqmO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2242,
+            "end": 2245,
+            "text": "ង៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "oVwoGw3Y7X",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1139,
+            "end": 1142,
+            "text": "ង៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "NE8JBFY_rz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1126,
+            "end": 1138,
+            "text": "កងពលតូចលេខ៧០",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "B7vO6uUBWC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2271,
+            "end": 2300,
+            "text": "មន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ttqhK5cPLA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2155,
+            "end": 2184,
+            "text": "មន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "X_QmzLRZXt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 143,
+            "end": 159,
+            "text": "អាជ្ញាធរមូលដ្ឋាន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "F6gbh90EXE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1287,
+            "end": 1316,
+            "text": "មន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "yE0MVnWWOn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1663,
+            "end": 1675,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "OvD7kREStL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1543,
+            "end": 1555,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "XHuePMyo6W",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 48,
+            "end": 60,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "sG7J1lqKtV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2105,
+            "end": 2117,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "LITcZH2AaA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 746,
+            "end": 760,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "49ga9X-1ZY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 983,
+            "end": 999,
+            "text": "អាជ្ញាធរមូលដ្ឋាន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "IwHZ5GmeTp",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "a9de5887-3fd1-4603-b792-678a9f5d03c9",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1898,
+            "end": 1904,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.967726Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.147257Z",
+      "updated_at": "2025-07-10T07:59:04.819146Z",
+      "draft_created_at": null,
+      "lead_time": 329.854,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "268658f0-91e8-446d-8232-b9a5091c565f",
+      "import_id": 1498,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32102,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "9799a220-df37-439e-8884-d41a35eaabe1",
+    "title": "ឯកឧត្តមឃួង ស្រេង បានអំពាវនាវ ដល់បងប្អូនប្រជាពលរដ្ឋសូមរស់នៅដោយមានអនាម័យ ការពារកុំឱ្យមូសខ្លាខាំ នាំឱ្យឆ្លងជំងឺគ្រុនឈាម",
+    "content": "ភ្នំពេញ ៖ បើប្រៀបធៀបក្នុងឆ្នាំ២០២៣ និងឆ្នាំ២០២៤ ជំងឺគ្រុនឈាមបានថយចុះប្រមាណជាង៤០%។ ការថយចុះអាត្រាជំងឺគ្រុនឈាមនេះ គឺបានមកពីការខិតខំប្រឹងប្រែងរបស់អាជ្ញាធរមូលដ្ឋានខណ្ឌទាំង១៤ មន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ និងកងកម្លាំងកងពលតូចលេខ៧០(ង៧០) ដែលបានសហការគ្នាបាញ់ថ្នាំសម្លាប់មូសខ្លានៅក្នុងមូលដ្ឋានខណ្ឌទាំង១៤បានល្អប្រសើរ។ នេះបើតាមការបញ្ជាក់អោយដឹងពីឯកឧត្តមឃួង ស្រេង អភិបាលនៃគណៈអភិបាលរាជធានីភ្នំពេញ ក្នុងពិធីសំណេះសំណាល ជាមួយកងកម្លាំងកងពលតូចលេខ៧០(ង៧០) ចំនួន២៥នាក់ ជាមួយនិងការផ្តល់អំណោយសម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រី នៃព្រះរាជាណាចក្រកម្ពុជា និងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី ហ៊ុនម៉ាណែត នាល្ងាចថ្ងៃទី១៤ ខែមករានេះ នៅសាលារាជធានីភ្នំពេញ ពោលគឺមុនពេលចាប់ផ្តើមយុទ្ធនាការបាញ់ថ្នាំសម្លាប់មូស នាល្ងាចថ្ងៃដដែលនេះ។ ឯកឧត្តមឃួង ស្រេង បានបន្តថា៖ នៅដើមឆ្នាំ២០២៥នេះ នៅរាជធានីភ្នំពេញ ពិសេសនៅតាមប្រឡាយ បានកើតមូសជាច្រើន ដែលបានបង្កឲ្យមានហានិភ័យចំពោះសុខមាលភាពប្រជាពលរដ្ឋ។ ដោយមើលឃើញពីបញ្ហាប្រឈមនេះ អាជ្ញាធររាជធានីភ្នំពេញ សហការជាមួយកងកម្លាំងកងពលតូចលេខ៧០(ង៧០) បើកយុទ្ធនាការបាញ់សម្លាប់មូសខ្លានៅពេលនេះតែម្ដង ស្របពេលអាជ្ញាធរមូលដ្ឋានខណ្ឌមួយចំនួនបាននិងកំពុងធ្វើសកម្មភាពបាញ់សម្លាប់មូសខ្លានេះជាបន្តបន្ទាប់ហើយដែរ។ យុទ្ធនាការនៅនេះយើងនឹងប្រើប្រាស់រថយន្តរបស់កងកម្លាំងកងពលតូចលេខ៧០(ង៧០) បាញ់សម្លាប់មូសខ្លា ជាទ្រង់ទ្រាយធំនៅក្នុងមូលដ្ឋានប្រជាពលរដ្ឋរស់នៅ ពិសេសនៅតាមប្រឡាយទឹក។ ឯកឧត្ដម ឃួង ស្រេង អភិបាលរាជធានីក្នុងឱកាសនោះ ក៏បានណែនាំឱ្យមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញក៏ដូចជាមណ្ឌលសុខភាពទាំងអស់ ត្រូវយកចិត្តទុកដាក់បន្តតាមដានមើលពីសុខមាលភាពរប្រជាពលរដ្ឋនៅក្នុងមូលដ្ឋាន។ បន្ថែមពីលើនេះ ឯកឧត្តមឃួង ស្រេង នូវបានអំពាវនាវ ដល់បងប្អូនប្រជាពលរដ្ឋទាំងអស់ សូមរស់នៅដោយមានអនាម័យ ការពារកុំឱ្យមូសខ្លាខាំ នាំឱ្យឆ្លងជំងឺគ្រុនឈាម។ ចំណែកបងប្អូនប្រជាពលរដ្ឋវិញ សូមរាយការណ៍បន្ទាន់មកអាជ្ញាធរខណ្ឌពាក់ព័ន្ធ បើទីតាំងណាមួយមានហានិភ័យដោយសារមូសខ្លាឬជំងឺគ្រុនឈាម។ ដើម្បីជាការឆ្លើយតប ក៏ដូចជាការអរគុណចំពោះបងប្អូនបងកងពលតូចលេខ៧០(ង៧០) ឯកឧត្ដម ឃួង ស្រេង បាននាំយកនូវអំណោយរបស់សម្ដេចបវរធិបតីហ៊ុន ម៉ាណែតនិងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី ហ៊ុន ម៉ាណែត ជូនបងប្អូនកងពលតូចលេខ៧០(ង៧០)ចំនួន២៥នាក់ ដោយក្នុងម្នាក់ៗទទួលបានអង្ករ២៥គីឡូក្រាម មី១កេះ ទឹកបរិសុទ្ធ៣កេសនិងថវិកាចំនួន២០ម៉ឺនរៀល។ ឯកឧត្ដម ឃួង ស្រេងបញ្ជាក់ថា យុទ្ធនាការនេះចាប់ផ្ដើមអនុវត្តនៅល្ងាចនេះតែម្ដង ជាមួយនិងការផ្សព្វផ្សាយដល់ប្រជាពលរដ្ឋឲ្យចេះបង្ការទប់ស្កាត់ជំងឺគ្រុនឈាមផងដែរ។ លោកវិជ្ជបណ្ឌិត ងី មានហេង ប្រធានមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ ឱ្យដឹងថា៖ សម្រាប់ថ្ងៃបើកយុទ្ធនាការនេះ កម្លាំកងពលតូចលេខ៧០(ង៧០)សហការជាមួយអាជ្ញាធរខណ្ឌនិងមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ ផ្តើមធ្វើសកម្មភាពនៅក្នុងមូលដ្ឋានចំនួន៧ខណ្ឌមាន ខណ្ឌមានជ័យ, ខណ្ឌសែនសុខ, ខណ្ឌពោធិសែនជ័យ,ខណ្ឌឬស្សីកែវ,ខណ្ឌទួលគោក, ខណ្ឌបឹងកេងកងនិងខណ្ឌដូនពេញ៕រក្សាសិទ្ធដោយ៖សុទ្ធលី",
+    "datetime": "2025-01-14T20:25:59+07:00",
+    "domain": "cen.com.kh",
+    "url": "https://cen.com.kh/archives/809241.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.875091Z",
+  "updated_at": "2025-07-10T07:59:04.819146Z",
+  "inner_id": 46,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ភ្នំពេញ ៖",
+      "tokens": [
+        "ភ្នំពេញ",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បើប្រៀបធៀបក្នុងឆ្នាំ២០២៣ និងឆ្នាំ២០២៤ ជំងឺគ្រុនឈាមបានថយចុះប្រមាណជាង៤០%។",
+      "tokens": [
+        "បើ",
+        "ប្រៀបធៀប",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៣",
+        " ",
+        "និង",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "បាន",
+        "ថយចុះ",
+        "ប្រមាណ",
+        "ជាង",
+        "៤០%",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការថយចុះអាត្រាជំងឺគ្រុនឈាមនេះ គឺបានមកពីការខិតខំប្រឹងប្រែងរបស់អាជ្ញាធរមូលដ្ឋានខណ្ឌទាំង១៤ មន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ និងកងកម្លាំងកងពលតូចលេខ៧០(ង៧០) ដែលបានសហការគ្នាបាញ់ថ្នាំសម្លាប់មូសខ្លានៅក្នុងមូលដ្ឋានខណ្ឌទាំង១៤បានល្អប្រសើរ។",
+      "tokens": [
+        "ការថយចុះ",
+        "អាត្រា",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នេះ",
+        " ",
+        "គឺ",
+        "បាន",
+        "មកពី",
+        "ការខិតខំ",
+        "ប្រឹងប្រែង",
+        "របស់",
+        "អាជ្ញាធរ",
+        "មូលដ្ឋាន",
+        "ខណ្ឌ",
+        "ទាំង",
+        "១៤",
+        " ",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "កងកម្លាំង",
+        "កងពល",
+        "តូច",
+        "លេខ",
+        "៧០",
+        "(ង៧០",
+        ")",
+        " ",
+        "ដែល",
+        "បាន",
+        "សហការ",
+        "គ្នា",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "មូស",
+        "ខ្លា",
+        "នៅក្នុង",
+        "មូលដ្ឋាន",
+        "ខណ្ឌ",
+        "ទាំង",
+        "១៤បាន",
+        "ល្អ",
+        "ប្រសើរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះបើតាមការបញ្ជាក់អោយដឹងពីឯកឧត្តមឃួង ស្រេង អភិបាលនៃគណៈអភិបាលរាជធានីភ្នំពេញ ក្នុងពិធីសំណេះសំណាល ជាមួយកងកម្លាំងកងពលតូចលេខ៧០(ង៧០) ចំនួន២៥នាក់ ជាមួយនិងការផ្តល់អំណោយសម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រី នៃព្រះរាជាណាចក្រកម្ពុជា និងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី ហ៊ុនម៉ាណែត នាល្ងាចថ្ងៃទី១៤ ខែមករានេះ នៅសាលារាជធានីភ្នំពេញ ពោលគឺមុនពេលចាប់ផ្តើមយុទ្ធនាការបាញ់ថ្នាំសម្លាប់មូស នាល្ងាចថ្ងៃដដែលនេះ។",
+      "tokens": [
+        "នេះ",
+        "បើ",
+        "តាម",
+        "ការបញ្ជាក់",
+        "អោយ",
+        "ដឹង",
+        "ពី",
+        "ឯកឧត្តម",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        " ",
+        "អភិបាល",
+        "នៃ",
+        "គណៈអភិបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ក្នុង",
+        "ពិធី",
+        "សំណេះសំណាល",
+        " ",
+        "ជាមួយ",
+        "កងកម្លាំង",
+        "កងពល",
+        "តូច",
+        "លេខ",
+        "៧០",
+        "(ង",
+        "៧០",
+        ")",
+        " ",
+        "ចំនួន",
+        "២៥",
+        "នាក់",
+        " ",
+        "ជាមួយនិង",
+        "ការផ្តល់",
+        "អំណោយ",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "នៃ",
+        "ព្រះរាជាណាចក្រ",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "លោកជំទាវ",
+        "បណ្ឌិត",
+        " ",
+        "ពេជ",
+        " ",
+        "ចន្ទ",
+        "មុន្នី",
+        " ",
+        "ហ៊ុន",
+        "ម៉ាណែត",
+        " ",
+        "នា",
+        "ល្ងាច",
+        "ថ្ងៃទី",
+        "១៤",
+        " ",
+        "ខែមករា",
+        "នេះ",
+        " ",
+        "នៅ",
+        "សាលា",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ពោលគឺ",
+        "មុនពេល",
+        "ចាប់ផ្តើម",
+        "យុទ្ធនាការ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "មូស",
+        " ",
+        "នា",
+        "ល្ងាច",
+        "ថ្ងៃ",
+        "ដដែល",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឯកឧត្តមឃួង ស្រេង បានបន្តថា៖",
+      "tokens": [
+        "ឯកឧត្តម",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        " ",
+        "បាន",
+        "បន្ត",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅដើមឆ្នាំ២០២៥នេះ នៅរាជធានីភ្នំពេញ ពិសេសនៅតាមប្រឡាយ បានកើតមូសជាច្រើន ដែលបានបង្កឲ្យមានហានិភ័យចំពោះសុខមាលភាពប្រជាពលរដ្ឋ។",
+      "tokens": [
+        "នៅ",
+        "ដើម",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "នៅ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ពិសេស",
+        "នៅ",
+        "តាម",
+        "ប្រឡាយ",
+        " ",
+        "បាន",
+        "កើត",
+        "មូស",
+        "ជាច្រើន",
+        " ",
+        "ដែល",
+        "បាន",
+        "បង្កឲ្យ",
+        "មាន",
+        "ហានិភ័យ",
+        "ចំពោះ",
+        "សុខ",
+        "មាលភាព",
+        "ប្រជាពលរដ្ឋ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយមើលឃើញពីបញ្ហាប្រឈមនេះ អាជ្ញាធររាជធានីភ្នំពេញ សហការជាមួយកងកម្លាំងកងពលតូចលេខ៧០(ង៧០) បើកយុទ្ធនាការបាញ់សម្លាប់មូសខ្លានៅពេលនេះតែម្ដង ស្របពេលអាជ្ញាធរមូលដ្ឋានខណ្ឌមួយចំនួនបាននិងកំពុងធ្វើសកម្មភាពបាញ់សម្លាប់មូសខ្លានេះជាបន្តបន្ទាប់ហើយដែរ។",
+      "tokens": [
+        "ដោយ",
+        "មើលឃើញ",
+        "ពី",
+        "បញ្ហា",
+        "ប្រឈម",
+        "នេះ",
+        " ",
+        "អាជ្ញាធរ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "សហការ",
+        "ជាមួយ",
+        "កងកម្លាំង",
+        "កងពល",
+        "តូច",
+        "លេខ",
+        "៧០",
+        "(ង៧០",
+        ")",
+        " ",
+        "បើក",
+        "យុទ្ធនាការ",
+        "បាញ់",
+        "សម្លាប់",
+        "មូស",
+        "ខ្លា",
+        "នៅ",
+        "ពេល",
+        "នេះ",
+        "តែម្ដង",
+        " ",
+        "ស្រប",
+        "ពេល",
+        "អាជ្ញាធរ",
+        "មូលដ្ឋាន",
+        "ខណ្ឌ",
+        "មួយ",
+        "ចំនួន",
+        "បាន",
+        "និង",
+        "កំពុង",
+        "ធ្វើ",
+        "សកម្មភាព",
+        "បាញ់",
+        "សម្លាប់",
+        "មូសខ្លា",
+        "នេះ",
+        "ជា",
+        "បន្តបន្ទាប់",
+        "ហើយ",
+        "ដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យុទ្ធនាការនៅនេះយើងនឹងប្រើប្រាស់រថយន្តរបស់កងកម្លាំងកងពលតូចលេខ៧០(ង៧០) បាញ់សម្លាប់មូសខ្លា ជាទ្រង់ទ្រាយធំនៅក្នុងមូលដ្ឋានប្រជាពលរដ្ឋរស់នៅ ពិសេសនៅតាមប្រឡាយទឹក។",
+      "tokens": [
+        "យុទ្ធនាការ",
+        "នៅ",
+        "នេះ",
+        "យើង",
+        "នឹង",
+        "ប្រើប្រាស់",
+        "រថយន្ត",
+        "របស់",
+        "កងកម្លាំង",
+        "កងពល",
+        "តូច",
+        "លេខ",
+        "៧០",
+        "(ង៧០",
+        ")",
+        " ",
+        "បាញ់",
+        "សម្លាប់",
+        "មូស",
+        "ខ្លា",
+        " ",
+        "ជា",
+        "ទ្រង់ទ្រាយ",
+        "ធំ",
+        "នៅក្នុង",
+        "មូលដ្ឋាន",
+        "ប្រជាពលរដ្ឋ",
+        "រស់",
+        "នៅ",
+        " ",
+        "ពិសេស",
+        "នៅ",
+        "តាម",
+        "ប្រឡាយ",
+        "ទឹក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឯកឧត្ដម ឃួង ស្រេង អភិបាលរាជធានីក្នុងឱកាសនោះ ក៏បានណែនាំឱ្យមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញក៏ដូចជាមណ្ឌលសុខភាពទាំងអស់ ត្រូវយកចិត្តទុកដាក់បន្តតាមដានមើលពីសុខមាលភាពរប្រជាពលរដ្ឋនៅក្នុងមូលដ្ឋាន។",
+      "tokens": [
+        "ឯកឧត្ដម",
+        " ",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        " ",
+        "អភិបាល",
+        "រាជធានី",
+        "ក្នុង",
+        "ឱកាស",
+        "នោះ",
+        " ",
+        "ក៏",
+        "បាន",
+        "ណែនាំ",
+        "ឱ្យ",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        "ក៏",
+        "ដូចជា",
+        "មណ្ឌល",
+        "សុខភាព",
+        "ទាំងអស់",
+        " ",
+        "ត្រូវ",
+        "យកចិត្តទុកដាក់",
+        "បន្ត",
+        "តាមដាន",
+        "មើល",
+        "ពី",
+        "សុខ",
+        "មាលភាពរប្រជាពលរដ្ឋ",
+        "នៅក្នុង",
+        "មូលដ្ឋាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បន្ថែមពីលើនេះ ឯកឧត្តមឃួង ស្រេង នូវបានអំពាវនាវ ដល់បងប្អូនប្រជាពលរដ្ឋទាំងអស់ សូមរស់នៅដោយមានអនាម័យ ការពារកុំឱ្យមូសខ្លាខាំ នាំឱ្យឆ្លងជំងឺគ្រុនឈាម។",
+      "tokens": [
+        "បន្ថែម",
+        "ពីលើ",
+        "នេះ",
+        " ",
+        "ឯកឧត្តម",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        " ",
+        "នូវ",
+        "បាន",
+        "អំពាវនាវ",
+        " ",
+        "ដល់",
+        "បងប្អូន",
+        "ប្រជាពលរដ្ឋ",
+        "ទាំងអស់",
+        " ",
+        "សូម",
+        "រស់",
+        "នៅ",
+        "ដោយ",
+        "មាន",
+        "អនាម័យ",
+        " ",
+        "ការពារ",
+        "កុំ",
+        "ឱ្យ",
+        "មូស",
+        "ខ្លា",
+        "ខាំ",
+        " ",
+        "នាំឱ្យ",
+        "ឆ្លង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែកបងប្អូនប្រជាពលរដ្ឋវិញ សូមរាយការណ៍បន្ទាន់មកអាជ្ញាធរខណ្ឌពាក់ព័ន្ធ បើទីតាំងណាមួយមានហានិភ័យដោយសារមូសខ្លាឬជំងឺគ្រុនឈាម។",
+      "tokens": [
+        "ចំណែក",
+        "បងប្អូន",
+        "ប្រជាពលរដ្ឋ",
+        "វិញ",
+        " ",
+        "សូម",
+        "រាយការណ៍",
+        "បន្ទាន់",
+        "មក",
+        "អាជ្ញាធរ",
+        "ខណ្ឌ",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "បើ",
+        "ទីតាំង",
+        "ណា",
+        "មួយ",
+        "មាន",
+        "ហានិភ័យ",
+        "ដោយសារ",
+        "មូស",
+        "ខ្លា",
+        "ឬ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដើម្បីជាការឆ្លើយតប ក៏ដូចជាការអរគុណចំពោះបងប្អូនបងកងពលតូចលេខ៧០(ង៧០) ឯកឧត្ដម ឃួង ស្រេង បាននាំយកនូវអំណោយរបស់សម្ដេចបវរធិបតីហ៊ុន ម៉ាណែតនិងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី ហ៊ុន ម៉ាណែត ជូនបងប្អូនកងពលតូចលេខ៧០(ង៧០)ចំនួន២៥នាក់ ដោយក្នុងម្នាក់ៗ",
+      "tokens": [
+        "ដើម្បី",
+        "ជា",
+        "ការឆ្លើយតប",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "ការអរគុណ",
+        "ចំពោះ",
+        "បងប្អូន",
+        "បង",
+        "កងពល",
+        "តូច",
+        "លេខ",
+        "៧០",
+        "(ង",
+        "៧០",
+        ")",
+        " ",
+        "ឯកឧត្ដម",
+        " ",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        " ",
+        "បាន",
+        "នាំយក",
+        "នូវ",
+        "អំណោយ",
+        "របស់",
+        "សម្ដេច",
+        "បវរធិបតី",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        "និង",
+        "លោកជំទាវ",
+        "បណ្ឌិត",
+        " ",
+        "ពេជ",
+        " ",
+        "ចន្ទ",
+        "មុន្នី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "ជូន",
+        "បងប្អូន",
+        "កងពល",
+        "តូច",
+        "លេខ",
+        "៧០",
+        "(ង",
+        "៧០)",
+        "ចំនួន",
+        "២៥",
+        "នាក់",
+        " ",
+        "ដោយ",
+        "ក្នុង",
+        "ម្នាក់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទទួលបានអង្ករ២៥គីឡូក្រាម មី១កេះ ទឹកបរិសុទ្ធ៣កេសនិងថវិកាចំនួន២០ម៉ឺនរៀល។",
+      "tokens": [
+        "ទទួលបាន",
+        "អង្ករ",
+        "២៥",
+        "គីឡូក្រាម",
+        " ",
+        "មី១កេះ",
+        " ",
+        "ទឹក",
+        "បរិសុទ្ធ",
+        "៣កេស",
+        "និង",
+        "ថវិកា",
+        "ចំនួន",
+        "២០",
+        "ម៉ឺន",
+        "រៀល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឯកឧត្ដម ឃួង ស្រេងបញ្ជាក់ថា យុទ្ធនាការនេះចាប់ផ្ដើមអនុវត្តនៅល្ងាចនេះតែម្ដង ជាមួយនិងការផ្សព្វផ្សាយដល់ប្រជាពលរដ្ឋឲ្យចេះបង្ការទប់ស្កាត់ជំងឺគ្រុនឈាមផងដែរ។",
+      "tokens": [
+        "ឯកឧត្ដម",
+        " ",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "យុទ្ធនាការ",
+        "នេះ",
+        "ចាប់ផ្ដើម",
+        "អនុវត្ត",
+        "នៅ",
+        "ល្ងាច",
+        "នេះ",
+        "តែម្ដង",
+        " ",
+        "ជាមួយនិង",
+        "ការផ្សព្វផ្សាយ",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "ឲ្យ",
+        "ចេះ",
+        "បង្ការ",
+        "ទប់ស្កាត់",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវិជ្ជបណ្ឌិត ងី មានហេង ប្រធានមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ ឱ្យដឹងថា៖",
+      "tokens": [
+        "លោក",
+        "វិជ្ជបណ្ឌិត",
+        " ",
+        "ងី",
+        " ",
+        "មាន",
+        "ហេង",
+        " ",
+        "ប្រធាន",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ឱ្យដឹង",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សម្រាប់ថ្ងៃបើកយុទ្ធនាការនេះ កម្លាំកងពលតូចលេខ៧០(ង៧០)សហការជាមួយអាជ្ញាធរខណ្ឌនិងមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ ផ្តើមធ្វើសកម្មភាពនៅក្នុងមូលដ្ឋានចំនួន៧ខណ្ឌមាន ខណ្ឌមានជ័យ, ខណ្ឌសែនសុខ, ខណ្ឌពោធិសែនជ័យ,ខណ្ឌឬស្សីកែវ,ខណ្ឌទួលគោក, ខណ្ឌបឹងកេងកងនិងខណ្ឌដូនពេញ៕",
+      "tokens": [
+        "សម្រាប់",
+        "ថ្ងៃ",
+        "បើក",
+        "យុទ្ធនាការ",
+        "នេះ",
+        " ",
+        "កម្លាំកងពល",
+        "តូច",
+        "លេខ",
+        "៧០",
+        "(ង",
+        "៧០)សហការ",
+        "ជាមួយ",
+        "អាជ្ញាធរ",
+        "ខណ្ឌ",
+        "និង",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ផ្តើម",
+        "ធ្វើ",
+        "សកម្មភាព",
+        "នៅក្នុង",
+        "មូលដ្ឋាន",
+        "ចំនួន",
+        "៧ខណ្ឌ",
+        "មាន",
+        " ",
+        "ខណ្ឌ",
+        "មានជ័យ",
+        ",",
+        " ",
+        "ខណ្ឌ",
+        "សែនសុខ",
+        ",",
+        " ",
+        "ខណ្ឌ",
+        "ពោធិសែន",
+        "ជ័យ",
+        ",ខណ្ឌ",
+        "ឬស្សីកែវ",
+        ",",
+        "ខណ្ឌ",
+        "ទួលគោក",
+        ",",
+        " ",
+        "ខណ្ឌ",
+        "បឹងកេងកង",
+        "និង",
+        "ខណ្ឌ",
+        "ដូនពេញ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រក្សាសិទ្ធដោយ៖",
+      "tokens": [
+        "រក្សា",
+        "សិទ្ធ",
+        "ដោយ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សុទ្ធលី",
+      "tokens": [
+        "សុទ្ធ",
+        "លី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

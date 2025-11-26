@@ -1,0 +1,3586 @@
+{
+  "id": 32206,
+  "annotations": [
+    {
+      "id": 3680,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 234,
+            "end": 272,
+            "text": "សមាគមអ្នកស្រាវជ្រាវវឌ្ឍនភាពកម្ពុជាចិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3eDtoU4Cez",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 284,
+            "end": 321,
+            "text": "គណៈប្រតិបត្តិសមាគមមិត្តភាពកម្ពុជាចិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ULsueDX27C",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4,
+            "end": 31,
+            "text": "ថ្ងៃទី២៣ ខែកុម្ភៈ ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "dab4babf-0289-4165-a34c-3bf9de6630d2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1337,
+            "end": 1364,
+            "text": "ថ្ងៃទី២៤ ខែកុម្ភៈ ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "2dcd9faa-a4a1-436a-9dd7-97063b84ccd1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 765,
+            "end": 789,
+            "text": "សមាគមមិត្តភាពកម្ពុជាចិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "hwwt5KlTIA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2212,
+            "end": 2236,
+            "text": "សមាគមមិត្តភាពកម្ពុជាចិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "sDHQKB-d33",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1508,
+            "end": 1528,
+            "text": "រាជរដ្ឋាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "8e193daf-0c18-499e-a605-9bbcef996a43",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2092,
+            "end": 2112,
+            "text": "រាជរដ្ឋាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5ee67ea4-3bcd-4840-a286-20f574149de0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2294,
+            "end": 2314,
+            "text": "មូលនិធិចិន PEACELAND",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Ow7Ih9b_Kd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 943,
+            "end": 956,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ffa058ca-3a1c-4d6f-a356-53bfc606414e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2148,
+            "end": 2161,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "11d3f0d2-6f45-420f-abbe-0d1149c260b6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2277,
+            "end": 2290,
+            "text": "អង្គការ YUNDI",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "vzEtQpkRcJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 627,
+            "end": 637,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "19725e02-6a29-4b12-b509-b37cbf6b7351",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2589,
+            "end": 2599,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9c7c3daf-a644-4d16-9c9f-c0b8eb4ee676",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2630,
+            "end": 2640,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0ee761ce-5a8a-4f1e-95a7-e72fc93c3606",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 169,
+            "end": 179,
+            "text": "ខេត្ត យូណាន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2eb638bb-e557-440a-b717-e2c4da14eb0b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2266,
+            "end": 2276,
+            "text": "ខេត្ត យូណាន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9a664cbc-8716-44c1-a32a-9012c745f2ae",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 886,
+            "end": 896,
+            "text": "ចំនួន១០រូប",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "342c4ae7-91fa-4e88-a2f6-73c42ba9c322",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 75,
+            "end": 79,
+            "text": "៥រូប",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "36ca345f-e290-431d-8cb6-9fc5bead6c7a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 339,
+            "end": 348,
+            "text": "ឆ្នាំ២០១៨",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "7b8f4038-325c-4a51-a692-2ced30927ac5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2326,
+            "end": 2335,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8a0f93df-f858-45e8-88c1-5f683c3361a9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 37,
+            "end": 44,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "79ed736b-6747-4469-a173-ec028b064857",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 508,
+            "end": 515,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "38d39fd3-9809-4f1d-a5e2-2f70bea44e4f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1705,
+            "end": 1712,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "146f68d3-5830-443b-93b7-89a51c992e48",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1975,
+            "end": 1982,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cdd40059-d49f-478e-8042-6a1f54684d48",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2419,
+            "end": 2426,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9215d4e6-51a6-47bf-bde0-74d343f2e03e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2527,
+            "end": 2534,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "264bdb45-881c-4bc2-926d-1bad999e1fd9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2575,
+            "end": 2582,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "542f2e8d-672c-4c96-bcb4-36b4d31e1451",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2691,
+            "end": 2698,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7e5f69c0-d7b0-439c-8820-285215453c15",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2766,
+            "end": 2773,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "97b5195c-1077-4d50-8052-434a6e3eb7b7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 602,
+            "end": 608,
+            "text": "១២២រូប",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "905fc970-01c0-4dee-bf2d-35fb924faf29",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1243,
+            "end": 1246,
+            "text": "ឡាវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "87517a45-55dd-4505-a53d-dbc4fbd004d5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1433,
+            "end": 1436,
+            "text": "ឡាវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cf7e541c-ce45-422b-8dd3-1f34211cef9f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2447,
+            "end": 2450,
+            "text": "ឡាវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "411c6618-1e00-42b6-ae04-e51dc2828f60",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 874,
+            "end": 877,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3e4e7e10-ce6f-4b1e-9ca3-9c396d990a12",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1009,
+            "end": 1012,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6ed5fd2d-2ab4-49ec-8799-7b99198bb1d4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1421,
+            "end": 1424,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e6f85875-e16a-4ae4-a112-1aa4d42ae2b4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1868,
+            "end": 1871,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "78fe891f-9625-4c7a-a4f3-fb7badf31513",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1918,
+            "end": 1921,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5fcbcea1-7a74-45c2-8c05-e58994ee598d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2537,
+            "end": 2540,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e2fc0ac0-9208-4c02-ba39-e46fb57b1677",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2701,
+            "end": 2704,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8beb4080-c961-45b5-8dc5-a9e7465075c4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2773,
+            "end": 2776,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a0056cc1-7573-4f13-b2ec-cb6755c3b6e7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "d45512c5-47bd-45b3-85b6-da5486220350",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 145,
+            "end": 168,
+            "text": "មន្ទីរពេទ្យបេះដូង Fuwai",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fw17lfkFB6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 377,
+            "end": 400,
+            "text": "មន្ទីរពេទ្យបេះដូង Fuwai",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "lmPFoV_fAP",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 405,
+            "end": 445,
+            "text": "មន្ទីរពេទ្យមិត្តភាពកម្ពុជា-ចិន ព្រះកុសមៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cZ95Uxswwy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 517,
+            "end": 531,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "VA-Ic0GHM_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 723,
+            "end": 750,
+            "text": "ក្រសួងសាធារណការនិងដឹកជញ្ជូន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "RuVE0w2av8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 803,
+            "end": 809,
+            "text": "១០៧រូប",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "hPVKNd5L2K",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 986,
+            "end": 990,
+            "text": "៥រូប",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "nPwSPP50Ws",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2242,
+            "end": 2265,
+            "text": "មន្ទីរពេទ្យបេះដូង Fuwai",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cB8x_bBCeP",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 580,
+            "end": 590,
+            "text": "៧៩,៥១១នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "ImGd9eTxKs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "008fde94-0cf0-43d8-a387-7dc59658d431",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 50,
+            "end": 60,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "8dd0213e-e666-4735-a9f8-cbe2b94f33b9",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1798,
+            "end": 1808,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "e0d74a17-8ad2-444a-b61b-6ae816ec98f8",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2059,
+            "end": 2069,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "2c09d60a-27d1-4052-8246-26dbb451133f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2394,
+            "end": 2404,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "0915feb3-b1d0-4080-87d2-71a8cd8bf4b3",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1312,
+            "end": 1316,
+            "text": "៥រូប",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "c0ed985c-aa5d-4136-90c6-733338729ad6",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 700,
+            "end": 703,
+            "text": "ឡាវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "f4b44114-6d0c-40fa-9daa-23313c38bbae",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 186,
+            "end": 189,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.323526Z",
+      "updated_at": "2025-07-10T07:59:04.822345Z",
+      "draft_created_at": null,
+      "lead_time": 126.758,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "df30ac7d-7834-4102-9028-3ef54dd3c8fb",
+      "import_id": 1602,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32206,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "6c7d102a-945f-4a44-819b-b913fc079e39",
+    "title": "ឯកឧត្តម ឡាវ វ៉ាន់៖ ប្រកៀកស្មាគ្នារវាងក្រុមគ្រូពេទ្យកម្ពុជានិងចិន សង្គ្រោះជីវិតកុមារកម្ពុជាដែលមានជំងឺបេះដូងពីកំណើត",
+    "content": "រសៀលថ្ងៃទី២៣ ខែកុម្ភៈ ឆ្នាំ២០២៥ កុមារកម្ពុជាដែលមានជំងឺបេះដូងចំហពីកំណើតចំនួន៥រូប បន្ថែមទៀតនឹងចេញដំណើរទៅទទួលការវះកាត់ និងព្យាបាលជំងឺដោយឥតគិតថ្លៃ នៅមន្ទីរពេទ្យបេះដូង Fuwai ខេត្តយូណាន ប្រទេសចិន។ តាមរបាយការណ៍ពីលោកបណ្ឌិត ជា មុនីឫទ្ធិ ប្រធានសមាគមអ្នកស្រាវជ្រាវវឌ្ឍនភាពកម្ពុជា-ចិន និងជាសមាជិកគណៈប្រតិបត្តិសមាគមមិត្តភាពកម្ពុជា-ចិន បានរំលេចថា ចាប់ពីឆ្នាំ២០១៨មក តាមរយៈគម្រោងនៃក្តីស្រឡាញ់ មន្ទីរពេទ្យបេះដូង Fuwai និង មន្ទីរពេទ្យមិត្តភាពកម្ពុជា-ចិន ព្រះកុសមៈ បានសហការគ្នាយ៉ាងជិតស្និទ្ធក្នុងការចុះពិនិត្យ សុខភាពជូនដល់កុមារកម្ពុជានៅរាជធានីភ្នំពេញ និងតាមបណ្តាខេត្តចំនួន១២ផ្សេងទៀតសរុបមានចំនួនចំនួន៧៩,៥១១នាក់ ក្នុងនោះមាន១២២រូបត្រូវបានរកឃើញថា មានជំងឺបេះដូងពីកំណើត។ ដោយមានការសម្របសម្រួលនិងការគាំទ្រយ៉ាងពេញទំហឹងពីឯកឧត្តម ឡាវ វ៉ាន់ រដ្ឋលេខាធិការក្រសួងសាធារណការនិងដឹកជញ្ជូន និងជាអនុប្រធានសមាគមមិត្តភាពកម្ពុជា-ចិន ទើបកុមារចំនួន១០៧រូបបានជាសះស្បើយ ក្រោយទទួលបានការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃពីប្រទេសចិន ហើយកុមារចំនួន១០រូបបានទទួលការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃ នៅក្នុងប្រទេសកម្ពុជា។ ក្នុងនាមក្រុមគ្រួសារកុមារទាំ៥រូប ដែលត្រៀមចេញដំណើរទៅចិន លោក នួន ពិសិដ្ឋ បានជម្រាថា ក្រៅពីការលើកទឹកចិត្ត ដោយផ្តល់ជូន ក្នុងមួយគ្រួសារមីជាតិចំនួន២កេស និងថវិកា១សែនរៀល ក្រុមគ្រួសារទទួលបានសោហ៊ុយលើ ការរៀបចំលិខិតឆ្លងដែន ទិដ្ឋាការ សំបុត្រយន្តហោះទៅមក ការស្នាក់នៅ និងចំណាយផ្សេងៗទាំងស្រុងពីឯកឧត្តម ឡាវ វ៉ាន់ និងលោកជំទាវ ជឹង សុគន្ធាវី។ ថ្លែងទៅកាន់ក្រុមគ្រួសារកុមារទាំង៥រូបដែលនឹងត្រៀមចេញដំណើរនៅថ្ងៃទី២៤ ខែកុម្ភៈ ឆ្នាំ២០២៥ដើម្បីទៅទទួលការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃនៅក្នុងប្រទេសចិន ឯកឧត្តម ឡាវ វ៉ាន់ មានប្រសាសន៍ថា ក្រោមម្លប់សុខសន្តិភាព និងការយកចិត្តទុកដាក់ខ្ពស់របស់រាជរដ្ឋាភិបាលកម្ពុជាគ្រប់អាណត្តិ ហើយដោយឡែកក្នុងអាណត្តិទី៧នេះ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីបានបង្កើនការយកចិត្តទុកដាក់ខ្លាំងឡើង បន្ថែមទៀតលើ វិស័យសុខភាពសាធារណៈ និងសុខុមាលភាពរបស់ប្រជាជនកម្ពុជា ដែលជាពិសេសគឺកុមារ។ ឯកឧត្តមក៏បានសាទរជាមួយក្រុមគ្រួសារកុមារទាំង១១៧រូប ដែលមានជាសះស្បើយពីជំងឺបេះដូងចំហ ក្រោយពីទទួលបាននូវការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃពីមិត្តចិន។ បន្ថែមពីលើនេះ ឯកឧត្តមក៏បានលើកទឹកចិត្តដល់មិត្តចិន បន្តកិច្ចសហការឱ្យកាន់តែជិតស្និទ្ធ ជាមួយក្រុមគ្រូពេទ្យកម្ពុជាទាំងលើ បម្រើបម្រាស់សម្ភារបច្ចេកវិទ្យាទំនើប និងបច្ចេកទេសនៃការវះកាត់ និងព្យាបាលជំងឺបេះដូងចំហ ដើម្បីរួមចំណែកជាមួយរាជរដ្ឋាភិបាលកម្ពុជាក្នុង ការលើកកម្ពស់សុខភាពសាធារណៈក្នុងប្រទេសកម្ពុជា។ ជាមួយគ្នានេះ ឯកឧត្តមក៏ស្វាគមន៍ចំពោះកិច្ចសហការរវាងសមាគមមិត្តភាពកម្ពុជា-ចិន ជាមួយមន្ទីរពេទ្យបេះដូង Fuwai ខេត្តយូណាន អង្គការ YUNDI និងមូលនិធិចិន PEACELAND ក្នុងផែនការឆ្នាំ២០២៥នេះនាំយករថយន្តចល័ត សម្រាប់បម្រើការងារលើការវះកាត់ និងព្យាបាលជំងឺបេះដូងចំហ ជូនដល់កុមារកម្ពុជា។ ជានិច្ចកាល ឯកឧត្តម ឡាវ វ៉ាន់ តែងយល់ថា កិច្ចខិតខំប្រឹងប្រែងនៃស្មារតីប្រកៀកស្មាគ្នារវាងក្រុមគ្រូពេទ្យកម្ពុជានិងចិន ពិតជាបានរួមចំណែកសង្គ្រោះជីវិតកុមារកម្ពុជា ដែលមានជំងឺបេះដូងពីកំណើត ហើយកុមារដែលជាសះស្បើយ ពីជំងឺបេះដូងចំហ គឺជាទូតសុឆន្ទៈ និងជាសាក្សីនៃមិត្តភាពរវាងប្រជាជនកម្ពុជានិងចិន ក្រោមទម្រនៃមិត្តភាពដែកថែបរវាងប្រទេសយើងទាំងពីរ៕ វិទ្យុមិត្តភាពកម្ពុជាចិន",
+    "datetime": "2025-02-24T23:13:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/377724-2025-02-24-09-13-45.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.943946Z",
+  "updated_at": "2025-07-10T07:59:04.822345Z",
+  "inner_id": 150,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "រសៀលថ្ងៃទី២៣ ខែកុម្ភៈ ឆ្នាំ២០២៥ កុមារកម្ពុជាដែលមានជំងឺបេះដូងចំហពីកំណើតចំនួន៥រូប បន្ថែមទៀតនឹងចេញដំណើរទៅទទួលការវះកាត់ និងព្យាបាលជំងឺដោយឥតគិតថ្លៃ នៅមន្ទីរពេទ្យបេះដូង Fuwai ខេត្តយូណាន ប្រទេសចិន។",
+      "tokens": [
+        "រសៀល",
+        "ថ្ងៃទី",
+        "២៣",
+        " ",
+        "ខែកុម្ភៈ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "កុមារ",
+        "កម្ពុជា",
+        "ដែល",
+        "មាន",
+        "ជំងឺ",
+        "បេះដូង",
+        "ចំហ",
+        "ពី",
+        "កំណើត",
+        "ចំនួន",
+        "៥រូប",
+        " ",
+        "បន្ថែម",
+        "ទៀត",
+        "នឹង",
+        "ចេញដំណើរ",
+        "ទៅ",
+        "ទទួល",
+        "ការវះកាត់",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "បេះដូង",
+        " ",
+        "Fuwai",
+        " ",
+        "ខេត្ត",
+        "យូណាន",
+        " ",
+        "ប្រទេស",
+        "ចិន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមរបាយការណ៍ពីលោកបណ្ឌិត ជា មុនីឫទ្ធិ ប្រធានសមាគមអ្នកស្រាវជ្រាវវឌ្ឍនភាពកម្ពុជា-ចិន និងជាសមាជិកគណៈប្រតិបត្តិសមាគមមិត្តភាពកម្ពុជា-ចិន បានរំលេចថា ចាប់ពីឆ្នាំ២០១៨មក តាមរយៈគម្រោងនៃក្តីស្រឡាញ់ មន្ទីរពេទ្យបេះដូង Fuwai និង មន្ទីរពេទ្យមិត្តភាពកម្ពុជា-ចិន ព្រះកុសមៈ បានសហការគ្នាយ៉ាងជិតស្និទ្ធក្នុងការចុះពិនិត្យ សុខភាពជូនដល់កុមារកម្ពុជានៅរាជធានីភ្នំពេញ និងតាមបណ្តាខេត្តចំនួន១២ផ្សេងទៀតសរុបមានចំនួនចំនួន៧៩,៥១១នាក់ ក្នុងនោះមាន១២២រូបត្រូវបានរកឃើញថា មានជំងឺបេះដូងពីកំណើត។",
+      "tokens": [
+        "តាម",
+        "របាយការណ៍",
+        "ពី",
+        "លោក",
+        "បណ្ឌិត",
+        " ",
+        "ជា",
+        " ",
+        "មុនី",
+        "ឫទ្ធិ",
+        " ",
+        "ប្រធាន",
+        "សមាគម",
+        "អ្នកស្រាវជ្រាវ",
+        "វឌ្ឍនភាព",
+        "កម្ពុជា",
+        "-",
+        "ចិន",
+        " ",
+        "និង",
+        "ជា",
+        "សមាជិក",
+        "គណៈប្រតិបត្តិ",
+        "សមាគម",
+        "មិត្តភាព",
+        "កម្ពុជា",
+        "-",
+        "ចិន",
+        " ",
+        "បាន",
+        "រំលេច",
+        "ថា",
+        " ",
+        "ចាប់ពី",
+        "ឆ្នាំ",
+        "២០១៨មក",
+        " ",
+        "តាមរយៈ",
+        "គម្រោង",
+        "នៃ",
+        "ក្តីស្រឡាញ់",
+        " ",
+        "មន្ទីរពេទ្យ",
+        "បេះដូង",
+        " ",
+        "Fuwai",
+        " ",
+        "និង",
+        " ",
+        "មន្ទីរពេទ្យ",
+        "មិត្តភាព",
+        "កម្ពុជា",
+        "-",
+        "ចិន",
+        " ",
+        "ព្រះកុសមៈ",
+        " ",
+        "បាន",
+        "សហការ",
+        "គ្នា",
+        "យ៉ាង",
+        "ជិតស្និទ្ធ",
+        "ក្នុង",
+        "ការចុះ",
+        "ពិនិត្យ",
+        " ",
+        "សុខភាព",
+        "ជូន",
+        "ដល់",
+        "កុមារ",
+        "កម្ពុជា",
+        "នៅ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "តាម",
+        "បណ្តា",
+        "ខេត្ត",
+        "ចំនួន",
+        "១២",
+        "ផ្សេង",
+        "ទៀត",
+        "សរុប",
+        "មាន",
+        "ចំនួន",
+        "ចំនួន",
+        "៧៩,",
+        "៥១១នាក់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "មាន",
+        "១២២",
+        "រូប",
+        "ត្រូវបាន",
+        "រកឃើញ",
+        "ថា",
+        " ",
+        "មាន",
+        "ជំងឺ",
+        "បេះដូង",
+        "ពី",
+        "កំណើត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយមានការសម្របសម្រួលនិងការគាំទ្រយ៉ាងពេញទំហឹងពីឯកឧត្តម ឡាវ វ៉ាន់ រដ្ឋលេខាធិការក្រសួងសាធារណការនិងដឹកជញ្ជូន និងជាអនុប្រធានសមាគមមិត្តភាពកម្ពុជា-ចិន ទើបកុមារចំនួន១០៧រូបបានជាសះស្បើយ ក្រោយទទួលបានការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃពីប្រទេសចិន ហើយកុមារចំនួន១០រូបបានទទួលការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃ នៅក្នុងប្រទេសកម្ពុជា។",
+      "tokens": [
+        "ដោយ",
+        "មាន",
+        "ការសម្របសម្រួល",
+        "និង",
+        "ការគាំទ្រ",
+        "យ៉ាង",
+        "ពេញ",
+        "ទំហឹង",
+        "ពី",
+        "ឯកឧត្តម",
+        " ",
+        "ឡាវ",
+        " ",
+        "វ៉ាន់",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "សាធារណការ",
+        "និង",
+        "ដឹកជញ្ជូន",
+        " ",
+        "និង",
+        "ជា",
+        "អនុប្រធាន",
+        "សមាគម",
+        "មិត្តភាព",
+        "កម្ពុជា",
+        "-",
+        "ចិន",
+        " ",
+        "ទើប",
+        "កុមារ",
+        "ចំនួន",
+        "១០៧",
+        "រូប",
+        "បាន",
+        "ជាសះស្បើយ",
+        " ",
+        "ក្រោយ",
+        "ទទួលបាន",
+        "ការវះកាត់",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "ពី",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "ហើយ",
+        "កុមារ",
+        "ចំនួន",
+        "១០រូប",
+        "បាន",
+        "ទទួល",
+        "ការវះកាត់",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងនាមក្រុមគ្រួសារកុមារទាំ៥រូប ដែលត្រៀមចេញដំណើរទៅចិន លោក នួន ពិសិដ្ឋ បានជម្រាថា ក្រៅពីការលើកទឹកចិត្ត ដោយផ្តល់ជូន ក្នុងមួយគ្រួសារមីជាតិចំនួន២កេស និងថវិកា១សែនរៀល ក្រុមគ្រួសារទទួលបានសោហ៊ុយលើ ការរៀបចំលិខិតឆ្លងដែន ទិដ្ឋាការ សំបុត្រយន្តហោះទៅមក ការស្នាក់នៅ និងចំណាយផ្សេងៗ",
+      "tokens": [
+        "ក្នុង",
+        "នាម",
+        "ក្រុមគ្រួសារ",
+        "កុមារ",
+        "ទាំ",
+        "៥រូប",
+        " ",
+        "ដែល",
+        "ត្រៀម",
+        "ចេញ",
+        "ដំណើរ",
+        "ទៅ",
+        "ចិន",
+        " ",
+        "លោក",
+        " ",
+        "នួន",
+        " ",
+        "ពិសិដ្ឋ",
+        " ",
+        "បាន",
+        "ជម្រា",
+        "ថា",
+        " ",
+        "ក្រៅពី",
+        "ការលើកទឹកចិត្ត",
+        " ",
+        "ដោយ",
+        "ផ្តល់",
+        "ជូន",
+        " ",
+        "ក្នុង",
+        "មួយ",
+        "គ្រួសារ",
+        "មីជាតិ",
+        "ចំនួន",
+        "២កេស",
+        " ",
+        "និង",
+        "ថវិកា",
+        "១",
+        "សែន",
+        "រៀល",
+        " ",
+        "ក្រុមគ្រួសារ",
+        "ទទួលបាន",
+        "សោហ៊ុយ",
+        "លើ",
+        " ",
+        "ការរៀបចំ",
+        "លិខិត",
+        "ឆ្លង",
+        "ដែន",
+        " ",
+        "ទិដ្ឋាការ",
+        " ",
+        "សំបុត្រ",
+        "យន្តហោះ",
+        "ទៅ",
+        "មក",
+        " ",
+        "ការស្នាក់",
+        "នៅ",
+        " ",
+        "និង",
+        "ចំណាយ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទាំងស្រុងពីឯកឧត្តម ឡាវ វ៉ាន់ និងលោកជំទាវ ជឹង សុគន្ធាវី។",
+      "tokens": [
+        "ទាំងស្រុង",
+        "ពី",
+        "ឯកឧត្តម",
+        " ",
+        "ឡាវ",
+        " ",
+        "វ៉ាន់",
+        " ",
+        "និង",
+        "លោកជំទាវ",
+        " ",
+        "ជឹង",
+        " ",
+        "សុគន្ធាវី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ថ្លែងទៅកាន់ក្រុមគ្រួសារកុមារទាំង៥រូបដែលនឹងត្រៀមចេញដំណើរនៅថ្ងៃទី២៤ ខែកុម្ភៈ ឆ្នាំ២០២៥ដើម្បីទៅទទួលការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃនៅក្នុងប្រទេសចិន ឯកឧត្តម ឡាវ វ៉ាន់ មានប្រសាសន៍ថា ក្រោមម្លប់សុខសន្តិភាព និងការយកចិត្តទុកដាក់ខ្ពស់របស់រាជរដ្ឋាភិបាលកម្ពុជាគ្រប់អាណត្តិ ហើយដោយឡែកក្នុងអាណត្តិទី៧នេះ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីបានបង្កើនការយកចិត្តទុកដាក់ខ្លាំងឡើង បន្ថែមទៀតលើ វិស័យសុខភាពសាធារណៈ និងសុខុមាលភាពរបស់ប្រជាជនកម្ពុជា ដែលជាពិសេសគឺកុមារ។",
+      "tokens": [
+        "ថ្លែង",
+        "ទៅកាន់",
+        "ក្រុមគ្រួសារ",
+        "កុមារ",
+        "ទាំង",
+        "៥រូប",
+        "ដែល",
+        "នឹង",
+        "ត្រៀម",
+        "ចេញ",
+        "ដំណើរ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "២៤",
+        " ",
+        "ខែកុម្ភៈ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "ដើម្បី",
+        "ទៅ",
+        "ទទួល",
+        "ការវះកាត់",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "ឯកឧត្តម",
+        " ",
+        "ឡាវ",
+        " ",
+        "វ៉ាន់",
+        " ",
+        "មានប្រសាសន៍",
+        "ថា",
+        " ",
+        "ក្រោម",
+        "ម្លប់",
+        "សុខ",
+        "សន្តិភាព",
+        " ",
+        "និង",
+        "ការយកចិត្តទុកដាក់",
+        "ខ្ពស់",
+        "របស់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        "គ្រប់",
+        "អាណត្តិ",
+        " ",
+        "ហើយ",
+        "ដោយឡែក",
+        "ក្នុង",
+        "អាណត្តិ",
+        "ទី៧",
+        "នេះ",
+        " ",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "បាន",
+        "បង្កើន",
+        "ការយកចិត្តទុកដាក់",
+        "ខ្លាំង",
+        "ឡើង",
+        " ",
+        "បន្ថែម",
+        "ទៀត",
+        "លើ",
+        " ",
+        "វិស័យ",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "និង",
+        "សុខុមាលភាព",
+        "របស់",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "ជា",
+        "ពិសេស",
+        "គឺ",
+        "កុមារ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឯកឧត្តមក៏បានសាទរជាមួយក្រុមគ្រួសារកុមារទាំង១១៧រូប ដែលមានជាសះស្បើយពីជំងឺបេះដូងចំហ ក្រោយពីទទួលបាននូវការវះកាត់ និងព្យាបាលដោយឥតគិតថ្លៃពីមិត្តចិន។",
+      "tokens": [
+        "ឯកឧត្តម",
+        "ក៏",
+        "បាន",
+        "សាទរ",
+        "ជាមួយ",
+        "ក្រុមគ្រួសារ",
+        "កុមារ",
+        "ទាំង",
+        "១១៧",
+        "រូប",
+        " ",
+        "ដែល",
+        "មាន",
+        "ជាសះស្បើយ",
+        "ពី",
+        "ជំងឺ",
+        "បេះដូង",
+        "ចំហ",
+        " ",
+        "ក្រោយពី",
+        "ទទួលបាន",
+        "នូវ",
+        "ការវះកាត់",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "ពី",
+        "មិត្ត",
+        "ចិន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បន្ថែមពីលើនេះ ឯកឧត្តមក៏បានលើកទឹកចិត្តដល់មិត្តចិន បន្តកិច្ចសហការឱ្យកាន់តែជិតស្និទ្ធ ជាមួយក្រុមគ្រូពេទ្យកម្ពុជាទាំងលើ បម្រើបម្រាស់សម្ភារបច្ចេកវិទ្យាទំនើប និងបច្ចេកទេសនៃការវះកាត់ និងព្យាបាលជំងឺបេះដូងចំហ ដើម្បីរួមចំណែកជាមួយរាជរដ្ឋាភិបាលកម្ពុជាក្នុង ការលើកកម្ពស់សុខភាពសាធារណៈក្នុងប្រទេសកម្ពុជា។",
+      "tokens": [
+        "បន្ថែម",
+        "ពីលើ",
+        "នេះ",
+        " ",
+        "ឯកឧត្តម",
+        "ក៏",
+        "បាន",
+        "លើកទឹកចិត្ត",
+        "ដល់",
+        "មិត្ត",
+        "ចិន",
+        " ",
+        "បន្ត",
+        "កិច្ចសហការ",
+        "ឱ្យ",
+        "កាន់តែ",
+        "ជិតស្និទ្ធ",
+        " ",
+        "ជាមួយ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "កម្ពុជា",
+        "ទាំង",
+        "លើ",
+        " ",
+        "បម្រើ",
+        "បម្រាស់",
+        "សម្ភារ",
+        "បច្ចេកវិទ្យា",
+        "ទំនើប",
+        " ",
+        "និង",
+        "បច្ចេកទេស",
+        "នៃ",
+        "ការវះកាត់",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "បេះដូង",
+        "ចំហ",
+        " ",
+        "ដើម្បី",
+        "រួមចំណែក",
+        "ជាមួយ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        "ក្នុង",
+        " ",
+        "ការលើកកម្ពស់",
+        "សុខភាព",
+        "សាធារណៈ",
+        "ក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានេះ ឯកឧត្តមក៏ស្វាគមន៍ចំពោះកិច្ចសហការរវាងសមាគមមិត្តភាពកម្ពុជា-ចិន ជាមួយមន្ទីរពេទ្យបេះដូង Fuwai ខេត្តយូណាន អង្គការ YUNDI និងមូលនិធិចិន PEACELAND ក្នុងផែនការឆ្នាំ២០២៥នេះនាំយករថយន្តចល័ត សម្រាប់បម្រើការងារលើការវះកាត់ និងព្យាបាលជំងឺបេះដូងចំហ ជូនដល់កុមារកម្ពុជា។",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នេះ",
+        " ",
+        "ឯកឧត្តម",
+        "ក៏",
+        "ស្វាគមន៍",
+        "ចំពោះ",
+        "កិច្ចសហការ",
+        "រវាង",
+        "សមាគម",
+        "មិត្តភាព",
+        "កម្ពុជា",
+        "-",
+        "ចិន",
+        " ",
+        "ជាមួយ",
+        "មន្ទីរពេទ្យ",
+        "បេះដូង",
+        " ",
+        "Fuwai",
+        " ",
+        "ខេត្ត",
+        "យូណាន",
+        " ",
+        "អង្គការ",
+        " ",
+        "YUNDI",
+        " ",
+        "និង",
+        "មូលនិធិ",
+        "ចិន",
+        " ",
+        "PEACELAND",
+        " ",
+        "ក្នុង",
+        "ផែនការ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        "នាំយក",
+        "រថយន្ត",
+        "ចល័ត",
+        " ",
+        "សម្រាប់",
+        "បម្រើ",
+        "ការងារ",
+        "លើ",
+        "ការវះកាត់",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "បេះដូង",
+        "ចំហ",
+        " ",
+        "ជូន",
+        "ដល់",
+        "កុមារ",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជានិច្ចកាល ឯកឧត្តម ឡាវ វ៉ាន់ តែងយល់ថា កិច្ចខិតខំប្រឹងប្រែងនៃស្មារតីប្រកៀកស្មាគ្នារវាងក្រុមគ្រូពេទ្យកម្ពុជានិងចិន ពិតជាបានរួមចំណែកសង្គ្រោះជីវិតកុមារកម្ពុជា ដែលមានជំងឺបេះដូងពីកំណើត ហើយកុមារដែលជាសះស្បើយ ពីជំងឺបេះដូងចំហ គឺជាទូតសុឆន្ទៈ និងជាសាក្សីនៃមិត្តភាពរវាងប្រជាជនកម្ពុជានិងចិន ក្រោមទម្រនៃមិត្តភាពដែកថែបរវាងប្រទេសយើងទាំងពីរ៕",
+      "tokens": [
+        "ជានិច្ចកាល",
+        " ",
+        "ឯកឧត្តម",
+        " ",
+        "ឡាវ",
+        " ",
+        "វ៉ាន់",
+        " ",
+        "តែង",
+        "យល់",
+        "ថា",
+        " ",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "នៃ",
+        "ស្មារតី",
+        "ប្រកៀក",
+        "ស្មា",
+        "គ្នា",
+        "រវាង",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "កម្ពុជា",
+        "និង",
+        "ចិន",
+        " ",
+        "ពិតជា",
+        "បាន",
+        "រួមចំណែក",
+        "សង្គ្រោះ",
+        "ជីវិត",
+        "កុមារ",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "មាន",
+        "ជំងឺ",
+        "បេះដូង",
+        "ពី",
+        "កំណើត",
+        " ",
+        "ហើយ",
+        "កុមារ",
+        "ដែល",
+        "ជាសះស្បើយ",
+        " ",
+        "ពី",
+        "ជំងឺ",
+        "បេះដូង",
+        "ចំហ",
+        " ",
+        "គឺជា",
+        "ទូត",
+        "សុឆន្ទៈ",
+        " ",
+        "និង",
+        "ជា",
+        "សាក្សី",
+        "នៃ",
+        "មិត្តភាព",
+        "រវាង",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        "និង",
+        "ចិន",
+        " ",
+        "ក្រោម",
+        "ទម្រ",
+        "នៃ",
+        "មិត្តភាព",
+        "ដែក",
+        "ថែប",
+        "រវាង",
+        "ប្រទេស",
+        "យើង",
+        "ទាំង",
+        "ពីរ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វិទ្យុមិត្តភាពកម្ពុជាចិន",
+      "tokens": [
+        "វិទ្យុ",
+        "មិត្តភាព",
+        "កម្ពុជា",
+        "ចិន"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "B-Location"
+        ]
+      ]
+    }
+  ]
+}

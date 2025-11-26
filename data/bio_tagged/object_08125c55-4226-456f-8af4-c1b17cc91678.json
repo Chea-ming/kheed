@@ -1,0 +1,3700 @@
+{
+  "id": 32142,
+  "annotations": [
+    {
+      "id": 3616,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 0,
+            "end": 25,
+            "text": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Iv5B9rYEhA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 602,
+            "end": 627,
+            "text": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "E55z8Hi-K-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1454,
+            "end": 1479,
+            "text": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "LdUOFYXnVs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1703,
+            "end": 1728,
+            "text": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "L-P6rMaDZE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1534,
+            "end": 1559,
+            "text": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "WM75R7hnn3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 386,
+            "end": 412,
+            "text": "មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "77790f97-7ace-4b1f-b3d6-54089ce28426",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2079,
+            "end": 2105,
+            "text": "មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "d0cb522e-ad1f-4175-98b3-f30917e646ce",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1920,
+            "end": 1940,
+            "text": "ប្រទេស កំពុង អភិវឌ្ឍន៍",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "235ed39a-34d0-4db3-9503-229f16e911ea",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 538,
+            "end": 558,
+            "text": "សកលវិទ្យាល័យសូហ្គាំង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "JCI5Zbyevs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 997,
+            "end": 1022,
+            "text": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "RNO3ww-aHZ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 660,
+            "end": 678,
+            "text": "ខែមិថុនា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "e46f57ce-1c76-466e-a1ee-8ad7e9cc893a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 135,
+            "end": 151,
+            "text": "ជំងឺលើសសម្ពាធឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "36074bd2-7333-43a3-8d25-f364e8c073be",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1429,
+            "end": 1445,
+            "text": "ជំងឺលើសសម្ពាធឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3f4225b6-c6ed-4e1e-b378-18cf6c4aaf85",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2533,
+            "end": 2549,
+            "text": "សង្កាត់ ព្រែក ព្នៅ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d7ed9bcc-5789-41b6-9253-88a170ab3cae",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 152,
+            "end": 167,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1a5780ab-cb64-49e2-ba4f-b69cbf1cf957",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1410,
+            "end": 1425,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "598cf745-662f-4ea1-a8d2-c6baa7a1d2c6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2389,
+            "end": 2404,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4182b820-bf26-43c0-a586-8649d5289a68",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 915,
+            "end": 930,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "04331eaf-0cdb-4749-b827-ee6b49582fb8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 237,
+            "end": 251,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4b8ecf59-fb4e-4e56-ae90-5be7599ac9fd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2568,
+            "end": 2582,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f0cb17fa-7b17-4dd9-b461-e7329e75be2b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2553,
+            "end": 2567,
+            "text": "សង្កាត់ គោក រការ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "670580cc-1b2e-4315-a144-7c2e5632355c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 223,
+            "end": 236,
+            "text": "ខណ្ឌ ព្រែក ព្នៅ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d85ccc4b-337f-44f5-bd3e-e82e04d5cc80",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 171,
+            "end": 182,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "98f14b36-85e2-4148-a50d-74a2472e29d5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 874,
+            "end": 885,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "94d4602d-1485-4a0c-910c-054bc603ddad",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 973,
+            "end": 984,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "90ed66ba-5303-44ef-a2ab-38d09b04f58c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1676,
+            "end": 1687,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f8f0865d-f06c-4500-b788-877cba6f9590",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2161,
+            "end": 2172,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "18a4c974-7b30-4759-9ed3-32d8b4272243",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2258,
+            "end": 2269,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f1b109f0-40dd-420e-ad0d-b74117d35eba",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2286,
+            "end": 2297,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8dbe7d2d-23d8-4bb6-8722-4057343d7995",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2472,
+            "end": 2483,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "72b3c398-c126-41ab-894a-c65de8ffd8f5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2757,
+            "end": 2768,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7bdefbc2-8a05-4ea9-bb02-911c4052aecc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1079,
+            "end": 1090,
+            "text": "ជំងឺ រ៉ាំរ៉ៃ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "897fd2e1-3b95-48fe-95bb-d728fb423ff0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2510,
+            "end": 2519,
+            "text": "២ពាន់នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "11bd136a-50b5-4d16-9cf9-7d85ef4574ef",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 905,
+            "end": 914,
+            "text": "ឆ្នាំ២០២១",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "cf7fa6a2-5865-466c-b9fc-1674564ba9c7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2659,
+            "end": 2668,
+            "text": "ព្រែកព្នៅ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "OuO3P5URW4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 205,
+            "end": 212,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a267bef9-9a7a-4825-8c18-fa5391ff6e6c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 718,
+            "end": 725,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "80575ee6-fbd5-42a5-815b-f84ea8c1be94",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 930,
+            "end": 937,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cef9bcb7-c454-4e60-af7b-c89f4127cc84",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1379,
+            "end": 1386,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4099ad00-d893-4dd5-a51a-50a7e546df21",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1892,
+            "end": 1899,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "94bd97f4-747a-442d-bcf2-d97c1b3e6bf3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 808,
+            "end": 814,
+            "text": "១០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "2ac8569b-1dc7-4b7c-a3bb-424f1765894e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2070,
+            "end": 2075,
+            "text": "កូរ៉េ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e39ef3a1-2174-4637-8331-c8b66f18da6a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2700,
+            "end": 2705,
+            "text": "កូរ៉េ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d022ab89-f8f9-47d1-9f34-8a93bb7ad27e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2333,
+            "end": 2337,
+            "text": "២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "5f78dd88-9b25-4ae2-89d9-d99f71000e6e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2338,
+            "end": 2342,
+            "text": "២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "427e8df2-edc3-476e-b6a4-c7bf5752ecc9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 27,
+            "end": 31,
+            "text": "KAHP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "rz0sC7gYCX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1024,
+            "end": 1028,
+            "text": "KAHP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7vGlsnX6Kk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1562,
+            "end": 1566,
+            "text": "KAHP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Hwo5BW4Bkx",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "f43c01da-2bf0-40ea-bbe6-d25f169fb1f4",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 46,
+            "end": 72,
+            "text": "មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "IaPiWyK7LP",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 453,
+            "end": 479,
+            "text": "មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "oossDYyzjJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 887,
+            "end": 890,
+            "text": "NCD",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "P8uWxty_Rb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 986,
+            "end": 989,
+            "text": "NCD",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "rS5Rn7lwyv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1126,
+            "end": 1130,
+            "text": "KAHP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "YTJ1cUMK6J",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1174,
+            "end": 1179,
+            "text": "KIOCA",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "z0rOw1gHNf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1152,
+            "end": 1172,
+            "text": "ដៃគូសាធារណៈ ឯកជនកយកា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "FMNVeX5VjP",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1482,
+            "end": 1486,
+            "text": "KAHP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "M5R8HKJtMC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1991,
+            "end": 2017,
+            "text": "មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "oG3fpghQ8E",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 303,
+            "end": 329,
+            "text": "មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "05fZg-kTEL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.229450Z",
+      "updated_at": "2025-07-10T07:59:04.820475Z",
+      "draft_created_at": null,
+      "lead_time": 150.501,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "ac032afd-ff91-4054-8e27-7c9036ff4501",
+      "import_id": 1538,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32142,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "08125c55-4226-456f-8af4-c1b17cc91678",
+    "title": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ សហការជាមួយមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ ផ្ដល់ការពិនិត្យរកជំងឺលើសសម្ពាធឈាម និងទឹកនោមផ្អែម ដោយឥតគិតថ្លៃ",
+    "content": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ (KAHP) បានសហការជាមួយមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ បន្ដផ្ដល់ប្រឹក្សា និងធ្វើតេស្ដរោគវិនិច្ឆ័យដោយឥតគិតថ្លៃ សម្រាប់ជំងឺលើសសម្ពាធឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមិនឆ្លងផ្សេងទៀត ជូនប្រជាពលរដ្ឋកម្ពុជា ដែលនៅរស់នៅខណ្ឌព្រែកព្នៅ រាជធានីភ្នំពេញ។ ការផ្ដល់ប្រឹក្សា និងពិនិត្យព្យាបាលនេះ បានធ្វើឡើងនៅមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ ដែលមានការអញ្ជើញចូលរួមពីលោកវេជ្ជបណ្ឌិត ជន សារុន អនុប្រធានមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ, លោកវេជ្ជបណ្ឌិត ចុន មករា ប្រធានបច្ចេកទេសមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ, លោក Geun Hyuk Yoo នាយកដ្ឋានវិស្វកម្មគីមី និងជីវម៉ូលេគុលនៃសកលវិទ្យាល័យសូហ្គាំង និងលោក Jun -Won Jeong នាយកប្រតិបត្តិទូទៅ នៃសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ផ្នែកយុទ្ធសាស្ត្រអាជីវកម្ម នៅដើមខែមិថុនា ឆ្នាំ២០២៤នេះ។ លោក Geun Hyuk Yoo បានថ្លែងឱ្យដឹងថា កម្ពុជាជាប្រទេសមួយ ដែលត្រូវការការបង្ការ និងគ្រប់គ្រងជាបន្តបន្ទាប់ខណៈមនុស្ស ៩នាក់ក្នុងចំណោម១០នាក់ កំពុងប្រឈមនឹងហានិភ័យនៃការក្លាយជាក្រុម ដែលមានហានិភ័យខ្ពស់នឹងជំងឺមិនឆ្លង (NCD)។ លោកបន្ដថា នៅឆ្នាំ២០២១ ក្រសួងសុខាភិបាលកម្ពុជា បានស្នើសុំគម្រោងបង្ការ និងគ្រប់គ្រងជំងឺមិនឆ្លង (NCD) មកកាន់សមាគមលើកកម្ពស់សុខភាពកូរ៉េ (KAHP) ដែលមានបទពិសោធន៍ និងជំនាញក្នុងការប្រឹក្សាយោបល់អំពីជំងឺរ៉ាំរ៉ៃ និងជំងឺសំខាន់ៗមួយចំនួនទៀត។ ដូច្នេះ KAHP បានស្នើឱ្យគម្រោងភាពជាដៃគូសាធារណៈ ឯកជនកយកា (KIOCA) ដោយផ្តោតលើការពិនិត្យសុខភាព សម្រាប់ប្រជាពលរដ្ឋក្នុងស្រុក, ប្រព័ន្ធព័ត៌មានសុខាភិបាល ហើយនឹងការធ្វើឱ្យប្រសើរឡើង ចំពោះការផ្លាស់ប្តូរការរស់នៅ របបអាហារ និងការហាត់ប្រាណ។ លោកបានឱ្យដឹងទៀតថា មនុស្សជាច្រើនទៀតនៅកម្ពុជា ដែលត្រូវការការគ្រប់គ្រងជំងឺទឹកនោមផ្អែម និងជំងឺលើសសម្ពាធឈាម។ ដូច្នេះសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ( KAHP) មានគម្រោងពង្រីកបន្តតំណាក់កាលទី២ នាពេលអនាគត ដោយសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ( KAHP) គ្រោងនឹងពង្រីកតំបន់គោលដៅ ដើម្បីឱ្យប្រជាពលរដ្ឋកាន់តែច្រើន អាចទទួលបានអត្ថប្រយោជន៍ ក្នុងការទទួលបានចំណេះដឹងផ្នែកជំងឺមិនឆ្លងនេះ។ លើសពីនេះទៀតសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ចង់រួមចំណែកក្នុងការបង្កើនសិទ្ធិ ស្ត្រី និងសម្រេចបាននូវគោលដៅអភិវឌ្ឍន៍ប្រកបដោយចីរភាព SDGs ដោយពិនិត្យមើលបន្ថែមជាពិសេសសុខភាពរបស់ស្ត្រី ដើម្បីធានាសិទ្ធិសុខភាពរបស់ស្ត្រីកម្ពុជា ដែលងាយរងគ្រោះនៅក្នុងប្រទេសកំពុងអភិវឌ្ឍន៍។ ជាមួយគ្នានោះដែរ លោកវេជ្ជបណ្ឌិត ជន សារុន អនុប្រធានមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ បានថ្លែងឱ្យដឹងថា ក្រោមការជួយរបស់សមាគមលើកកម្ពស់សុខភាពកូរ៉េ ដល់មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ ក៏ដូចជាប្រជាពលរដ្ឋយើង ដែលមកពិនិត្យសុខភាពដោយឥតគិតថ្លៃ លើជំងឺមិនឆ្លងនេះ ពិសេសការអប់រំសុខភាព ដែលធ្វើឱ្យប្រជាជនយើងមានការយល់ដឹងបានច្រើន ពីបញ្ហាសុខភាព ពិសេសលើជំងឺមិនឆ្លង។ គម្រោងគ្រប់គ្រងជំងឺមិនឆ្លង របស់សមាគមខាងលើនេះ មានរយៈពេល៣ឆ្នំា (២០២២-២០២៤) នេះជាឆ្នាំទី៣ហើយ ដែលបានអនុវត្ដផ្ដោតសំខាន់ទៅលើជំងឺទឹកនោមផ្អែម និងលើសសម្ពាធឈាម។ ក្នុងគោលដៅ គឺសមាគមគ្រោងនឹងផ្ដល់សេវាពិនិត្យ ព្យាបាលជំងឺមិនឆ្លង ជូនដល់ប្រជាពលរដ្ឋប្រមាណជា ២ពាន់នាក់ ដែលរស់នៅក្នុងសង្កាត់ព្រែកព្នៅ និងសង្កាត់គោករការ រាជធានីភ្នំពេញ។ បើតាមការបញ្ជាក់របស់លោកវេជ្ជបណ្ឌិត ចុន មករា ប្រធានបច្ចេកទេសមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ, បានឱ្យដឹងថា ក្រោមជាជួយរបស់ភាគីកូរ៉េ ទាំងការអប់រំណែនាំពីរបៀបថែរក្សាសុខភាព ដើម្បីបង្ការពីជំងឺមិនឆ្លង ឃើញថាប្រជាពលរដ្ឋបានមកទទួលសេវាលើជំងឺទាំងអស់ លើសពីគម្រោងដែលបានគ្រោងទុកទៅទៀត៕",
+    "datetime": "2024-06-12T19:12:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/344373-2024-06-12-05-12-44.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.922405Z",
+  "updated_at": "2025-07-10T07:59:04.820475Z",
+  "inner_id": 86,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "សមាគមលើកកម្ពស់សុខភាពកូរ៉េ (KAHP) បានសហការជាមួយមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ បន្ដផ្ដល់ប្រឹក្សា និងធ្វើតេស្ដរោគវិនិច្ឆ័យដោយឥតគិតថ្លៃ សម្រាប់ជំងឺលើសសម្ពាធឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមិនឆ្លងផ្សេងទៀត ជូនប្រជាពលរដ្ឋកម្ពុជា ដែលនៅរស់នៅខណ្ឌព្រែកព្នៅ រាជធានីភ្នំពេញ។",
+      "tokens": [
+        "សមាគម",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        "កូរ៉េ",
+        " ",
+        "(KAHP)",
+        " ",
+        "បាន",
+        "សហការ",
+        "ជាមួយ",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ព្រែក",
+        "ព្នៅ",
+        " ",
+        "បន្ដ",
+        "ផ្ដល់",
+        "ប្រឹក្សា",
+        " ",
+        "និង",
+        "ធ្វើតេស្ដ",
+        "រោគវិនិច្ឆ័យ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "សម្រាប់",
+        "ជំងឺ",
+        "លើស",
+        "សម្ពាធ",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ទៀត",
+        " ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "នៅរស់",
+        "នៅ",
+        "ខណ្ឌ",
+        "ព្រែក",
+        "ព្នៅ",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការផ្ដល់ប្រឹក្សា និងពិនិត្យព្យាបាលនេះ បានធ្វើឡើងនៅមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ ដែលមានការអញ្ជើញចូលរួមពីលោកវេជ្ជបណ្ឌិត ជន សារុន អនុប្រធានមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ, លោកវេជ្ជបណ្ឌិត ចុន មករា ប្រធានបច្ចេកទេសមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ, លោក Geun Hyuk Yoo នាយកដ្ឋានវិស្វកម្មគីមី និងជីវម៉ូលេគុលនៃសកលវិទ្យាល័យសូហ្គាំង និងលោក Jun -Won Jeong នាយកប្រតិបត្តិទូទៅ នៃសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ផ្នែកយុទ្ធសាស្ត្រអាជីវកម្ម នៅដើមខែមិថុនា ឆ្នាំ២០២៤នេះ។",
+      "tokens": [
+        "ការផ្ដល់",
+        "ប្រឹក្សា",
+        " ",
+        "និង",
+        "ពិនិត្យ",
+        "ព្យាបាល",
+        "នេះ",
+        " ",
+        "បាន",
+        "ធ្វើឡើង",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ព្រែក",
+        "ព្នៅ",
+        " ",
+        "ដែល",
+        "មាន",
+        "ការអញ្ជើញ",
+        "ចូលរួម",
+        "ពី",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ជន",
+        " ",
+        "សារុន",
+        " ",
+        "អនុប្រធាន",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ព្រែក",
+        "ព្នៅ",
+        ",",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ចុន",
+        " ",
+        "មករា",
+        " ",
+        "ប្រធានបច្ចេកទេស",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ព្រែក",
+        "ព្នៅ",
+        ",",
+        " ",
+        "លោក",
+        " ",
+        "Geun",
+        " ",
+        "Hyuk",
+        " ",
+        "Yoo",
+        " ",
+        "នាយកដ្ឋាន",
+        "វិស្វកម្ម",
+        "គីមី",
+        " ",
+        "និង",
+        "ជីវម៉ូលេគុល",
+        "នៃ",
+        "សកលវិទ្យាល័យ",
+        "សូហ្គាំង",
+        " ",
+        "និង",
+        "លោក",
+        " ",
+        "Jun",
+        " ",
+        "-Won",
+        " ",
+        "Jeong",
+        " ",
+        "នាយក",
+        "ប្រតិបត្តិ",
+        "ទូទៅ",
+        " ",
+        "នៃ",
+        "សមាគម",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        "កូរ៉េ",
+        " ",
+        "ផ្នែក",
+        "យុទ្ធសាស្ត្រ",
+        "អាជីវកម្ម",
+        " ",
+        "នៅ",
+        "ដើម",
+        "ខែមិថុនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក Geun Hyuk Yoo បានថ្លែងឱ្យដឹងថា កម្ពុជាជាប្រទេសមួយ ដែលត្រូវការការបង្ការ និងគ្រប់គ្រងជាបន្តបន្ទាប់ខណៈមនុស្ស ៩នាក់ក្នុងចំណោម១០នាក់ កំពុងប្រឈមនឹងហានិភ័យនៃការក្លាយជាក្រុម ដែលមានហានិភ័យខ្ពស់នឹងជំងឺមិនឆ្លង (NCD)។",
+      "tokens": [
+        "លោក",
+        " ",
+        "Geun",
+        " ",
+        "Hyuk",
+        " ",
+        "Yoo",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "កម្ពុជា",
+        "ជា",
+        "ប្រទេស",
+        "មួយ",
+        " ",
+        "ដែល",
+        "ត្រូវការការ",
+        "បង្ការ",
+        " ",
+        "និង",
+        "គ្រប់គ្រង",
+        "ជា",
+        "បន្តបន្ទាប់",
+        "ខណៈ",
+        "មនុស្ស",
+        " ",
+        "៩នាក់",
+        "ក្នុង",
+        "ចំណោម",
+        "១០នាក់",
+        " ",
+        "កំពុង",
+        "ប្រឈម",
+        "នឹង",
+        "ហានិភ័យ",
+        "នៃ",
+        "ការក្លាយជា",
+        "ក្រុម",
+        " ",
+        "ដែល",
+        "មាន",
+        "ហានិភ័យ",
+        "ខ្ពស់",
+        "នឹង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "(NCD)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ដថា នៅឆ្នាំ២០២១ ក្រសួងសុខាភិបាលកម្ពុជា បានស្នើសុំគម្រោងបង្ការ និងគ្រប់គ្រងជំងឺមិនឆ្លង (NCD) មកកាន់សមាគមលើកកម្ពស់សុខភាពកូរ៉េ (KAHP) ដែលមានបទពិសោធន៍ និងជំនាញក្នុងការប្រឹក្សាយោបល់អំពីជំងឺរ៉ាំរ៉ៃ និងជំងឺសំខាន់ៗ",
+      "tokens": [
+        "លោក",
+        "បន្ដ",
+        "ថា",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២១",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "ស្នើសុំ",
+        "គម្រោង",
+        "បង្ការ",
+        " ",
+        "និង",
+        "គ្រប់គ្រង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "(NCD)",
+        " ",
+        "មកកាន់",
+        "សមាគម",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        "កូរ៉េ",
+        " ",
+        "(KAHP)",
+        " ",
+        "ដែល",
+        "មាន",
+        "បទពិសោធន៍",
+        " ",
+        "និង",
+        "ជំនាញ",
+        "ក្នុង",
+        "ការប្រឹក្សា",
+        "យោបល់",
+        "អំពី",
+        "ជំងឺ",
+        "រ៉ាំរ៉ៃ",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "សំខាន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មួយចំនួនទៀត។",
+      "tokens": [
+        "មួយចំនួន",
+        "ទៀត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះ KAHP បានស្នើឱ្យគម្រោងភាពជាដៃគូសាធារណៈ ឯកជនកយកា (KIOCA) ដោយផ្តោតលើការពិនិត្យសុខភាព សម្រាប់ប្រជាពលរដ្ឋក្នុងស្រុក, ប្រព័ន្ធព័ត៌មានសុខាភិបាល ហើយនឹងការធ្វើឱ្យប្រសើរឡើង ចំពោះការផ្លាស់ប្តូរការរស់នៅ របបអាហារ និងការហាត់ប្រាណ។",
+      "tokens": [
+        "ដូច្នេះ",
+        " ",
+        "KAHP",
+        " ",
+        "បាន",
+        "ស្នើ",
+        "ឱ្យ",
+        "គម្រោង",
+        "ភាពជាដៃគូ",
+        "សាធារណៈ",
+        " ",
+        "ឯកជន",
+        "កយកា",
+        " ",
+        "(KIOCA)",
+        " ",
+        "ដោយ",
+        "ផ្តោត",
+        "លើ",
+        "ការពិនិត្យ",
+        "សុខភាព",
+        " ",
+        "សម្រាប់",
+        "ប្រជាពលរដ្ឋ",
+        "ក្នុង",
+        "ស្រុក",
+        ",",
+        " ",
+        "ប្រព័ន្ធ",
+        "ព័ត៌មាន",
+        "សុខាភិបាល",
+        " ",
+        "ហើយ",
+        "នឹង",
+        "ការធ្វើឱ្យ",
+        "ប្រសើរឡើង",
+        " ",
+        "ចំពោះ",
+        "ការផ្លាស់ប្តូរ",
+        "ការ",
+        "រស់នៅ",
+        " ",
+        "របប",
+        "អាហារ",
+        " ",
+        "និង",
+        "ការហាត់ប្រាណ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានឱ្យដឹងទៀតថា មនុស្សជាច្រើនទៀតនៅកម្ពុជា ដែលត្រូវការការគ្រប់គ្រងជំងឺទឹកនោមផ្អែម និងជំងឺលើសសម្ពាធឈាម។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "ឱ្យដឹង",
+        "ទៀត",
+        "ថា",
+        " ",
+        "មនុស្ស",
+        "ជាច្រើន",
+        "ទៀត",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "ត្រូវការការ",
+        "គ្រប់គ្រង",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "លើស",
+        "សម្ពាធ",
+        "ឈាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ( KAHP) មានគម្រោងពង្រីកបន្តតំណាក់កាលទី២ នាពេលអនាគត ដោយសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ( KAHP) គ្រោងនឹងពង្រីកតំបន់គោលដៅ ដើម្បីឱ្យប្រជាពលរដ្ឋកាន់តែច្រើន អាចទទួលបានអត្ថប្រយោជន៍ ក្នុងការទទួលបានចំណេះដឹងផ្នែកជំងឺមិនឆ្លងនេះ។",
+      "tokens": [
+        "ដូច្នេះ",
+        "សមាគម",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        "កូរ៉េ",
+        " ",
+        "(",
+        " ",
+        "KAHP)",
+        " ",
+        "មាន",
+        "គម្រោង",
+        "ពង្រីក",
+        "បន្ត",
+        "តំណាក់កាល",
+        "ទី២",
+        " ",
+        "នា",
+        "ពេល",
+        "អនាគត",
+        " ",
+        "ដោយ",
+        "សមាគម",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        "កូរ៉េ",
+        " ",
+        "(",
+        " ",
+        "KAHP)",
+        " ",
+        "គ្រោង",
+        "នឹង",
+        "ពង្រីក",
+        "តំបន់",
+        "គោលដៅ",
+        " ",
+        "ដើម្បីឱ្យ",
+        "ប្រជាពលរដ្ឋ",
+        "កាន់តែ",
+        "ច្រើន",
+        " ",
+        "អាច",
+        "ទទួលបាន",
+        "អត្ថប្រយោជន៍",
+        " ",
+        "ក្នុង",
+        "ការទទួលបាន",
+        "ចំណេះដឹង",
+        "ផ្នែក",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លើសពីនេះទៀតសមាគមលើកកម្ពស់សុខភាពកូរ៉េ ចង់រួមចំណែកក្នុងការបង្កើនសិទ្ធិ ស្ត្រី និងសម្រេចបាននូវគោលដៅអភិវឌ្ឍន៍ប្រកបដោយចីរភាព SDGs ដោយពិនិត្យមើលបន្ថែមជាពិសេសសុខភាពរបស់ស្ត្រី ដើម្បីធានាសិទ្ធិសុខភាពរបស់ស្ត្រីកម្ពុជា ដែលងាយរងគ្រោះនៅក្នុងប្រទេសកំពុងអភិវឌ្ឍន៍។",
+      "tokens": [
+        "លើស",
+        "ពី",
+        "នេះ",
+        "ទៀត",
+        "សមាគម",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        "កូរ៉េ",
+        " ",
+        "ចង់",
+        "រួមចំណែក",
+        "ក្នុង",
+        "ការបង្កើន",
+        "សិទ្ធិ",
+        " ",
+        "ស្ត្រី",
+        " ",
+        "និង",
+        "សម្រេចបាន",
+        "នូវ",
+        "គោលដៅ",
+        "អភិវឌ្ឍន៍",
+        "ប្រកបដោយ",
+        "ចីរភាព",
+        " ",
+        "SDGs",
+        " ",
+        "ដោយ",
+        "ពិនិត្យមើល",
+        "បន្ថែម",
+        "ជាពិសេស",
+        "សុខភាព",
+        "របស់",
+        "ស្ត្រី",
+        " ",
+        "ដើម្បី",
+        "ធានា",
+        "សិទ្ធិ",
+        "សុខភាព",
+        "របស់",
+        "ស្ត្រី",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "ងាយ",
+        "រងគ្រោះ",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "កំពុង",
+        "អភិវឌ្ឍន៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានោះដែរ លោកវេជ្ជបណ្ឌិត ជន សារុន អនុប្រធានមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ បានថ្លែងឱ្យដឹងថា ក្រោមការជួយរបស់សមាគមលើកកម្ពស់សុខភាពកូរ៉េ ដល់មន្ទីរពេទ្យបង្អែកព្រែកព្នៅ ក៏ដូចជាប្រជាពលរដ្ឋយើង ដែលមកពិនិត្យសុខភាពដោយឥតគិតថ្លៃ លើជំងឺមិនឆ្លងនេះ ពិសេសការអប់រំសុខភាព ដែលធ្វើឱ្យប្រជាជនយើងមានការយល់ដឹងបានច្រើន ពីបញ្ហាសុខភាព ពិសេសលើជំងឺមិនឆ្លង។",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នោះ",
+        "ដែរ",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ជន",
+        " ",
+        "សារុន",
+        " ",
+        "អនុប្រធាន",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ព្រែក",
+        "ព្នៅ",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "ក្រោម",
+        "ការជួយ",
+        "របស់",
+        "សមាគម",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        "កូរ៉េ",
+        " ",
+        "ដល់",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ព្រែក",
+        "ព្នៅ",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "ប្រជាពលរដ្ឋ",
+        "យើង",
+        " ",
+        "ដែល",
+        "មក",
+        "ពិនិត្យ",
+        "សុខភាព",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "លើ",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "នេះ",
+        " ",
+        "ពិសេស",
+        "ការអប់រំ",
+        "សុខភាព",
+        " ",
+        "ដែល",
+        "ធ្វើឱ្យ",
+        "ប្រជាជន",
+        "យើង",
+        "មាន",
+        "ការយល់ដឹង",
+        "បាន",
+        "ច្រើន",
+        " ",
+        "ពី",
+        "បញ្ហា",
+        "សុខភាព",
+        " ",
+        "ពិសេស",
+        "លើ",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គម្រោងគ្រប់គ្រងជំងឺមិនឆ្លង របស់សមាគមខាងលើនេះ មានរយៈពេល៣ឆ្នំា (២០២២-២០២៤) នេះជាឆ្នាំទី៣ហើយ ដែលបានអនុវត្ដផ្ដោតសំខាន់ទៅលើជំងឺទឹកនោមផ្អែម និងលើសសម្ពាធឈាម។",
+      "tokens": [
+        "គម្រោង",
+        "គ្រប់គ្រង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "របស់",
+        "សមាគម",
+        "ខាងលើ",
+        "នេះ",
+        " ",
+        "មាន",
+        "រយៈពេល",
+        "៣ឆ្នំា",
+        " ",
+        "(",
+        "២០២២",
+        "-",
+        "២០២៤",
+        ")",
+        " ",
+        "នេះ",
+        "ជា",
+        "ឆ្នាំ",
+        "ទី៣",
+        "ហើយ",
+        " ",
+        "ដែល",
+        "បាន",
+        "អនុវត្ដ",
+        "ផ្ដោត",
+        "សំខាន់",
+        "ទៅ",
+        "លើ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "លើស",
+        "សម្ពាធ",
+        "ឈាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងគោលដៅ គឺសមាគមគ្រោងនឹងផ្ដល់សេវាពិនិត្យ ព្យាបាលជំងឺមិនឆ្លង ជូនដល់ប្រជាពលរដ្ឋប្រមាណជា ២ពាន់នាក់ ដែលរស់នៅក្នុងសង្កាត់ព្រែកព្នៅ និងសង្កាត់គោករការ រាជធានីភ្នំពេញ។",
+      "tokens": [
+        "ក្នុង",
+        "គោលដៅ",
+        " ",
+        "គឺ",
+        "សមាគម",
+        "គ្រោង",
+        "នឹង",
+        "ផ្ដល់",
+        "សេវា",
+        "ពិនិត្យ",
+        " ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "ជូន",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "ប្រមាណ",
+        "ជា",
+        " ",
+        "២ពាន់",
+        "នាក់",
+        " ",
+        "ដែល",
+        "រស់",
+        "នៅក្នុង",
+        "សង្កាត់",
+        "ព្រែក",
+        "ព្នៅ",
+        " ",
+        "និង",
+        "សង្កាត់",
+        "គោក",
+        "រការ",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បើតាមការបញ្ជាក់របស់លោកវេជ្ជបណ្ឌិត ចុន មករា ប្រធានបច្ចេកទេសមន្ទីរពេទ្យបង្អែកព្រែកព្នៅ, បានឱ្យដឹងថា ក្រោមជាជួយរបស់ភាគីកូរ៉េ ទាំងការអប់រំណែនាំពីរបៀបថែរក្សាសុខភាព ដើម្បីបង្ការពីជំងឺមិនឆ្លង ឃើញថាប្រជាពលរដ្ឋបានមកទទួលសេវាលើជំងឺទាំងអស់ លើសពីគម្រោងដែលបានគ្រោងទុកទៅទៀត៕",
+      "tokens": [
+        "បើ",
+        "តាម",
+        "ការបញ្ជាក់",
+        "របស់",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ចុន",
+        " ",
+        "មករា",
+        " ",
+        "ប្រធានបច្ចេកទេស",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ព្រែក",
+        "ព្នៅ",
+        ",",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "ក្រោម",
+        "ជា",
+        "ជួយ",
+        "របស់",
+        "ភាគី",
+        "កូរ៉េ",
+        " ",
+        "ទាំង",
+        "ការអប់រំ",
+        "ណែនាំ",
+        "ពី",
+        "របៀប",
+        "ថែរក្សា",
+        "សុខភាព",
+        " ",
+        "ដើម្បី",
+        "បង្ការ",
+        "ពី",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "ឃើញ",
+        "ថា",
+        "ប្រជាពលរដ្ឋ",
+        "បាន",
+        "មក",
+        "ទទួល",
+        "សេវា",
+        "លើ",
+        "ជំងឺ",
+        "ទាំងអស់",
+        " ",
+        "លើស",
+        "ពី",
+        "គម្រោង",
+        "ដែល",
+        "បាន",
+        "គ្រោង",
+        "ទុក",
+        "ទៅ",
+        "ទៀត",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

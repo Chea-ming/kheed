@@ -1,0 +1,604 @@
+{
+  "id": 32260,
+  "annotations": [
+    {
+      "id": 3734,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 18,
+            "end": 45,
+            "text": "ថ្ងៃទី២១ ខែមិថុនា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "7e2ebde7-332e-4ada-8fa9-dde291f0f6a8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 195,
+            "end": 222,
+            "text": "ថ្ងៃទី២១ ខែមិថុនា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "342a99eb-4077-4ffa-b642-a03f94c14940",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 15,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "19f1e23a-6fba-4743-a0e6-0aa27ad5e4bc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 179,
+            "end": 194,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "82decb22-878e-45d3-9806-6319e807141a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 108,
+            "end": 119,
+            "text": "ចំនួន ៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "cfa9af1a-bf6c-4a18-a351-da1c09065e2a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 269,
+            "end": 277,
+            "text": "២៦៧ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "9b06d462-e6e5-4f4a-9543-421b32d5bd53",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 101,
+            "end": 108,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "acf8cb69-7595-4c0f-a8ce-9963538fd9aa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 243,
+            "end": 254,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c3c2b31e-4b51-42bc-91db-2115d48061a3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 223,
+            "end": 230,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2be4c25d-1e1d-4fa2-a345-8082f95da4a5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 302,
+            "end": 313,
+            "text": "១៣៦,១៨៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "2de50e16-007e-4ef1-8fbe-75abb98b2fbe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 331,
+            "end": 340,
+            "text": "៣,០៥៦នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "59ea817f-9f4a-40a2-b15c-53c44100d4fa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 139,
+            "end": 144,
+            "text": "៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "000e354b-9a76-4a70-acf5-a6465bc8e08e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "11af8826-5c99-4f05-9b63-54de91787a49",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.340516Z",
+      "updated_at": "2025-07-10T07:59:04.824483Z",
+      "draft_created_at": null,
+      "lead_time": 11.663,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "58051895-1094-4bb3-9a51-d48089e11dcc",
+      "import_id": 1656,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32260,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "dc813cd2-9e47-4731-b150-04a6de703fb8",
+    "title": "TOP NEWS: ក្រសួងសុខាភិបាល៖ ថ្ងៃនេះរកឃើញអ្នកឆ្លងជំងឺកូវីដ១៩ចំនួន ៥នាក់ ខណៈអ្នកជាសះស្បើយ ៧នាក់ (Video inside)",
+    "content": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី២១ ខែមិថុនា ឆ្នាំ២០២៤នេះ បានចេញសេចក្តីប្រកាសព័ត៌មាន បញ្ជាក់ពីការរកឃើញអ្នកឆ្លងកូវីដ១៩ចំនួន ៥នាក់ ខណៈជាអ្នកជាសះស្បើយ ៧នាក់។ សូមជម្រាបថា គិតត្រឹមការប្រកាសរបស់ក្រសួងសុខាភិបាល ថ្ងៃទី២១ ខែមិថុនា ឆ្នាំ២០២៤ កម្ពុជារកឃើញអ្នកឆ្លងជំងឺកូវីដ១៩៖ សរុបចំនួន១៣៩,២៦៧ នាក់, អ្នកជាសះស្បើយសរុបចំនួន ១៣៦,១៨៥នាក់, ស្លាប់សរុបចំនួន ៣,០៥៦នាក់៕",
+    "datetime": "2024-06-21T18:52:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/345668-2024-06-21-04-52-21.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.976383Z",
+  "updated_at": "2025-07-10T07:59:04.824483Z",
+  "inner_id": 204,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី២១ ខែមិថុនា ឆ្នាំ២០២៤នេះ បានចេញសេចក្តីប្រកាសព័ត៌មាន បញ្ជាក់ពីការរកឃើញអ្នកឆ្លងកូវីដ១៩ចំនួន ៥នាក់ ខណៈជាអ្នកជាសះស្បើយ ៧នាក់។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "២១",
+        " ",
+        "ខែមិថុនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        " ",
+        "បាន",
+        "ចេញ",
+        "សេចក្តីប្រកាស",
+        "ព័ត៌មាន",
+        " ",
+        "បញ្ជាក់",
+        "ពី",
+        "ការរក",
+        "ឃើញ",
+        "អ្នក",
+        "ឆ្លង",
+        "កូវីដ១៩",
+        "ចំនួន",
+        " ",
+        "៥នាក់",
+        " ",
+        "ខណៈ",
+        "ជា",
+        "អ្នក",
+        "ជាសះស្បើយ",
+        " ",
+        "៧នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមជម្រាបថា គិតត្រឹមការប្រកាសរបស់ក្រសួងសុខាភិបាល ថ្ងៃទី២១ ខែមិថុនា ឆ្នាំ២០២៤ កម្ពុជារកឃើញអ្នកឆ្លងជំងឺកូវីដ១៩៖",
+      "tokens": [
+        "សូម",
+        "ជម្រាប",
+        "ថា",
+        " ",
+        "គិត",
+        "ត្រឹម",
+        "ការប្រកាស",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ថ្ងៃទី",
+        "២១",
+        " ",
+        "ខែមិថុនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "កម្ពុជា",
+        "រកឃើញ",
+        "អ្នក",
+        "ឆ្លង",
+        "ជំងឺ",
+        "កូវីដ",
+        "១៩៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ]
+      ]
+    },
+    {
+      "sentence": "សរុបចំនួន១៣៩,២៦៧ នាក់, អ្នកជាសះស្បើយសរុបចំនួន ១៣៦,១៨៥នាក់, ស្លាប់សរុបចំនួន ៣,០៥៦នាក់៕",
+      "tokens": [
+        "សរុប",
+        "ចំនួន",
+        "១៣៩,២៦៧",
+        " ",
+        "នាក់",
+        ",",
+        " ",
+        "អ្នក",
+        "ជាសះស្បើយ",
+        "សរុប",
+        "ចំនួន",
+        " ",
+        "១៣៦,",
+        "១៨៥នាក់",
+        ",",
+        " ",
+        "ស្លាប់",
+        "សរុប",
+        "ចំនួន",
+        " ",
+        "៣,០៥៦នាក់",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

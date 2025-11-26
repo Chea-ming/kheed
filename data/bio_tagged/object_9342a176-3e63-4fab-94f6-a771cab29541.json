@@ -1,0 +1,442 @@
+{
+  "id": 32240,
+  "annotations": [
+    {
+      "id": 3714,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 321,
+            "end": 362,
+            "text": "មន្ទីរពេទ្យមិត្តភាពកម្ពុជាចិន ព្រះកុសុមៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Z0EL7Qww22",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 221,
+            "end": 262,
+            "text": "សមាគមគ្រូពេទ្យស្ម័គ្រចិត្តយុវជនសម្តេចតេជោ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "wfFF5J8zvJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "5a12675a-12fc-44c7-a501-d3db7c8799f5",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 264,
+            "end": 268,
+            "text": "TYDA",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "E6TbFF7sxG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 108,
+            "end": 141,
+            "text": "ក្រុមការងារគ្រូពេទ្យ ស្ម័គ្រចិត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Wjj4CwIiae",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.325127Z",
+      "updated_at": "2025-07-10T07:47:12.325130Z",
+      "draft_created_at": null,
+      "lead_time": 11.423,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "16da9fe2-389a-496e-8133-0749ba8599a7",
+      "import_id": 1636,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32240,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "9342a176-3e63-4fab-94f6-a771cab29541",
+    "title": "ករណីអ្នកជំងឺឈ្មោះ វង្ស វិន អាយុ ៦២ឆ្នាំ រស់នៅស្រុកអន្លង់វែង ខេត្តឧត្តរមានជ័យ គាត់មានជំងឺប្រចាំកាយ បណ្តាលអោយដើរមិនរួចជាយូរឆ្នាំ តែជាភ័ព្វសំណាងល្អ គាត់បានជួបសម្តេចធិបតីដោយចៃដន្យ អំឡុងពេលសម្តេចជជែកសំណេះសំណាលជាមួយប្រជាសហគមន៍អន្លង់ធំ",
+    "content": "ដោយក្តីមេត្តាករុណាដ៏ខ្ពង់ខ្ពស់ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត និងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី បានអនុញ្ញាតអោយក្រុមការងារគ្រូពេទ្យ ស្ម័គ្រចិត្តរបស់សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត ព្រមទាំងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី ក្នុងនាមសមាគមគ្រូពេទ្យស្ម័គ្រចិត្តយុវជនសម្តេចតេជោ (TYDA) នាំយកអ៊ំប្រុសមកទទួលការព្យាបាលជាមួយគ្រូពេទ្យឯកទេស នៃមន្ទីរពេទ្យមិត្តភាពកម្ពុជា-ចិន ព្រះកុសុមៈ។",
+    "datetime": "2025-03-09T19:37:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/379419-2025-03-09-05-37-50.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.975893Z",
+  "updated_at": "2025-07-10T07:47:11.975896Z",
+  "inner_id": 184,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ដោយក្តីមេត្តាករុណាដ៏ខ្ពង់ខ្ពស់ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត និងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី បានអនុញ្ញាតអោយក្រុមការងារគ្រូពេទ្យ ស្ម័គ្រចិត្តរបស់សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត ព្រមទាំងលោកជំទាវបណ្ឌិត ពេជ ចន្ទមុន្នី ក្នុងនាមសមាគមគ្រូពេទ្យស្ម័គ្រចិត្តយុវជនសម្តេចតេជោ (TYDA) នាំយកអ៊ំប្រុសមកទទួលការព្យាបាលជាមួយគ្រូពេទ្យឯកទេស នៃមន្ទីរពេទ្យមិត្តភាពកម្ពុជា-ចិន ព្រះកុសុមៈ។",
+      "tokens": [
+        "ដោយ",
+        "ក្តីមេត្តា",
+        "ករុណា",
+        "ដ៏",
+        "ខ្ពង់ខ្ពស់",
+        " ",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "និង",
+        "លោកជំទាវ",
+        "បណ្ឌិត",
+        " ",
+        "ពេជ",
+        " ",
+        "ចន្ទ",
+        "មុន្នី",
+        " ",
+        "បាន",
+        "អនុញ្ញាតអោយ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        " ",
+        "ស្ម័គ្រចិត្ត",
+        "របស់",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "ព្រមទាំង",
+        "លោកជំទាវ",
+        "បណ្ឌិត",
+        " ",
+        "ពេជ",
+        " ",
+        "ចន្ទ",
+        "មុន្នី",
+        " ",
+        "ក្នុង",
+        "នាម",
+        "សមាគម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "យុវជន",
+        "សម្តេច",
+        "តេជោ",
+        " ",
+        "(TYDA)",
+        " ",
+        "នាំយក",
+        "អ៊ំ",
+        "ប្រុស",
+        "មក",
+        "ទទួល",
+        "ការព្យាបាល",
+        "ជាមួយ",
+        "គ្រូពេទ្យ",
+        "ឯកទេស",
+        " ",
+        "នៃ",
+        "មន្ទីរពេទ្យ",
+        "មិត្តភាព",
+        "កម្ពុជា",
+        "-",
+        "ចិន",
+        " ",
+        "ព្រះកុសុមៈ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

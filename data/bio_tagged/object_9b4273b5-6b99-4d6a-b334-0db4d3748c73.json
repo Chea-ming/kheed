@@ -1,0 +1,5311 @@
+{
+  "id": 32185,
+  "annotations": [
+    {
+      "id": 3659,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 4537,
+            "end": 4567,
+            "text": "មេរោគ Clostridioides difficile",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "-YhT8telm2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 395,
+            "end": 425,
+            "text": "Neisseria gonorrhoeae​ isolate",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "rhHcsC8WNu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2365,
+            "end": 2394,
+            "text": "មេរោគ Clostridioidesdifficile",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "7V4RlC9PMk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2179,
+            "end": 2200,
+            "text": "តំបន់ អាស៊ី ប៉ាស៊ីហ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f5572733-6780-48a1-99d4-2be16124bf65",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 302,
+            "end": 322,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1b22bd8f-f136-4330-b1b2-2cb3a0c6e93d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2054,
+            "end": 2073,
+            "text": "ថ្នាំ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "vCtCVXeDG5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3228,
+            "end": 3246,
+            "text": "ថ្នាំ អង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "13ddc888-f79c-42ab-ae43-62466069265a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 337,
+            "end": 355,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "BWZJfjJPKI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 689,
+            "end": 707,
+            "text": "ថ្នាំ​ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "LmICsX2Na7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2462,
+            "end": 2480,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "vfJapFujvc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1624,
+            "end": 1642,
+            "text": "ថ្នាំ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "2ojGanKukO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1389,
+            "end": 1406,
+            "text": "ថ្នាំ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "RyUVElNSqB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1558,
+            "end": 1575,
+            "text": "ថ្នាំ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "43ycK3uA3S",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 944,
+            "end": 961,
+            "text": "ថ្នាំ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "eEarBtX3Yb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1233,
+            "end": 1250,
+            "text": "ថ្នាំ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "EXy69SDP_c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1748,
+            "end": 1765,
+            "text": "ថ្នាំceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "jPxFW0sRuN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2907,
+            "end": 2923,
+            "text": "ខែធ្នូ ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "357f4347-4d5e-4b26-a0d3-f4452c5b3885",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2154,
+            "end": 2170,
+            "text": "មេរោគ gonococcal",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "TmoyhELGlw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 43,
+            "end": 56,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5ce821d3-a319-4327-bff7-e7fba5e74a32",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1646,
+            "end": 1658,
+            "text": "azithromycin",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "PaLUUSrgtd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 612,
+            "end": 623,
+            "text": "ជំងឺ ដែល ស៊ាំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3f9c6d6e-9ee0-4933-92be-d31e6756dffc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3297,
+            "end": 3308,
+            "text": "ជំងឺរាគរូស",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "BoMIh-MJx9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 15,
+            "end": 25,
+            "text": "ជំងឺ ប្រមេះ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "954b0b08-b455-4865-8c5b-76e5875dd6ce",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 383,
+            "end": 393,
+            "text": "ជំងឺ ប្រមេះ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "41bdc1a2-b1e8-42c1-98ad-fc40661a7e30",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 672,
+            "end": 682,
+            "text": "ជំងឺ ប្រមេះ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "33c4f746-0733-40f8-8704-067d55266bd6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 749,
+            "end": 759,
+            "text": "ជំងឺ ប្រមេះ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3bf40b1f-bab6-4f45-ae0d-d6b0fe14d7ea",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1964,
+            "end": 1974,
+            "text": "ជំងឺ ប្រមេះ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "50e40f5b-79b8-43f8-8b49-a435704febf5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 27,
+            "end": 37,
+            "text": "gonorrhea",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3nob36UmaA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1516,
+            "end": 1525,
+            "text": "ជំងឺ ប្រមេ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "62e4e436-4d85-43b4-aa45-3bf9271fddf3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 444,
+            "end": 453,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "1e5fc7ae-dd2f-4b50-82c4-f6d728e0388f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 858,
+            "end": 867,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "7d890620-7bf6-4a33-817f-32bf5be805ab",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1074,
+            "end": 1083,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8aa06d99-750f-48f0-b070-13e3a40fa4e5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1256,
+            "end": 1265,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "bed7c349-d590-48c4-bd56-b3ad3ea7ea56",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 197,
+            "end": 205,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4ac50141-b0ab-43a3-95b2-04c902d02ee5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3475,
+            "end": 3483,
+            "text": "១៤៩ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "2941251b-dc37-4456-b1e0-7aa580424da4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 712,
+            "end": 720,
+            "text": "cefixime",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "09o2uLIK0m",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3503,
+            "end": 3509,
+            "text": "៤៣នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "0a255326-b7bb-4fd7-8f84-5f979ebd85ec",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3645,
+            "end": 3651,
+            "text": "៣៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "31bcb50c-cc02-46d7-9408-be835e11b98e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3663,
+            "end": 3669,
+            "text": "៤៣នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "4ded2b85-fa50-49f5-bb70-75841f7f4cc0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4035,
+            "end": 4041,
+            "text": "៦ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "1c15334d-e769-4a80-a1f0-ef441f46e0e3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4066,
+            "end": 4071,
+            "text": "៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "aabd465d-44d7-4605-84bc-e26fcc35f37c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1268,
+            "end": 1272,
+            "text": "២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "25c22cb7-c8e3-42d8-9f5a-dbf74ce81a70",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2642,
+            "end": 2646,
+            "text": "rCDI",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "2p4L-xTieB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2087,
+            "end": 2090,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a89cee90-7a94-4cd4-96fc-cb685af7cd24",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "9d744809-a125-4fa9-95bc-d416cfbab539",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 95,
+            "end": 112,
+            "text": "ថ្នាំ ceftriaxone",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "UhRwo1ljIN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 243,
+            "end": 298,
+            "text": "មជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ សើស្បែក និងជំងឺកាមរោគ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "UOvbsgOElr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 461,
+            "end": 464,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "aqRkcUNxCV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "7b008f25-7186-4277-ba66-da3eeb5c5ffd",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2690,
+            "end": 2708,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "31b566dc-d8e3-43e6-9ae9-b1882d8e8198",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3022,
+            "end": 3040,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "46ed0405-b54d-403c-943b-4f627ab13011",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3140,
+            "end": 3158,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "f97a17c3-c63d-4998-b298-e9d35c34fdd8",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3516,
+            "end": 3534,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "11d2599c-e412-46b6-882a-5ed2c93d44cc",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3732,
+            "end": 3750,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "3c97024a-0de0-4506-9cc3-74249d159706",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3973,
+            "end": 3991,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "f95d72b9-fd36-4ec6-b2b7-f89859203f87",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 4078,
+            "end": 4096,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "eca8c665-762a-49c3-8953-918e754ebb4d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 4315,
+            "end": 4333,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "85284dcb-79a4-4b5b-945b-903db78e155d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 4621,
+            "end": 4639,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "cb374710-4698-49a1-9180-a784a15a961f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 978,
+            "end": 990,
+            "text": "azithromycin",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "3870c4d7-508f-4269-ac0e-16306dfc2644",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2285,
+            "end": 2289,
+            "text": "rCDI",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "3aacf315-ace4-4f27-853e-c81a6561248d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2396,
+            "end": 2400,
+            "text": "rCDI",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "a202b561-8d19-4fa2-bc62-ecb0ebca7121",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2841,
+            "end": 2845,
+            "text": "rCDI",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "2c11637a-5cb3-4e66-874a-7fdcde4c52a2",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3104,
+            "end": 3108,
+            "text": "rCDI",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "4ef0b031-9843-482c-8744-d948688b7b0b",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 4058,
+            "end": 4062,
+            "text": "rCDI",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "8806e0b3-d153-4c38-b332-bbbd173f9251",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 4569,
+            "end": 4573,
+            "text": "rCDI",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.294797Z",
+      "updated_at": "2025-07-10T07:59:04.821659Z",
+      "draft_created_at": null,
+      "lead_time": 105.411,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "2a0c5db3-9d1d-4f67-b453-789a8c1b6fe6",
+      "import_id": 1581,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32185,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "9b4273b5-6b99-4d6a-b334-0db4d3748c73",
+    "title": "ការ​វិភាគ​រក​ឃើញ​ថាមានការ​កើន​ឡើងខ្លាំង​នៃភាពស៊ាំរបស់ថ្នាំជាមួយនឹង​ជំងឺ​ប្រមេះនៅកម្ពុជា",
+    "content": "ការវិភាគលើសំណាកជំងឺប្រមេះ (gonorrhea) ក្នុងប្រទេសកម្ពុជា បានរកឃើញការចម្លងនៃប្រភេទជំងឺដែលស៊ាំនឹងថ្នាំ ceftriaxone និងការកើនឡើងបីដងនៃភាពស៊ាំនៃថ្នាំ បើយោងតាមអ្នកស្រាវជ្រាវនៅសប្តាហ៍នេះស្តីពីការលេចឡើងនៃជំងឺឆ្លង។ សម្រាប់ការសិក្សានេះ អ្នកស្រាវជ្រាវនៅមជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ សើស្បែក និងជំងឺកាមរោគ និងអង្គការសុខភាពពិភពលោកបានធ្វើតេស្ដភាពថ្នាំអង់ទីប៊ីយោទិច និងការវិភាគហ្សែនចំនួន ៧២ នៃជំងឺប្រមេះ (Neisseria gonorrhoeae​ isolate) ដែលប្រមូលបានក្នុងឆ្នាំ២០២៣ តាមរយៈ WHO’s Enhanced Antimicrobocillve កម្មវិធី (EGASP) ។ ជាមួយកម្មវិធី EGASP ការផ្តល់ព័ត៌មានអំពីសុខភាពសាធារណៈត្រូវបានផ្សព្វផ្សាយនៅពេលកំណត់អត្តសញ្ញាណនៃប្រភេទជំងឺដែលស៊ាំនឹងថ្នាំ។ ‘ការគំរាមកំហែងខ្លាំងសម្រាប់ការគ្រប់គ្រងជំងឺប្រមេះ ប្រភេទថ្នាំ​ ceftriaxone និង cefixime ដែលជាជម្រើសដំបូងនៃការព្យាបាលជំងឺប្រមេះ – ត្រូវបានរកឃើញនៅក្នុង ២២ (៣១%) នៃ៧២​ isoloate ដែលជាសមាមាត្រស្រដៀងគ្នាទៅនឹងអ្វីដែលបានរាយការណ៍ក្នុងឆ្នាំ២០២២(៣៨%) ។ ប៉ុន្តែ៩ isolate(១២,៥%) មាន phenotype XDR ដែលរួមបញ្ចូលគ្នានូវភាពធន់នៃថ្នាំ ceftriaxone និងមានកម្រិតស៊ាំazithromycin ខ្ពស់ ហើយទាំងអស់ស្ថិតនៅក្នុងប្រភេទលំដាប់ដូចគ្នា (ST-16406) ។ នោះគឺកើនឡើងពី ៤% ក្នុងឆ្នាំ២០២២។ លើសពីនេះ ភាគរយនៃisolate ដែលមានភាពស៊ាំខ្ពស់ចំពោះថ្នាំ ciprofloxacin និង penicillin នៅតែមានកម្រិតខ្ពស់ (៨២% ទៅ៩៧%)។ ការវិភាគហ្សែនចំនួន៥៤ isolate ជាមួយថ្នាំ ceftriaxone ក្នុងឆ្នាំ២០២២និង២០២៣ បានរកឃើញថា៥០ មានភាពស៊ាំ (penA-60.001 allele) និង៤ ទៀតមានភាពបំលែងថ្មី។ លើស​ពី​នេះ​ទៅ​ទៀត គំរូចំនួន៨ ​ទៀតមានភាពស៊ាំនឹងថ្នាំ ceftriaxone (FC428)។ អ្នកសិក្សាស្រាវជ្រាវបានសរសេរថា “ទិន្នន័យរបស់យើងផ្តល់នូវភស្តុតាងបន្ថែមទៀតសម្រាប់ការបញ្ជូនបន្តនៃប្រភេទជំងឺប្រមេ ជាមួយនឹង MICs កម្រិតខ្ពស់សម្រាប់ថ្នាំ ceftriaxone និងការកើនឡើងនៃisolateជាមួយនឹង MICs កើនឡើងសម្រាប់ថ្នាំ ceftriaxone និង azithromycin ដែលចង្កោមហ្សែនជាមួយ phenotype XDR N. gonorrhoeae” ។ “លើសពីនេះទៀត ប្រភេត MICs ខ្ពស់សម្រាប់ថ្នាំceftriaxone បន្តមានចំពោះphylogenetic ផ្សេងគ្នា ដាច់ដោយឡែកពីក្លូនប្រភេទ FC428 ដោយបញ្ជាក់ពីការព្រួយបារម្ភថាសម្បទាជីវសាស្រ្តមិនត្រូវបានសម្របសម្រួលដោយ allele ហើយជាលទ្ធផលបង្កការគំរាមកំហែងយ៉ាងខ្លាំងសម្រាប់ការគ្រប់គ្រងជំងឺប្រមេះ។ ពួកគេបន្ថែមថា ការរកឃើញនេះ រួមផ្សំជាមួយនឹងរបាយការណ៍ថ្មីៗនៃការកើនឡើងនូវភាពធន់នឹងថ្នាំ (ceftriaxone) នៅក្នុងប្រទេសចិន ដោយបង្ហាញពីតម្រូវការក្នុងការផ្តល់អាទិភាពដល់ការឃ្លាំមើលភាពធន់នឹងមេរោគ gonococcal នៅទូទាំងតំបន់អាស៊ីប៉ាស៊ីហ្វិក។ អ្នកស្រាវជ្រាវបានរាយការណ៍នៅសប្តាហ៍នេះក្នុងកម្មវិធី Open Forum Infectious Diseases (rCDI) ថា ការព្យាបាលដោយជីវសាស្ត្រដែលផ្អែកលើមីក្រូប៊ីយ៉ូតាសម្រាប់ការព្យាបាលការឆ្លងមេរោគ Clostridioidesdifficile (rCDI) ដែលកើតមានជាញឹកញាប់​ នៅតែមានប្រសិទ្ធភាពបន្ទាប់ពីការប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចជាបន្តបន្ទាប់។ នៅក្នុងការវិភាគក្រោយការសិក្សានៃការសាកល្បងដំណាក់កាលទី២ដោយវាយតម្លៃពីសុវត្ថិភាព ប្រសិទ្ធភាព និងភាពធន់នៃការប្តូរមីក្រូជីវជាតិ Rebyota សម្រាប់ការការពារ rCDI អ្នកស្រាវជ្រាវបានវាយតម្លៃអ្នកជំងឺដែលបានទទួលថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI រហូតដល់ ២ ឆ្នាំបន្ទាប់ពីការគ្រប់គ្រង Rebyota ។ ទោះបីជា Rebyota ត្រូវបានគេរកឃើញថាមានប្រសិទ្ធភាពខ្ពស់ក្នុងការទប់ស្កាត់ rCDI និងត្រូវបានអនុម័តដោយរដ្ឋបាលចំណីអាហារ និងឱសថសហរដ្ឋអាមេរិកក្នុងខែធ្នូ ឆ្នាំ២០២២ ក៏ដោយ អ្នកស្រាវជ្រាវចង់វាយតម្លៃភាពធន់នៃការឆ្លើយតបនៃការព្យាបាល ជាពិសេសចំពោះអ្នកជំងឺដែលបានប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចជាបន្តបន្ទាប់ ដែលអាចរំខានដល់ក្រុម microbiome និងបង្កើនហានិភ័យនៃ rCDI ។ ពួកគេបានពិនិត្យមើលជាពិសេសទៅលើថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI ពីព្រោះការកើតឡើងម្តងទៀតនៃ CDI នឹងត្រូវការការព្យាបាលដោយថ្នាំអង់ទីប៊ីយោទិច។ ការឆ្លើយតបនៃការព្យាបាលត្រូវបានកំណត់ថាជាអវត្តមាននៃជំងឺរាគរូស CDI ដែលត្រូវការការព្យាបាលម្តងទៀតនៅពេលវេលានៃការវាយតម្លៃចុងក្រោយ (៨សប្តាហ៍, ៦ខែ,១ឆ្នាំ ឬ ២ឆ្នាំ) បន្ទាប់ពីការគ្រប់គ្រង Rebyota។ ការឆ្លើយតបយូរអង្វែង ក្នុងចំណោមអ្នកចូលរួម ១៤៩ នាក់ ក្នុងការសាកល្បង មាន៤៣នាក់បានទទួលថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI បន្ទាប់ពីការគ្រប់គ្រង Rebyota ក្នុងរយៈពេល ២ឆ្នាំ។ នៅទូទាំងចំណុចពេលវេលាដែលអាចវាយតម្លៃបានទាំងអស់ ៣៧នាក់ ក្នុងចំណោម ៤៣នាក់ (៨៦%) មានការឆ្លើយតបនឹងការព្យាបាលដោយមិនគិតពីពេលដែលការប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI បានកើតឡើងជាមួយនឹងអត្រាការឆ្លើយតបនៃការព្យាបាលចាប់ពី ៨៣% ទៅ ៩៦% នៅចំណុចពេលវេលាផ្សេងៗ។ ក្នុងចំណោមអ្នកចូលរួមដែលមានការឆ្លើយតបនឹងការព្យាបាល ភាពជោគជ័យត្រូវបានទ្រទ្រង់សម្រាប់រយៈពេលជាមធ្យម ៤៧០ថ្ងៃ ចាប់ពីការប្រើប្រាស់ថ្នាំអង់ទីប៊ីយោទិចដំបូងដែលមិនមែនជា CDI ។ ក្នុងចំណោមអ្នកចូលរួម ៦ នាក់ ដែលមានបទពិសោធន៍ rCDI មាន៥នាក់បានទទួលថ្នាំអង់ទីប៊ីយោទិចដែលមានហានិភ័យខ្ពស់។ ទោះបីជាការសិក្សាត្រូវបានកំណត់ដោយការខ្វះខាតក្រុមត្រួតពិនិត្យ និងកត្តាផ្សេងទៀតក៏ដោយ អ្នកស្រាវជ្រាវបាននិយាយថា ការស្រាវជ្រាវផ្តល់នូវភស្តុតាងដែលថា Reboyota ផ្តល់នូវការការពារយូរអង្វែងបន្ទាប់ពីការប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចនៅក្នុងចំនួនប្រជាជនក្នុងពិភពពិត។ ពួកគេបានសរសេរថា “ដោយមិនគិតពីកត្តាកំណត់នៃការពិនិត្យនេះ ការរកឃើញទាំងនេះបង្ហាញថា RBL [Rebyota] អាចបំពេញបន្ថែមនូវអតិសុខុមប្រាណពោះវៀនដល់កម្រិតដែលផ្តល់ការការពារប្រឆាំងនឹងការឆ្លងមេរោគ Clostridioides difficile (rCDI) សម្រាប់អ្នកជំងឺជាច្រើនសូម្បីតែបន្ទាប់ពីការប្រើថ្នាំអង់ទីប៊ីយោទិចជាបន្តបន្ទាប់ដែលមិនទាក់ទងនឹង CDI ក៏ដោយ”។",
+    "datetime": "2024-06-22T07:00:00+07:00",
+    "domain": "khmertimeskh.com",
+    "url": "https://www.khmertimeskh.com/501510564/%E1%9E%80%E1%9E%9A%E1%9E%9C%E1%9E%97%E1%9E%82%E1%9E%9A%E1%9E%80%E1%9E%83%E1%9E%89%E1%9E%90%E1%9E%98%E1%9E%93/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.943376Z",
+  "updated_at": "2025-07-10T07:59:04.821659Z",
+  "inner_id": 129,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ការវិភាគលើសំណាកជំងឺប្រមេះ (gonorrhea) ក្នុងប្រទេសកម្ពុជា បានរកឃើញការចម្លងនៃប្រភេទជំងឺដែលស៊ាំនឹងថ្នាំ ceftriaxone និងការកើនឡើងបីដងនៃភាពស៊ាំនៃថ្នាំ បើយោងតាមអ្នកស្រាវជ្រាវនៅសប្តាហ៍នេះស្តីពីការលេចឡើងនៃជំងឺឆ្លង។",
+      "tokens": [
+        "ការវិភាគ",
+        "លើ",
+        "សំណាក",
+        "ជំងឺ",
+        "ប្រមេះ",
+        " ",
+        "(gonorrhea)",
+        " ",
+        "ក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "រកឃើញ",
+        "ការចម្លង",
+        "នៃ",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "ដែល",
+        "ស៊ាំ",
+        "នឹង",
+        "ថ្នាំ",
+        " ",
+        "ceftriaxone",
+        " ",
+        "និង",
+        "ការកើនឡើង",
+        "បី",
+        "ដង",
+        "នៃ",
+        "ភាពស៊ាំ",
+        "នៃ",
+        "ថ្នាំ",
+        " ",
+        "បើ",
+        "យោង",
+        "តាម",
+        "អ្នកស្រាវជ្រាវ",
+        "នៅ",
+        "សប្តាហ៍",
+        "នេះ",
+        "ស្តីពី",
+        "ការលេចឡើង",
+        "នៃ",
+        "ជំងឺ",
+        "ឆ្លង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សម្រាប់ការសិក្សានេះ អ្នកស្រាវជ្រាវនៅមជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ សើស្បែក និងជំងឺកាមរោគ និងអង្គការសុខភាពពិភពលោកបានធ្វើតេស្ដភាពថ្នាំអង់ទីប៊ីយោទិច និងការវិភាគហ្សែនចំនួន ៧២ នៃជំងឺប្រមេះ (Neisseria gonorrhoeae​ isolate) ដែលប្រមូលបានក្នុងឆ្នាំ២០២៣ តាមរយៈ WHO’s Enhanced Antimicrobocillve កម្មវិធី (EGASP) ។",
+      "tokens": [
+        "សម្រាប់",
+        "ការសិក្សា",
+        "នេះ",
+        " ",
+        "អ្នកស្រាវជ្រាវ",
+        "នៅ",
+        "មជ្ឈមណ្ឌល",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "សើស្បែក",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "កាមរោគ",
+        " ",
+        "និង",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "បាន",
+        "ធ្វើតេស្ដភាព",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        " ",
+        "និង",
+        "ការវិភាគ",
+        "ហ្សែន",
+        "ចំនួន",
+        " ",
+        "៧២",
+        " ",
+        "នៃ",
+        "ជំងឺ",
+        "ប្រមេះ",
+        " ",
+        "(Neisseria",
+        " ",
+        "gonorrhoeae",
+        " ",
+        "isolate)",
+        " ",
+        "ដែល",
+        "ប្រមូល",
+        "បាន",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៣",
+        " ",
+        "តាមរយៈ",
+        " ",
+        "WHO’s",
+        " ",
+        "Enhanced",
+        " ",
+        "Antimicrobocillve",
+        " ",
+        "កម្មវិធី",
+        " ",
+        "(EGASP)",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយកម្មវិធី EGASP ការផ្តល់ព័ត៌មានអំពីសុខភាពសាធារណៈត្រូវបានផ្សព្វផ្សាយនៅពេលកំណត់អត្តសញ្ញាណនៃប្រភេទជំងឺដែលស៊ាំនឹងថ្នាំ។",
+      "tokens": [
+        "ជាមួយ",
+        "កម្មវិធី",
+        " ",
+        "EGASP",
+        " ",
+        "ការផ្តល់",
+        "ព័ត៌មាន",
+        "អំពី",
+        "សុខភាព",
+        "សាធារណៈ",
+        "ត្រូវបាន",
+        "ផ្សព្វផ្សាយ",
+        "នៅពេល",
+        "កំណត់",
+        "អត្តសញ្ញាណ",
+        "នៃ",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "ដែល",
+        "ស៊ាំ",
+        "នឹង",
+        "ថ្នាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "‘ការគំរាមកំហែងខ្លាំងសម្រាប់ការគ្រប់គ្រងជំងឺប្រមេះ ប្រភេទថ្នាំ​ ceftriaxone និង cefixime ដែលជាជម្រើសដំបូងនៃការព្យាបាលជំងឺប្រមេះ – ត្រូវបានរកឃើញនៅក្នុង ២២ (៣១%) នៃ៧២​ isoloate ដែលជាសមាមាត្រស្រដៀងគ្នាទៅនឹងអ្វីដែលបានរាយការណ៍ក្នុងឆ្នាំ២០២២(៣៨%) ។",
+      "tokens": [
+        "‘",
+        "ការគំរាមកំហែង",
+        "ខ្លាំង",
+        "សម្រាប់",
+        "ការគ្រប់គ្រង",
+        "ជំងឺ",
+        "ប្រមេះ",
+        " ",
+        "ប្រភេទ",
+        "ថ្នាំ",
+        " ",
+        "ceftriaxone",
+        " ",
+        "និង",
+        " ",
+        "cefixime",
+        " ",
+        "ដែល",
+        "ជា",
+        "ជម្រើស",
+        "ដំបូង",
+        "នៃ",
+        "ការព្យាបាល",
+        "ជំងឺ",
+        "ប្រមេះ",
+        " ",
+        "–",
+        " ",
+        "ត្រូវបាន",
+        "រកឃើញ",
+        "នៅក្នុង",
+        " ",
+        "២២",
+        " ",
+        "(",
+        "៣១%)",
+        " ",
+        "នៃ",
+        "៧២",
+        " ",
+        "isoloate",
+        " ",
+        "ដែល",
+        "ជា",
+        "សមាមាត្រ",
+        "ស្រដៀង",
+        "គ្នា",
+        "ទៅនឹង",
+        "អ្វី",
+        "ដែល",
+        "បាន",
+        "រាយការណ៍",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២២",
+        "(",
+        "៣៨%)",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប៉ុន្តែ៩ isolate(១២,៥%) មាន phenotype XDR ដែលរួមបញ្ចូលគ្នានូវភាពធន់នៃថ្នាំ ceftriaxone និងមានកម្រិតស៊ាំazithromycin ខ្ពស់ ហើយទាំងអស់ស្ថិតនៅក្នុងប្រភេទលំដាប់ដូចគ្នា (ST-16406) ។",
+      "tokens": [
+        "ប៉ុន្តែ",
+        "៩",
+        " ",
+        "isolate(១២,៥%)",
+        " ",
+        "មាន",
+        " ",
+        "phenotype",
+        " ",
+        "XDR",
+        " ",
+        "ដែល",
+        "រួមបញ្ចូល",
+        "គ្នា",
+        "នូវ",
+        "ភាពធន់",
+        "នៃ",
+        "ថ្នាំ",
+        " ",
+        "ceftriaxone",
+        " ",
+        "និង",
+        "មាន",
+        "កម្រិត",
+        "ស៊ាំazithromycin",
+        " ",
+        "ខ្ពស់",
+        " ",
+        "ហើយ",
+        "ទាំងអស់",
+        "ស្ថិត",
+        "នៅក្នុង",
+        "ប្រភេទ",
+        "លំដាប់",
+        "ដូចគ្នា",
+        " ",
+        "(ST-16406)",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នោះគឺកើនឡើងពី ៤% ក្នុងឆ្នាំ២០២២។",
+      "tokens": [
+        "នោះ",
+        "គឺ",
+        "កើនឡើង",
+        "ពី",
+        " ",
+        "៤%",
+        " ",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២២",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លើសពីនេះ ភាគរយនៃisolate ដែលមានភាពស៊ាំខ្ពស់ចំពោះថ្នាំ ciprofloxacin និង penicillin នៅតែមានកម្រិតខ្ពស់ (៨២% ទៅ៩៧%)។",
+      "tokens": [
+        "លើស",
+        "ពី",
+        "នេះ",
+        " ",
+        "ភាគរយ",
+        "នៃ",
+        "isolate",
+        " ",
+        "ដែល",
+        "មាន",
+        "ភាពស៊ាំ",
+        "ខ្ពស់",
+        "ចំពោះ",
+        "ថ្នាំ",
+        " ",
+        "ciprofloxacin",
+        " ",
+        "និង",
+        " ",
+        "penicillin",
+        " ",
+        "នៅតែ",
+        "មាន",
+        "កម្រិត",
+        "ខ្ពស់",
+        " ",
+        "(",
+        "៨២%",
+        " ",
+        "ទៅ",
+        "៩៧",
+        "%)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការវិភាគហ្សែនចំនួន៥៤ isolate ជាមួយថ្នាំ ceftriaxone ក្នុងឆ្នាំ២០២២និង២០២៣ បានរកឃើញថា៥០ មានភាពស៊ាំ (penA-60.001 allele) និង៤ ទៀតមានភាពបំលែងថ្មី។",
+      "tokens": [
+        "ការវិភាគ",
+        "ហ្សែន",
+        "ចំនួន",
+        "៥៤",
+        " ",
+        "isolate",
+        " ",
+        "ជាមួយ",
+        "ថ្នាំ",
+        " ",
+        "ceftriaxone",
+        " ",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២២",
+        "និង",
+        "២០២៣",
+        " ",
+        "បាន",
+        "រកឃើញ",
+        "ថា",
+        "៥០",
+        " ",
+        "មាន",
+        "ភាពស៊ាំ",
+        " ",
+        "(penA-60.",
+        "001",
+        " ",
+        "allele)",
+        " ",
+        "និង",
+        "៤",
+        " ",
+        "ទៀត",
+        "មាន",
+        "ភាព",
+        "បំលែង",
+        "ថ្មី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លើស​ពី​នេះ​ទៅ​ទៀត គំរូចំនួន៨ ​ទៀតមានភាពស៊ាំនឹងថ្នាំ ceftriaxone (FC428)។",
+      "tokens": [
+        "លើស",
+        "ពី",
+        "នេះ",
+        "ទៅ",
+        "ទៀត",
+        " ",
+        "គំរូ",
+        "ចំនួន",
+        "៨",
+        " ",
+        "ទៀត",
+        "មាន",
+        "ភាពស៊ាំ",
+        "នឹង",
+        "ថ្នាំ",
+        " ",
+        "ceftriaxone",
+        " ",
+        "(FC428)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកសិក្សាស្រាវជ្រាវបានសរសេរថា “ទិន្នន័យរបស់យើងផ្តល់នូវភស្តុតាងបន្ថែមទៀតសម្រាប់ការបញ្ជូនបន្តនៃប្រភេទជំងឺប្រមេ ជាមួយនឹង MICs កម្រិតខ្ពស់សម្រាប់ថ្នាំ ceftriaxone និងការកើនឡើងនៃisolateជាមួយនឹង MICs កើនឡើងសម្រាប់ថ្នាំ ceftriaxone និង azithromycin ដែលចង្កោមហ្សែនជាមួយ phenotype XDR N. gonorrhoeae” ។",
+      "tokens": [
+        "អ្នកសិក្សា",
+        "ស្រាវជ្រាវ",
+        "បាន",
+        "សរសេរ",
+        "ថា",
+        " ",
+        "“",
+        "ទិន្នន័យ",
+        "របស់",
+        "យើង",
+        "ផ្តល់",
+        "នូវ",
+        "ភស្តុតាង",
+        "បន្ថែម",
+        "ទៀត",
+        "សម្រាប់",
+        "ការបញ្ជូន",
+        "បន្ត",
+        "នៃ",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "ប្រមេ",
+        " ",
+        "ជាមួយនឹង",
+        " ",
+        "MICs",
+        " ",
+        "កម្រិត",
+        "ខ្ពស់",
+        "សម្រាប់",
+        "ថ្នាំ",
+        " ",
+        "ceftriaxone",
+        " ",
+        "និង",
+        "ការកើនឡើង",
+        "នៃ",
+        "isolate",
+        "ជាមួយនឹង",
+        " ",
+        "MICs",
+        " ",
+        "កើនឡើង",
+        "សម្រាប់",
+        "ថ្នាំ",
+        " ",
+        "ceftriaxone",
+        " ",
+        "និង",
+        " ",
+        "azithromycin",
+        " ",
+        "ដែល",
+        "ចង្កោម",
+        "ហ្សែន",
+        "ជាមួយ",
+        " ",
+        "phenotype",
+        " ",
+        "XDR",
+        " ",
+        "N",
+        ".",
+        " ",
+        "gonorrhoeae”",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "“លើសពីនេះទៀត ប្រភេត MICs ខ្ពស់សម្រាប់ថ្នាំceftriaxone បន្តមានចំពោះphylogenetic ផ្សេងគ្នា ដាច់ដោយឡែកពីក្លូនប្រភេទ FC428 ដោយបញ្ជាក់ពីការព្រួយបារម្ភថាសម្បទាជីវសាស្រ្តមិនត្រូវបានសម្របសម្រួលដោយ allele ហើយជាលទ្ធផលបង្កការគំរាមកំហែងយ៉ាងខ្លាំងសម្រាប់ការគ្រប់គ្រងជំងឺប្រមេះ។",
+      "tokens": [
+        "“",
+        "លើស",
+        "ពី",
+        "នេះ",
+        "ទៀត",
+        " ",
+        "ប្រភេត",
+        " ",
+        "MICs",
+        " ",
+        "ខ្ពស់",
+        "សម្រាប់",
+        "ថ្នាំ",
+        "ceftriaxone",
+        " ",
+        "បន្ត",
+        "មាន",
+        "ចំពោះ",
+        "phylogenetic",
+        " ",
+        "ផ្សេង",
+        "គ្នា",
+        " ",
+        "ដាច់ដោយឡែក",
+        "ពី",
+        "ក្លូន",
+        "ប្រភេទ",
+        " ",
+        "FC428",
+        " ",
+        "ដោយ",
+        "បញ្ជាក់",
+        "ពី",
+        "ការព្រួយបារម្ភ",
+        "ថា",
+        "សម្បទា",
+        "ជីវសាស្រ្ត",
+        "មិន",
+        "ត្រូវបាន",
+        "សម្របសម្រួល",
+        "ដោយ",
+        " ",
+        "allele",
+        " ",
+        "ហើយ",
+        "ជា",
+        "លទ្ធផល",
+        "បង្ក",
+        "ការគំរាមកំហែង",
+        "យ៉ាង",
+        "ខ្លាំង",
+        "សម្រាប់",
+        "ការគ្រប់គ្រង",
+        "ជំងឺ",
+        "ប្រមេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពួកគេបន្ថែមថា ការរកឃើញនេះ រួមផ្សំជាមួយនឹងរបាយការណ៍ថ្មីៗ",
+      "tokens": [
+        "ពួកគេ",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ការរកឃើញ",
+        "នេះ",
+        " ",
+        "រួមផ្សំ",
+        "ជាមួយនឹង",
+        "របាយការណ៍",
+        "ថ្មី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៃការកើនឡើងនូវភាពធន់នឹងថ្នាំ (ceftriaxone) នៅក្នុងប្រទេសចិន ដោយបង្ហាញពីតម្រូវការក្នុងការផ្តល់អាទិភាពដល់ការឃ្លាំមើលភាពធន់នឹងមេរោគ gonococcal នៅទូទាំងតំបន់អាស៊ីប៉ាស៊ីហ្វិក។",
+      "tokens": [
+        "នៃ",
+        "ការកើនឡើង",
+        "នូវ",
+        "ភាពធន់",
+        "នឹង",
+        "ថ្នាំ",
+        " ",
+        "(ceftriaxone)",
+        " ",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "ដោយ",
+        "បង្ហាញ",
+        "ពី",
+        "តម្រូវការ",
+        "ក្នុង",
+        "ការផ្តល់",
+        "អាទិភាព",
+        "ដល់",
+        "ការឃ្លាំមើល",
+        "ភាពធន់",
+        "នឹង",
+        "មេរោគ",
+        " ",
+        "gonococcal",
+        " ",
+        "នៅ",
+        "ទូទាំង",
+        "តំបន់",
+        "អាស៊ី",
+        "ប៉ាស៊ីហ្វិក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកស្រាវជ្រាវបានរាយការណ៍នៅសប្តាហ៍នេះក្នុងកម្មវិធី Open Forum Infectious Diseases (rCDI) ថា ការព្យាបាលដោយជីវសាស្ត្រដែលផ្អែកលើមីក្រូប៊ីយ៉ូតាសម្រាប់ការព្យាបាលការឆ្លងមេរោគ Clostridioidesdifficile (rCDI) ដែលកើតមានជាញឹកញាប់​ នៅតែមានប្រសិទ្ធភាពបន្ទាប់ពីការប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចជាបន្តបន្ទាប់។",
+      "tokens": [
+        "អ្នកស្រាវជ្រាវ",
+        "បាន",
+        "រាយការណ៍",
+        "នៅ",
+        "សប្តាហ៍",
+        "នេះ",
+        "ក្នុង",
+        "កម្មវិធី",
+        " ",
+        "Open",
+        " ",
+        "Forum",
+        " ",
+        "Infectious",
+        " ",
+        "Diseases",
+        " ",
+        "(rCDI)",
+        " ",
+        "ថា",
+        " ",
+        "ការព្យាបាល",
+        "ដោយ",
+        "ជីវសាស្ត្រ",
+        "ដែល",
+        "ផ្អែក",
+        "លើ",
+        "មីក្រូប៊ី",
+        "យ៉ូតា",
+        "សម្រាប់",
+        "ការព្យាបាល",
+        "ការឆ្លង",
+        "មេរោគ",
+        " ",
+        "Clostridioidesdifficile",
+        " ",
+        "(rCDI)",
+        " ",
+        "ដែល",
+        "កើតមាន",
+        "ជាញឹកញាប់",
+        " ",
+        "នៅតែ",
+        "មាន",
+        "ប្រសិទ្ធភាព",
+        "បន្ទាប់ពី",
+        "ការប៉ះពាល់",
+        "នឹង",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ជា",
+        "បន្តបន្ទាប់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅក្នុងការវិភាគក្រោយការសិក្សានៃការសាកល្បងដំណាក់កាលទី២ដោយវាយតម្លៃពីសុវត្ថិភាព ប្រសិទ្ធភាព និងភាពធន់នៃការប្តូរមីក្រូជីវជាតិ Rebyota សម្រាប់ការការពារ rCDI អ្នកស្រាវជ្រាវបានវាយតម្លៃអ្នកជំងឺដែលបានទទួលថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI រហូតដល់ ២ ឆ្នាំបន្ទាប់ពីការគ្រប់គ្រង Rebyota ។",
+      "tokens": [
+        "នៅក្នុង",
+        "ការវិភាគ",
+        "ក្រោយ",
+        "ការសិក្សា",
+        "នៃ",
+        "ការសាកល្បង",
+        "ដំណាក់កាល",
+        "ទី២",
+        "ដោយ",
+        "វាយតម្លៃ",
+        "ពី",
+        "សុវត្ថិភាព",
+        " ",
+        "ប្រសិទ្ធភាព",
+        " ",
+        "និង",
+        "ភាពធន់",
+        "នៃ",
+        "ការប្តូរ",
+        "មីក្រូ",
+        "ជីវជាតិ",
+        " ",
+        "Rebyota",
+        " ",
+        "សម្រាប់",
+        "ការការពារ",
+        " ",
+        "rCDI",
+        " ",
+        "អ្នកស្រាវជ្រាវ",
+        "បាន",
+        "វាយតម្លៃ",
+        "អ្នកជំងឺ",
+        "ដែល",
+        "បាន",
+        "ទទួល",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ដែល",
+        "មិន",
+        "មែន",
+        "ជា",
+        " ",
+        "CDI",
+        " ",
+        "រហូតដល់",
+        " ",
+        "២",
+        " ",
+        "ឆ្នាំ",
+        "បន្ទាប់ពី",
+        "ការគ្រប់គ្រង",
+        " ",
+        "Rebyota",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទោះបីជា Rebyota ត្រូវបានគេរកឃើញថាមានប្រសិទ្ធភាពខ្ពស់ក្នុងការទប់ស្កាត់ rCDI និងត្រូវបានអនុម័តដោយរដ្ឋបាលចំណីអាហារ និងឱសថសហរដ្ឋអាមេរិកក្នុងខែធ្នូ ឆ្នាំ២០២២ ក៏ដោយ អ្នកស្រាវជ្រាវចង់វាយតម្លៃភាពធន់នៃការឆ្លើយតបនៃការព្យាបាល ជាពិសេសចំពោះអ្នកជំងឺដែលបានប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចជាបន្តបន្ទាប់ ដែលអាចរំខានដល់ក្រុម microbiome និងបង្កើនហានិភ័យនៃ rCDI ។",
+      "tokens": [
+        "ទោះបីជា",
+        " ",
+        "Rebyota",
+        " ",
+        "ត្រូវបាន",
+        "គេ",
+        "រកឃើញ",
+        "ថា",
+        "មាន",
+        "ប្រសិទ្ធភាព",
+        "ខ្ពស់",
+        "ក្នុង",
+        "ការទប់ស្កាត់",
+        " ",
+        "rCDI",
+        " ",
+        "និង",
+        "ត្រូវបាន",
+        "អនុម័ត",
+        "ដោយ",
+        "រដ្ឋបាល",
+        "ចំណីអាហារ",
+        " ",
+        "និង",
+        "ឱសថ",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "ក្នុង",
+        "ខែធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២២",
+        " ",
+        "ក៏ដោយ",
+        " ",
+        "អ្នកស្រាវជ្រាវ",
+        "ចង់",
+        "វាយតម្លៃ",
+        "ភាពធន់",
+        "នៃ",
+        "ការឆ្លើយតប",
+        "នៃ",
+        "ការព្យាបាល",
+        " ",
+        "ជាពិសេស",
+        "ចំពោះ",
+        "អ្នកជំងឺ",
+        "ដែល",
+        "បាន",
+        "ប៉ះពាល់",
+        "នឹង",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ជា",
+        "បន្តបន្ទាប់",
+        " ",
+        "ដែល",
+        "អាច",
+        "រំខាន",
+        "ដល់",
+        "ក្រុម",
+        " ",
+        "microbiome",
+        " ",
+        "និង",
+        "បង្កើន",
+        "ហានិភ័យ",
+        "នៃ",
+        " ",
+        "rCDI",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពួកគេបានពិនិត្យមើលជាពិសេសទៅលើថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI ពីព្រោះការកើតឡើងម្តងទៀតនៃ CDI នឹងត្រូវការការព្យាបាលដោយថ្នាំអង់ទីប៊ីយោទិច។",
+      "tokens": [
+        "ពួកគេ",
+        "បាន",
+        "ពិនិត្យមើល",
+        "ជាពិសេស",
+        "ទៅ",
+        "លើ",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ដែល",
+        "មិន",
+        "មែន",
+        "ជា",
+        " ",
+        "CDI",
+        " ",
+        "ពីព្រោះ",
+        "ការកើតឡើង",
+        "ម្តង",
+        "ទៀត",
+        "នៃ",
+        " ",
+        "CDI",
+        " ",
+        "នឹង",
+        "ត្រូវការ",
+        "ការព្យាបាល",
+        "ដោយ",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការឆ្លើយតបនៃការព្យាបាលត្រូវបានកំណត់ថាជាអវត្តមាននៃជំងឺរាគរូស CDI ដែលត្រូវការការព្យាបាលម្តងទៀតនៅពេលវេលានៃការវាយតម្លៃចុងក្រោយ (៨សប្តាហ៍, ៦ខែ,១ឆ្នាំ ឬ ២ឆ្នាំ) បន្ទាប់ពីការគ្រប់គ្រង Rebyota។",
+      "tokens": [
+        "ការឆ្លើយតប",
+        "នៃ",
+        "ការព្យាបាល",
+        "ត្រូវបាន",
+        "កំណត់",
+        "ថា",
+        "ជា",
+        "អវត្តមាន",
+        "នៃ",
+        "ជំងឺ",
+        "រាគរូស",
+        " ",
+        "CDI",
+        " ",
+        "ដែល",
+        "ត្រូវការ",
+        "ការព្យាបាល",
+        "ម្តង",
+        "ទៀត",
+        "នៅពេលវេលា",
+        "នៃ",
+        "ការវាយតម្លៃ",
+        "ចុងក្រោយ",
+        " ",
+        "(",
+        "៨សប្តាហ៍",
+        ",",
+        " ",
+        "៦ខែ,១ឆ្នាំ",
+        " ",
+        "ឬ",
+        " ",
+        "២ឆ្នាំ",
+        ")",
+        " ",
+        "បន្ទាប់ពី",
+        "ការគ្រប់គ្រង",
+        " ",
+        "Rebyota",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការឆ្លើយតបយូរអង្វែង ក្នុងចំណោមអ្នកចូលរួម ១៤៩ នាក់ ក្នុងការសាកល្បង មាន៤៣នាក់បានទទួលថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI បន្ទាប់ពីការគ្រប់គ្រង Rebyota ក្នុងរយៈពេល ២ឆ្នាំ។",
+      "tokens": [
+        "ការឆ្លើយតប",
+        "យូរអង្វែង",
+        " ",
+        "ក្នុង",
+        "ចំណោម",
+        "អ្នកចូលរួម",
+        " ",
+        "១៤៩",
+        " ",
+        "នាក់",
+        " ",
+        "ក្នុង",
+        "ការសាកល្បង",
+        " ",
+        "មាន",
+        "៤៣",
+        "នាក់",
+        "បាន",
+        "ទទួល",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ដែល",
+        "មិន",
+        "មែន",
+        "ជា",
+        " ",
+        "CDI",
+        " ",
+        "បន្ទាប់ពី",
+        "ការគ្រប់គ្រង",
+        " ",
+        "Rebyota",
+        " ",
+        "ក្នុង",
+        "រយៈពេល",
+        " ",
+        "២ឆ្នាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅទូទាំងចំណុចពេលវេលាដែលអាចវាយតម្លៃបានទាំងអស់ ៣៧នាក់ ក្នុងចំណោម ៤៣នាក់ (៨៦%) មានការឆ្លើយតបនឹងការព្យាបាលដោយមិនគិតពីពេលដែលការប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចដែលមិនមែនជា CDI បានកើតឡើងជាមួយនឹងអត្រាការឆ្លើយតបនៃការព្យាបាលចាប់ពី ៨៣% ទៅ ៩៦% នៅចំណុចពេលវេលាផ្សេងៗ",
+      "tokens": [
+        "នៅ",
+        "ទូទាំង",
+        "ចំណុច",
+        "ពេលវេលា",
+        "ដែល",
+        "អាច",
+        "វាយតម្លៃ",
+        "បាន",
+        "ទាំងអស់",
+        " ",
+        "៣៧នាក់",
+        " ",
+        "ក្នុង",
+        "ចំណោម",
+        " ",
+        "៤៣",
+        "នាក់",
+        " ",
+        "(",
+        "៨៦%)",
+        " ",
+        "មាន",
+        "ការឆ្លើយតប",
+        "នឹង",
+        "ការព្យាបាល",
+        "ដោយ",
+        "មិន",
+        "គិត",
+        "ពី",
+        "ពេល",
+        "ដែល",
+        "ការប៉ះពាល់",
+        "នឹង",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ដែល",
+        "មិន",
+        "មែន",
+        "ជា",
+        " ",
+        "CDI",
+        " ",
+        "បាន",
+        "កើតឡើង",
+        "ជាមួយនឹង",
+        "អត្រា",
+        "ការឆ្លើយតប",
+        "នៃ",
+        "ការព្យាបាល",
+        "ចាប់ពី",
+        " ",
+        "៨៣",
+        "%",
+        " ",
+        "ទៅ",
+        " ",
+        "៩៦",
+        "%",
+        " ",
+        "នៅ",
+        "ចំណុច",
+        "ពេលវេលា",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "។",
+      "tokens": [
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងចំណោមអ្នកចូលរួមដែលមានការឆ្លើយតបនឹងការព្យាបាល ភាពជោគជ័យត្រូវបានទ្រទ្រង់សម្រាប់រយៈពេលជាមធ្យម ៤៧០ថ្ងៃ ចាប់ពីការប្រើប្រាស់ថ្នាំអង់ទីប៊ីយោទិចដំបូងដែលមិនមែនជា CDI ។",
+      "tokens": [
+        "ក្នុង",
+        "ចំណោម",
+        "អ្នកចូលរួម",
+        "ដែល",
+        "មាន",
+        "ការឆ្លើយតប",
+        "នឹង",
+        "ការព្យាបាល",
+        " ",
+        "ភាពជោគជ័យ",
+        "ត្រូវបាន",
+        "ទ្រទ្រង់",
+        "សម្រាប់",
+        "រយៈពេល",
+        "ជា",
+        "មធ្យម",
+        " ",
+        "៤៧០",
+        "ថ្ងៃ",
+        " ",
+        "ចាប់ពី",
+        "ការប្រើប្រាស់",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ដំបូង",
+        "ដែល",
+        "មិន",
+        "មែន",
+        "ជា",
+        " ",
+        "CDI",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងចំណោមអ្នកចូលរួម ៦ នាក់ ដែលមានបទពិសោធន៍ rCDI មាន៥នាក់បានទទួលថ្នាំអង់ទីប៊ីយោទិចដែលមានហានិភ័យខ្ពស់។",
+      "tokens": [
+        "ក្នុង",
+        "ចំណោម",
+        "អ្នកចូលរួម",
+        " ",
+        "៦",
+        " ",
+        "នាក់",
+        " ",
+        "ដែល",
+        "មាន",
+        "បទពិសោធន៍",
+        " ",
+        "rCDI",
+        " ",
+        "មាន",
+        "៥នាក់",
+        "បាន",
+        "ទទួល",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ដែល",
+        "មាន",
+        "ហានិភ័យ",
+        "ខ្ពស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទោះបីជាការសិក្សាត្រូវបានកំណត់ដោយការខ្វះខាតក្រុមត្រួតពិនិត្យ និងកត្តាផ្សេងទៀតក៏ដោយ អ្នកស្រាវជ្រាវបាននិយាយថា ការស្រាវជ្រាវផ្តល់នូវភស្តុតាងដែលថា Reboyota ផ្តល់នូវការការពារយូរអង្វែងបន្ទាប់ពីការប៉ះពាល់នឹងថ្នាំអង់ទីប៊ីយោទិចនៅក្នុងចំនួនប្រជាជនក្នុងពិភពពិត។",
+      "tokens": [
+        "ទោះបីជា",
+        "ការសិក្សា",
+        "ត្រូវបាន",
+        "កំណត់",
+        "ដោយ",
+        "ការខ្វះខាត",
+        "ក្រុម",
+        "ត្រួតពិនិត្យ",
+        " ",
+        "និង",
+        "កត្តា",
+        "ផ្សេង",
+        "ទៀត",
+        "ក៏ដោយ",
+        " ",
+        "អ្នកស្រាវជ្រាវ",
+        "បាន",
+        "និយាយ",
+        "ថា",
+        " ",
+        "ការស្រាវជ្រាវ",
+        "ផ្តល់",
+        "នូវ",
+        "ភស្តុតាង",
+        "ដែល",
+        "ថា",
+        " ",
+        "Reboyota",
+        " ",
+        "ផ្តល់",
+        "នូវ",
+        "ការ",
+        "ការពារ",
+        "យូរអង្វែង",
+        "បន្ទាប់ពី",
+        "ការប៉ះពាល់",
+        "នឹង",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "នៅក្នុង",
+        "ចំនួន",
+        "ប្រជាជន",
+        "ក្នុង",
+        "ពិភព",
+        "ពិត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពួកគេបានសរសេរថា “ដោយមិនគិតពីកត្តាកំណត់នៃការពិនិត្យនេះ ការរកឃើញទាំងនេះបង្ហាញថា RBL [Rebyota] អាចបំពេញបន្ថែមនូវអតិសុខុមប្រាណពោះវៀនដល់កម្រិតដែលផ្តល់ការការពារប្រឆាំងនឹងការឆ្លងមេរោគ Clostridioides difficile (rCDI) សម្រាប់អ្នកជំងឺជាច្រើនសូម្បីតែបន្ទាប់ពីការប្រើថ្នាំអង់ទីប៊ីយោទិចជាបន្តបន្ទាប់ដែលមិនទាក់ទងនឹង CDI ក៏ដោយ”។",
+      "tokens": [
+        "ពួកគេ",
+        "បាន",
+        "សរសេរ",
+        "ថា",
+        " ",
+        "“",
+        "ដោយ",
+        "មិន",
+        "គិត",
+        "ពី",
+        "កត្តា",
+        "កំណត់",
+        "នៃ",
+        "ការពិនិត្យ",
+        "នេះ",
+        " ",
+        "ការរកឃើញ",
+        "ទាំងនេះ",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "RBL",
+        " ",
+        "[Rebyota]",
+        " ",
+        "អាច",
+        "បំពេញ",
+        "បន្ថែម",
+        "នូវ",
+        "អតិសុខុមប្រាណ",
+        "ពោះវៀន",
+        "ដល់",
+        "កម្រិត",
+        "ដែល",
+        "ផ្តល់",
+        "ការការពារ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ការឆ្លង",
+        "មេរោគ",
+        " ",
+        "Clostridioides",
+        " ",
+        "difficile",
+        " ",
+        "(rCDI)",
+        " ",
+        "សម្រាប់",
+        "អ្នកជំងឺ",
+        "ជាច្រើន",
+        "សូម្បីតែ",
+        "បន្ទាប់ពី",
+        "ការប្រើ",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        "ជា",
+        "បន្តបន្ទាប់",
+        "ដែល",
+        "មិន",
+        "ទាក់ទង",
+        "នឹង",
+        " ",
+        "CDI",
+        " ",
+        "ក៏ដោយ",
+        "”",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

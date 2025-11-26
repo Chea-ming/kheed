@@ -1,0 +1,1 @@
+{"B-Date": 0, "B-Disease": 1, "B-HumanCount": 2, "B-Location": 3, "B-Medication": 4, "B-Organization": 5, "B-Pathogen": 6, "B-Symptom": 7, "I-Date": 8, "I-Disease": 9, "I-HumanCount": 10, "I-Location": 11, "I-Medication": 12, "I-Organization": 13, "I-Pathogen": 14, "I-Symptom": 15, "O": 16}

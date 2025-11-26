@@ -1,0 +1,5130 @@
+{
+  "id": 32200,
+  "annotations": [
+    {
+      "id": 3674,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 4181,
+            "end": 4197,
+            "text": "មន្ទីរពេទ្យ ឯកជន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1f08ef31-5733-4a3c-a8a3-4876ea803fa9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2325,
+            "end": 2341,
+            "text": "​ជំងឺ​កូ​វីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "OMoXolHfu-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 856,
+            "end": 871,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "52e80e67-b2ec-40ab-aba0-82d0528f6639",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1011,
+            "end": 1026,
+            "text": "ខេត្ត ចន្ទ បុរី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "afce6f07-45a7-4b29-ab94-f1689d187e5f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3465,
+            "end": 3480,
+            "text": "ខេត្ត ចន្ទ បុរី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "31035a5e-d42f-4737-851f-b7f05e6c8565",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 993,
+            "end": 1006,
+            "text": "ខេត្ត ស្រះកែវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2e272927-c705-4f77-a76c-a4bbb3b72914",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1058,
+            "end": 1069,
+            "text": "មេរោគ អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "4d584224-33c8-4207-b912-498a65dd95e1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1209,
+            "end": 1220,
+            "text": "មេរោគ អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "c647f177-076e-4b47-90c7-092e42a68f98",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1533,
+            "end": 1544,
+            "text": "មេរោគ អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "b4be6082-ea70-4633-a872-1c0fe10503ef",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1898,
+            "end": 1909,
+            "text": "មេរោគ អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "d46ee584-1b0a-4647-86f8-30d2c3dbcc19",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2406,
+            "end": 2417,
+            "text": "មេរោគ អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "2876d923-edd5-45b2-b82e-ffe23bd0094d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2552,
+            "end": 2563,
+            "text": "មេរោគ អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "17a778ae-6f50-4a14-bab2-b4672bd672a7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2392,
+            "end": 2403,
+            "text": "​ជំងឺ​អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "dkZ7ElPqmj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1074,
+            "end": 1084,
+            "text": "ជំងឺ អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "19174401-d756-4a6c-a79b-821000f23479",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2251,
+            "end": 2261,
+            "text": "ជំង​ឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "LGc7nXHfrL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 140,
+            "end": 149,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "51b18bbb-74e1-4d7c-8236-7dbf8478140b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 744,
+            "end": 753,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3a430925-cdaa-47fc-b316-eff734a03e40",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 818,
+            "end": 827,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c523436a-eb06-4b2e-a183-e0cb67643558",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 938,
+            "end": 947,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7c25ff88-ef9d-46b8-a245-b64b5a34c9e6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1239,
+            "end": 1248,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "66b2cffe-5620-402f-8c0b-3cad418b2d26",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1865,
+            "end": 1874,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e21cbf03-cab2-4740-b914-8e68762022e4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3113,
+            "end": 3122,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "983ad034-b6e1-4fac-9363-17ecb1203168",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3383,
+            "end": 3392,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "107a0584-9f69-4227-87f7-9da06fea80ee",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3721,
+            "end": 3730,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "10c7b648-84bb-4aaa-8156-5ffcbc005412",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4028,
+            "end": 4037,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a942435f-fc24-4e2e-9eea-3e45e25f05c9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4357,
+            "end": 4366,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "634a448a-4e01-4e0b-999c-73368e2255bc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2178,
+            "end": 2186,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5dcdb96f-5c05-49d8-ae87-aa849e3f0de0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2229,
+            "end": 2237,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f64530f2-3ebf-426c-8d50-81c00a9f2e62",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2265,
+            "end": 2273,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1a722c57-2cf1-432c-bde6-cdbf216a9683",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3799,
+            "end": 3807,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2e2cfc44-255d-4e14-906e-ef1c293cbcd1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 7,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4627cc71-5872-49d7-94c3-1b38624ca837",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 387,
+            "end": 394,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2fe26c65-c206-48a2-87c3-07910fd366e9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1112,
+            "end": 1119,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6b88c530-f0df-4b01-b81d-37af1c3430d4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1782,
+            "end": 1789,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d0346ec8-0438-4d9e-9ca0-101467f4215c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3042,
+            "end": 3049,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c4303fab-3412-410b-b0e9-56680213fda8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3591,
+            "end": 3598,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "55d1394e-4a0a-4f5f-95c1-43177c07005a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3909,
+            "end": 3916,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9c9583ec-6531-4690-b1c2-91d35f8c06e4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 17,
+            "end": 19,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ceb2ce0b-efb2-40b5-bd44-1ddba6abca49",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 404,
+            "end": 406,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d0581a8c-28ff-49db-9d47-0cd90d15d018",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 532,
+            "end": 534,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "47a74fc2-50ab-4394-8ed2-99d2f510dc0e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1120,
+            "end": 1122,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "be4c619b-312f-4118-a60e-0532d20110c9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1790,
+            "end": 1792,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0e919217-8c51-4960-b1c6-8c19bf14da74",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3050,
+            "end": 3052,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a31e8495-d806-4241-a9dd-25c3c867d259",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3544,
+            "end": 3554,
+            "text": "​ប្រទេស​ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4d353155-771f-4dd5-9b6b-3954f0f3fc3d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 3588,
+            "end": 3590,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "86c288a7-4abf-4dea-9a84-44f001cdf6d6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3882,
+            "end": 3884,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cd9b2e1b-ef9a-4965-ba9a-61e17ae65738",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4429,
+            "end": 4431,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d5ba81d8-8246-408c-8005-66b48c39a17d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 987,
+            "end": 989,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3ca01800-ea11-42d9-b77f-46767ab96705",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "ac82501e-e7bd-4ae1-a524-20a45ab97063",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 93,
+            "end": 102,
+            "text": "ប្រទេស​ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "S7Zh8cAV9y",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 183,
+            "end": 192,
+            "text": "ប្រទេស​ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "SbcEO5Vgqv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 233,
+            "end": 244,
+            "text": "មេរោគ​អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "AlcaBe4y6m",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 303,
+            "end": 339,
+            "text": "អាជ្ញាធរ​ជាតិ​ប្រយុទ្ធ​នឹង​ជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "qdCKg9uC3F",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 341,
+            "end": 344,
+            "text": "NAA",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "hPaulWJkg1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1698,
+            "end": 1712,
+            "text": "​អង្គការ KHANA",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "U4Q8-_agxB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2711,
+            "end": 2723,
+            "text": "មេរោគ​អេដស៍​",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "PIeGKLZ51m",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4087,
+            "end": 4098,
+            "text": "មេរោគ​អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "7WqYJ7mrQf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3949,
+            "end": 3961,
+            "text": "មេរោគ​អេដស៍​",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "ndPLSri1T2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2849,
+            "end": 2860,
+            "text": "មេរោគ​អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "N8SQSDi6uT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3969,
+            "end": 3979,
+            "text": "៧៦ ០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "74JjQrdw-4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4106,
+            "end": 4115,
+            "text": "៨ ០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "bRaaVnk36j",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4048,
+            "end": 4058,
+            "text": "៦៨ ០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "FfSLomvhwJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4538,
+            "end": 4550,
+            "text": "៥០៨ ៦៤៦ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "BnvVzERlzO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4518,
+            "end": 4532,
+            "text": "១ ២៦២ ១៧៥ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "y_WC05_oXq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3561,
+            "end": 3573,
+            "text": "ថ្ងៃទី១១តុលា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "JXWd8bqIZB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "1c4d1aeb-4a96-4191-9ef3-a4e3f592426a",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2218,
+            "end": 2224,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.979977Z"
+        },
+        {
+          "id": "53ee06bc-80fe-4185-a994-de497abb99c4",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2532,
+            "end": 2538,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.979983Z"
+        },
+        {
+          "id": "085d198d-8cbf-41f9-9611-2594253f3c09",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 979,
+            "end": 986,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.980044Z"
+        },
+        {
+          "id": "ccf118bf-35a6-4c25-a9d2-a0ef098952aa",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 560,
+            "end": 571,
+            "text": "​ជំងឺ​អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "dc9cc06d-645a-440e-9d91-701dfa405e6d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 4509,
+            "end": 4511,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "496a2b7b-938a-44d1-9119-1a5c499a17b4",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2804,
+            "end": 2815,
+            "text": "មេរោគ​អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.323091Z",
+      "updated_at": "2025-07-10T07:59:04.822114Z",
+      "draft_created_at": null,
+      "lead_time": 139.001,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "36ff74d9-8a7a-4a4f-b7db-9ff57ad80f70",
+      "import_id": 1596,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32200,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "e20d317a-b799-46c0-b479-5ef14a534098",
+    "title": "កម្ពុជា ថៃ គ្រោង​ពង្រីក​កិច្ចសហប្រតិបត្តិការ​ស​ម្រាប់ ព​លករ​ខ្មែរ​អាចធ្វើ​តេស្ដ និង​ព្យាបាល​ជំងឺអេដស៍",
+    "content": "កម្ពុជា និង​ភាគី​ថៃ គ្រោង​ពង្រីក​កិច្ចសហប្រតិបត្តិការ​ស​ម្រា​ប់ព​លករ​ខ្មែរ​បម្រើ​ការងារ​ក្នុងប្រទេស​ថៃ អាចមាន​លទ្ធភាព​ធ្វើតេស្ដ និង​ព្យាបាល​ជំងឺអេដស៍​នៅតាម​មន្ទីរពេទ្យ​ពាក់ព័ន្ធ​ក្នុងប្រទេស​ថៃ ដើម្បី​កាត់បន្ថយ​ការកើនឡើង​នៃ​អ្នក​ឆ្លង​មេរោគ​អេដស៍​ក្នុងប្រទេស​ទាំងពីរ។ លោក ឈឹម ឃិន​ដា​រ៉េត អគ្គលេខាធិការ នៃ​អាជ្ញាធរ​ជាតិ​ប្រយុទ្ធ​នឹង​ជំងឺអេដស៍ (NAA) បានឱ្យដឹងថា នាពេល​ខាង​មុខ​អ្នក​បច្ចេកទេស​កម្ពុជា និង​ភាគី​ថៃ នឹង​ពិភាក្សា​ជាមួយគ្នា​លម្អិត ដើម្បី​អាច​នឹង​ចុះ​អនុស្សរណៈ​យោគយល់​ក្នុង​ការ​ផ្ដល់​លទ្ធភាព​សម្រាប់​ពលករ​ខ្មែរ​បម្រើ​ការងារ​នៅ​ថៃ អាចធ្វើ​តេស្ត និង​ព្យាបាល​ជំងឺ​អេដស៍​នៅ​មន្ទីរពេទ្យ​ណា​មួយ​បាន​ប្រកប​ដោយ​គុណភាព និង​ប្រសិទ្ធភាព។ លោក​បន្តថា សម្រាប់​គម្រោង​ខាងលើនេះ ធ្វើឡើង​បន្ទាប់​ពី​ទេសរដ្ឋមន្ត្រី អៀង មូលី ប្រធាន​អាជ្ញាធរ​ជាតិ​ប្រយុទ្ធ​នឹង​ជំងឺអេដស៍ កាលពីថ្មីៗនេះ​បាន​ដឹក​នាំ​ប្រតិភូ​នៃ​អាជ្ញាធរ​ជាតិ​ប្រយុទ្ធ​នឹង​ជំងឺអេដស៍ ទីស្ដីការគណៈរដ្ឋមន្ត្រី និង​ក្រសួងសុខាភិបាល ចុះ​ទស្សនកិច្ច​សិក្សា​នៅ​មន្ទីរពេទ្យ​ផ្តល់​សេវា​ថែទាំ និង​ព្យាបាល​ជំងឺអេដស៍ នៅ​តាម​ខេត្ត​ជាប់​ជាប់​ព្រំដែន​កម្ពុជា-ថៃ គឺ​ខេត្ត​ស្រះកែវ និង​ខេត្ត​ចន្ទ​បុរី ដើម្បី​សិក្សា​ការងារ​ទប់ស្កាត់​មេរោគ​អេដស៍ និង​ជំងឺ​អេដស៍ ជាពិសេស​ខេត្ត​ជាប់​ព្រំដែន​កម្ពុជា-ថៃ។ លោក​បញ្ជាក់ថា ការស្វែងរក​យន្តការ​ទ្វេភាគី​នេះ ក្នុង​គោល​បំណង​ផ្តល់​សេវា​ធ្វើតេស្ត​រក​មេរោគ​អេដស៍ ថែទាំ និង​ព្យាបាល​ជំងឺអេដស៍​ដល់​ពលករ​ខ្មែរ ដូច្នេះ​បន្ទាប់ពី​ដំណើរ​ទស្សនកិច្ច​នឹងមាន​ក្រុមការងារ​បច្ចេកទេស​ទៅ​ពិភាក្សា​លម្អិត​បន្ថែម​អំពី​របៀប​របប ដែល​អាច​ឈាន​ទៅ​ចុះ ​MOU នាពេលខាងមុខ។ លោក ឈឹម ឃិន​ដា​រ៉េត បន្ថែមថា៖ «គិត​រហូតមក​ដល​់​ពេល​នេះ យើង​មិនទាន់មាន​ព័ត៌មាន​ច្បាស់លាស់ និង​ផ្លូវ​ការ​ពី​ចំនួន​ពលករ​ខ្មែរ​ផ្ទុកមេរោគ​អេដស៍ ដែល​កំពុងធ្វើការ​ក្នុងប្រទេស​នៅឡើយ ហើយ​ករណីនេះ ក៏​ជា​កម្មវត្ថុ​មួយ​នៃ​ដំណើរ​ទស្សនកិច្ច​របស់​ប្រតិភូ​អន្តរក្រសួង​ផងដែរ»។ លោក ជួប សុខ​ចំរើន នាយក​ប្រតិបត្តិ​អង្គការ KHANA ប្រាប់​ខ្មែរ​ថា​ម​ស៍ កាលពី​ម្សិលមិញ​ថា ចំពោះ​កិច្ច​សហប្រតិបត្តិ​រវាង​កម្ពុជា-ថៃ គឺជា​សកម្ម​ភាពល្អ​បំផុត ដើម្បី​សម្រួល​ឱ្យ​អ្នក​ដែលមាន​ឥរិយាបថ​ប្រឈម​នឹង​ជំងឺអេដស៍ ស្វែងរក​ការ​ធ្វើ​តេស្ត​មេរោគ​អេដស៍ និង​បានដឹង​លទ្ធផល​ទាន​់ពេល ហើយ​អាច ប្រកាន់ខ្ជាប់​នូវ​វិធានការណ៍​បង្ការ ជាពិសេស​អាច​ស្វែងរក​ការព្យាបាល​បង្ការ​រួមមាន សេវា​ប្រេ​ព (PrEP) នៅ​កន្លែង​ដែល​គេ​កំពុងធ្វើការ ឬ​ស្នាក់នៅ។ លោក​បន្ថែមថា ការរស់នៅ​របស់​ពល​ករ​ខ្មែរ ដែល​មាន​លក្ខណៈ​រស់នៅ​ជុំគ្នា​អាច​ប្រឈម​នឹង​ការ​ឆ្លង​ជំងឺឆ្លង​មួយ​ចំនួន ប្រសិន​មាន​សមាជិក​ណា​ម្នាក់​មាន​ជំងឺឆ្លង​រួចហើយ​ដូចជា ជំង​ឺរបេង និង​ជំងឺឆ្លង​ដទៃ​ផ្សេងទៀត​ ដែល​កើត​ឡើង​តាម​ផ្លូវ​ដង្ហើម​រាប់ទាំង​ជំងឺ​កូ​វីដ-១៩ ជាដើម។ លោក ជួប សុខ​ចំរើន បញ្ជាក់ថា សម្រាប់​ការ​ឆ្លង​ជំងឺ​អេដស៍ ឬ​មេរោគ​អេដស៍ ដល់​ពលករ​ខ្មែរ​អាស្រ័យ​លើ​ឥរិយាបទ និង​ទង្វើ​ប្រព្រឹត្ត​របស់​ពួក​គេ​ដូចជា​រួមភេទ​មិន​ប្រើ​ស្រោម​អនាម័យ ជាមួយ​អ្នកណាម្នាក់​ដែលមាន​ផ្ទុក​មេរោគ​អេដស៍ ឬ​ចាក់​ថ្នាំញៀន​ដោយ​ប្រើ​ម្ជុល​សឺ​រាំង​មិន​ស្អាត និង​មិន​បាន​ស្ងោរ​រំងាប់​មេរោគ​ជាដើម។ នាយក​ប្រតិបត្តិ​បន្ថែមថា មិនមែន​ពលករ​ខ្មែរ សុទ្ធតែ​អាច​ឆ្លង​មេរោគ​អេដស៍​នោះទេ។ ការឆ្លង និង​មិន​ឆ្លង គឺ​អាស្រ័យ​លើ​ការ​ប្រព្រឹត្ត​របស់​បុគ្គល និង​ការឆ្លង​មេរោគ​អេដស៍​ដែល​កើត​ឡើង​ពី​ម្តាយ​ដែលមាន​ផ្ទុកមេរោគ​អេដស៍​ទៅ​កូន​ជាដើម ប្រសិន​បើ​ម្តាយ​មិន​ទទួល​បាន​វិធានការណ៍ និង​មធ្យោបាយ​បង្ការ​ការ​ឆ្លង​ពី​ម្តាយ​ទៅ​កូន (PMTC<Prevention Mother To Child Transmission)។ លោក​បន្ថែមថា៖ «គម្រោង​ចុះ MoU រវាង​កម្ពុជា-ថៃ អាចមាន​ប្រសិទ្ធភាព ឬ​គ្មាន​ប្រសិទ្ធភាព​ចំពោះ​ការ​កាត់​បន្ថយ​ជំងឺអេដស៍ មិន​អាស្រ័យ​លើ MoU នោះទេ គឺ​វា​អាស្រ័យទៅលើ​ការប្រតិបត្តិ និង​សកម្មភាព​អនុវត្ត​របស់​ភាគី​ដែល​ចុះហត្ថលេខា MoU ក៏ប៉ុន្តែ MoU នឹង​ជួយ​សម្រួល​ឱ្យមាន​ទំនាក់ទំនង​កាន់តែ​ទ្វេ​ឡើង​រវាង​ភាគី​ទាំង​ពីរ ហើយនឹង​ផ្តល់​លទ្ធផល​នូវ​ការបង្កើន​ទទួលបាន​សេវា​សុខភាព សេវា​ទាក់ទង​នឹង​ជំងឺអេដស៍​សម្រាប់​អ្នក​ចំណាក​ស្រុក ឬ​ពលករ​ខ្មែរ»។ លោក Monsit Paisarntanawat អភិបាលខេត្ត​ចន្ទ​បុរី ក្នុង​ជំនួប​ពិភាក្សា​ការងារ​ជាមួយ​ទេសរដ្ឋមន្ត្រី អៀង មូលី ក្នុង​ប្រទេស​ថៃ កាលពី​ថ្ងៃទី១១តុលា បាន​បញ្ជាក់ថា ថៃ-កម្ពុជា ត្រូវការ​ពង្រឹង​និង​អភិវឌ្ឍ​វិស័យ​សុខាភិបាល​ទ្វេភាគី​បន្ថែម​ទៀត​ឱ្យ​កាន់តែ​ប្រសើរ ដើម្បី​មានលទ្ធភាព​អាចជួយ​ដោះស្រាយ​បញ្ហា​ជំងឺអេដស៍​ឆ្លងដែន។ លោក​ថា៖ «យើង​នឹង​រៀបចំ​គោលការណ៍​ណែនាំ​សុខភាព និង​គ្រប់គ្រង​ជំងឺឆ្លង​ក្នុងចំណោម​ពលករ​ខ្មែរ​ផងដែរ»។ លោក​ទេសរដ្ឋមន្ត្រី អៀង មូលី បាន​ប្រាប់​ភាគី​ថៃ​ឱ្យដឹងថា បច្ចុប្បន្ន​នៅ​កម្ពុជា​តាម​ការប៉ាន់ស្មាន​មាន​អ្នក​ផ្ទុកមេរោគ​អេដស៍​ប្រមាណ ​៧៦ ០០០នាក់។ ក្នុងចំណោម​នោះ អ្នក​មក​ទទួល​សេវា​ថែទាំ​ព្យាបាល​ជំងឺអេដស៍​មាន​ចំនួន ៦៨ ០០០នាក់។ លោក​បន្ថែមថា មាន​អ្នក​ផ្ទុកមេរោគ​អេដស៍​ប្រមាណ ៨ ០០០នាក់ បាត់​មុខ​មិន​មក​ទទួល​សេវា​ក្នុង​ប្រព័ន្ធ ដែល​អាច​សំងំ​ព្យាបាល​នៅ​មន្ទីរពេទ្យ​ឯកជន ឬ​ជា​ជន​ចំណាកស្រុក។ ទេសរដ្ឋមន្ត្រី​បញ្ជាក់ថា ក្នុងជំនួប​ពិភាក្សា​ការងារ​នេះ ដើម្បី​ស្វែងយល់​អំពី​ការបើកផ្លូវ​ទៅ​រក​កិច្ចសហការ​ក្នុងការ​គ្រប់គ្រង​ការរីក​រាលដាល​ជំងឺអេដស៍​ក្នុង​ចំណោម​ពលករ​ខ្មែរ​ដែល​ឆ្លងដែន និង​កំពុងធ្វើការ​នៅ​ប្រទេស​ថៃ។ គួររម្លឹកថា បច្ចុប្បន្ន​មាន​ពលករ​ខ្មែរ​កំពុងស្នាក់នៅ និង​ធ្វើ​ការ​នៅ​ប្រទេស​ថៃ​ចំនួន ១ ២៦២ ១៧៥ នាក់ ស្រី ៥០៨ ៦៤៦ នាក់៕",
+    "datetime": "2024-10-18T07:00:00+07:00",
+    "domain": "khmertimeskh.com",
+    "url": "https://www.khmertimeskh.com/501575810/%E1%9E%80%E1%9E%98%E1%9E%96%E1%9E%87-%E1%9E%90-%E1%9E%82%E1%9E%9A%E1%9E%84%E1%9E%96%E1%9E%84%E1%9E%9A%E1%9E%80/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.943766Z",
+  "updated_at": "2025-07-10T07:59:04.822114Z",
+  "inner_id": 144,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "កម្ពុជា និង​ភាគី​ថៃ គ្រោង​ពង្រីក​កិច្ចសហប្រតិបត្តិការ​ស​ម្រា​ប់ព​លករ​ខ្មែរ​បម្រើ​ការងារ​ក្នុងប្រទេស​ថៃ អាចមាន​លទ្ធភាព​ធ្វើតេស្ដ និង​ព្យាបាល​ជំងឺអេដស៍​នៅតាម​មន្ទីរពេទ្យ​ពាក់ព័ន្ធ​ក្នុងប្រទេស​ថៃ ដើម្បី​កាត់បន្ថយ​ការកើនឡើង​នៃ​អ្នក​ឆ្លង​មេរោគ​អេដស៍​ក្នុងប្រទេស​ទាំងពីរ។",
+      "tokens": [
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ភាគី",
+        "ថៃ",
+        " ",
+        "គ្រោង",
+        "ពង្រីក",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "សម្រាប់",
+        "ពលករ",
+        "ខ្មែរ",
+        "បម្រើ",
+        "ការងារ",
+        "ក្នុង",
+        "ប្រទេស",
+        "ថៃ",
+        " ",
+        "អាច",
+        "មាន",
+        "លទ្ធភាព",
+        "ធ្វើតេស្ដ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "តាម",
+        "មន្ទីរពេទ្យ",
+        "ពាក់ព័ន្ធ",
+        "ក្នុង",
+        "ប្រទេស",
+        "ថៃ",
+        " ",
+        "ដើម្បី",
+        "កាត់បន្ថយ",
+        "ការកើនឡើង",
+        "នៃ",
+        "អ្នក",
+        "ឆ្លង",
+        "មេរោគ",
+        "អេដស៍",
+        "ក្នុង",
+        "ប្រទេស",
+        "ទាំង",
+        "ពីរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ឈឹម ឃិន​ដា​រ៉េត អគ្គលេខាធិការ នៃ​អាជ្ញាធរ​ជាតិ​ប្រយុទ្ធ​នឹង​ជំងឺអេដស៍ (NAA) បានឱ្យដឹងថា នាពេល​ខាង​មុខ​អ្នក​បច្ចេកទេស​កម្ពុជា និង​ភាគី​ថៃ នឹង​ពិភាក្សា​ជាមួយគ្នា​លម្អិត ដើម្បី​អាច​នឹង​ចុះ​អនុស្សរណៈ​យោគយល់​ក្នុង​ការ​ផ្ដល់​លទ្ធភាព​សម្រាប់​ពលករ​ខ្មែរ​បម្រើ​ការងារ​នៅ​ថៃ អាចធ្វើ​តេស្ត និង​ព្យាបាល​ជំងឺ​អេដស៍​នៅ​មន្ទីរពេទ្យ​ណា​មួយ​បាន​ប្រកប​ដោយ​គុណភាព និង​ប្រសិទ្ធភាព។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ឈឹម",
+        " ",
+        "ឃិន",
+        "ដារ៉េត",
+        " ",
+        "អគ្គ",
+        "លេខាធិការ",
+        " ",
+        "នៃ",
+        "អាជ្ញាធរ",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "(NAA)",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "នា",
+        "ពេល",
+        "ខាងមុខ",
+        "អ្នក",
+        "បច្ចេកទេស",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ភាគី",
+        "ថៃ",
+        " ",
+        "នឹង",
+        "ពិភាក្សា",
+        "ជាមួយគ្នា",
+        "លម្អិត",
+        " ",
+        "ដើម្បី",
+        "អាចនឹង",
+        "ចុះ",
+        "អនុស្សរណៈ",
+        "យោគយល់",
+        "ក្នុង",
+        "ការផ្ដល់",
+        "លទ្ធភាព",
+        "សម្រាប់",
+        "ពលករ",
+        "ខ្មែរ",
+        "បម្រើ",
+        "ការងារ",
+        "នៅ",
+        "ថៃ",
+        " ",
+        "អាច",
+        "ធ្វើតេស្ត",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "ណាមួយ",
+        "បាន",
+        "ប្រកបដោយ",
+        "គុណភាព",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បន្តថា សម្រាប់​គម្រោង​ខាងលើនេះ ធ្វើឡើង​បន្ទាប់​ពី​ទេសរដ្ឋមន្ត្រី អៀង មូលី ប្រធាន​អាជ្ញាធរ​ជាតិ​ប្រយុទ្ធ​នឹង​ជំងឺអេដស៍ កាលពីថ្មីៗ",
+      "tokens": [
+        "លោក",
+        "បន្ត",
+        "ថា",
+        " ",
+        "សម្រាប់",
+        "គម្រោង",
+        "ខាងលើ",
+        "នេះ",
+        " ",
+        "ធ្វើឡើង",
+        "បន្ទាប់ពី",
+        "ទេសរដ្ឋមន្ត្រី",
+        " ",
+        "អៀង",
+        " ",
+        "មូលី",
+        " ",
+        "ប្រធាន",
+        "អាជ្ញាធរ",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "កាលពី",
+        "ថ្មី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះ​បាន​ដឹក​នាំ​ប្រតិភូ​នៃ​អាជ្ញាធរ​ជាតិ​ប្រយុទ្ធ​នឹង​ជំងឺអេដស៍ ទីស្ដីការគណៈរដ្ឋមន្ត្រី និង​ក្រសួងសុខាភិបាល ចុះ​ទស្សនកិច្ច​សិក្សា​នៅ​មន្ទីរពេទ្យ​ផ្តល់​សេវា​ថែទាំ និង​ព្យាបាល​ជំងឺអេដស៍ នៅ​តាម​ខេត្ត​ជាប់​ជាប់​ព្រំដែន​កម្ពុជា-ថៃ គឺ​ខេត្ត​ស្រះកែវ និង​ខេត្ត​ចន្ទ​បុរី ដើម្បី​សិក្សា​ការងារ​ទប់ស្កាត់​មេរោគ​អេដស៍ និង​ជំងឺ​អេដស៍ ជាពិសេស​ខេត្ត​ជាប់​ព្រំដែន​កម្ពុជា-ថៃ។",
+      "tokens": [
+        "នេះ",
+        "បាន",
+        "ដឹកនាំ",
+        "ប្រតិភូ",
+        "នៃ",
+        "អាជ្ញាធរ",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ទីស្ដីការ",
+        "គណៈ",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "និង",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ចុះ",
+        "ទស្សនកិច្ច",
+        "សិក្សា",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "ផ្តល់",
+        "សេវា",
+        "ថែទាំ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "នៅ",
+        "តាម",
+        "ខេត្ត",
+        "ជាប់",
+        "ជាប់",
+        "ព្រំដែន",
+        "កម្ពុជា",
+        "-",
+        "ថៃ",
+        " ",
+        "គឺ",
+        "ខេត្ត",
+        "ស្រះកែវ",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "ចន្ទ",
+        "បុរី",
+        " ",
+        "ដើម្បី",
+        "សិក្សា",
+        "ការងារ",
+        "ទប់ស្កាត់",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ជាពិសេស",
+        "ខេត្ត",
+        "ជាប់",
+        "ព្រំដែន",
+        "កម្ពុជា",
+        "-",
+        "ថៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បញ្ជាក់ថា ការស្វែងរក​យន្តការ​ទ្វេភាគី​នេះ ក្នុង​គោល​បំណង​ផ្តល់​សេវា​ធ្វើតេស្ត​រក​មេរោគ​អេដស៍ ថែទាំ និង​ព្យាបាល​ជំងឺអេដស៍​ដល់​ពលករ​ខ្មែរ ដូច្នេះ​បន្ទាប់ពី​ដំណើរ​ទស្សនកិច្ច​នឹងមាន​ក្រុមការងារ​បច្ចេកទេស​ទៅ​ពិភាក្សា​លម្អិត​បន្ថែម​អំពី​របៀប​របប ដែល​អាច​ឈាន​ទៅ​ចុះ ​MOU នាពេលខាងមុខ។",
+      "tokens": [
+        "លោក",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ការស្វែងរក",
+        "យន្តការ",
+        "ទ្វេ",
+        "ភាគី",
+        "នេះ",
+        " ",
+        "ក្នុង",
+        "គោលបំណង",
+        "ផ្តល់",
+        "សេវា",
+        "ធ្វើតេស្ត",
+        "រក",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ថែទាំ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "អេដស៍",
+        "ដល់",
+        "ពលករ",
+        "ខ្មែរ",
+        " ",
+        "ដូច្នេះ",
+        "បន្ទាប់ពី",
+        "ដំណើរទស្សនកិច្ច",
+        "នឹង",
+        "មាន",
+        "ក្រុមការងារ",
+        "បច្ចេកទេស",
+        "ទៅ",
+        "ពិភាក្សា",
+        "លម្អិត",
+        "បន្ថែម",
+        "អំពី",
+        "របៀបរបប",
+        " ",
+        "ដែល",
+        "អាច",
+        "ឈាន",
+        "ទៅ",
+        "ចុះ",
+        " ",
+        "MOU",
+        " ",
+        "នា",
+        "ពេល",
+        "ខាងមុខ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ឈឹម ឃិន​ដា​រ៉េត បន្ថែមថា៖",
+      "tokens": [
+        "លោក",
+        " ",
+        "ឈឹម",
+        " ",
+        "ឃិន",
+        "ដារ៉េត",
+        " ",
+        "បន្ថែម",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«គិត​រហូតមក​ដល​់​ពេល​នេះ យើង​មិនទាន់មាន​ព័ត៌មាន​ច្បាស់លាស់ និង​ផ្លូវ​ការ​ពី​ចំនួន​ពលករ​ខ្មែរ​ផ្ទុកមេរោគ​អេដស៍ ដែល​កំពុងធ្វើការ​ក្នុងប្រទេស​នៅឡើយ ហើយ​ករណីនេះ ក៏​ជា​កម្មវត្ថុ​មួយ​នៃ​ដំណើរ​ទស្សនកិច្ច​របស់​ប្រតិភូ​អន្តរក្រសួង​ផងដែរ»។",
+      "tokens": [
+        "«",
+        "គិត",
+        "រហូតមកដល",
+        "់",
+        "ពេលនេះ",
+        " ",
+        "យើង",
+        "មិន",
+        "ទាន់",
+        "មាន",
+        "ព័ត៌មាន",
+        "ច្បាស់លាស់",
+        " ",
+        "និង",
+        "ផ្លូវការ",
+        "ពី",
+        "ចំនួន",
+        "ពលករ",
+        "ខ្មែរ",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ដែល",
+        "កំពុង",
+        "ធ្វើការ",
+        "ក្នុង",
+        "ប្រទេស",
+        "នៅឡើយ",
+        " ",
+        "ហើយ",
+        "ករណី",
+        "នេះ",
+        " ",
+        "ក៏",
+        "ជា",
+        "កម្មវត្ថុ",
+        "មួយ",
+        "នៃ",
+        "ដំណើរទស្សនកិច្ច",
+        "របស់",
+        "ប្រតិភូ",
+        "អន្តរ",
+        "ក្រសួង",
+        "ផងដែរ",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ជួប សុខ​ចំរើន នាយក​ប្រតិបត្តិ​អង្គការ KHANA ប្រាប់​ខ្មែរ​ថា​ម​ស៍ កាលពី​ម្សិលមិញ​ថា ចំពោះ​កិច្ច​សហប្រតិបត្តិ​រវាង​កម្ពុជា-ថៃ គឺជា​សកម្ម​ភាពល្អ​បំផុត ដើម្បី​សម្រួល​ឱ្យ​អ្នក​ដែលមាន​ឥរិយាបថ​ប្រឈម​នឹង​ជំងឺអេដស៍ ស្វែងរក​ការ​ធ្វើ​តេស្ត​មេរោគ​អេដស៍ និង​បានដឹង​លទ្ធផល​ទាន​់ពេល ហើយ​អាច ប្រកាន់ខ្ជាប់​នូវ​វិធានការណ៍​បង្ការ ជាពិសេស​អាច​ស្វែងរក​ការព្យាបាល​បង្ការ​រួមមាន សេវា​ប្រេ​ព (PrEP) នៅ​កន្លែង​ដែល​គេ​កំពុងធ្វើការ ឬ​ស្នាក់នៅ។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ជួប",
+        " ",
+        "សុខ",
+        "ចំរើន",
+        " ",
+        "នាយក",
+        "ប្រតិបត្តិ",
+        "អង្គការ",
+        " ",
+        "KHANA",
+        " ",
+        "ប្រាប់",
+        "ខ្មែរ",
+        "ថា",
+        "មស៍",
+        " ",
+        "កាលពី",
+        "ម្សិលមិញ",
+        "ថា",
+        " ",
+        "ចំពោះ",
+        "កិច្ចសហប្រតិបត្តិ",
+        "រវាង",
+        "កម្ពុជា",
+        "-",
+        "ថៃ",
+        " ",
+        "គឺជា",
+        "សកម្មភាព",
+        "ល្អ",
+        "បំផុត",
+        " ",
+        "ដើម្បី",
+        "សម្រួល",
+        "ឱ្យ",
+        "អ្នក",
+        "ដែល",
+        "មាន",
+        "ឥរិយាបថ",
+        "ប្រឈម",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ស្វែងរក",
+        "ការធ្វើតេស្ត",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "បាន",
+        "ដឹង",
+        "លទ្ធផល",
+        "ទាន",
+        "់",
+        "ពេល",
+        " ",
+        "ហើយ",
+        "អាច",
+        " ",
+        "ប្រកាន់ខ្ជាប់",
+        "នូវ",
+        "វិធានការណ៍",
+        "បង្ការ",
+        " ",
+        "ជាពិសេស",
+        "អាច",
+        "ស្វែងរក",
+        "ការព្យាបាល",
+        "បង្ការ",
+        "រួម",
+        "មាន",
+        " ",
+        "សេវា",
+        "ប្រេព",
+        " ",
+        "(PrEP)",
+        " ",
+        "នៅ",
+        "កន្លែង",
+        "ដែល",
+        "គេ",
+        "កំពុង",
+        "ធ្វើ",
+        "ការ",
+        " ",
+        "ឬ",
+        "ស្នាក់",
+        "នៅ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បន្ថែមថា ការរស់នៅ​របស់​ពល​ករ​ខ្មែរ ដែល​មាន​លក្ខណៈ​រស់នៅ​ជុំគ្នា​អាច​ប្រឈម​នឹង​ការ​ឆ្លង​ជំងឺឆ្លង​មួយ​ចំនួន ប្រសិន​មាន​សមាជិក​ណា​ម្នាក់​មាន​ជំងឺឆ្លង​រួចហើយ​ដូចជា ជំង​ឺរបេង និង​ជំងឺឆ្លង​ដទៃ​ផ្សេងទៀត​ ដែល​កើត​ឡើង​តាម​ផ្លូវ​ដង្ហើម​រាប់ទាំង​ជំងឺ​កូ​វីដ-១៩ ជាដើម។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ការរស់នៅ",
+        "របស់",
+        "ពលករ",
+        "ខ្មែរ",
+        " ",
+        "ដែល",
+        "មាន",
+        "លក្ខណៈ",
+        "រស់",
+        "នៅ",
+        "ជុំគ្នា",
+        "អាច",
+        "ប្រឈម",
+        "នឹង",
+        "ការឆ្លង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "មួយចំនួន",
+        " ",
+        "ប្រសិន",
+        "មាន",
+        "សមាជិក",
+        "ណា",
+        "ម្នាក់",
+        "មាន",
+        "ជំងឺ",
+        "ឆ្លង",
+        "រួចហើយ",
+        "ដូចជា",
+        " ",
+        "ជំង",
+        "ឺរ",
+        "បេង",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ដទៃ",
+        "ផ្សេង",
+        "ទៀត",
+        " ",
+        "ដែល",
+        "កើតឡើង",
+        "តាម",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        "រាប់",
+        "ទាំង",
+        "ជំងឺ",
+        "កូវីដ",
+        "-",
+        "១៩",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ជួប សុខ​ចំរើន បញ្ជាក់ថា សម្រាប់​ការ​ឆ្លង​ជំងឺ​អេដស៍ ឬ​មេរោគ​អេដស៍ ដល់​ពលករ​ខ្មែរ​អាស្រ័យ​លើ​ឥរិយាបទ និង​ទង្វើ​ប្រព្រឹត្ត​របស់​ពួក​គេ​ដូចជា​រួមភេទ​មិន​ប្រើ​ស្រោម​អនាម័យ ជាមួយ​អ្នកណាម្នាក់​ដែលមាន​ផ្ទុក​មេរោគ​អេដស៍ ឬ​ចាក់​ថ្នាំញៀន​ដោយ​ប្រើ​ម្ជុល​សឺ​រាំង​មិន​ស្អាត និង​មិន​បាន​ស្ងោរ​រំងាប់​មេរោគ​ជាដើម។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ជួប",
+        " ",
+        "សុខ",
+        "ចំរើន",
+        " ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "សម្រាប់",
+        "ការឆ្លង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ឬ",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ដល់",
+        "ពលករ",
+        "ខ្មែរ",
+        "អាស្រ័យ",
+        "លើ",
+        "ឥរិយាបទ",
+        " ",
+        "និង",
+        "ទង្វើ",
+        "ប្រព្រឹត្ត",
+        "របស់",
+        "ពួកគេ",
+        "ដូចជា",
+        "រួមភេទ",
+        "មិន",
+        "ប្រើ",
+        "ស្រោម",
+        "អនាម័យ",
+        " ",
+        "ជាមួយ",
+        "អ្នកណា",
+        "ម្នាក់",
+        "ដែល",
+        "មាន",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ឬ",
+        "ចាក់",
+        "ថ្នាំ",
+        "ញៀន",
+        "ដោយ",
+        "ប្រើ",
+        "ម្ជុល",
+        "សឺរាំង",
+        "មិន",
+        "ស្អាត",
+        " ",
+        "និង",
+        "មិន",
+        "បាន",
+        "ស្ងោរ",
+        "រំងាប់",
+        "មេរោគ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាយក​ប្រតិបត្តិ​បន្ថែមថា មិនមែន​ពលករ​ខ្មែរ សុទ្ធតែ​អាច​ឆ្លង​មេរោគ​អេដស៍​នោះទេ។",
+      "tokens": [
+        "នាយក",
+        "ប្រតិបត្តិ",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "មិន",
+        "មែន",
+        "ពលករ",
+        "ខ្មែរ",
+        " ",
+        "សុទ្ធតែ",
+        "អាច",
+        "ឆ្លង",
+        "មេរោគ",
+        "អេដស៍",
+        "នោះ",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការឆ្លង និង​មិន​ឆ្លង គឺ​អាស្រ័យ​លើ​ការ​ប្រព្រឹត្ត​របស់​បុគ្គល និង​ការឆ្លង​មេរោគ​អេដស៍​ដែល​កើត​ឡើង​ពី​ម្តាយ​ដែលមាន​ផ្ទុកមេរោគ​អេដស៍​ទៅ​កូន​ជាដើម ប្រសិន​បើ​ម្តាយ​មិន​ទទួល​បាន​វិធានការណ៍ និង​មធ្យោបាយ​បង្ការ​ការ​ឆ្លង​ពី​ម្តាយ​ទៅ​កូន (PMTC<Prevention Mother To Child Transmission)។",
+      "tokens": [
+        "ការឆ្លង",
+        " ",
+        "និង",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "គឺ",
+        "អាស្រ័យ",
+        "លើ",
+        "ការប្រព្រឹត្ត",
+        "របស់",
+        "បុគ្គល",
+        " ",
+        "និង",
+        "ការឆ្លង",
+        "មេរោគ",
+        "អេដស៍",
+        "ដែល",
+        "កើតឡើង",
+        "ពី",
+        "ម្តាយ",
+        "ដែល",
+        "មាន",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        "ទៅ",
+        "កូន",
+        "ជាដើម",
+        " ",
+        "ប្រសិនបើ",
+        "ម្តាយ",
+        "មិន",
+        "ទទួលបាន",
+        "វិធានការណ៍",
+        " ",
+        "និង",
+        "មធ្យោបាយ",
+        "បង្ការ",
+        "ការឆ្លង",
+        "ពី",
+        "ម្តាយ",
+        "ទៅ",
+        "កូន",
+        " ",
+        "(PMTC<Prevention",
+        " ",
+        "Mother",
+        " ",
+        "To",
+        " ",
+        "Child",
+        " ",
+        "Transmission)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បន្ថែមថា៖",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«គម្រោង​ចុះ MoU រវាង​កម្ពុជា-ថៃ អាចមាន​ប្រសិទ្ធភាព ឬ​គ្មាន​ប្រសិទ្ធភាព​ចំពោះ​ការ​កាត់​បន្ថយ​ជំងឺអេដស៍ មិន​អាស្រ័យ​លើ MoU នោះទេ គឺ​វា​អាស្រ័យទៅលើ​ការប្រតិបត្តិ និង​សកម្មភាព​អនុវត្ត​របស់​ភាគី​ដែល​ចុះហត្ថលេខា MoU ក៏ប៉ុន្តែ MoU នឹង​ជួយ​សម្រួល​ឱ្យមាន​ទំនាក់ទំនង​កាន់តែ​ទ្វេ​ឡើង​រវាង​ភាគី​ទាំង​ពីរ ហើយនឹង​ផ្តល់​លទ្ធផល​នូវ​ការបង្កើន​ទទួលបាន​សេវា​សុខភាព សេវា​ទាក់ទង​នឹង​ជំងឺអេដស៍​សម្រាប់​អ្នក​ចំណាក​ស្រុក ឬ​ពលករ​ខ្មែរ»។",
+      "tokens": [
+        "«",
+        "គម្រោង",
+        "ចុះ",
+        " ",
+        "MoU",
+        " ",
+        "រវាង",
+        "កម្ពុជា",
+        "-",
+        "ថៃ",
+        " ",
+        "អាច",
+        "មាន",
+        "ប្រសិទ្ធភាព",
+        " ",
+        "ឬ",
+        "គ្មាន",
+        "ប្រសិទ្ធភាព",
+        "ចំពោះ",
+        "ការកាត់បន្ថយ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "មិន",
+        "អាស្រ័យ",
+        "លើ",
+        " ",
+        "MoU",
+        " ",
+        "នោះ",
+        "ទេ",
+        " ",
+        "គឺ",
+        "វា",
+        "អាស្រ័យ",
+        "ទៅ",
+        "លើ",
+        "ការប្រតិបត្តិ",
+        " ",
+        "និង",
+        "សកម្មភាព",
+        "អនុវត្ត",
+        "របស់",
+        "ភាគី",
+        "ដែល",
+        "ចុះហត្ថលេខា",
+        " ",
+        "MoU",
+        " ",
+        "ក៏ប៉ុន្តែ",
+        " ",
+        "MoU",
+        " ",
+        "នឹង",
+        "ជួយ",
+        "សម្រួល",
+        "ឱ្យ",
+        "មាន",
+        "ទំនាក់ទំនង",
+        "កាន់តែ",
+        "ទ្វេ",
+        "ឡើង",
+        "រវាង",
+        "ភាគី",
+        "ទាំង",
+        "ពីរ",
+        " ",
+        "ហើយ",
+        "នឹង",
+        "ផ្តល់",
+        "លទ្ធផល",
+        "នូវ",
+        "ការ",
+        "បង្កើន",
+        "ទទួលបាន",
+        "សេវា",
+        "សុខភាព",
+        " ",
+        "សេវា",
+        "ទាក់ទង",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        "សម្រាប់",
+        "អ្នក",
+        "ចំណាកស្រុក",
+        " ",
+        "ឬ",
+        "ពលករ",
+        "ខ្មែរ",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក Monsit Paisarntanawat អភិបាលខេត្ត​ចន្ទ​បុរី ក្នុង​ជំនួប​ពិភាក្សា​ការងារ​ជាមួយ​ទេសរដ្ឋមន្ត្រី អៀង មូលី ក្នុង​ប្រទេស​ថៃ កាលពី​ថ្ងៃទី១១តុលា បាន​បញ្ជាក់ថា ថៃ-កម្ពុជា ត្រូវការ​ពង្រឹង​និង​អភិវឌ្ឍ​វិស័យ​សុខាភិបាល​ទ្វេភាគី​បន្ថែម​ទៀត​ឱ្យ​កាន់តែ​ប្រសើរ ដើម្បី​មានលទ្ធភាព​អាចជួយ​ដោះស្រាយ​បញ្ហា​ជំងឺអេដស៍​ឆ្លងដែន។",
+      "tokens": [
+        "លោក",
+        " ",
+        "Monsit",
+        " ",
+        "Paisarntanawat",
+        " ",
+        "អភិបាល",
+        "ខេត្ត",
+        "ចន្ទ",
+        "បុរី",
+        " ",
+        "ក្នុង",
+        "ជំនួប",
+        "ពិភាក្សា",
+        "ការងារ",
+        "ជាមួយ",
+        "ទេសរដ្ឋមន្ត្រី",
+        " ",
+        "អៀង",
+        " ",
+        "មូលី",
+        " ",
+        "ក្នុង",
+        "ប្រទេស",
+        "ថៃ",
+        " ",
+        "កាលពី",
+        "ថ្ងៃទី",
+        "១១តុលា",
+        " ",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ថៃ",
+        "-",
+        "កម្ពុជា",
+        " ",
+        "ត្រូវការ",
+        "ពង្រឹង",
+        "និង",
+        "អភិវឌ្ឍ",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "ទ្វេ",
+        "ភាគី",
+        "បន្ថែម",
+        "ទៀត",
+        "ឱ្យ",
+        "កាន់តែ",
+        "ប្រសើរ",
+        " ",
+        "ដើម្បី",
+        "មាន",
+        "លទ្ធភាព",
+        "អាច",
+        "ជួយ",
+        "ដោះស្រាយ",
+        "បញ្ហា",
+        "ជំងឺ",
+        "អេដស៍",
+        "ឆ្លង",
+        "ដែន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​ថា៖",
+      "tokens": [
+        "លោក",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«យើង​នឹង​រៀបចំ​គោលការណ៍​ណែនាំ​សុខភាព និង​គ្រប់គ្រង​ជំងឺឆ្លង​ក្នុងចំណោម​ពលករ​ខ្មែរ​ផងដែរ»។",
+      "tokens": [
+        "«",
+        "យើង",
+        "នឹង",
+        "រៀបចំ",
+        "គោលការណ៍",
+        "ណែនាំ",
+        "សុខភាព",
+        " ",
+        "និង",
+        "គ្រប់គ្រង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ក្នុង",
+        "ចំណោម",
+        "ពលករ",
+        "ខ្មែរ",
+        "ផងដែរ",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​ទេសរដ្ឋមន្ត្រី អៀង មូលី បាន​ប្រាប់​ភាគី​ថៃ​ឱ្យដឹងថា បច្ចុប្បន្ន​នៅ​កម្ពុជា​តាម​ការប៉ាន់ស្មាន​មាន​អ្នក​ផ្ទុកមេរោគ​អេដស៍​ប្រមាណ ​៧៦ ០០០នាក់។",
+      "tokens": [
+        "លោក",
+        "ទេសរដ្ឋមន្ត្រី",
+        " ",
+        "អៀង",
+        " ",
+        "មូលី",
+        " ",
+        "បាន",
+        "ប្រាប់",
+        "ភាគី",
+        "ថៃ",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "បច្ចុប្បន្ន",
+        "នៅ",
+        "កម្ពុជា",
+        "តាម",
+        "ការប៉ាន់ស្មាន",
+        "មាន",
+        "អ្នក",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        "ប្រមាណ",
+        " ",
+        "៧៦",
+        " ",
+        "០០០",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងចំណោម​នោះ អ្នក​មក​ទទួល​សេវា​ថែទាំ​ព្យាបាល​ជំងឺអេដស៍​មាន​ចំនួន ៦៨ ០០០នាក់។",
+      "tokens": [
+        "ក្នុង",
+        "ចំណោម",
+        "នោះ",
+        " ",
+        "អ្នក",
+        "មក",
+        "ទទួល",
+        "សេវា",
+        "ថែទាំ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "អេដស៍",
+        "មាន",
+        "ចំនួន",
+        " ",
+        "៦៨",
+        " ",
+        "០០០",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​បន្ថែមថា មាន​អ្នក​ផ្ទុកមេរោគ​អេដស៍​ប្រមាណ ៨ ០០០នាក់ បាត់​មុខ​មិន​មក​ទទួល​សេវា​ក្នុង​ប្រព័ន្ធ ដែល​អាច​សំងំ​ព្យាបាល​នៅ​មន្ទីរពេទ្យ​ឯកជន ឬ​ជា​ជន​ចំណាកស្រុក។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "មាន",
+        "អ្នក",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        "ប្រមាណ",
+        " ",
+        "៨",
+        " ",
+        "០០០",
+        "នាក់",
+        " ",
+        "បាត់",
+        "មុខ",
+        "មិន",
+        "មក",
+        "ទទួល",
+        "សេវា",
+        "ក្នុង",
+        "ប្រព័ន្ធ",
+        " ",
+        "ដែល",
+        "អាច",
+        "សំងំ",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "ឯកជន",
+        " ",
+        "ឬ",
+        "ជា",
+        "ជន",
+        "ចំណាកស្រុក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទេសរដ្ឋមន្ត្រី​បញ្ជាក់ថា ក្នុងជំនួប​ពិភាក្សា​ការងារ​នេះ ដើម្បី​ស្វែងយល់​អំពី​ការបើកផ្លូវ​ទៅ​រក​កិច្ចសហការ​ក្នុងការ​គ្រប់គ្រង​ការរីក​រាលដាល​ជំងឺអេដស៍​ក្នុង​ចំណោម​ពលករ​ខ្មែរ​ដែល​ឆ្លងដែន និង​កំពុងធ្វើការ​នៅ​ប្រទេស​ថៃ។",
+      "tokens": [
+        "ទេសរដ្ឋមន្ត្រី",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "ជំនួប",
+        "ពិភាក្សា",
+        "ការងារ",
+        "នេះ",
+        " ",
+        "ដើម្បី",
+        "ស្វែងយល់",
+        "អំពី",
+        "ការបើក",
+        "ផ្លូវ",
+        "ទៅ",
+        "រក",
+        "កិច្ចសហការ",
+        "ក្នុង",
+        "ការគ្រប់គ្រង",
+        "ការរីករាលដាល",
+        "ជំងឺ",
+        "អេដស៍",
+        "ក្នុង",
+        "ចំណោម",
+        "ពលករ",
+        "ខ្មែរ",
+        "ដែល",
+        "ឆ្លង",
+        "ដែន",
+        " ",
+        "និង",
+        "កំពុង",
+        "ធ្វើការ",
+        "នៅ",
+        "ប្រទេស",
+        "ថៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គួររម្លឹកថា បច្ចុប្បន្ន​មាន​ពលករ​ខ្មែរ​កំពុងស្នាក់នៅ និង​ធ្វើ​ការ​នៅ​ប្រទេស​ថៃ​ចំនួន ១ ២៦២ ១៧៥ នាក់ ស្រី ៥០៨ ៦៤៦ នាក់៕",
+      "tokens": [
+        "គួរ",
+        "រម្លឹក",
+        "ថា",
+        " ",
+        "បច្ចុប្បន្ន",
+        "មាន",
+        "ពលករ",
+        "ខ្មែរ",
+        "កំពុង",
+        "ស្នាក់",
+        "នៅ",
+        " ",
+        "និង",
+        "ធ្វើការ",
+        "នៅ",
+        "ប្រទេស",
+        "ថៃ",
+        "ចំនួន",
+        " ",
+        "១",
+        " ",
+        "២៦២",
+        " ",
+        "១៧៥",
+        " ",
+        "នាក់",
+        " ",
+        "ស្រី",
+        " ",
+        "៥០៨",
+        " ",
+        "៦៤៦",
+        " ",
+        "នាក់",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

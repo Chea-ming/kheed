@@ -1,0 +1,3577 @@
+{
+  "id": 32161,
+  "annotations": [
+    {
+      "id": 3635,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 2548,
+            "end": 2583,
+            "text": "សាកលវិទ្យាល័យ វិទ្យាសាស្រ្ត សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "f5a401ad-0eb3-4ea5-a28c-f2707716b5c7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1692,
+            "end": 1718,
+            "text": "ជំងឺ Japanese encephalitis",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "rN1UX5eI5Z",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 390,
+            "end": 414,
+            "text": "ថ្ងៃទី៩ ខែតុលា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "03ad54ce-e50f-44c0-9028-83cb51f1596a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1225,
+            "end": 1245,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "632fa7fc-e012-4b9f-8879-fa09664c7560",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 372,
+            "end": 387,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3e43ae8e-e20d-4250-985d-c7637e72483a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 983,
+            "end": 998,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "aa5dac41-2ad4-4448-87ad-d5cf7112837a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 143,
+            "end": 157,
+            "text": "មេរោគ ជំងឺ អេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "1d93f421-80ad-49b2-bd0e-dab5f5b0004f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1679,
+            "end": 1691,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "44798cf8-f4f2-4cc7-8fa5-7e7089646548",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 918,
+            "end": 927,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f0477bde-0029-48da-81e3-fe1f72e8b4b3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1103,
+            "end": 1112,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3d67c98f-d4b4-4cd6-aef9-7a7947453a28",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1586,
+            "end": 1595,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0cfe0638-bd0a-4ba5-b99d-6110b909c333",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2010,
+            "end": 2019,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "38151a94-1b0f-40e6-8df0-56d55e7d1378",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2185,
+            "end": 2194,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e3481ffe-194d-4b76-a4db-594c8063a296",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2312,
+            "end": 2321,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8ff4152b-fcb8-4b53-8bad-290e69e44e3b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2414,
+            "end": 2423,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d0c55ab5-1936-43f1-adea-5037f44756f8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 185,
+            "end": 194,
+            "text": "ឆ្នាំ១៩៨៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "84056081-0686-4eb7-8b9a-57f134417627",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 928,
+            "end": 937,
+            "text": "រលាកថ្លើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "GmErF_lXKI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2020,
+            "end": 2029,
+            "text": "រលាកថ្លើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "51rkO2oce_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2424,
+            "end": 2433,
+            "text": "រលាកថ្លើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "SN9dN1GPWB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2070,
+            "end": 2079,
+            "text": "ANRS MIE",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "y620aIXYWJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 941,
+            "end": 949,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8ac9f5d8-b382-47f7-9a6f-0acd2a909dbb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1722,
+            "end": 1730,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "86827118-65b4-48eb-ab10-f889e55a6900",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2033,
+            "end": 2041,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aacf5308-bbd4-47d6-87e0-064ebd6971d3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2198,
+            "end": 2206,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ff0ac64b-bd44-4b07-8ef2-ef88a5bfcfbe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2335,
+            "end": 2343,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c9d455ca-991a-411a-907a-dd4b64356996",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2437,
+            "end": 2445,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "71f9e1a0-8b1d-4e3c-82b2-64e4d5af4b1c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2474,
+            "end": 2482,
+            "text": "ANRS MIE",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "pxXyyVXda9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1153,
+            "end": 1164,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b6b430c1-aa81-44e2-bf04-fa5d7104309f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 998,
+            "end": 1005,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0a5ac398-c096-4e20-a17c-f228c9229711",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1055,
+            "end": 1062,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2840b911-9849-4be9-91f1-70a0a693efe1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1538,
+            "end": 1545,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1f7e8f17-c3f6-4bf3-92e2-9aa6d961b1c0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1842,
+            "end": 1849,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "bef47c8b-7df8-47ca-bba8-1771e713655e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2113,
+            "end": 2120,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7a38a18f-47d1-4da7-a4f6-d38577c9d1f2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2373,
+            "end": 2380,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8b1f5b72-3835-4a3d-bcce-ba79f782708e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2768,
+            "end": 2775,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6a28750f-7176-4177-9dc6-5660815ea4d8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2843,
+            "end": 2850,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "bdc83064-c254-4a20-a7b5-0a0dd430231c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1853,
+            "end": 1859,
+            "text": "វៀតណាម",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4a3de06b-0d2a-42b8-94f1-42f3387f4655",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2063,
+            "end": 2069,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2f2a7c9d-a2de-4412-803a-0037e8823e91",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2365,
+            "end": 2371,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "bfc62e61-0432-4af6-8064-67e84db3a0f1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2467,
+            "end": 2473,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ff08fe7d-e78a-4fe9-bcef-519bf757e177",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 735,
+            "end": 739,
+            "text": "2008",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "fae32bf3-9766-44a2-84c6-fc0cfdab4316",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1804,
+            "end": 1806,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ac5306db-5cdf-4433-bde1-e8aaf2edfbfa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "f58d6bbc-6999-4024-8512-9aaf141c5c51",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 463,
+            "end": 523,
+            "text": "ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "JwGReN0aW0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 528,
+            "end": 545,
+            "text": "សាធារណៈរដ្ឋបារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ky9IA-4zFV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1454,
+            "end": 1514,
+            "text": "ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0pH3NBlvVw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1519,
+            "end": 1536,
+            "text": "សាធារណៈរដ្ឋបារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "SrqhwaRLSd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1790,
+            "end": 1800,
+            "text": "ប្រទេស ឡាវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "U_DFYQycsA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1606,
+            "end": 1610,
+            "text": "របេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "orcburY4Sp",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1597,
+            "end": 1605,
+            "text": "លាកថ្លើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "daKSytWqAQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2322,
+            "end": 2331,
+            "text": "រលាកថ្លើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "cC2JDRTZOO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2584,
+            "end": 2635,
+            "text": "មជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍សើរស្បែក និងកាមរោគ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "DfZtjQOg2y",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2636,
+            "end": 2664,
+            "text": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "D9W4tQRK7A",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2668,
+            "end": 2683,
+            "text": "មន្ទីរពេទ្យជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "GZQB75Dic0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1661,
+            "end": 1672,
+            "text": "Arboviruses",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "8MvtMVmA4L",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "05d1fab1-a2d9-4977-a4f1-6454dffd2e2c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 971,
+            "end": 977,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.293318Z",
+      "updated_at": "2025-07-10T07:47:12.293321Z",
+      "draft_created_at": null,
+      "lead_time": 2566.69,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "aa88d7d4-d742-457e-8311-b66fb7411f47",
+      "import_id": 1557,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32161,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "b464641a-74bb-452b-9d47-bccf6b40d899",
+    "title": "ម្ចាស់ជ័យលាភីរង្វាន់ណូបែលវេជ្ជសាស្រ្ត រកឃើញមេរោគជំងឺអេដស៍ដំបូងគេ បង្ហាញចំណាប់អារម្មណ៍ថា ពេលត្រូវមកកម្ពុជាម្តងៗ ខ្ញុំតែងមានអារម្មណ៍ថា ខ្ញុំត្រឡប់មកផ្ទះខ្ញុំវិញ",
+    "content": "លោកស្រី សាស្ត្រាចារ្យ ហ្វ្រង់ស័រ បារេ ស៊ីនុសស៊ី ជ័យលាភីរង្វាន់ណូបែលវេជ្ជសាស្រ្ត ដែលបានស្រាវជ្រាវរួមគ្នាជាមួយលោកសាស្ត្រាចារ្យ លុក ម៉ុងតាញេ រកឃើញមេរោគជំងឺអេដស៍ដំបូងគេ សម្រាប់ពិភពលោក ក្នុងឆ្នាំ១៩៨៣ បានបង្ហាញនូវចំណាប់អារម្មណ៍របស់ខ្លួនថា ។ ការថ្លែងយ៉ាងដូច្នេះរបស់លោកស្រី ក្នុងឳកាសទទួលបានការអនុញ្ញាតចូលជួបសម្តែងការគួរសម និងពិភាក្សាការងារជាមួយលោកសាស្រ្តាចារ្យ ឈាង រ៉ា រដ្ឋមន្រ្តីក្រសួងសុខាភិបាល នៅថ្ងៃទី៩ ខែតុលា ឆ្នាំ២០២៤នេះ នាទីស្តីការក្រសួង ដែលមានចូលរួមពីក្រុមការងារនៃភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ របស់សាធារណៈរដ្ឋបារាំង ដែលដឹកនាំដោយលោកសាស្ត្រាចារ្យ យ៉ាដាន់ប៉ាណាហ៍ (Pr Yazdan Yazdanpanah) នាយកភ្នាក់ងារ និងលោកស្រីសាស្ត្រាចារ្យ ហ្វ្រង់ស័រ បារេ ស៊ីនុសស៊ី (Pr Françoise Barré-Sinoussi , Prix Nobel de médecine de 2008 pour la découverte du virus HIV)។ លោកស្រីសាស្រ្តាចារ្យ Françoise Barré-Sinouss បានគូសបញ្ជាក់បន្ថែមទៀត អំពីប្រវត្តិជិត៣០ឆ្នាំ នៃកិច្ចសហប្រតិបត្តិការល្អ រវាងភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ របស់សាធារណៈរដ្ឋបារាំង ជាមួយក្រសួងសុខាភិបាលកម្ពុជា។ លោកស្រីក៏បានសម្តែងនូវការកោតសរសើរ នូវសមិទ្ធិផលដែលកម្ពុជាសម្រេចបានជោគជ័យក្នុងការប្រយុទ្ធប្រឆាំងនឹងជំងឺអេដស៍ និងថ្មីៗនេះទៀត ជោគជ័យក្នុងការប្រយុទ្ធនឹងជំងឺកូវីដ១៩ រហូតដល់មានការទទួលស្គាល់កម្រិតពិភពលោក ជាពិសេសការទទួលស្គាល់ពី អង្គការសុខភាពពិភពលោកថែមទៀតផង។ ទន្ទឹមនឹងនោះលោកសាស្រ្តាចារ្យ Yazdan Yazdanpanah បានថ្លែងអំណរគុណ លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ដែលបានឆ្លៀតពេលវេលាដ៏មានតម្លៃ ផ្តល់ឱកាសប្រតិភូបានចូលសម្តែងការគួរសម និងបានគោរពជម្រាបជូនអំពីទិសដៅបេសកកម្មរបស់ ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ របស់សាធារណៈរដ្ឋបារាំងនៅកម្ពុជា ចំនួនបីចំណុច៖ បន្ថែមលើការងារស្រាវជ្រាវលើជំងឺអេដស៍ រលាកថ្លើម របេង ពង្រីកកិច្ចសហការលើការងារស្រាវជ្រាវ ជំងឺបណ្តាលមកពី Arboviruses ដូចជា ជំងឺគ្រុនឈាម ជំងឺ Japanese encephalitis និងជំងឺឆ្លងផ្សេងៗទៀត។ ពង្រឹង និងពង្រីក ដៃគូរក្នុងតំបន់ដោយពង្រីកបន្ថែមទៅប្រទេស ឡាវ និងថៃ បន្ថែមលើដៃគូរបច្ចុប្បន្ន ដែលមានតែនៅកម្ពុជា និងវៀតណាម។ ជំរុញការងារបណ្តុះបណ្តាល អ្នកស្រាវជ្រាវវ័យក្មេងបន្តវេន។ ក្នុងជំនួបនេះលោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី បានស្វាគមន៍ និងថ្លែងអំណរគុណដល់ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ របស់សាធារណៈរដ្ឋបារាំង ANRS MIE ដែលកន្លងមកបាន ជួយជ្រោមជ្រែង គាំទ្រកម្ពុជាទាំងលើទិដ្ឋភាពបច្ចេកទេស និងទិដ្ឋភាពថវិកាលើការងារសិក្សាស្រាវជ្រាវ ជំងឺអេដស៍ និងជំងឺឆ្លងផ្សេងៗទៀត។ លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ក៏បានគូសបញ្ជាក់នូវជំហរគាំទ្រនូវបេសកកម្មរបស់ ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ របស់សាធារណៈរដ្ឋបារាំងនៅកម្ពុជា និងសូមឱ្យ ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ របស់សាធារណៈរដ្ឋបារាំង ANRS MIE បន្តកិច្ចសហប្រតិបត្តិការ លើការងារស្រាវជ្រាវនេះបន្តទៀតជាពិសេសជាមួយសាកលវិទ្យាល័យវិទ្យាសាស្រ្តសុខាភិបាល មជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍សើរស្បែក និងកាមរោគ នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង និងមន្ទីរពេទ្យជាតិនានា ដើម្បីជួយលើកកំពស់សមត្ថភាព ការងារស្រាវជ្រាវគ្លីនិកសម្រាប់អ្នកស្រាវជ្រាវវ័យក្មេងនៅកម្ពុជា និងយកលទ្ធផលវិទ្យាសាស្រ្ត ទាំងនោះ មកបម្រើសេវាសុខាភិបាលជូនប្រជាពលរដ្ឋកម្ពុជា ឱ្យកាន់តែមានភាពប្រសើរឡើងថែមទៀត៕",
+    "datetime": "2024-10-10T01:46:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/360647-2024-10-09-11-46-49.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.922960Z",
+  "updated_at": "2025-07-10T07:47:11.922963Z",
+  "inner_id": 105,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "លោកស្រី សាស្ត្រាចារ្យ ហ្វ្រង់ស័រ បារេ ស៊ីនុសស៊ី ជ័យលាភីរង្វាន់ណូបែលវេជ្ជសាស្រ្ត ដែលបានស្រាវជ្រាវរួមគ្នាជាមួយលោកសាស្ត្រាចារ្យ លុក ម៉ុងតាញេ រកឃើញមេរោគជំងឺអេដស៍ដំបូងគេ សម្រាប់ពិភពលោក ក្នុងឆ្នាំ១៩៨៣ បានបង្ហាញនូវចំណាប់អារម្មណ៍របស់ខ្លួនថា ។",
+      "tokens": [
+        "លោកស្រី",
+        " ",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ហ្វ្រង់",
+        "ស័រ",
+        " ",
+        "បារេ",
+        " ",
+        "ស៊ីនុសស៊ី",
+        " ",
+        "ជ័យលាភី",
+        "រង្វាន់",
+        "ណូបែល",
+        "វេជ្ជសាស្រ្ត",
+        " ",
+        "ដែល",
+        "បាន",
+        "ស្រាវជ្រាវ",
+        "រួមគ្នា",
+        "ជាមួយ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "លុក",
+        " ",
+        "ម៉ុង",
+        "តាញេ",
+        " ",
+        "រកឃើញ",
+        "មេរោគ",
+        "ជំងឺ",
+        "អេដស៍",
+        "ដំបូង",
+        "គេ",
+        " ",
+        "សម្រាប់",
+        "ពិភពលោក",
+        " ",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "១៩៨៣",
+        " ",
+        "បាន",
+        "បង្ហាញ",
+        "នូវ",
+        "ចំណាប់អារម្មណ៍",
+        "របស់",
+        "ខ្លួន",
+        "ថា",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការថ្លែងយ៉ាងដូច្នេះរបស់លោកស្រី ក្នុងឳកាសទទួលបានការអនុញ្ញាតចូលជួបសម្តែងការគួរសម និងពិភាក្សាការងារជាមួយលោកសាស្រ្តាចារ្យ ឈាង រ៉ា រដ្ឋមន្រ្តីក្រសួងសុខាភិបាល នៅថ្ងៃទី៩ ខែតុលា ឆ្នាំ២០២៤នេះ នាទីស្តីការក្រសួង ដែលមានចូលរួមពីក្រុមការងារនៃភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "ការថ្លែង",
+        "យ៉ាង",
+        "ដូច្នេះ",
+        "របស់",
+        "លោកស្រី",
+        " ",
+        "ក្នុង",
+        "ឳកាស",
+        "ទទួលបាន",
+        "ការអនុញ្ញាត",
+        "ចូល",
+        "ជួប",
+        "សម្តែង",
+        "ការគួរសម",
+        " ",
+        "និង",
+        "ពិភាក្សា",
+        "ការងារ",
+        "ជាមួយ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្រ្តី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "៩",
+        " ",
+        "ខែតុលា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤នេះ",
+        " ",
+        "នាទី",
+        "ស្តីការ",
+        "ក្រសួង",
+        " ",
+        "ដែល",
+        "មាន",
+        "ចូលរួម",
+        "ពី",
+        "ក្រុមការងារ",
+        "នៃ",
+        "ភ្នាក់ងារ",
+        "ជាតិ",
+        "ស្រាវជ្រាវ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ]
+      ]
+    },
+    {
+      "sentence": "របស់សាធារណៈរដ្ឋបារាំង ដែលដឹកនាំដោយលោកសាស្ត្រាចារ្យ យ៉ាដាន់ប៉ាណាហ៍ (Pr Yazdan Yazdanpanah) នាយកភ្នាក់ងារ និងលោកស្រីសាស្ត្រាចារ្យ ហ្វ្រង់ស័រ បារេ ស៊ីនុសស៊ី (Pr Françoise Barré-Sinoussi , Prix Nobel de médecine de 2008 pour la découverte du virus HIV)។",
+      "tokens": [
+        "របស់",
+        "សាធារណៈ",
+        "រដ្ឋ",
+        "បារាំង",
+        " ",
+        "ដែល",
+        "ដឹកនាំ",
+        "ដោយ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "យ៉ាដាន់",
+        "ប៉ាណាហ៍",
+        " ",
+        "(Pr",
+        " ",
+        "Yazdan",
+        " ",
+        "Yazdanpanah)",
+        " ",
+        "នាយក",
+        "ភ្នាក់ងារ",
+        " ",
+        "និង",
+        "លោកស្រី",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ហ្វ្រង់",
+        "ស័រ",
+        " ",
+        "បារេ",
+        " ",
+        "ស៊ីនុសស៊ី",
+        " ",
+        "(Pr",
+        " ",
+        "Françoise",
+        " ",
+        "Barré-Sinoussi",
+        " ",
+        ",",
+        " ",
+        "Prix",
+        " ",
+        "Nobel",
+        " ",
+        "de",
+        " ",
+        "médecine",
+        " ",
+        "de",
+        " ",
+        "2008",
+        " ",
+        "pour",
+        " ",
+        "la",
+        " ",
+        "découverte",
+        " ",
+        "du",
+        " ",
+        "virus",
+        " ",
+        "HIV)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីសាស្រ្តាចារ្យ Françoise Barré-Sinouss បានគូសបញ្ជាក់បន្ថែមទៀត អំពីប្រវត្តិជិត៣០ឆ្នាំ នៃកិច្ចសហប្រតិបត្តិការល្អ រវាងភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "លោកស្រី",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "Françoise",
+        " ",
+        "Barré-Sinouss",
+        " ",
+        "បាន",
+        "គូសបញ្ជាក់",
+        "បន្ថែម",
+        "ទៀត",
+        " ",
+        "អំពី",
+        "ប្រវត្តិ",
+        "ជិត",
+        "៣០",
+        "ឆ្នាំ",
+        " ",
+        "នៃ",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "ល្អ",
+        " ",
+        "រវាង",
+        "ភ្នាក់ងារ",
+        "ជាតិ",
+        "ស្រាវជ្រាវ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "របស់សាធារណៈរដ្ឋបារាំង ជាមួយក្រសួងសុខាភិបាលកម្ពុជា។",
+      "tokens": [
+        "របស់",
+        "សាធារណៈ",
+        "រដ្ឋ",
+        "បារាំង",
+        " ",
+        "ជាមួយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីក៏បានសម្តែងនូវការកោតសរសើរ នូវសមិទ្ធិផលដែលកម្ពុជាសម្រេចបានជោគជ័យក្នុងការប្រយុទ្ធប្រឆាំងនឹងជំងឺអេដស៍ និងថ្មីៗ",
+      "tokens": [
+        "លោកស្រី",
+        "ក៏",
+        "បាន",
+        "សម្តែង",
+        "នូវ",
+        "ការកោតសរសើរ",
+        " ",
+        "នូវ",
+        "សមិទ្ធិផល",
+        "ដែល",
+        "កម្ពុជា",
+        "សម្រេចបាន",
+        "ជោគជ័យ",
+        "ក្នុង",
+        "ការប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ថ្មី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះទៀត ជោគជ័យក្នុងការប្រយុទ្ធនឹងជំងឺកូវីដ១៩ រហូតដល់មានការទទួលស្គាល់កម្រិតពិភពលោក ជាពិសេសការទទួលស្គាល់ពី អង្គការសុខភាពពិភពលោកថែមទៀតផង។",
+      "tokens": [
+        "នេះ",
+        "ទៀត",
+        " ",
+        "ជោគជ័យ",
+        "ក្នុង",
+        "ការប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        " ",
+        "រហូតដល់",
+        "មាន",
+        "ការទទួលស្គាល់",
+        "កម្រិត",
+        "ពិភពលោក",
+        " ",
+        "ជាពិសេស",
+        "ការទទួលស្គាល់",
+        "ពី",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "ថែម",
+        "ទៀត",
+        "ផង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទន្ទឹមនឹងនោះលោកសាស្រ្តាចារ្យ Yazdan Yazdanpanah បានថ្លែងអំណរគុណ លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ដែលបានឆ្លៀតពេលវេលាដ៏មានតម្លៃ ផ្តល់ឱកាសប្រតិភូបានចូលសម្តែងការគួរសម និងបានគោរពជម្រាបជូនអំពីទិសដៅបេសកកម្មរបស់ ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "ទន្ទឹម",
+        "នឹង",
+        "នោះ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "Yazdan",
+        " ",
+        "Yazdanpanah",
+        " ",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        " ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        "រដ្ឋមន្រ្តី",
+        " ",
+        "ដែល",
+        "បាន",
+        "ឆ្លៀត",
+        "ពេលវេលា",
+        "ដ៏",
+        "មាន",
+        "តម្លៃ",
+        " ",
+        "ផ្តល់",
+        "ឱកាស",
+        "ប្រតិភូ",
+        "បាន",
+        "ចូល",
+        "សម្តែង",
+        "ការគួរសម",
+        " ",
+        "និង",
+        "បាន",
+        "គោរព",
+        "ជម្រាប",
+        "ជូន",
+        "អំពី",
+        "ទិសដៅ",
+        "បេសកកម្ម",
+        "របស់",
+        " ",
+        "ភ្នាក់ងារ",
+        "ជាតិ",
+        "ស្រាវជ្រាវ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ]
+      ]
+    },
+    {
+      "sentence": "របស់សាធារណៈរដ្ឋបារាំងនៅកម្ពុជា ចំនួនបីចំណុច៖",
+      "tokens": [
+        "របស់",
+        "សាធារណៈ",
+        "រដ្ឋ",
+        "បារាំង",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "ចំនួន",
+        "បី",
+        "ចំណុច៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បន្ថែមលើការងារស្រាវជ្រាវលើជំងឺអេដស៍ រលាកថ្លើម របេង ពង្រីកកិច្ចសហការលើការងារស្រាវជ្រាវ ជំងឺបណ្តាលមកពី Arboviruses ដូចជា ជំងឺគ្រុនឈាម ជំងឺ Japanese encephalitis និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "បន្ថែម",
+        "លើ",
+        "ការងារ",
+        "ស្រាវជ្រាវ",
+        "លើ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "របេង",
+        " ",
+        "ពង្រីក",
+        "កិច្ចសហការ",
+        "លើ",
+        "ការងារ",
+        "ស្រាវជ្រាវ",
+        " ",
+        "ជំងឺ",
+        "បណ្តាល",
+        "មកពី",
+        " ",
+        "Arboviruses",
+        " ",
+        "ដូចជា",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        " ",
+        "Japanese",
+        " ",
+        "encephalitis",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទៀត។",
+      "tokens": [
+        "ទៀត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពង្រឹង និងពង្រីក ដៃគូរក្នុងតំបន់ដោយពង្រីកបន្ថែមទៅប្រទេស ឡាវ និងថៃ បន្ថែមលើដៃគូរបច្ចុប្បន្ន ដែលមានតែនៅកម្ពុជា និងវៀតណាម។",
+      "tokens": [
+        "ពង្រឹង",
+        " ",
+        "និង",
+        "ពង្រីក",
+        " ",
+        "ដៃគូរ",
+        "ក្នុង",
+        "តំបន់",
+        "ដោយ",
+        "ពង្រីក",
+        "បន្ថែម",
+        "ទៅ",
+        "ប្រទេស",
+        " ",
+        "ឡាវ",
+        " ",
+        "និង",
+        "ថៃ",
+        " ",
+        "បន្ថែម",
+        "លើ",
+        "ដៃគូរ",
+        "បច្ចុប្បន្ន",
+        " ",
+        "ដែល",
+        "មាន",
+        "តែ",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "វៀតណាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំរុញការងារបណ្តុះបណ្តាល អ្នកស្រាវជ្រាវវ័យក្មេងបន្តវេន។",
+      "tokens": [
+        "ជំរុញ",
+        "ការងារ",
+        "បណ្តុះបណ្តាល",
+        " ",
+        "អ្នកស្រាវជ្រាវ",
+        "វ័យ",
+        "ក្មេង",
+        "បន្ត",
+        "វេន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងជំនួបនេះលោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី បានស្វាគមន៍ និងថ្លែងអំណរគុណដល់ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "ក្នុង",
+        "ជំនួប",
+        "នេះ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        "រដ្ឋមន្រ្តី",
+        " ",
+        "បាន",
+        "ស្វាគមន៍",
+        " ",
+        "និង",
+        "ថ្លែងអំណរគុណ",
+        "ដល់",
+        "ភ្នាក់ងារ",
+        "ជាតិ",
+        "ស្រាវជ្រាវ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "របស់សាធារណៈរដ្ឋបារាំង ANRS MIE ដែលកន្លងមកបាន ជួយជ្រោមជ្រែង គាំទ្រកម្ពុជាទាំងលើទិដ្ឋភាពបច្ចេកទេស និងទិដ្ឋភាពថវិកាលើការងារសិក្សាស្រាវជ្រាវ ជំងឺអេដស៍ និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "របស់",
+        "សាធារណៈ",
+        "រដ្ឋ",
+        "បារាំង",
+        " ",
+        "ANRS",
+        " ",
+        "MIE",
+        " ",
+        "ដែល",
+        "កន្លងមក",
+        "បាន",
+        " ",
+        "ជួយ",
+        "ជ្រោមជ្រែង",
+        " ",
+        "គាំទ្រ",
+        "កម្ពុជា",
+        "ទាំង",
+        "លើ",
+        "ទិដ្ឋភាព",
+        "បច្ចេកទេស",
+        " ",
+        "និង",
+        "ទិដ្ឋភាព",
+        "ថវិកា",
+        "លើ",
+        "ការងារ",
+        "សិក្សា",
+        "ស្រាវជ្រាវ",
+        " ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទៀត។",
+      "tokens": [
+        "ទៀត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ក៏បានគូសបញ្ជាក់នូវជំហរគាំទ្រនូវបេសកកម្មរបស់ ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        "រដ្ឋមន្រ្តី",
+        " ",
+        "ក៏",
+        "បាន",
+        "គូសបញ្ជាក់",
+        "នូវ",
+        "ជំហរ",
+        "គាំទ្រ",
+        "នូវ",
+        "បេសកកម្ម",
+        "របស់",
+        " ",
+        "ភ្នាក់ងារ",
+        "ជាតិ",
+        "ស្រាវជ្រាវ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "របស់សាធារណៈរដ្ឋបារាំងនៅកម្ពុជា និងសូមឱ្យ ភ្នាក់ងារជាតិស្រាវជ្រាវជំងឺអេដស៍ រលាកថ្លើម និងជំងឺឆ្លងផ្សេងៗ",
+      "tokens": [
+        "របស់",
+        "សាធារណៈ",
+        "រដ្ឋ",
+        "បារាំង",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "សូម",
+        "ឱ្យ",
+        " ",
+        "ភ្នាក់ងារ",
+        "ជាតិ",
+        "ស្រាវជ្រាវ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "របស់សាធារណៈរដ្ឋបារាំង ANRS MIE បន្តកិច្ចសហប្រតិបត្តិការ លើការងារស្រាវជ្រាវនេះបន្តទៀតជាពិសេសជាមួយសាកលវិទ្យាល័យវិទ្យាសាស្រ្តសុខាភិបាល មជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍សើរស្បែក និងកាមរោគ នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង និងមន្ទីរពេទ្យជាតិនានា ដើម្បីជួយលើកកំពស់សមត្ថភាព ការងារស្រាវជ្រាវគ្លីនិកសម្រាប់អ្នកស្រាវជ្រាវវ័យក្មេងនៅកម្ពុជា និងយកលទ្ធផលវិទ្យាសាស្រ្ត ទាំងនោះ មកបម្រើសេវាសុខាភិបាលជូនប្រជាពលរដ្ឋកម្ពុជា ឱ្យកាន់តែមានភាពប្រសើរឡើងថែមទៀត៕",
+      "tokens": [
+        "របស់",
+        "សាធារណៈ",
+        "រដ្ឋ",
+        "បារាំង",
+        " ",
+        "ANRS",
+        " ",
+        "MIE",
+        " ",
+        "បន្ត",
+        "កិច្ចសហប្រតិបត្តិការ",
+        " ",
+        "លើ",
+        "ការងារ",
+        "ស្រាវជ្រាវ",
+        "នេះ",
+        "បន្ត",
+        "ទៀត",
+        "ជាពិសេស",
+        "ជាមួយ",
+        "សាកលវិទ្យាល័យ",
+        "វិទ្យាសាស្រ្ត",
+        "សុខាភិបាល",
+        " ",
+        "មជ្ឈមណ្ឌល",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        "សើរ",
+        "ស្បែក",
+        " ",
+        "និង",
+        "កាមរោគ",
+        " ",
+        "នាយកដ្ឋាន",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "និង",
+        "មន្ទីរពេទ្យ",
+        "ជាតិ",
+        "នានា",
+        " ",
+        "ដើម្បី",
+        "ជួយ",
+        "លើក",
+        "កំពស់",
+        "សមត្ថភាព",
+        " ",
+        "ការងារ",
+        "ស្រាវជ្រាវ",
+        "គ្លីនិក",
+        "សម្រាប់",
+        "អ្នកស្រាវជ្រាវ",
+        "វ័យ",
+        "ក្មេង",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "យក",
+        "លទ្ធផល",
+        "វិទ្យាសាស្រ្ត",
+        " ",
+        "ទាំងនោះ",
+        " ",
+        "មក",
+        "បម្រើ",
+        "សេវា",
+        "សុខាភិបាល",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "កម្ពុជា",
+        " ",
+        "ឱ្យ",
+        "កាន់តែ",
+        "មាន",
+        "ភាពប្រសើរឡើង",
+        "ថែម",
+        "ទៀត",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

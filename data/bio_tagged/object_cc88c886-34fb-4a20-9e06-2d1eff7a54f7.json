@@ -1,0 +1,6264 @@
+{
+  "id": 32225,
+  "annotations": [
+    {
+      "id": 3699,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 72,
+            "end": 99,
+            "text": "សមាគមគ្រូពេទ្យបេះដូងកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "iTf7w1aMRJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3443,
+            "end": 3470,
+            "text": "សមាគមគ្រូពេទ្យបេះដូងកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1gUPlVKy_p",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4440,
+            "end": 4462,
+            "text": "សមាគមជំងឺបេះដូងកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "mp7rEBFthT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5093,
+            "end": 5115,
+            "text": "សមាគមជំងឺបេះដូងកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "XpdX4JVFqW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1290,
+            "end": 1310,
+            "text": "ជញ្ជាំងសរសៃឈាមបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "MQuCCEwb1q",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2020,
+            "end": 2037,
+            "text": "ជំងឺលើសជាតិខ្លាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6e521f09-031b-440a-abab-e8baa6a579c0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3582,
+            "end": 3598,
+            "text": "ជំងឺលើសសម្ពាធឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8b4b0dcd-6060-4e76-893d-3e8e4c72e652",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3694,
+            "end": 3710,
+            "text": "ជំងឺលើសសម្ពាធឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8ebf4eb6-a286-49e5-91f1-cd0f2c37b9fe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 241,
+            "end": 257,
+            "text": "ខែសីហា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "525f7b34-99ce-472f-aad4-a2e3ed35dd06",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2053,
+            "end": 2068,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6d0bf781-56d2-4e03-b6b6-948775bd5ea8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3118,
+            "end": 3133,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7770e754-6eff-48a4-bd7a-8ccf1aa8040a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 324,
+            "end": 339,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "628963b4-3718-40fc-800f-fb77abc4f525",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3485,
+            "end": 3500,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "40a1ee62-3551-4bf7-aabc-df3020d1d8ed",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1311,
+            "end": 1325,
+            "text": "ដាច់រហែកចេញឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "StmLaVPX0t",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2038,
+            "end": 2052,
+            "text": "សម្ពាធឈាមខ្ពស់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2lGFVaSNMB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2841,
+            "end": 2854,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8761fe7b-2ffe-4bb6-b879-bbeebede8594",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1232,
+            "end": 1244,
+            "text": "ស្ទះសរសៃឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fQawR_M6At",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3347,
+            "end": 3358,
+            "text": "ទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f0701277-518b-497d-86e3-3c686358f5a8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3554,
+            "end": 3565,
+            "text": "ទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ab5d4967-4fc6-4b5d-964f-231c14a62891",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 425,
+            "end": 436,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "55e22a88-cd7d-41c8-9f47-d54602c151db",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3529,
+            "end": 3540,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5ff1cfef-a07d-45e5-8a72-03755c226d8c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4241,
+            "end": 4252,
+            "text": "ជំងឺមិនឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "943a28ae-4fcb-4e52-8a6c-33e2474d639c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2711,
+            "end": 2721,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a5cf1540-4230-4b0d-99b4-3d5f5170aea2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3359,
+            "end": 3369,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5113fa22-5bdc-4826-a1a5-aada5e964d05",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3649,
+            "end": 3659,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aff0a5c4-f57e-49bc-8dfb-864dca98c887",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3754,
+            "end": 3764,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c00fbe6a-1c31-4bb7-8617-48cb316a8040",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3897,
+            "end": 3907,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "28b8cda8-cd23-42b8-aca6-4c59b9863059",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4137,
+            "end": 4147,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c3c3eef1-aa86-4990-a428-5010581ba6a6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 515,
+            "end": 525,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "94be4854-ea89-449d-a4fc-a4328a010b77",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 583,
+            "end": 593,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "74a87529-5750-4af7-9afb-60d31545085b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2824,
+            "end": 2834,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2e70aea2-ec8f-494a-a79f-c6be88ecb0ba",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2934,
+            "end": 2944,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8ce9cb10-277e-43d7-9f4e-f20f8649700c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3177,
+            "end": 3187,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f526fcce-ffe7-4bb0-9547-e6901b6862fe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1263,
+            "end": 1273,
+            "text": "គាំងបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1713deac-7bcc-47ac-a768-93fc44c40430",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1279,
+            "end": 1289,
+            "text": "គាំងបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d437079c-6538-4166-86ed-cd39bcdf8652",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1503,
+            "end": 1513,
+            "text": "គាំងបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5a2a8e0d-bdca-4b29-8d16-69ca8462223a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1664,
+            "end": 1674,
+            "text": "គាំងបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "dbc71470-aeba-4d48-8adf-ae6f42bdf644",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2796,
+            "end": 2806,
+            "text": "គាំងបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "73fa523b-f51b-4023-b328-7b81c51d02cd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3191,
+            "end": 3198,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "44e24e4a-ee5f-423d-8931-94ceded8e3c5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4319,
+            "end": 4326,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f2575f10-2277-4894-b051-dd4d1ac906b4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3569,
+            "end": 3575,
+            "text": "លើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "t6jvhk6aem",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3134,
+            "end": 3140,
+            "text": "លើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "jPHvYFBXQO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "56344305-e561-4fb4-a4ff-5f8e6f95e52c",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4403,
+            "end": 4425,
+            "text": "ក្រសួងសុខាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "NTr1MFghHo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3099,
+            "end": 3116,
+            "text": "ជំងឺសរសៃឈាមបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "zg-CseBsTd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3198,
+            "end": 3211,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "327FlmDgAj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2769,
+            "end": 2792,
+            "text": "ជំងឺដាច់សរសៃឈាមខួរក្បាល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "hBM_RHZJo7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 125,
+            "end": 135,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "PZte4MhCzi",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 701,
+            "end": 722,
+            "text": "ជំងឺស្ទះសរសៃឈាមបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "l1ufdTmpdL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 857,
+            "end": 878,
+            "text": "ជំងឺស្ទះសរសៃឈាមបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ZdzeaIyycx",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4340,
+            "end": 4361,
+            "text": "ជំងឺស្ទះសរសៃឈាមបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "J_kYRZq8ku",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3330,
+            "end": 3341,
+            "text": "ជំងឺរ៉ាំរ៉ៃ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "FCFj9WugY9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 626,
+            "end": 653,
+            "text": "មន្ទីរពេទ្យ Raffle Hospital",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "kYWM9kUrDb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 654,
+            "end": 669,
+            "text": "ប្រទេសសិង្ហបុរី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "WEVsh9IYIH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "2f63b578-0db8-4fd8-9f5d-12fef1cda7f8",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 260,
+            "end": 274,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.982330Z"
+        },
+        {
+          "id": "00cb7388-7693-430f-901f-3b66500d3d5d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3944,
+            "end": 3958,
+            "text": "សម្ពាធឈាមខ្ពស់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "7665777b-87c4-4cc1-83d5-3ac98811bc6c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 453,
+            "end": 464,
+            "text": "ស្ទះសរសៃឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "2060ef80-f629-4ce0-a7f9-d3dc331c5a66",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 792,
+            "end": 807,
+            "text": "ប្រទេសសិង្ហបុរី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.324426Z",
+      "updated_at": "2025-07-10T07:47:12.324429Z",
+      "draft_created_at": null,
+      "lead_time": 175.568,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "d8e58f31-7d67-493c-9d24-88a63f75104f",
+      "import_id": 1621,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32225,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "cc88c886-34fb-4a20-9e06-2d1eff7a54f7",
+    "title": "វេជ្ជបណ្ឌិតឯកទេសសិង្ហបុរី ប្រាប់ពីវិធីបង្ការ និងរបៀបរស់នៅប្រចាំថ្ងៃ ដើម្បីជៀសផុតពីជំងឺមិនឆ្លង ពិសេសជំងឺស្ទះសរសៃឈាមបេះដូង",
+    "content": "ក្នុងឱកាសអញ្ជើញជាវាគ្មិន នៅក្នុងសន្និសីទវេជ្ជសាស្ត្រប្រចាំឆ្នាំលើកទី៨ នៃសមាគមគ្រូពេទ្យបេះដូងកម្ពុជា ក្រោមប្រធានបទ «ការព្យាបាលជំងឺបេះដូង និងសរសៃឈាមក្នុងបរិបទសុខាភិបាលឌីជីថល - Advanced Cardiovascular Management in Digital Transformation» នៅដើមខែសីហា ឆ្នាំ២០២៤ នៅរាជធានីភ្នំពេញ ក្រោមអធិតីភាពលោកសាស្ដ្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ដ្រីក្រសួងសុខាភិបាល, លោកសាស្ត្រាចារ្យ ហ្វីលីព វ៉ុង (Dr. Philip Wong) ក៏បានចែករំលែកនូវវិធីបង្ការ ការពារ ពីជំងឺមិនឆ្លង ដែលផ្ដោតសំខាន់ទៅស្ទះសរសៃឈាមបេះដូង ក្រៅពីចែករំលែកបច្ចេកវិទ្យាទំនើប នៃការព្យាបាលជំងឺបេះដូង។ លោកសាស្ត្រាចារ្យ ហ្វីលីព វ៉ុង (Dr. Philip Wong) ឯកទេសខាងជំងឺបេះដូង រយៈពេល៣៣ឆ្នាំ និងកំពុងបម្រើការនៅមន្ទីរពេទ្យ Raffle Hospital ប្រទេសសិង្ហបុរី បានថ្លែងប្រាប់អ្នកសារព័ត៌មានថា ជំងឺស្ទះសរសៃឈាមបេះដូង ជាឃាតករមួយក្នុងចំណោមជំងឺផ្សេងៗ ដែលសម្លាប់ប្រជាជននៅលើសកលលោក បូករួមទាំងប្រទេសសិង្ហបុរីផងដែរ។ លោកសាស្ដ្រាចារ្យបានបញ្ជាក់ទៀតថា ថ្វីត្បិតតែជំងឺស្ទះសរសៃឈាមបេះដូង អាចបណ្ដាលឱ្យមានគ្រោះថ្នាក់ធ្ងន់ធ្ងរ ដល់ជីវិតក៏ពិតមែន តែជំងឺនេះអាចបង្ការ ការពារវាជាមុនបាន។ ដូច្នេះដើម្បីចៀសផុតពីជំងឺនេះ គឺផ្ដោតសំខាន់បំផុត ទៅលើរបៀបរស់នៅប្រចាំថ្ងៃ គឺត្រូវបរិភោគ តិចអំបិល តិចស្ករ និងតិចខ្លាញ់ ហើយត្រូវធ្វើលំហាត់ប្រាណ និងត្រូវមកឆែកសុខភាពជាមួយគ្រូពេទ្យផងដែរ ទោះមិនឈឺក៏ដោយ យ៉ាងហោចតិចណាស់ មួយឆ្នាំឱ្យបានម្ដង។​ លោកសាស្ដ្រាចារ្យបានថ្លែងបន្ដថា ការស្ទះសរសៃឈាម មានពីរប្រភេទ ទី១ គឺគាំងបេះដូង នៅពេលគាំងបេះដូង ជញ្ជាំងសរសៃឈាមបេះដូង ដាច់រហែកចេញឈាម បណ្តាលឱ្យមានកំណកឈាមក្នុងសរសៃបេះដូង។ អ្នកជំងឺអត់មានរោគសញ្ញាអ្វីទេ នៅសុខៗអ្នកជំងឺស្រាប់ តែមានអាការឈឺចុកដើមទ្រូង។ ពេលឈឺចុកក្នុងទ្រូងខ្លាំង បណ្តាលឱ្យបែកញើសត្រជាក់ចេញមក។ ទី២ ចំពោះការគាំងបេះដូង ជាជំងឺធ្ងន់ធ្ងរមែនទែន ហើយក្នុងស្ថានភាពនេះ សូមប្រញាប់ទៅមន្ទីរពេទ្យដោយផ្ទាល់ ឱ្យបានឆាប់តាមដែលអាចធ្វើទៅបាន។ លោកបានបន្ដថា បញ្ហាសរសៃឈាមបេះដូង ពេលដែលវាស្ទះឬគាំងបេះដូង គឺត្រូវប្រញាប់ព្យាបាលដើម្បីបើកផ្លូវសរសៃឈាម (ដាក់រឺស័រពង្រីកសរសៃឈាម) ឱ្យបានកាន់តែលឿនកាន់តែល្អក្នុងរយៈពេលពី ៦ ទៅ ១២ម៉ោង ដើម្បីកុំឱ្យមានការខ្វះឈាមក្នុងបេះដូង ដែលបណ្តាលឱ្យខូចសាច់ដុំបេះដូងលែងដំណើរការ។ ប្រភេទទីពីរនៃការស្ទះ គឺជាប្រភេទដែលកើតឡើងបន្តិចម្តងៗក្នុងរយៈពេលច្រើនឆ្នាំ។ កត្តាហានិភ័យកាន់តែធ្ងន់ធ្ងរ គឺការកកស្ទះកាន់តែច្រើន ដែលបណ្តាលមកពីអ្នកជំងឺមានជំងឺលើសជាតិខ្លាញ់ សម្ពាធឈាមខ្ពស់ ជំងឺទឹកនោមផ្អែម និងការជក់បារីជាដើម។ ទាំងនេះគឺជាការកត្ដាជំរុញធ្វើឱ្យមានការស្ទះកាន់តែធ្ងន់ធ្ងរ។ ។ លោកសាស្ដ្រាចារ្យបានបញ្ជាក់ថា សម្រាប់ការការព្យាបាល គឺទី១) ដាក់រឺស័រដើម្បីពង្រីកសរសៃឈាមដែលស្ទះ, ទី២) អ្នកជំងឺខ្លះសរសៃឈាមបេះដូងធំៗទាំងបី ស្ទះទាំងអស់ មិនអាចដាក់រឺស័របានច្រើននោះទេ ករណីនេះតម្រូវឱ្យមានការវះកាត់ប្តូរសរសៃបេះដូង ការវះកាត់នេះត្រូវវះបើកទ្រូង ហើយយកសរសៃឈាមវ៉ែនពីជើង រួចតជាផ្លូវវាងកាត់សរសៃឈាមដែលស្ទះ, ចំណែកវិធីសាស្ត្រទី៣) គឺប្រើថ្នាំដើម្បីការពារកន្លែងស្ទះកុំឱ្យកាន់តែស្ទះថែមទៀត និងជួយបង្ការកុំឱ្យមានកំណកឈាម និងចុងក្រោយប្រើថ្នាំជួយបំបាត់អាការៈឈឺចុកទ្រូង។ លោកបានបន្ថែមថា រឿងដែលសំខាន់ក្រៅពីការព្យាបាល អ្នកជំងឺត្រូវតែគ្រប់គ្រងកម្រិតអំបិល ជាតិស្ករ និងជាតិខ្លាញ់ និងជំងឺលើសឈាមឱ្យបានល្អ ។ការគ្រប់គ្រងសម្ពាធឈាមបានល្អ ជួយការពារជំងឺដាច់សរសៃឈាមខួរក្បាល និងគាំងបេះដូង។ទាក់ទងនឹងស្ថានភាពជំងឺបេះដូងនៅក្នុងប្រទេសកម្ពុជា លោកសាស្ដ្រាចារ្យបានលើកឡើងថា ដូចនៅបណ្តាប្រទេសអាស៊ានផ្សេងទៀតដែរ អត្រាប្រេវ៉ាឡង់នៃជំងឺបេះដូងកំពុងកើនឡើងច្រើនជាងមុន។ ប្រទេសមួយចំនួនបានអភិវឌ្ឍល្អជាងមុន ប្រជាជនជាច្រើនមានជីវភាពល្អប្រសើរលទ្ធភាពនៃការហូបចុកមានកាន់តែច្រើន ។ដោយសាររបបអាហារពួកគេ បានជួបបញ្ហាជំងឺសរសៃឈាមបេះដូង។ ជំងឺទឹកនោមផ្អែម លើសឈាម កូលេស្តេរ៉ុលខ្ពស់ ជាមូលហេតុនាំឱ្យកើតជំងឺបេះដូង។ នៅកម្ពុជារាជរដ្ឋាភិបាលបានខិតខំប្រឹងប្រែងជាច្រើន និងគាំទ្រដល់វិស័យវេជ្ជសាស្ត្រ ដើម្បីរកជំងឺនេះឱ្យបានទាន់ពេលវេលា ហើយកំពុងព្យាយាមដើម្បីគ្រប់គ្រងជំងឺរ៉ាំរ៉ៃដូចជា ទឹកនោមផ្អែម ជំងឺលើសឈាម កូលេស្តេរ៉ុលខ្ពស់ផងដែរ ហើយនៅក្នុងសន្និសីទវេជ្ជសាស្ត្រប្រចាំឆ្នាំលើកទី៨ នៃសមាគមគ្រូពេទ្យបេះដូងកម្ពុជា លោករដ្ឋមន្ត្រីក្រសួងសុខាភិបាល ក៏បានអំពាវនាវឱ្យការគ្រប់គ្រងជំងឺមិនឆ្លងមួយចំនួនដូចជា ទឹកនោមផ្អែម និងលើសឈាម។ ចំពោះជំងឺលើសសម្ពាធឈាម លោកសាស្ត្រាចារ្យ ហ្វីលីព វ៉ុង បានថ្លែងទៀតថា តាមពិតជំងឺលើសឈាម គឺជារឿងសាមញ្ញណាស់។ មានការយល់ខុសថា ជំងឺលើសសម្ពាធឈាមចាប់ផ្ដើមនៅពេលចុងក្រោយនៃជីវិត។ ប៉ុន្តែតាមពិតជំងឺលើសឈាមចាប់ផ្តើមជាចម្បងនៅពេលដែលអ្នកជំងឺមានអាយុលើសពី៣០ឆ្នាំ។ បច្ចុប្បន្ននេះ ដោយសារតែមានការជឿនលឿនខាងវេជ្ជសាស្ត្រ គេរកឃើញថាក្មេងៗកាន់តែច្រើនកើតជំងឺលើសឈាម។ ដូច្នេះមានកត្តាជាច្រើនដែលប៉ះពាល់ដល់សម្ពាធឈាមខ្ពស់ និងធ្វើឱ្យវាកាន់តែធ្ងន់ធ្ងរ។ មូលហេតុចម្បង គឺការទទួលទានអំបិលខ្ពស់ និងមិនធ្វើលំហាត់ប្រាណ។ កត្តាទាំងពីរនេះកើតឡើងនៅក្នុងប្រជាជនវ័យក្មេងព្រមទាំងអ្នកទាំងឡាយ ដែលលើសទម្ងន់ធ្វើឱ្យស្ថានភាពជំងឺលើសឈាមកាន់តែធ្ងន់ធ្ងរឡើង។ លោកសាស្ដ្រាចារ្យបានឱ្យដឹងទៀតថា​ ។ ដោយសារតែបច្ចុប្បន្ននេះ អត្រាស្លាប់ដោយសារជំងឺមិនឆ្លងបានកើនឡើងច្រើនពីមួយឆ្នាំទៅមួយ ដែលជាក្ដីបារម្មណ៍នៅលើសកលលោក ក៏ដូចជានៅកម្ពុជាផងដែរនោះ ពិសេសជំងឺស្ទះសរសៃឈាមបេះដូង បានជាលោកសាស្ដ្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ដ្រីក្រសួងសុខាភិបាលកម្ពុជា បានអំពាវនាវដល់សមាគមជំងឺបេះដូងកម្ពុជា ក៏ដូចជាអង្គការដៃគូ រួមទាំងនិស្សិតពេទ្យជំនាន់ក្រោយៗ ត្រូវតែផ្ដោតអារម្មណ៍យកចិត្ដទុកដាក់ឱ្យបានខ្លាំងខ្ពស់ ដើរឱ្យទាន់នូវការវិវឌ្ឍន៍នៃសុខភាពរបស់ប្រជាពលរដ្ឋ។ ជាពិសេសពង្រឹងសមត្ថភាពជាបន្ដបន្ទាប់ ខិតខំធ្វើយ៉ាងណា ត្រូវដើរឱ្យទាន់បច្ចេកវិទ្យាព្យាបាល ដោយត្រូវសហការគ្នា ក្នុងការស្រាវជ្រាវ ទាំងក្នុងស្រុក និងអន្តរជាតិ ដើម្បីប្រសិទ្ធិភាពព្យាបាល បង្ការ និងការពារ។ ជាងនេះទៅទៀតត្រូវផ្ដល់នូវសារអប់រំសុខភាពដល់ប្រជាពលរដ្ឋឱ្យបាននូវការយល់ដឹងនូវជាការអប់រំសុខភាពឱ្យកាន់តែទូលាយបន្ថែម ការហូបចុកក្នុងការរស់នៅប្រចាំថ្ងៃ ដើម្បីបានការពារទុកជាមុន និងឱ្យមកស្វែងរកការពិនិត្យសុខភាពឱ្យទាន់ពេលវេលា កុំឱ្យមានបញ្ហា។ ក្នុងឱកាសនោះលោកសាស្ត្រាចារ្យវេជ្ជបណ្ឌិត សុខ ជួរ ប្រធានសមាគមជំងឺបេះដូងកម្ពុជា រួមទាំងអង្គការដៃគូ និងសិស្សនិស្សិត បានប្ដេជ្ញារួមគ្នា លើកកម្ពស់សមត្ថភាព និងចំណេះដឹង ចំណេះធ្វើរបស់វេជ្ជបណ្ឌិតខ្មែរយើង ដើម្បីធានាឱ្យបាននូវប្រសិទ្ធិភាពនៃការព្យាបាល និងថែទាំសុខភាពជូនប្រជាពលរដ្ឋរបស់យើងឱ្យបានល្អប្រសើរ៕",
+    "datetime": "2024-08-08T22:43:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/352285-2024-08-08-08-43-29.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.944446Z",
+  "updated_at": "2025-07-10T07:47:11.944449Z",
+  "inner_id": 169,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្នុងឱកាសអញ្ជើញជាវាគ្មិន នៅក្នុងសន្និសីទវេជ្ជសាស្ត្រប្រចាំឆ្នាំលើកទី៨ នៃសមាគមគ្រូពេទ្យបេះដូងកម្ពុជា ក្រោមប្រធានបទ «ការព្យាបាលជំងឺបេះដូង និងសរសៃឈាមក្នុងបរិបទសុខាភិបាលឌីជីថល - Advanced Cardiovascular Management in Digital Transformation» នៅដើមខែសីហា ឆ្នាំ២០២៤ នៅរាជធានីភ្នំពេញ ក្រោមអធិតីភាពលោកសាស្ដ្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ដ្រីក្រសួងសុខាភិបាល, លោកសាស្ត្រាចារ្យ ហ្វីលីព វ៉ុង (Dr. Philip Wong) ក៏បានចែករំលែកនូវវិធីបង្ការ ការពារ ពីជំងឺមិនឆ្លង ដែលផ្ដោតសំខាន់ទៅស្ទះសរសៃឈាមបេះដូង ក្រៅពីចែករំលែកបច្ចេកវិទ្យាទំនើប នៃការព្យាបាលជំងឺបេះដូង។",
+      "tokens": [
+        "ក្នុង",
+        "ឱកាស",
+        "អញ្ជើញ",
+        "ជា",
+        "វាគ្មិន",
+        " ",
+        "នៅក្នុង",
+        "សន្និសីទ",
+        "វេជ្ជសាស្ត្រ",
+        "ប្រចាំ",
+        "ឆ្នាំ",
+        "លើក",
+        "ទី៨",
+        " ",
+        "នៃ",
+        "សមាគម",
+        "គ្រូពេទ្យ",
+        "បេះដូង",
+        "កម្ពុជា",
+        " ",
+        "ក្រោម",
+        "ប្រធានបទ",
+        " ",
+        "«",
+        "ការព្យាបាល",
+        "ជំងឺ",
+        "បេះដូង",
+        " ",
+        "និង",
+        "សរសៃ",
+        "ឈាម",
+        "ក្នុង",
+        "បរិបទ",
+        "សុខាភិបាល",
+        "ឌីជីថល",
+        " ",
+        "-",
+        " ",
+        "Advanced",
+        " ",
+        "Cardiovascular",
+        " ",
+        "Management",
+        " ",
+        "in",
+        " ",
+        "Digital",
+        " ",
+        "Transformation»",
+        " ",
+        "នៅ",
+        "ដើម",
+        "ខែសីហា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "នៅ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ក្រោម",
+        "អធិតីភាព",
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ដ្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        ",",
+        " ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ហ្វីលីព",
+        " ",
+        "វ៉ុង",
+        " ",
+        "(Dr",
+        ".",
+        " ",
+        "Philip",
+        " ",
+        "Wong)",
+        " ",
+        "ក៏",
+        "បាន",
+        "ចែករំលែក",
+        "នូវ",
+        "វិធី",
+        "បង្ការ",
+        " ",
+        "ការពារ",
+        " ",
+        "ពី",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "ដែល",
+        "ផ្ដោត",
+        "សំខាន់",
+        "ទៅ",
+        "ស្ទះ",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        " ",
+        "ក្រៅពី",
+        "ចែករំលែក",
+        "បច្ចេកវិទ្យា",
+        "ទំនើប",
+        " ",
+        "នៃ",
+        "ការព្យាបាល",
+        "ជំងឺ",
+        "បេះដូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្ត្រាចារ្យ ហ្វីលីព វ៉ុង (Dr. Philip Wong) ឯកទេសខាងជំងឺបេះដូង រយៈពេល៣៣ឆ្នាំ និងកំពុងបម្រើការនៅមន្ទីរពេទ្យ Raffle Hospital ប្រទេសសិង្ហបុរី បានថ្លែងប្រាប់អ្នកសារព័ត៌មានថា ជំងឺស្ទះសរសៃឈាមបេះដូង ជាឃាតករមួយក្នុងចំណោមជំងឺផ្សេងៗ",
+      "tokens": [
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ហ្វីលីព",
+        " ",
+        "វ៉ុង",
+        " ",
+        "(Dr",
+        ".",
+        " ",
+        "Philip",
+        " ",
+        "Wong)",
+        " ",
+        "ឯកទេស",
+        "ខាង",
+        "ជំងឺ",
+        "បេះដូង",
+        " ",
+        "រយៈពេល",
+        "៣៣",
+        "ឆ្នាំ",
+        " ",
+        "និង",
+        "កំពុង",
+        "បម្រើការ",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        " ",
+        "Raffle",
+        " ",
+        "Hospital",
+        " ",
+        "ប្រទេស",
+        "សិង្ហបុរី",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ប្រាប់",
+        "អ្នកសារព័ត៌មាន",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "ស្ទះ",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        " ",
+        "ជា",
+        "ឃាតករ",
+        "មួយ",
+        "ក្នុង",
+        "ចំណោម",
+        "ជំងឺ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលសម្លាប់ប្រជាជននៅលើសកលលោក បូករួមទាំងប្រទេសសិង្ហបុរីផងដែរ។",
+      "tokens": [
+        "ដែល",
+        "សម្លាប់",
+        "ប្រជាជន",
+        "នៅលើ",
+        "សកលលោក",
+        " ",
+        "បូករួម",
+        "ទាំង",
+        "ប្រទេស",
+        "សិង្ហបុរី",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្ដ្រាចារ្យបានបញ្ជាក់ទៀតថា ថ្វីត្បិតតែជំងឺស្ទះសរសៃឈាមបេះដូង អាចបណ្ដាលឱ្យមានគ្រោះថ្នាក់ធ្ងន់ធ្ងរ ដល់ជីវិតក៏ពិតមែន តែជំងឺនេះអាចបង្ការ ការពារវាជាមុនបាន។",
+      "tokens": [
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        "បាន",
+        "បញ្ជាក់",
+        "ទៀត",
+        "ថា",
+        " ",
+        "ថ្វីត្បិតតែ",
+        "ជំងឺ",
+        "ស្ទះ",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        " ",
+        "អាច",
+        "បណ្ដាលឱ្យ",
+        "មាន",
+        "គ្រោះថ្នាក់",
+        "ធ្ងន់ធ្ងរ",
+        " ",
+        "ដល់",
+        "ជីវិត",
+        "ក៏",
+        "ពិត",
+        "មែន",
+        " ",
+        "តែ",
+        "ជំងឺ",
+        "នេះ",
+        "អាច",
+        "បង្ការ",
+        " ",
+        "ការពារ",
+        "វា",
+        "ជា",
+        "មុន",
+        "បាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះដើម្បីចៀសផុតពីជំងឺនេះ គឺផ្ដោតសំខាន់បំផុត ទៅលើរបៀបរស់នៅប្រចាំថ្ងៃ គឺត្រូវបរិភោគ តិចអំបិល តិចស្ករ និងតិចខ្លាញ់ ហើយត្រូវធ្វើលំហាត់ប្រាណ និងត្រូវមកឆែកសុខភាពជាមួយគ្រូពេទ្យផងដែរ ទោះមិនឈឺក៏ដោយ យ៉ាងហោចតិចណាស់ មួយឆ្នាំឱ្យបានម្ដង។",
+      "tokens": [
+        "ដូច្នេះ",
+        "ដើម្បី",
+        "ចៀស",
+        "ផុត",
+        "ពី",
+        "ជំងឺ",
+        "នេះ",
+        " ",
+        "គឺ",
+        "ផ្ដោត",
+        "សំខាន់",
+        "បំផុត",
+        " ",
+        "ទៅ",
+        "លើ",
+        "របៀប",
+        "រស់",
+        "នៅ",
+        "ប្រចាំ",
+        "ថ្ងៃ",
+        " ",
+        "គឺ",
+        "ត្រូវ",
+        "បរិភោគ",
+        " ",
+        "តិច",
+        "អំបិល",
+        " ",
+        "តិច",
+        "ស្ករ",
+        " ",
+        "និង",
+        "តិច",
+        "ខ្លាញ់",
+        " ",
+        "ហើយ",
+        "ត្រូវ",
+        "ធ្វើ",
+        "លំហាត់ប្រាណ",
+        " ",
+        "និង",
+        "ត្រូវ",
+        "មក",
+        "ឆែក",
+        "សុខភាព",
+        "ជាមួយ",
+        "គ្រូពេទ្យ",
+        "ផងដែរ",
+        " ",
+        "ទោះ",
+        "មិន",
+        "ឈឺ",
+        "ក៏ដោយ",
+        " ",
+        "យ៉ាងហោច",
+        "តិច",
+        "ណាស់",
+        " ",
+        "មួយ",
+        "ឆ្នាំ",
+        "ឱ្យ",
+        "បាន",
+        "ម្ដង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ លោកសាស្ដ្រាចារ្យបានថ្លែងបន្ដថា ការស្ទះសរសៃឈាម មានពីរប្រភេទ ទី១ គឺគាំងបេះដូង នៅពេលគាំងបេះដូង ជញ្ជាំងសរសៃឈាមបេះដូង ដាច់រហែកចេញឈាម បណ្តាលឱ្យមានកំណកឈាមក្នុងសរសៃបេះដូង។",
+      "tokens": [
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        "បាន",
+        "ថ្លែង",
+        "បន្ដ",
+        "ថា",
+        " ",
+        "ការស្ទះ",
+        "សរសៃ",
+        "ឈាម",
+        " ",
+        "មាន",
+        "ពីរ",
+        "ប្រភេទ",
+        " ",
+        "ទី១",
+        " ",
+        "គឺ",
+        "គាំង",
+        "បេះដូង",
+        " ",
+        "នៅពេល",
+        "គាំង",
+        "បេះដូង",
+        " ",
+        "ជញ្ជាំង",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        " ",
+        "ដាច់",
+        "រហែក",
+        "ចេញ",
+        "ឈាម",
+        " ",
+        "បណ្តាលឱ្យ",
+        "មាន",
+        "កំណក",
+        "ឈាម",
+        "ក្នុង",
+        "សរសៃ",
+        "បេះដូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកជំងឺអត់មានរោគសញ្ញាអ្វីទេ នៅសុខៗ",
+      "tokens": [
+        "អ្នកជំងឺ",
+        "អត់",
+        "មាន",
+        "រោគសញ្ញា",
+        "អ្វី",
+        "ទេ",
+        " ",
+        "នៅ",
+        "សុខ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកជំងឺស្រាប់ តែមានអាការឈឺចុកដើមទ្រូង។",
+      "tokens": [
+        "អ្នកជំងឺ",
+        "ស្រាប់",
+        " ",
+        "តែ",
+        "មាន",
+        "អាការ",
+        "ឈឺចុក",
+        "ដើមទ្រូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពេលឈឺចុកក្នុងទ្រូងខ្លាំង បណ្តាលឱ្យបែកញើសត្រជាក់ចេញមក។",
+      "tokens": [
+        "ពេល",
+        "ឈឺ",
+        "ចុក",
+        "ក្នុង",
+        "ទ្រូង",
+        "ខ្លាំង",
+        " ",
+        "បណ្តាលឱ្យ",
+        "បែកញើស",
+        "ត្រជាក់",
+        "ចេញមក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី២ ចំពោះការគាំងបេះដូង ជាជំងឺធ្ងន់ធ្ងរមែនទែន ហើយក្នុងស្ថានភាពនេះ សូមប្រញាប់ទៅមន្ទីរពេទ្យដោយផ្ទាល់ ឱ្យបានឆាប់តាមដែលអាចធ្វើទៅបាន។",
+      "tokens": [
+        "ទី២",
+        " ",
+        "ចំពោះ",
+        "ការគាំង",
+        "បេះដូង",
+        " ",
+        "ជា",
+        "ជំងឺ",
+        "ធ្ងន់ធ្ងរ",
+        "មែនទែន",
+        " ",
+        "ហើយ",
+        "ក្នុង",
+        "ស្ថានភាព",
+        "នេះ",
+        " ",
+        "សូម",
+        "ប្រញាប់",
+        "ទៅ",
+        "មន្ទីរពេទ្យ",
+        "ដោយ",
+        "ផ្ទាល់",
+        " ",
+        "ឱ្យ",
+        "បាន",
+        "ឆាប់",
+        "តាម",
+        "ដែល",
+        "អាច",
+        "ធ្វើ",
+        "ទៅ",
+        "បាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានបន្ដថា បញ្ហាសរសៃឈាមបេះដូង ពេលដែលវាស្ទះឬគាំងបេះដូង គឺត្រូវប្រញាប់ព្យាបាលដើម្បីបើកផ្លូវសរសៃឈាម (ដាក់រឺស័រពង្រីកសរសៃឈាម) ឱ្យបានកាន់តែលឿនកាន់តែល្អក្នុងរយៈពេលពី ៦ ទៅ ១២ម៉ោង ដើម្បីកុំឱ្យមានការខ្វះឈាមក្នុងបេះដូង ដែលបណ្តាលឱ្យខូចសាច់ដុំបេះដូងលែងដំណើរការ។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "បន្ដ",
+        "ថា",
+        " ",
+        "បញ្ហា",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        " ",
+        "ពេល",
+        "ដែល",
+        "វា",
+        "ស្ទះ",
+        "ឬ",
+        "គាំង",
+        "បេះដូង",
+        " ",
+        "គឺ",
+        "ត្រូវ",
+        "ប្រញាប់",
+        "ព្យាបាល",
+        "ដើម្បី",
+        "បើក",
+        "ផ្លូវ",
+        "សរសៃ",
+        "ឈាម",
+        " ",
+        "(",
+        "ដាក់",
+        "រឺ",
+        "ស័រ",
+        "ពង្រីក",
+        "សរសៃ",
+        "ឈាម",
+        ")",
+        " ",
+        "ឱ្យ",
+        "បាន",
+        "កាន់តែ",
+        "លឿន",
+        "កាន់តែ",
+        "ល្អ",
+        "ក្នុង",
+        "រយៈពេល",
+        "ពី",
+        " ",
+        "៦",
+        " ",
+        "ទៅ",
+        " ",
+        "១២",
+        "ម៉ោង",
+        " ",
+        "ដើម្បី",
+        "កុំ",
+        "ឱ្យ",
+        "មាន",
+        "ការខ្វះ",
+        "ឈាម",
+        "ក្នុង",
+        "បេះដូង",
+        " ",
+        "ដែល",
+        "បណ្តាលឱ្យ",
+        "ខូច",
+        "សាច់ដុំ",
+        "បេះដូង",
+        "លែង",
+        "ដំណើរការ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រភេទទីពីរនៃការស្ទះ គឺជាប្រភេទដែលកើតឡើងបន្តិចម្តងៗ",
+      "tokens": [
+        "ប្រភេទ",
+        "ទី",
+        "ពីរ",
+        "នៃ",
+        "ការស្ទះ",
+        " ",
+        "គឺជា",
+        "ប្រភេទ",
+        "ដែល",
+        "កើតឡើង",
+        "បន្តិច",
+        "ម្តង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងរយៈពេលច្រើនឆ្នាំ។",
+      "tokens": [
+        "ក្នុង",
+        "រយៈពេល",
+        "ច្រើន",
+        "ឆ្នាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កត្តាហានិភ័យកាន់តែធ្ងន់ធ្ងរ គឺការកកស្ទះកាន់តែច្រើន ដែលបណ្តាលមកពីអ្នកជំងឺមានជំងឺលើសជាតិខ្លាញ់ សម្ពាធឈាមខ្ពស់ ជំងឺទឹកនោមផ្អែម និងការជក់បារីជាដើម។",
+      "tokens": [
+        "កត្តា",
+        "ហានិភ័យ",
+        "កាន់តែ",
+        "ធ្ងន់ធ្ងរ",
+        " ",
+        "គឺ",
+        "ការកកស្ទះ",
+        "កាន់តែ",
+        "ច្រើន",
+        " ",
+        "ដែល",
+        "បណ្តាល",
+        "មកពី",
+        "អ្នកជំងឺ",
+        "មាន",
+        "ជំងឺ",
+        "លើសជាតិ",
+        "ខ្លាញ់",
+        " ",
+        "សម្ពាធ",
+        "ឈាម",
+        "ខ្ពស់",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ការជក់",
+        "បារី",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទាំងនេះគឺជាការកត្ដាជំរុញធ្វើឱ្យមានការស្ទះកាន់តែធ្ងន់ធ្ងរ។",
+      "tokens": [
+        "ទាំង",
+        "នេះ",
+        "គឺជា",
+        "ការកត្ដា",
+        "ជំរុញ",
+        "ធ្វើឱ្យ",
+        "មាន",
+        "ការស្ទះ",
+        "កាន់តែ",
+        "ធ្ងន់ធ្ងរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "។",
+      "tokens": [
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្ដ្រាចារ្យបានបញ្ជាក់ថា សម្រាប់ការការព្យាបាល គឺទី១) ដាក់រឺស័រដើម្បីពង្រីកសរសៃឈាមដែលស្ទះ, ទី២) អ្នកជំងឺខ្លះសរសៃឈាមបេះដូងធំៗ",
+      "tokens": [
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "សម្រាប់",
+        "ការការព្យាបាល",
+        " ",
+        "គឺ",
+        "ទី១",
+        ")",
+        " ",
+        "ដាក់",
+        "រឺ",
+        "ស័រ",
+        "ដើម្បី",
+        "ពង្រីក",
+        "សរសៃ",
+        "ឈាម",
+        "ដែល",
+        "ស្ទះ",
+        ",",
+        " ",
+        "ទី២",
+        ")",
+        " ",
+        "អ្នកជំងឺ",
+        "ខ្លះ",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        "ធំ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទាំងបី ស្ទះទាំងអស់ មិនអាចដាក់រឺស័របានច្រើននោះទេ ករណីនេះតម្រូវឱ្យមានការវះកាត់ប្តូរសរសៃបេះដូង ការវះកាត់នេះត្រូវវះបើកទ្រូង ហើយយកសរសៃឈាមវ៉ែនពីជើង រួចតជាផ្លូវវាងកាត់សរសៃឈាមដែលស្ទះ, ចំណែកវិធីសាស្ត្រទី៣) គឺប្រើថ្នាំដើម្បីការពារកន្លែងស្ទះកុំឱ្យកាន់តែស្ទះថែមទៀត និងជួយបង្ការកុំឱ្យមានកំណកឈាម និងចុងក្រោយប្រើថ្នាំជួយបំបាត់អាការៈឈឺចុកទ្រូង។",
+      "tokens": [
+        "ទាំង",
+        "បី",
+        " ",
+        "ស្ទះ",
+        "ទាំងអស់",
+        " ",
+        "មិន",
+        "អាច",
+        "ដាក់",
+        "រឺស័រ",
+        "បាន",
+        "ច្រើន",
+        "នោះ",
+        "ទេ",
+        " ",
+        "ករណី",
+        "នេះ",
+        "តម្រូវ",
+        "ឱ្យ",
+        "មាន",
+        "ការវះកាត់",
+        "ប្តូរ",
+        "សរសៃ",
+        "បេះដូង",
+        " ",
+        "ការវះកាត់",
+        "នេះ",
+        "ត្រូវ",
+        "វះ",
+        "បើក",
+        "ទ្រូង",
+        " ",
+        "ហើយ",
+        "យក",
+        "សរសៃ",
+        "ឈាម",
+        "វ៉ែន",
+        "ពី",
+        "ជើង",
+        " ",
+        "រួចត",
+        "ជា",
+        "ផ្លូវ",
+        "វាង",
+        "កាត់",
+        "សរសៃ",
+        "ឈាម",
+        "ដែល",
+        "ស្ទះ",
+        ",",
+        " ",
+        "ចំណែក",
+        "វិធីសាស្ត្រ",
+        "ទី៣)",
+        " ",
+        "គឺ",
+        "ប្រើ",
+        "ថ្នាំ",
+        "ដើម្បី",
+        "ការពារ",
+        "កន្លែង",
+        "ស្ទះ",
+        "កុំ",
+        "ឱ្យ",
+        "កាន់តែ",
+        "ស្ទះ",
+        "ថែម",
+        "ទៀត",
+        " ",
+        "និង",
+        "ជួយ",
+        "បង្ការ",
+        "កុំ",
+        "ឱ្យ",
+        "មាន",
+        "កំណក",
+        "ឈាម",
+        " ",
+        "និង",
+        "ចុងក្រោយ",
+        "ប្រើ",
+        "ថ្នាំ",
+        "ជួយ",
+        "បំបាត់",
+        "អាការៈ",
+        "ឈឺ",
+        "ចុក",
+        "ទ្រូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានបន្ថែមថា រឿងដែលសំខាន់ក្រៅពីការព្យាបាល អ្នកជំងឺត្រូវតែគ្រប់គ្រងកម្រិតអំបិល ជាតិស្ករ និងជាតិខ្លាញ់ និងជំងឺលើសឈាមឱ្យបានល្អ ។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "រឿង",
+        "ដែល",
+        "សំខាន់",
+        "ក្រៅពី",
+        "ការព្យាបាល",
+        " ",
+        "អ្នកជំងឺ",
+        "ត្រូវតែ",
+        "គ្រប់គ្រង",
+        "កម្រិត",
+        "អំបិល",
+        " ",
+        "ជាតិ",
+        "ស្ករ",
+        " ",
+        "និង",
+        "ជាតិ",
+        "ខ្លាញ់",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        "ឱ្យ",
+        "បាន",
+        "ល្អ",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការគ្រប់គ្រងសម្ពាធឈាមបានល្អ ជួយការពារជំងឺដាច់សរសៃឈាមខួរក្បាល និងគាំងបេះដូង។",
+      "tokens": [
+        "ការគ្រប់គ្រង",
+        "សម្ពាធ",
+        "ឈាម",
+        "បាន",
+        "ល្អ",
+        " ",
+        "ជួយ",
+        "ការពារ",
+        "ជំងឺ",
+        "ដាច់",
+        "សរសៃ",
+        "ឈាម",
+        "ខួរក្បាល",
+        " ",
+        "និង",
+        "គាំង",
+        "បេះដូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទាក់ទងនឹងស្ថានភាពជំងឺបេះដូងនៅក្នុងប្រទេសកម្ពុជា លោកសាស្ដ្រាចារ្យបានលើកឡើងថា ដូចនៅបណ្តាប្រទេសអាស៊ានផ្សេងទៀតដែរ អត្រាប្រេវ៉ាឡង់នៃជំងឺបេះដូងកំពុងកើនឡើងច្រើនជាងមុន។",
+      "tokens": [
+        "ទាក់ទង",
+        "នឹង",
+        "ស្ថានភាព",
+        "ជំងឺ",
+        "បេះដូង",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        "បាន",
+        "លើកឡើង",
+        "ថា",
+        " ",
+        "ដូច",
+        "នៅ",
+        "បណ្តា",
+        "ប្រទេស",
+        "អាស៊ាន",
+        "ផ្សេង",
+        "ទៀត",
+        "ដែរ",
+        " ",
+        "អត្រា",
+        "ប្រេវ៉ាឡង់",
+        "នៃ",
+        "ជំងឺ",
+        "បេះដូង",
+        "កំពុង",
+        "កើនឡើង",
+        "ច្រើន",
+        "ជាង",
+        "មុន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រទេសមួយចំនួនបានអភិវឌ្ឍល្អជាងមុន ប្រជាជនជាច្រើនមានជីវភាពល្អប្រសើរលទ្ធភាពនៃការហូបចុកមានកាន់តែច្រើន ។",
+      "tokens": [
+        "ប្រទេស",
+        "មួយចំនួន",
+        "បាន",
+        "អភិវឌ្ឍ",
+        "ល្អ",
+        "ជាង",
+        "មុន",
+        " ",
+        "ប្រជាជន",
+        "ជាច្រើន",
+        "មាន",
+        "ជីវភាពល្អ",
+        "ប្រសើរ",
+        "លទ្ធភាព",
+        "នៃ",
+        "ការហូបចុក",
+        "មាន",
+        "កាន់តែ",
+        "ច្រើន",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយសាររបបអាហារពួកគេ បានជួបបញ្ហាជំងឺសរសៃឈាមបេះដូង។",
+      "tokens": [
+        "ដោយសារ",
+        "របប",
+        "អាហារ",
+        "ពួកគេ",
+        " ",
+        "បាន",
+        "ជួប",
+        "បញ្ហា",
+        "ជំងឺ",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺទឹកនោមផ្អែម លើសឈាម កូលេស្តេរ៉ុលខ្ពស់ ជាមូលហេតុនាំឱ្យកើតជំងឺបេះដូង។",
+      "tokens": [
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "លើស",
+        "ឈាម",
+        " ",
+        "កូលេស្តេរ៉ុល",
+        "ខ្ពស់",
+        " ",
+        "ជា",
+        "មូលហេតុ",
+        "នាំឱ្យ",
+        "កើត",
+        "ជំងឺ",
+        "បេះដូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅកម្ពុជារាជរដ្ឋាភិបាលបានខិតខំប្រឹងប្រែងជាច្រើន និងគាំទ្រដល់វិស័យវេជ្ជសាស្ត្រ ដើម្បីរកជំងឺនេះឱ្យបានទាន់ពេលវេលា ហើយកំពុងព្យាយាមដើម្បីគ្រប់គ្រងជំងឺរ៉ាំរ៉ៃដូចជា ទឹកនោមផ្អែម ជំងឺលើសឈាម កូលេស្តេរ៉ុលខ្ពស់ផងដែរ ហើយនៅក្នុងសន្និសីទវេជ្ជសាស្ត្រប្រចាំឆ្នាំលើកទី៨ នៃសមាគមគ្រូពេទ្យបេះដូងកម្ពុជា លោករដ្ឋមន្ត្រីក្រសួងសុខាភិបាល ក៏បានអំពាវនាវឱ្យការគ្រប់គ្រងជំងឺមិនឆ្លងមួយចំនួនដូចជា ទឹកនោមផ្អែម និងលើសឈាម។",
+      "tokens": [
+        "នៅ",
+        "កម្ពុជា",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "បាន",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "ជាច្រើន",
+        " ",
+        "និង",
+        "គាំទ្រ",
+        "ដល់",
+        "វិស័យ",
+        "វេជ្ជសាស្ត្រ",
+        " ",
+        "ដើម្បី",
+        "រក",
+        "ជំងឺ",
+        "នេះ",
+        "ឱ្យ",
+        "បាន",
+        "ទាន់",
+        "ពេលវេលា",
+        " ",
+        "ហើយ",
+        "កំពុង",
+        "ព្យាយាម",
+        "ដើម្បី",
+        "គ្រប់គ្រង",
+        "ជំងឺ",
+        "រ៉ាំរ៉ៃ",
+        "ដូចជា",
+        " ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        " ",
+        "កូលេស្តេរ៉ុល",
+        "ខ្ពស់",
+        "ផងដែរ",
+        " ",
+        "ហើយ",
+        "នៅក្នុង",
+        "សន្និសីទ",
+        "វេជ្ជសាស្ត្រ",
+        "ប្រចាំ",
+        "ឆ្នាំ",
+        "លើក",
+        "ទី៨",
+        " ",
+        "នៃ",
+        "សមាគម",
+        "គ្រូពេទ្យ",
+        "បេះដូង",
+        "កម្ពុជា",
+        " ",
+        "លោក",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ក៏",
+        "បាន",
+        "អំពាវនាវ",
+        "ឱ្យ",
+        "ការគ្រប់គ្រង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "មួយចំនួន",
+        "ដូចជា",
+        " ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "លើស",
+        "ឈាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំពោះជំងឺលើសសម្ពាធឈាម លោកសាស្ត្រាចារ្យ ហ្វីលីព វ៉ុង បានថ្លែងទៀតថា តាមពិតជំងឺលើសឈាម គឺជារឿងសាមញ្ញណាស់។",
+      "tokens": [
+        "ចំពោះ",
+        "ជំងឺ",
+        "លើស",
+        "សម្ពាធ",
+        "ឈាម",
+        " ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ហ្វីលីព",
+        " ",
+        "វ៉ុង",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ទៀត",
+        "ថា",
+        " ",
+        "តាមពិត",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        " ",
+        "គឺជា",
+        "រឿង",
+        "សាមញ្ញ",
+        "ណាស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មានការយល់ខុសថា ជំងឺលើសសម្ពាធឈាមចាប់ផ្ដើមនៅពេលចុងក្រោយនៃជីវិត។",
+      "tokens": [
+        "មាន",
+        "ការយល់",
+        "ខុស",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "លើស",
+        "សម្ពាធ",
+        "ឈាម",
+        "ចាប់ផ្ដើម",
+        "នៅពេល",
+        "ចុងក្រោយ",
+        "នៃ",
+        "ជីវិត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប៉ុន្តែតាមពិតជំងឺលើសឈាមចាប់ផ្តើមជាចម្បងនៅពេលដែលអ្នកជំងឺមានអាយុលើសពី៣០ឆ្នាំ។",
+      "tokens": [
+        "ប៉ុន្តែ",
+        "តាមពិត",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        "ចាប់ផ្តើម",
+        "ជា",
+        "ចម្បង",
+        "នៅ",
+        "ពេល",
+        "ដែល",
+        "អ្នកជំងឺ",
+        "មាន",
+        "អាយុ",
+        "លើស",
+        "ពី",
+        "៣០",
+        "ឆ្នាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បច្ចុប្បន្ននេះ ដោយសារតែមានការជឿនលឿនខាងវេជ្ជសាស្ត្រ គេរកឃើញថាក្មេងៗ",
+      "tokens": [
+        "បច្ចុប្បន្ន",
+        "នេះ",
+        " ",
+        "ដោយសារតែ",
+        "មាន",
+        "ការជឿនលឿន",
+        "ខាង",
+        "វេជ្ជសាស្ត្រ",
+        " ",
+        "គេ",
+        "រកឃើញ",
+        "ថា",
+        "ក្មេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កាន់តែច្រើនកើតជំងឺលើសឈាម។",
+      "tokens": [
+        "កាន់តែ",
+        "ច្រើន",
+        "កើត",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះមានកត្តាជាច្រើនដែលប៉ះពាល់ដល់សម្ពាធឈាមខ្ពស់ និងធ្វើឱ្យវាកាន់តែធ្ងន់ធ្ងរ។",
+      "tokens": [
+        "ដូច្នេះ",
+        "មាន",
+        "កត្តា",
+        "ជាច្រើន",
+        "ដែល",
+        "ប៉ះពាល់",
+        "ដល់",
+        "សម្ពាធ",
+        "ឈាម",
+        "ខ្ពស់",
+        " ",
+        "និង",
+        "ធ្វើឱ្យ",
+        "វា",
+        "កាន់តែ",
+        "ធ្ងន់ធ្ងរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មូលហេតុចម្បង គឺការទទួលទានអំបិលខ្ពស់ និងមិនធ្វើលំហាត់ប្រាណ។",
+      "tokens": [
+        "មូលហេតុ",
+        "ចម្បង",
+        " ",
+        "គឺ",
+        "ការទទួលទាន",
+        "អំបិល",
+        "ខ្ពស់",
+        " ",
+        "និង",
+        "មិន",
+        "ធ្វើ",
+        "លំហាត់ប្រាណ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កត្តាទាំងពីរនេះកើតឡើងនៅក្នុងប្រជាជនវ័យក្មេងព្រមទាំងអ្នកទាំងឡាយ ដែលលើសទម្ងន់ធ្វើឱ្យស្ថានភាពជំងឺលើសឈាមកាន់តែធ្ងន់ធ្ងរឡើង។",
+      "tokens": [
+        "កត្តា",
+        "ទាំង",
+        "ពីរ",
+        "នេះ",
+        "កើតឡើង",
+        "នៅក្នុង",
+        "ប្រជាជន",
+        "វ័យ",
+        "ក្មេង",
+        "ព្រមទាំង",
+        "អ្នក",
+        "ទាំងឡាយ",
+        " ",
+        "ដែល",
+        "លើស",
+        "ទម្ងន់",
+        "ធ្វើឱ្យ",
+        "ស្ថានភាព",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        "កាន់តែ",
+        "ធ្ងន់ធ្ងរ",
+        "ឡើង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្ដ្រាចារ្យបានឱ្យដឹងទៀតថា​ ។",
+      "tokens": [
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ទៀត",
+        "ថា",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយសារតែបច្ចុប្បន្ននេះ អត្រាស្លាប់ដោយសារជំងឺមិនឆ្លងបានកើនឡើងច្រើនពីមួយឆ្នាំទៅមួយ ដែលជាក្ដីបារម្មណ៍នៅលើសកលលោក ក៏ដូចជានៅកម្ពុជាផងដែរនោះ ពិសេសជំងឺស្ទះសរសៃឈាមបេះដូង បានជាលោកសាស្ដ្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ដ្រីក្រសួងសុខាភិបាលកម្ពុជា បានអំពាវនាវដល់សមាគមជំងឺបេះដូងកម្ពុជា ក៏ដូចជាអង្គការដៃគូ រួមទាំងនិស្សិតពេទ្យជំនាន់ក្រោយៗ",
+      "tokens": [
+        "ដោយសារតែ",
+        "បច្ចុប្បន្ន",
+        "នេះ",
+        " ",
+        "អត្រា",
+        "ស្លាប់",
+        "ដោយសារ",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "បាន",
+        "កើនឡើង",
+        "ច្រើន",
+        "ពី",
+        "មួយ",
+        "ឆ្នាំ",
+        "ទៅ",
+        "មួយ",
+        " ",
+        "ដែល",
+        "ជា",
+        "ក្ដីបារម្មណ៍",
+        "នៅលើ",
+        "សកលលោក",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "នៅ",
+        "កម្ពុជា",
+        "ផងដែរ",
+        "នោះ",
+        " ",
+        "ពិសេស",
+        "ជំងឺ",
+        "ស្ទះ",
+        "សរសៃ",
+        "ឈាម",
+        "បេះដូង",
+        " ",
+        "បានជា",
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ដ្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "អំពាវនាវ",
+        "ដល់",
+        "សមាគម",
+        "ជំងឺ",
+        "បេះដូង",
+        "កម្ពុជា",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "អង្គការ",
+        "ដៃគូ",
+        " ",
+        "រួមទាំង",
+        "និស្សិត",
+        "ពេទ្យ",
+        "ជំនាន់",
+        "ក្រោយ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ត្រូវតែផ្ដោតអារម្មណ៍យកចិត្ដទុកដាក់ឱ្យបានខ្លាំងខ្ពស់ ដើរឱ្យទាន់នូវការវិវឌ្ឍន៍នៃសុខភាពរបស់ប្រជាពលរដ្ឋ។",
+      "tokens": [
+        "ត្រូវតែ",
+        "ផ្ដោត",
+        "អារម្មណ៍",
+        "យកចិត្ដទុកដាក់",
+        "ឱ្យ",
+        "បាន",
+        "ខ្លាំង",
+        "ខ្ពស់",
+        " ",
+        "ដើរ",
+        "ឱ្យ",
+        "ទាន់",
+        "នូវ",
+        "ការវិវឌ្ឍន៍",
+        "នៃ",
+        "សុខភាព",
+        "របស់",
+        "ប្រជាពលរដ្ឋ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាពិសេសពង្រឹងសមត្ថភាពជាបន្ដបន្ទាប់ ខិតខំធ្វើយ៉ាងណា ត្រូវដើរឱ្យទាន់បច្ចេកវិទ្យាព្យាបាល ដោយត្រូវសហការគ្នា ក្នុងការស្រាវជ្រាវ ទាំងក្នុងស្រុក និងអន្តរជាតិ ដើម្បីប្រសិទ្ធិភាពព្យាបាល បង្ការ និងការពារ។",
+      "tokens": [
+        "ជាពិសេស",
+        "ពង្រឹង",
+        "សមត្ថភាព",
+        "ជា",
+        "បន្ដ",
+        "បន្ទាប់",
+        " ",
+        "ខិតខំ",
+        "ធ្វើ",
+        "យ៉ាងណា",
+        " ",
+        "ត្រូវ",
+        "ដើរ",
+        "ឱ្យ",
+        "ទាន់",
+        "បច្ចេកវិទ្យា",
+        "ព្យាបាល",
+        " ",
+        "ដោយ",
+        "ត្រូវ",
+        "សហការ",
+        "គ្នា",
+        " ",
+        "ក្នុង",
+        "ការស្រាវជ្រាវ",
+        " ",
+        "ទាំង",
+        "ក្នុង",
+        "ស្រុក",
+        " ",
+        "និង",
+        "អន្តរជាតិ",
+        " ",
+        "ដើម្បី",
+        "ប្រសិទ្ធិភាព",
+        "ព្យាបាល",
+        " ",
+        "បង្ការ",
+        " ",
+        "និង",
+        "ការពារ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាងនេះទៅទៀតត្រូវផ្ដល់នូវសារអប់រំសុខភាពដល់ប្រជាពលរដ្ឋឱ្យបាននូវការយល់ដឹងនូវជាការអប់រំសុខភាពឱ្យកាន់តែទូលាយបន្ថែម ការហូបចុកក្នុងការរស់នៅប្រចាំថ្ងៃ ដើម្បីបានការពារទុកជាមុន និងឱ្យមកស្វែងរកការពិនិត្យសុខភាពឱ្យទាន់ពេលវេលា កុំឱ្យមានបញ្ហា។",
+      "tokens": [
+        "ជាង",
+        "នេះ",
+        "ទៅ",
+        "ទៀត",
+        "ត្រូវ",
+        "ផ្ដល់",
+        "នូវ",
+        "សារ",
+        "អប់រំ",
+        "សុខភាព",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "ឱ្យ",
+        "បាន",
+        "នូវ",
+        "ការយល់ដឹង",
+        "នូវ",
+        "ជា",
+        "ការអប់រំ",
+        "សុខភាព",
+        "ឱ្យ",
+        "កាន់តែ",
+        "ទូលាយ",
+        "បន្ថែម",
+        " ",
+        "ការហូបចុក",
+        "ក្នុង",
+        "ការរស់នៅ",
+        "ប្រចាំ",
+        "ថ្ងៃ",
+        " ",
+        "ដើម្បី",
+        "បាន",
+        "ការពារ",
+        "ទុក",
+        "ជាមុន",
+        " ",
+        "និង",
+        "ឱ្យ",
+        "មក",
+        "ស្វែងរក",
+        "ការពិនិត្យ",
+        "សុខភាព",
+        "ឱ្យ",
+        "ទាន់",
+        "ពេលវេលា",
+        " ",
+        "កុំ",
+        "ឱ្យ",
+        "មាន",
+        "បញ្ហា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងឱកាសនោះលោកសាស្ត្រាចារ្យវេជ្ជបណ្ឌិត សុខ ជួរ ប្រធានសមាគមជំងឺបេះដូងកម្ពុជា រួមទាំងអង្គការដៃគូ និងសិស្សនិស្សិត បានប្ដេជ្ញារួមគ្នា លើកកម្ពស់សមត្ថភាព និងចំណេះដឹង ចំណេះធ្វើរបស់វេជ្ជបណ្ឌិតខ្មែរយើង ដើម្បីធានាឱ្យបាននូវប្រសិទ្ធិភាពនៃការព្យាបាល និងថែទាំសុខភាពជូនប្រជាពលរដ្ឋរបស់យើងឱ្យបានល្អប្រសើរ៕",
+      "tokens": [
+        "ក្នុង",
+        "ឱកាស",
+        "នោះ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "សុខ",
+        " ",
+        "ជួរ",
+        " ",
+        "ប្រធាន",
+        "សមាគម",
+        "ជំងឺ",
+        "បេះដូង",
+        "កម្ពុជា",
+        " ",
+        "រួមទាំង",
+        "អង្គការ",
+        "ដៃគូ",
+        " ",
+        "និង",
+        "សិស្ស",
+        "និស្សិត",
+        " ",
+        "បាន",
+        "ប្ដេជ្ញា",
+        "រួមគ្នា",
+        " ",
+        "លើកកម្ពស់",
+        "សមត្ថភាព",
+        " ",
+        "និង",
+        "ចំណេះដឹង",
+        " ",
+        "ចំណេះ",
+        "ធ្វើ",
+        "របស់",
+        "វេជ្ជបណ្ឌិត",
+        "ខ្មែរ",
+        "យើង",
+        " ",
+        "ដើម្បី",
+        "ធានា",
+        "ឱ្យ",
+        "បាន",
+        "នូវ",
+        "ប្រសិទ្ធិភាព",
+        "នៃ",
+        "ការព្យាបាល",
+        " ",
+        "និង",
+        "ថែទាំ",
+        "សុខភាព",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "របស់",
+        "យើង",
+        "ឱ្យ",
+        "បាន",
+        "ល្អ",
+        "ប្រសើរ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

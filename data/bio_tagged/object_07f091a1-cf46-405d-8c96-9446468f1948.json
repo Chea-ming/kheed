@@ -1,0 +1,1943 @@
+{
+  "id": 32258,
+  "annotations": [
+    {
+      "id": 3732,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 958,
+            "end": 974,
+            "text": "ជំងឺ សន្លាក់ ឆ្អឹង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "513a10c8-575d-41a4-9eee-9a93d251af5e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 883,
+            "end": 898,
+            "text": "ជំងឺផ្លូវដង្ហើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c95a8818-d9fc-4406-b654-6847c99729f3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1052,
+            "end": 1067,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "32102277-7dd8-41c4-a9b0-67bfcac8a7c3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 943,
+            "end": 958,
+            "text": "ជំងឺស្លេកស្លាំង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "uKTWSHq5hW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 803,
+            "end": 817,
+            "text": "ជំងឺ ផ្លូវចិត្ត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "92b34b3c-c34f-4cc6-af6e-bf66bce5f741",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 407,
+            "end": 421,
+            "text": "ស្រុក មណ្ឌល សីមា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7ceb601d-ab1b-4b5b-ba7f-e28b20a778e0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 975,
+            "end": 988,
+            "text": "ជំងឺរលាកថ្លើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2a484a4d-518c-48cb-8220-91de0f17ac63",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1000,
+            "end": 1013,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d90adc20-18d2-42ab-9535-8871fcb69f74",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 818,
+            "end": 836,
+            "text": "ជំងឺទូទៅផ្នែកកុមារ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e760ba2d-22a7-428e-ac03-582bf8302392",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 837,
+            "end": 850,
+            "text": "ជំងឺ រោគ ស្ត្រី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ad1dc760-f3c7-4bce-8bd0-a6a5d8559eae",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 921,
+            "end": 933,
+            "text": "ជំងឺ សើរ ស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "24808bf7-ccda-4be4-9cca-2c3a13c3f348",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1108,
+            "end": 1120,
+            "text": "ជំងឺ តម្រងនោម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "265478c6-63e8-424c-9369-02b2d844c3fa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 26,
+            "end": 38,
+            "text": "ក្រសួង ផែនការ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3c1cf0ce-91ec-4c52-8675-a8ae2ebda656",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 395,
+            "end": 406,
+            "text": "ឃុំ បាក់ ខ្លង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "211b0f17-8eb1-496b-9c8d-9b49b51ef7a4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1068,
+            "end": 1078,
+            "text": "ជំងឺបេះដូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1c0f04e5-ddd7-423b-bb27-4fdcca7e80c8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 659,
+            "end": 666,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "bb631119-e197-47ed-9202-5e2e93d53018",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1079,
+            "end": 1085,
+            "text": "លើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "P3bm9BL65H",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "6640fd01-786c-444b-a755-1faebdb0eb39",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 58,
+            "end": 105,
+            "text": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1Bx-So-hbe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 107,
+            "end": 132,
+            "text": "ថ្ងៃទី៤ ខែមករា ឆ្នាំ ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "bk5Wlswuv0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 145,
+            "end": 185,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "M_sz9gEwzG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 899,
+            "end": 920,
+            "text": "ជំងឺប្រដាប់រំលាយអាហារ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "WdpK53xc1g",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1014,
+            "end": 1026,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "vm9guxM5Fs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 989,
+            "end": 999,
+            "text": "ជំងឺកាមរោគ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "_ZhSe6ZacY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1027,
+            "end": 1036,
+            "text": "ជំងឺភ្នែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "pYztu6j8vh",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 934,
+            "end": 943,
+            "text": "ជំងឺព្រូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aCqK_vUPy2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1085,
+            "end": 1107,
+            "text": "ជំងឺត្រចៀកច្រមុះបំពង់ក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "XfgwzAymwe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 851,
+            "end": 863,
+            "text": "ជំងឺឫសដូរបាត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "76uRZwH8EK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 864,
+            "end": 882,
+            "text": "ជំងឺសួតក្រពះពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "lc1uuQuoBb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 786,
+            "end": 794,
+            "text": "ជំងឺទូទៅ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "rYxuBYvRKu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 459,
+            "end": 503,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តរបស់លោក ហ៊ុន ម៉ានី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "HaHGuHY7OC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 196,
+            "end": 221,
+            "text": "ក្រុមគ្រូពេទ្យខេត្តកោះកុង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "WuQmdcvmd4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 595,
+            "end": 608,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Goj7l48Sdh",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "66ffe3b8-5231-4fbc-a1f8-bdaa448ca088",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1265,
+            "end": 1278,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.984818Z"
+        },
+        {
+          "id": "7afe7ce3-cf9c-45d9-afe8-ffb0bcb88f24",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 422,
+            "end": 433,
+            "text": "ខេត្តកោះកុង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.984845Z"
+        },
+        {
+          "id": "31c7ee8d-0e07-491a-bcc9-24caba1916c1",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1233,
+            "end": 1244,
+            "text": "ខេត្តកោះកុង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.984850Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.340408Z",
+      "updated_at": "2025-07-10T07:47:12.340411Z",
+      "draft_created_at": null,
+      "lead_time": 130.1,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "6db3df8c-2b62-498e-b242-1bbdd8abaf20",
+      "import_id": 1654,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32258,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "07f091a1-cf46-405d-8c96-9446468f1948",
+    "title": "ក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី ចុះពិនិត្យព្យាបាលជំងឺជូនពលរដ្ឋដោយឥតគិតថ្លៃ នៅឃុំបាក់ខ្លង ស្រុកមណ្ឌលសីមា",
+    "content": "លោក លេង ផាលី រដ្ឋលេខាធិការក្រសួងផែនការ និងប្រធានប្រតិបត្តិក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី នៅថ្ងៃទី៤ ខែមករា ឆ្នាំ ២០២៥នេះ បានដឹកនាំក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី សហការជាមួយក្រុមគ្រូពេទ្យខេត្តកោះកុង ចុះពិនិត្យព្យាបាលជំងឺ ផ្ដល់សេវាពិនិត្យព្យាបាលដោយឥតគិតថ្លៃដោយវេជ្ជបណ្ឌិតជំនាញជំនាញមកពីក្រៅប្រទេស និងក្នុងប្រទេសតាមមន្ទីរពេទ្យរដ្ឋ ឯកជនដែលមានបទពិសោធន៍យូរឆ្នាំ ជូនប្រជាពលរដ្ឋនៅឃុំបាក់ខ្លង ស្រុកមណ្ឌលសីមា ខេត្តកោះកុង។ លោក លេង ផាលី បានថ្លែងថា ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តរបស់លោក ហ៊ុន ម៉ានី មានសេចក្តីសោមនស្សរីករាយក្រៃលែងដោយបានបម្រើសេវាសុខាភិបាលជូនប្រជាពលរដ្ឋ ដោយមានការយកចិត្តដាក់ពីរាជរដ្ឋាភិបាល ដែលសម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា។ លោកបានបន្ថែមថា ក្រុមការងារក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តចុះពិនិត្យសេវាសុខាភិបាលជូនប្រជាពលរដ្ឋដោយឥតគិតថ្លៃ ហើយមានការពិនិត្យជំងឺទូទៅមានដូចជា ជំងឺផ្លូវចិត្ត ជំងឺទូទៅផ្នែកកុមារ ជំងឺរោគស្ត្រី ជំងឺឫសដូរបាត ជំងឺសួតក្រពះពោះវៀន ជំងឺផ្លូវដង្ហើម ជំងឺប្រដាប់រំលាយអាហារ ជំងឺសើរស្បែក ជំងឺព្រូនជំងឺស្លេកស្លាំងជំងឺសន្លាក់ឆ្អឹង ជំងឺរលាកថ្លើម ជំងឺកាមរោគ ជំងឺគ្រុនចាញ់ ជំងឺគ្រុនឈាម ជំងឺភ្នែកសុខភាពមាត់ធ្មេញ ជំងឺទឹកនោមផ្អែម ជំងឺបេះដូង លើសឈាមជំងឺត្រចៀកច្រមុះបំពង់ក ជំងឺតម្រងនោម អេកូសាស្រ្ត វាស់ចង្វាក់បេះដូង ម៉ាស៊ីនផ្លុំរកមេរោគក្រពះតាមរយៈខ្យល់ដង្ហើម។ នាឱកាសនោះដែរ លោកស្រី មិថុនា ភូថង អភិបាលខេត្តកោះកុង ក៏បានថ្លែងអំណរគុណដល់រាជរដ្ឋាភិបាល ដែលយកចិត្តទុកដាក់ដល់ប្រជាពលរដ្ឋដែលមានបញ្ហាសុខភាពដែលបានឱ្យក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមកពិនិត្យជំងឺជូនប្រជាពលរដ្ឋដោយឥតគិត្តថ្លៃនាពេលនេះ៕",
+    "datetime": "2025-01-04T19:41:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/371709-2025-01-04-05-41-23.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.976332Z",
+  "updated_at": "2025-07-10T07:47:11.976336Z",
+  "inner_id": 202,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "លោក លេង ផាលី រដ្ឋលេខាធិការក្រសួងផែនការ និងប្រធានប្រតិបត្តិក្រុមការងារគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី នៅថ្ងៃទី៤ ខែមករា ឆ្នាំ ២០២៥នេះ បានដឹកនាំក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តលោក ហ៊ុន ម៉ានី សហការជាមួយក្រុមគ្រូពេទ្យខេត្តកោះកុង ចុះពិនិត្យព្យាបាលជំងឺ ផ្ដល់សេវាពិនិត្យព្យាបាលដោយឥតគិតថ្លៃដោយវេជ្ជបណ្ឌិតជំនាញជំនាញមកពីក្រៅប្រទេស និងក្នុងប្រទេសតាមមន្ទីរពេទ្យរដ្ឋ ឯកជនដែលមានបទពិសោធន៍យូរឆ្នាំ ជូនប្រជាពលរដ្ឋនៅឃុំបាក់ខ្លង ស្រុកមណ្ឌលសីមា ខេត្តកោះកុង។",
+      "tokens": [
+        "លោក",
+        " ",
+        "លេង",
+        " ",
+        "ផាលី",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "ផែនការ",
+        " ",
+        "និង",
+        "ប្រធាន",
+        "ប្រតិបត្តិ",
+        "ក្រុមការងារ",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "៤",
+        " ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        " ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "បាន",
+        "ដឹកនាំ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "សហការ",
+        "ជាមួយ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ខេត្ត",
+        "កោះកុង",
+        " ",
+        "ចុះ",
+        "ពិនិត្យ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        " ",
+        "ផ្ដល់",
+        "សេវា",
+        "ពិនិត្យ",
+        "ព្យាបាល",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "ដោយ",
+        "វេជ្ជបណ្ឌិត",
+        "ជំនាញ",
+        "ជំនាញ",
+        "មក",
+        "ពី",
+        "ក្រៅ",
+        "ប្រទេស",
+        " ",
+        "និង",
+        "ក្នុង",
+        "ប្រទេស",
+        "តាម",
+        "មន្ទីរពេទ្យ",
+        "រដ្ឋ",
+        " ",
+        "ឯកជន",
+        "ដែល",
+        "មាន",
+        "បទពិសោធន៍",
+        "យូរ",
+        "ឆ្នាំ",
+        " ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "ឃុំ",
+        "បាក់",
+        "ខ្លង",
+        " ",
+        "ស្រុក",
+        "មណ្ឌល",
+        "សីមា",
+        " ",
+        "ខេត្ត",
+        "កោះកុង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក លេង ផាលី បានថ្លែងថា ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តរបស់លោក ហ៊ុន ម៉ានី មានសេចក្តីសោមនស្សរីករាយក្រៃលែងដោយបានបម្រើសេវាសុខាភិបាលជូនប្រជាពលរដ្ឋ ដោយមានការយកចិត្តដាក់ពីរាជរដ្ឋាភិបាល ដែលសម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា។",
+      "tokens": [
+        "លោក",
+        " ",
+        "លេង",
+        " ",
+        "ផាលី",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "របស់",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "មាន",
+        "សេចក្តី",
+        "សោមនស្ស",
+        "រីករាយ",
+        "ក្រៃលែង",
+        "ដោយ",
+        "បាន",
+        "បម្រើ",
+        "សេវា",
+        "សុខាភិបាល",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ដោយ",
+        "មាន",
+        "ការយកចិត្ត",
+        "ដាក់",
+        "ពី",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ដែល",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "នៃ",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានបន្ថែមថា ក្រុមការងារក្រុមគ្រូពេទ្យស្ម័គ្រចិត្តចុះពិនិត្យសេវាសុខាភិបាលជូនប្រជាពលរដ្ឋដោយឥតគិតថ្លៃ ហើយមានការពិនិត្យជំងឺទូទៅមានដូចជា ជំងឺផ្លូវចិត្ត ជំងឺទូទៅផ្នែកកុមារ ជំងឺរោគស្ត្រី ជំងឺឫសដូរបាត ជំងឺសួតក្រពះពោះវៀន ជំងឺផ្លូវដង្ហើម ជំងឺប្រដាប់រំលាយអាហារ ជំងឺសើរស្បែក ជំងឺព្រូនជំងឺស្លេកស្លាំងជំងឺសន្លាក់ឆ្អឹង ជំងឺរលាកថ្លើម ជំងឺកាមរោគ ជំងឺគ្រុនចាញ់ ជំងឺគ្រុនឈាម ជំងឺភ្នែកសុខភាពមាត់ធ្មេញ ជំងឺទឹកនោមផ្អែម ជំងឺបេះដូង លើសឈាមជំងឺត្រចៀកច្រមុះបំពង់ក ជំងឺតម្រងនោម អេកូសាស្រ្ត វាស់ចង្វាក់បេះដូង ម៉ាស៊ីនផ្លុំរកមេរោគក្រពះតាមរយៈខ្យល់ដង្ហើម។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ក្រុមការងារ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "ចុះ",
+        "ពិនិត្យ",
+        "សេវា",
+        "សុខាភិបាល",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "ហើយ",
+        "មាន",
+        "ការពិនិត្យ",
+        "ជំងឺ",
+        "ទូទៅ",
+        "មាន",
+        "ដូចជា",
+        " ",
+        "ជំងឺ",
+        "ផ្លូវចិត្ត",
+        " ",
+        "ជំងឺ",
+        "ទូទៅ",
+        "ផ្នែក",
+        "កុមារ",
+        " ",
+        "ជំងឺ",
+        "រោគ",
+        "ស្ត្រី",
+        " ",
+        "ជំងឺ",
+        "ឫស",
+        "ដូរ",
+        "បាត",
+        " ",
+        "ជំងឺ",
+        "សួត",
+        "ក្រពះ",
+        "ពោះវៀន",
+        " ",
+        "ជំងឺ",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        " ",
+        "ជំងឺ",
+        "ប្រដាប់",
+        "រំលាយ",
+        "អាហារ",
+        " ",
+        "ជំងឺ",
+        "សើរ",
+        "ស្បែក",
+        " ",
+        "ជំងឺ",
+        "ព្រូន",
+        "ជំងឺ",
+        "ស្លេកស្លាំង",
+        "ជំងឺ",
+        "សន្លាក់",
+        "ឆ្អឹង",
+        " ",
+        "ជំងឺ",
+        "រលាក",
+        "ថ្លើម",
+        " ",
+        "ជំងឺ",
+        "កាមរោគ",
+        " ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        "ភ្នែក",
+        "សុខភាព",
+        "មាត់",
+        "ធ្មេញ",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "ជំងឺ",
+        "បេះដូង",
+        " ",
+        "លើស",
+        "ឈាម",
+        "ជំងឺ",
+        "ត្រចៀក",
+        "ច្រមុះ",
+        "បំពង់",
+        "ក",
+        " ",
+        "ជំងឺ",
+        "តម្រងនោម",
+        " ",
+        "អេកូសាស្រ្ត",
+        " ",
+        "វាស់",
+        "ចង្វាក់",
+        "បេះដូង",
+        " ",
+        "ម៉ាស៊ីន",
+        "ផ្លុំ",
+        "រក",
+        "មេរោគ",
+        "ក្រពះ",
+        "តាមរយៈ",
+        "ខ្យល់",
+        "ដង្ហើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាឱកាសនោះដែរ លោកស្រី មិថុនា ភូថង អភិបាលខេត្តកោះកុង ក៏បានថ្លែងអំណរគុណដល់រាជរដ្ឋាភិបាល ដែលយកចិត្តទុកដាក់ដល់ប្រជាពលរដ្ឋដែលមានបញ្ហាសុខភាពដែលបានឱ្យក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមកពិនិត្យជំងឺជូនប្រជាពលរដ្ឋដោយឥតគិត្តថ្លៃនាពេលនេះ៕",
+      "tokens": [
+        "នា",
+        "ឱកាស",
+        "នោះ",
+        "ដែរ",
+        " ",
+        "លោកស្រី",
+        " ",
+        "មិថុនា",
+        " ",
+        "ភូថង",
+        " ",
+        "អភិបាល",
+        "ខេត្ត",
+        "កោះកុង",
+        " ",
+        "ក៏",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        "ដល់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ដែល",
+        "យកចិត្តទុកដាក់",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "ដែល",
+        "មាន",
+        "បញ្ហា",
+        "សុខភាព",
+        "ដែល",
+        "បាន",
+        "ឱ្យ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ចុះ",
+        "មក",
+        "ពិនិត្យ",
+        "ជំងឺ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "ដោយ",
+        "ឥត",
+        "គិត្ត",
+        "ថ្លៃ",
+        "នា",
+        "ពេលនេះ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

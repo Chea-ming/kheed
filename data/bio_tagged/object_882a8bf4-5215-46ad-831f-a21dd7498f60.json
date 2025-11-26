@@ -1,0 +1,1241 @@
+{
+  "id": 32063,
+  "annotations": [
+    {
+      "id": 3537,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 328,
+            "end": 352,
+            "text": "ថ្ងៃទី២ ខែឧសភា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "g25Gm702eb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 234,
+            "end": 255,
+            "text": "មន្ទីរពេទ្យគន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "E5V6ML1cZH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 702,
+            "end": 723,
+            "text": "មន្ទីរពេទ្យគន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "uMbMxaI12h",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 365,
+            "end": 381,
+            "text": "កុមារចំនួន ២៥១២",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "_BuTj9nFuC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 179,
+            "end": 191,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9a14b7e4-4eed-455c-b788-74d72ba93695",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 111,
+            "end": 122,
+            "text": "ខេត្ត សៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "025269b9-89c4-4b38-9e0f-613c6d5f0083",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 266,
+            "end": 277,
+            "text": "ខេត្ត សៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2d44aa15-c466-41ae-843e-4307842f4ff0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 657,
+            "end": 668,
+            "text": "មន្ទីរសម្ភព",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "IONkDKxBwS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 690,
+            "end": 699,
+            "text": "១៦៦៦នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "1vbaV1YXai",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 581,
+            "end": 590,
+            "text": "៧៧៩០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "RRC-Rl-TrW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 159,
+            "end": 167,
+            "text": "១៥២០៣ក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "xOUhJLb18c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 197,
+            "end": 205,
+            "text": "២៦៩នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "jDdnRIbtnR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 255,
+            "end": 262,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1bqCq0DScH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 471,
+            "end": 478,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "XGzy_nxGiW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 482,
+            "end": 488,
+            "text": "សៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "rdiyU0_tgs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 497,
+            "end": 503,
+            "text": "៨០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Vw8blVnP5P",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "eac34054-8815-4c2c-b7fc-6666ab37361b",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 40,
+            "end": 51,
+            "text": "៧៤ ២៥៤នាក់ ",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "TmI9k84zli",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 7,
+            "end": 23,
+            "text": "ខែមេសា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8ztVyEN5eV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 75,
+            "end": 96,
+            "text": "មន្ទីរពេទ្យគន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "b0ehgB2mwU",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 100,
+            "end": 107,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "xeemiobGP9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 461,
+            "end": 471,
+            "text": "គន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "LARTe2FSVo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 519,
+            "end": 543,
+            "text": "មន្ទីរពេទ្យជ័យវរ្ម័នទី៧ ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9kp_Rw3yJs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 544,
+            "end": 557,
+            "text": "គន្ធបុប្ផាទី៣",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cl8P9QtQP6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.144736Z",
+      "updated_at": "2025-07-10T07:59:04.813547Z",
+      "draft_created_at": null,
+      "lead_time": 77.569,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "a37b4443-cfef-444f-87ec-37406d5d9409",
+      "import_id": 1460,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32063,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "882a8bf4-5215-46ad-831f-a21dd7498f60",
+    "title": "សម្រាប់ខែមេសា ឆ្នាំ២០២៥ កុមារឈឺមានចំនួន ៧៤ ២៥៤នាក់ ដែលបានចូលពិនិត្យ និងព្យាបាលជំងឺនៅមន្ទីរពេទ្យគន្ធបុប្ផា",
+    "content": "នៅក្នុងខែមេសា ឆ្នាំ២០២៥ មានកុមារឈឺចំនួន ៧៤ ២៥៤នាក់ ត្រូវបានពិនិត្យព្យាបាលនៅមន្ទីរពេទ្យគន្ធបុប្ផាទាំងភ្នំពេញ និងខេត្តសៀមរាប។ នៅក្នុងនោះ កុមារមានជំងឺធ្ងន់ៗចំនួន ១៥,២០៣ក់ និងកុមារមានជំងឺគ្រុនឈាម ចំនួន២៦៩នាក់ ត្រូវបានដាក់ឲ្យព្យាបាលនៅក្នុងមន្ទីរពេទ្យគន្ធបុប្ផាភ្នំពេញ និងខេត្តសៀមរាប។ តាមរយៈតួលេខដែលបណ្តាញព័ត៌មាន​ Fresh News ទទួលបាននៅថ្ងៃទី២ ខែឧសភា ឆ្នាំ២០២៥ បានបង្ហាញថា កុមារចំនួន ២,៥១២ ត្រូវបានទទួលការវះកាត់ នៅក្នុងនោះវះកាត់បេះដូង និងក្តិតប្រហោងបេះដូងតាម សរសៃឈាម នៅគន្ធបុប្ផាភ្នំពេញ និងសៀមរាបមាន ចំនួន៨០នាក់។ នៅផ្នែកសម្ភពនៃមន្ទីរពេទ្យជ័យវរ្ម័នទី៧ (គន្ធបុប្ផាទី៣) ស្ត្រីមានផ្ទៃពោះចំនួន ៧,៧៩០នាក់ បានមកពិនិត្យតាមដានផ្ទៃពោះនិងព្យាបាល នៅក្នុងផ្នែកពិគ្រោះជំងឺក្រៅនៃ មន្ទីរសម្ភព និងសម្រាលកូនបានចំនួន ១,៦៦៦នាក់។​ មន្ទីរពេទ្យគន្ធបុប្ផា ទទួលការព្យាបាលទាំងអស់ គឺឥតគិតថ្លៃសម្រាប់គ្រប់ៗគ្នា ដោយគ្មានការរើសអើង៕",
+    "datetime": "2025-05-02T22:57:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/386125-2025-05-02-08-57-29.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.873960Z",
+  "updated_at": "2025-07-10T07:59:04.813547Z",
+  "inner_id": 7,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "នៅក្នុងខែមេសា ឆ្នាំ២០២៥ មានកុមារឈឺចំនួន ៧៤ ២៥៤នាក់ ត្រូវបានពិនិត្យព្យាបាលនៅមន្ទីរពេទ្យគន្ធបុប្ផាទាំងភ្នំពេញ និងខេត្តសៀមរាប។",
+      "tokens": [
+        "នៅក្នុង",
+        "ខែមេសា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "មាន",
+        "កុមារ",
+        "ឈឺ",
+        "ចំនួន",
+        " ",
+        "៧៤",
+        " ",
+        "២៥៤",
+        "នាក់",
+        " ",
+        "ត្រូវបាន",
+        "ពិនិត្យ",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        "ទាំង",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "សៀមរាប",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅក្នុងនោះ កុមារមានជំងឺធ្ងន់ៗ",
+      "tokens": [
+        "នៅក្នុង",
+        "នោះ",
+        " ",
+        "កុមារ",
+        "មាន",
+        "ជំងឺ",
+        "ធ្ងន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំនួន ១៥,២០៣ក់ និងកុមារមានជំងឺគ្រុនឈាម ចំនួន២៦៩នាក់ ត្រូវបានដាក់ឲ្យព្យាបាលនៅក្នុងមន្ទីរពេទ្យគន្ធបុប្ផាភ្នំពេញ និងខេត្តសៀមរាប។",
+      "tokens": [
+        "ចំនួន",
+        " ",
+        "១៥,២០៣ក់",
+        " ",
+        "និង",
+        "កុមារ",
+        "មាន",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "ចំនួន",
+        "២៦៩",
+        "នាក់",
+        " ",
+        "ត្រូវបាន",
+        "ដាក់",
+        "ឲ្យ",
+        "ព្យាបាល",
+        "នៅក្នុង",
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "សៀមរាប",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមរយៈតួលេខដែលបណ្តាញព័ត៌មាន​ Fresh News ទទួលបាននៅថ្ងៃទី២ ខែឧសភា ឆ្នាំ២០២៥ បានបង្ហាញថា កុមារចំនួន ២,៥១២ ត្រូវបានទទួលការវះកាត់ នៅក្នុងនោះវះកាត់បេះដូង និងក្តិតប្រហោងបេះដូងតាម សរសៃឈាម នៅគន្ធបុប្ផាភ្នំពេញ និងសៀមរាបមាន ចំនួន៨០នាក់។",
+      "tokens": [
+        "តាមរយៈ",
+        "តួលេខ",
+        "ដែល",
+        "បណ្តាញ",
+        "ព័ត៌មាន",
+        " ",
+        "Fresh",
+        " ",
+        "News",
+        " ",
+        "ទទួលបាន",
+        "នៅ",
+        "ថ្ងៃទី",
+        "២",
+        " ",
+        "ខែឧសភា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "បាន",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "កុមារ",
+        "ចំនួន",
+        " ",
+        "២,៥១២",
+        " ",
+        "ត្រូវបាន",
+        "ទទួល",
+        "ការវះកាត់",
+        " ",
+        "នៅក្នុង",
+        "នោះ",
+        "វះកាត់",
+        "បេះដូង",
+        " ",
+        "និង",
+        "ក្តិត",
+        "ប្រហោង",
+        "បេះដូង",
+        "តាម",
+        " ",
+        "សរសៃ",
+        "ឈាម",
+        " ",
+        "នៅ",
+        "គន្ធ",
+        "បុប្ផា",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "សៀមរាប",
+        "មាន",
+        " ",
+        "ចំនួន",
+        "៨០",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅផ្នែកសម្ភពនៃមន្ទីរពេទ្យជ័យវរ្ម័នទី៧ (គន្ធបុប្ផាទី៣) ស្ត្រីមានផ្ទៃពោះចំនួន ៧,៧៩០នាក់ បានមកពិនិត្យតាមដានផ្ទៃពោះនិងព្យាបាល នៅក្នុងផ្នែកពិគ្រោះជំងឺក្រៅនៃ មន្ទីរសម្ភព និងសម្រាលកូនបានចំនួន ១,៦៦៦នាក់។",
+      "tokens": [
+        "នៅ",
+        "ផ្នែក",
+        "សម្ភព",
+        "នៃ",
+        "មន្ទីរពេទ្យ",
+        "ជ័យ",
+        "វរ្ម័ន",
+        "ទី៧",
+        " ",
+        "(",
+        "គន្ធ",
+        "បុប្ផា",
+        "ទី៣)",
+        " ",
+        "ស្ត្រី",
+        "មាន",
+        "ផ្ទៃពោះ",
+        "ចំនួន",
+        " ",
+        "៧,៧៩០នាក់",
+        " ",
+        "បាន",
+        "មក",
+        "ពិនិត្យ",
+        "តាមដាន",
+        "ផ្ទៃពោះ",
+        "និង",
+        "ព្យាបាល",
+        " ",
+        "នៅក្នុង",
+        "ផ្នែក",
+        "ពិគ្រោះ",
+        "ជំងឺ",
+        "ក្រៅ",
+        "នៃ",
+        " ",
+        "មន្ទីរ",
+        "សម្ភព",
+        " ",
+        "និង",
+        "សម្រាល",
+        "កូន",
+        "បាន",
+        "ចំនួន",
+        " ",
+        "១,៦៦៦នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ មន្ទីរពេទ្យគន្ធបុប្ផា ទទួលការព្យាបាលទាំងអស់ គឺឥតគិតថ្លៃសម្រាប់គ្រប់ៗ",
+      "tokens": [
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        " ",
+        "ទទួល",
+        "ការព្យាបាល",
+        "ទាំងអស់",
+        " ",
+        "គឺ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "សម្រាប់",
+        "គ្រប់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គ្នា ដោយគ្មានការរើសអើង៕",
+      "tokens": [
+        "គ្នា",
+        " ",
+        "ដោយ",
+        "គ្មាន",
+        "ការរើសអើង",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

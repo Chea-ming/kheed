@@ -1,0 +1,361 @@
+{
+  "id": 32139,
+  "annotations": [
+    {
+      "id": 3613,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 161,
+            "end": 188,
+            "text": "ថ្ងៃទី២៥ ខែកុម្ភៈ ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "c1bb16b2-ca02-4af9-8767-0ff10f64d75f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 9,
+            "end": 24,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a76ea542-05e7-4ed9-854d-9e5d09031f31",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 140,
+            "end": 155,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "b63dec9e-f05d-48c6-a431-aa2748e859e1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 68,
+            "end": 84,
+            "text": "ជំងឺផ្តាសាយបក្សី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fb59a15e-3916-494a-a982-4eadea75d039",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 7,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3365bee4-ad1f-4a03-ab21-ec73ad19ff0c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "6056fe98-9a3a-4e5a-bbcf-7833b3cda58e",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.229252Z",
+      "updated_at": "2025-07-10T07:47:12.229255Z",
+      "draft_created_at": null,
+      "lead_time": 12.031,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "a0b17144-4c74-4ad0-bc50-4cb0636b3ca2",
+      "import_id": 1535,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32139,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "4f7237f1-01dd-46b0-85c0-0e424543b0ac",
+    "title": "ក្រសួងសុខាភិបាល ៖ កុមារាអាយុ២ឆ្នាំ៧ខែ ស្លាប់ដោយសារជំងឺផ្តាសាយបក្សី",
+    "content": "ភ្នំពេញ៖ ក្រសួងសុខាភិបាល សេចក្តីប្រកាសព័ត៌មាន ស្តីពីករណីស្លាប់ដោយសារជំងឺផ្តាសាយបក្សី លើកុមារាអាយុ២ឆ្នាំ៧ខែ។ នេះបើតាមសេចក្តីប្រកាសព័ត៌មានរបស់ក្រសួងសុខាភិបាល នៅយប់ថ្ងៃទី២៥ ខែកុម្ភៈ ឆ្នាំ២០២៥នេះ៕រក្សាសិទ្ធដោយ៖សុទ្ធលី",
+    "datetime": "2025-02-26T07:12:35+07:00",
+    "domain": "cen.com.kh",
+    "url": "https://cen.com.kh/archives/820767.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.922319Z",
+  "updated_at": "2025-07-10T07:47:11.922322Z",
+  "inner_id": 83,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ភ្នំពេញ៖",
+      "tokens": [
+        "ភ្នំពេញ៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រសួងសុខាភិបាល សេចក្តីប្រកាសព័ត៌មាន ស្តីពីករណីស្លាប់ដោយសារជំងឺផ្តាសាយបក្សី លើកុមារាអាយុ២ឆ្នាំ៧ខែ។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "សេចក្តីប្រកាស",
+        "ព័ត៌មាន",
+        " ",
+        "ស្តីពី",
+        "ករណី",
+        "ស្លាប់",
+        "ដោយសារ",
+        "ជំងឺ",
+        "ផ្តាសាយ",
+        "បក្សី",
+        " ",
+        "លើ",
+        "កុមារា",
+        "អាយុ",
+        "២ឆ្នាំ",
+        "៧ខែ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះបើតាមសេចក្តីប្រកាសព័ត៌មានរបស់ក្រសួងសុខាភិបាល នៅយប់ថ្ងៃទី២៥ ខែកុម្ភៈ ឆ្នាំ២០២៥នេះ៕",
+      "tokens": [
+        "នេះ",
+        "បើ",
+        "តាម",
+        "សេចក្តីប្រកាស",
+        "ព័ត៌មាន",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "នៅ",
+        "យប់",
+        "ថ្ងៃទី",
+        "២៥",
+        " ",
+        "ខែកុម្ភៈ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រក្សាសិទ្ធដោយ៖",
+      "tokens": [
+        "រក្សា",
+        "សិទ្ធ",
+        "ដោយ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សុទ្ធលី",
+      "tokens": [
+        "សុទ្ធ",
+        "លី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

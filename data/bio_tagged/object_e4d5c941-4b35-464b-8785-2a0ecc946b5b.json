@@ -1,0 +1,2439 @@
+{
+  "id": 32234,
+  "annotations": [
+    {
+      "id": 3708,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 195,
+            "end": 216,
+            "text": "មន្ទីរពេទ្យគន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2zexhxT8Y8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 540,
+            "end": 561,
+            "text": "មន្ទីរពេទ្យគន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "TkOteGZVNo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 19,
+            "end": 40,
+            "text": "មន្ទីរពេទ្យគន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2rLEyKwHWv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 82,
+            "end": 103,
+            "text": "មន្ទីរពេទ្យគន្ធបុប្ផា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "rAS0xdAQg4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 831,
+            "end": 850,
+            "text": "មហារីកដុំសាច់ច្រមុះ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "rTF_XytpQv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1058,
+            "end": 1076,
+            "text": "ជំងឺ មហារីក តម្រងនោម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c75b082d-2bd7-49ca-a73e-b6330e31f119",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1203,
+            "end": 1220,
+            "text": "ជំងឺ មហារីក សាច់ដុំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ecc7874d-46d8-4246-ae6a-26719c297264",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 278,
+            "end": 294,
+            "text": "មហារីកគ្រាប់ឈាមស",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "het3K8pirn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 642,
+            "end": 658,
+            "text": "មហារីកគ្រាប់ឈាមស",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ROpR-e5hYx",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 685,
+            "end": 701,
+            "text": "មហារីកខ្លួនក្បាល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "NEQfo15po3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1512,
+            "end": 1527,
+            "text": "ក្រសួង សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "d46b2df5-095b-420a-8d9a-b57be571cba9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1369,
+            "end": 1384,
+            "text": "ឆ្នាំ២០២៥២០៣០",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "CcB0D8rngh",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 887,
+            "end": 902,
+            "text": "មហារីកកូនកណ្តុរ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "eTAN_MjEcy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 241,
+            "end": 251,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "88c20c25-ac93-4a10-8339-f9ef145c39d1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 800,
+            "end": 813,
+            "text": "មហារីកដុំសាច់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "_sjd_ucPsv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 336,
+            "end": 343,
+            "text": "១២៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "lfmNLYWi1r",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 739,
+            "end": 750,
+            "text": "មហារីកឆ្អឹង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "F2Nvp6wScJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 313,
+            "end": 323,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "33e0c16b-70fb-402c-a204-4436a0e4427f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 410,
+            "end": 420,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "46db89bd-cd95-4105-a87f-31d277755630",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 512,
+            "end": 522,
+            "text": "ជំងឺ មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3bbc04a8-c09b-4303-9c22-962365a18a85",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 617,
+            "end": 627,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "902f82d7-e331-4520-832b-439759fe84dd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1273,
+            "end": 1283,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1477b820-c9f8-44ac-a97c-27957a1e9a21",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1359,
+            "end": 1369,
+            "text": "ជំងឺ មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8f8ea622-c2c7-429e-81cf-f5861bfcbdf7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1667,
+            "end": 1677,
+            "text": "ជំងឺ មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bb18783f-d2c7-42c0-835b-07e6fea1f989",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1388,
+            "end": 1398,
+            "text": "ថ្ងៃ៥ ឧសភា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "qSepxW7jcl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 185,
+            "end": 194,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "K8iAqui_7Q",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 940,
+            "end": 949,
+            "text": "មហារីកសួត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "N140th3zKO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 144,
+            "end": 151,
+            "text": "១០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "P7K0i6F9fD",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 259,
+            "end": 266,
+            "text": "១៨២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "KkIaD1nLy4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1453,
+            "end": 1460,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "QcB-tunS4J",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 303,
+            "end": 309,
+            "text": "៥៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "UoBuUUj_Nq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 984,
+            "end": 990,
+            "text": "មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "YlAMTVYQCQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 420,
+            "end": 425,
+            "text": "១នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "dn6equGwFJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "5f43ccbc-7724-4489-9428-fcbc427aa46b",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 43,
+            "end": 53,
+            "text": "ថ្ងៃ៧ ឧសភា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "1ZmOFJjtz3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 126,
+            "end": 136,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7f68986f-db42-4bd3-af1d-4a03a7c09c5d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "id": "cb7c8a18-4466-476a-b02a-2a4ee7f8a77f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 574,
+            "end": 582,
+            "text": "ជំងឺទូទៅ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.983139Z"
+        },
+        {
+          "id": "09e4da61-deb8-4299-914b-4a166de48caf",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1296,
+            "end": 1303,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.983176Z"
+        },
+        {
+          "id": "bf99fece-de16-4587-a6dd-5fbd4c104dda",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1113,
+            "end": 1119,
+            "text": "មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.324864Z",
+      "updated_at": "2025-07-10T07:59:04.823747Z",
+      "draft_created_at": null,
+      "lead_time": 54.569,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "84ad4e00-eeb5-41b2-882f-d1671ac7a658",
+      "import_id": 1630,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32234,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "e4d5c941-4b35-464b-8785-2a0ecc946b5b",
+    "title": "១ឆ្នាំៗ ពេទ្យគន្ធបុប្ផា ព្យាបាលក្មេងកើតជំងឺមហារីក ១០០នាក់ និងចំណាយជាង ១ពាន់ដុល្លារ លើ១នាក់",
+    "content": "យោងតាមការប្រកាសរបស់មន្ទីរពេទ្យគន្ធបុប្ផា នាថ្ងៃ៧ ឧសភានេះ បានឲ្យដឹងថា ក្នុង១ឆ្នាំៗ មន្ទីរពេទ្យគន្ធបុប្ផា បានទទួលព្យាបាលកុមារកើតជំងឺមហារីកមិនក្រោម១០០នាក់នោះឡើយ ដោយមិនគិតថ្លៃ។ ជាក់ស្តែង នៅឆ្នាំ២០២៣ មន្ទីរពេទ្យគន្ធបុប្ផាបានទទួលព្យាបាលកុមារដែលមានជំងឺមហារីកបានចំនួន១៨២នាក់ ដែលក្នុងនោះមហារីកគ្រាប់ឈាមស មានចំនួន៥៧នាក់ និងជំងឺមហារីកផ្សេងទៀតចំនួន១២៥នាក់។ ក្នុងនោះការព្យាបាលត្រូវប្រើរយៈពេលយូរ និងចំណាយថវិកាច្រើន។ កុមារកើតជំងឺមហារីក១នាក់ មន្ទីរពេទ្យត្រូវចំណាយចន្លោះពី ៨ ០០០ ដុល្លា ទៅ ១៥ ០០០ដុល្លារ ឬអាចលើសនេះទៀតទៅតាមប្រភេទនៃជំងឺមហារីក ។ សូមជម្រាបជូនថា មន្ទីរពេទ្យគន្ធបុប្ផាក្រៅពីព្យាបាលជំងឺទូទៅ និងជំងឺវះកាត់ ក្នុងនោះក៏មានព្យាបាលជំងឺមហារីកថែមទៀតដែរ ដូចជាមហារីកគ្រាប់ឈាមស ប្រភេទជា ALL,AML, CML, មានមហារីកខ្លួនក្បាលប្រភេទជា medullo-blastoma, germinoma, មហារីកឆ្អឹងជាប្រភេទ Osteosarcoma, Ewing sarcoma ក៏មានផងដែរ ។ មហារីកដុំសាច់មួយចំនួនទៀត ដូចជា មហារីកដុំសាច់ច្រមុះ ប្រភេទជា Nasopharyngeal carcinoma , មហារីកកូនកណ្តុរ មានHodgkin និង Non Hodgkin lymphoma, មហារីកសួតប្រភេទ pulmonary blastoma, ហើយក៏មានមហារីកនៅហ្នឹងពោះវៀនធំដែលជាប្រភេទ Signet ring cell carcinoma ក្រៅពីនោះក៏មានជំងឺមហារីកតម្រងនោម ដែលភាគច្រើនជាប្រភេទ nephroblastoma។ មហារីក នៅកោសិកាប្រសាទ ប្រភេទneuroblastoma។ ថ្មីៗនេះមន្ទីរពេទ្យក៏បានទទួកព្យាបាល កុមារដែលមានជំងឺមហារីកសាច់ដុំ ជាប្រភេទ rhabdomyosarcoma ។ ការលើកឡើងពីអត្រាក្មេងកើតជំងឺមហារីកនេះ បន្ទាប់ពីកម្ពុជាបានប្រកាសដាក់ឱ្យអនុវត្តជាផ្លូវការ “ផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីក ឆ្នាំ២០២៥-២០៣០” នាថ្ងៃ៥ ឧសភា ក្រោមអធិបតីភាព សម្តេចធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្រ្តីកម្ពុជា ។ ក្នុងពិធីបើកនេះ សម្តេចនាយករដ្ឋមន្រ្តីបានប្រកាសឲ្យក្រសួងសុខាភិបាល សហការជាមួយក្រសួងពាក់ព័ន្ធ រួមគ្នាទប់ស្កាត់ និងផ្សព្វផ្សាយពីរបបអាហារដល់ពលរដ្ឋ ជៀសវាងអាហារណាមិនល្អបរិភោគហើយ នាំឲ្យប៉ះពាល់ដល់សុខភាព នឹងឈានទៅរកជំងឺមហារីក៕",
+    "datetime": "2025-05-07T20:48:00+07:00",
+    "domain": "dap-news.com",
+    "url": "https://dap-news.com/national/2025/05/07/506782/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.975747Z",
+  "updated_at": "2025-07-10T07:59:04.823747Z",
+  "inner_id": 178,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "យោងតាមការប្រកាសរបស់មន្ទីរពេទ្យគន្ធបុប្ផា នាថ្ងៃ៧ ឧសភានេះ បានឲ្យដឹងថា ក្នុង១ឆ្នាំៗ",
+      "tokens": [
+        "យោង",
+        "តាម",
+        "ការប្រកាស",
+        "របស់",
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        " ",
+        "នា",
+        "ថ្ងៃ៧",
+        " ",
+        "ឧសភា",
+        "នេះ",
+        " ",
+        "បាន",
+        "ឲ្យដឹង",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "១",
+        "ឆ្នាំ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មន្ទីរពេទ្យគន្ធបុប្ផា បានទទួលព្យាបាលកុមារកើតជំងឺមហារីកមិនក្រោម១០០នាក់នោះឡើយ ដោយមិនគិតថ្លៃ។",
+      "tokens": [
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        " ",
+        "បាន",
+        "ទទួល",
+        "ព្យាបាល",
+        "កុមារ",
+        "កើត",
+        "ជំងឺ",
+        "មហារីក",
+        "មិន",
+        "ក្រោម",
+        "១០០",
+        "នាក់",
+        "នោះ",
+        "ឡើយ",
+        " ",
+        "ដោយ",
+        "មិន",
+        "គិត",
+        "ថ្លៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាក់ស្តែង នៅឆ្នាំ២០២៣ មន្ទីរពេទ្យគន្ធបុប្ផាបានទទួលព្យាបាលកុមារដែលមានជំងឺមហារីកបានចំនួន១៨២នាក់ ដែលក្នុងនោះមហារីកគ្រាប់ឈាមស មានចំនួន៥៧នាក់ និងជំងឺមហារីកផ្សេងទៀតចំនួន១២៥នាក់។",
+      "tokens": [
+        "ជាក់ស្តែង",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៣",
+        " ",
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        "បាន",
+        "ទទួល",
+        "ព្យាបាល",
+        "កុមារ",
+        "ដែល",
+        "មាន",
+        "ជំងឺ",
+        "មហារីក",
+        "បាន",
+        "ចំនួន",
+        "១៨២",
+        "នាក់",
+        " ",
+        "ដែល",
+        "ក្នុង",
+        "នោះ",
+        "មហារីក",
+        "គ្រាប់",
+        "ឈាម",
+        "ស",
+        " ",
+        "មាន",
+        "ចំនួន",
+        "៥៧",
+        "នាក់",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "មហារីក",
+        "ផ្សេង",
+        "ទៀត",
+        "ចំនួន",
+        "១២៥",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងនោះការព្យាបាលត្រូវប្រើរយៈពេលយូរ និងចំណាយថវិកាច្រើន។",
+      "tokens": [
+        "ក្នុង",
+        "នោះ",
+        "ការព្យាបាល",
+        "ត្រូវ",
+        "ប្រើ",
+        "រយៈពេល",
+        "យូរ",
+        " ",
+        "និង",
+        "ចំណាយ",
+        "ថវិកា",
+        "ច្រើន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កុមារកើតជំងឺមហារីក១នាក់ មន្ទីរពេទ្យត្រូវចំណាយចន្លោះពី ៨ ០០០ ដុល្លា ទៅ ១៥ ០០០ដុល្លារ ឬអាចលើសនេះទៀតទៅតាមប្រភេទនៃជំងឺមហារីក ។",
+      "tokens": [
+        "កុមារ",
+        "កើត",
+        "ជំងឺ",
+        "មហារីក",
+        "១នាក់",
+        " ",
+        "មន្ទីរពេទ្យ",
+        "ត្រូវ",
+        "ចំណាយ",
+        "ចន្លោះ",
+        "ពី",
+        " ",
+        "៨",
+        " ",
+        "០០០",
+        " ",
+        "ដុល្លា",
+        " ",
+        "ទៅ",
+        " ",
+        "១៥",
+        " ",
+        "០០០",
+        "ដុល្លារ",
+        " ",
+        "ឬ",
+        "អាច",
+        "លើស",
+        "នេះ",
+        "ទៀត",
+        "ទៅ",
+        "តាម",
+        "ប្រភេទ",
+        "នៃ",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមជម្រាបជូនថា មន្ទីរពេទ្យគន្ធបុប្ផាក្រៅពីព្យាបាលជំងឺទូទៅ និងជំងឺវះកាត់ ក្នុងនោះក៏មានព្យាបាលជំងឺមហារីកថែមទៀតដែរ ដូចជាមហារីកគ្រាប់ឈាមស ប្រភេទជា ALL,AML, CML, មានមហារីកខ្លួនក្បាលប្រភេទជា medullo-blastoma, germinoma, មហារីកឆ្អឹងជាប្រភេទ Osteosarcoma, Ewing sarcoma ក៏មានផងដែរ ។",
+      "tokens": [
+        "សូម",
+        "ជម្រាប",
+        "ជូន",
+        "ថា",
+        " ",
+        "មន្ទីរពេទ្យ",
+        "គន្ធ",
+        "បុប្ផា",
+        "ក្រៅពី",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ទូទៅ",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "វះកាត់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ក៏",
+        "មាន",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មហារីក",
+        "ថែម",
+        "ទៀត",
+        "ដែរ",
+        " ",
+        "ដូចជា",
+        "មហារីក",
+        "គ្រាប់",
+        "ឈាម",
+        "ស",
+        " ",
+        "ប្រភេទ",
+        "ជា",
+        " ",
+        "ALL,",
+        "AML,",
+        " ",
+        "CML",
+        ",",
+        " ",
+        "មាន",
+        "មហារីក",
+        "ខ្លួន",
+        "ក្បាល",
+        "ប្រភេទ",
+        "ជា",
+        " ",
+        "medullo-blastoma",
+        ",",
+        " ",
+        "germinoma",
+        ",",
+        " ",
+        "មហារីក",
+        "ឆ្អឹង",
+        "ជា",
+        "ប្រភេទ",
+        " ",
+        "Osteosarcoma",
+        ",",
+        " ",
+        "Ewing",
+        " ",
+        "sarcoma",
+        " ",
+        "ក៏",
+        "មាន",
+        "ផងដែរ",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មហារីកដុំសាច់មួយចំនួនទៀត ដូចជា មហារីកដុំសាច់ច្រមុះ ប្រភេទជា Nasopharyngeal carcinoma , មហារីកកូនកណ្តុរ មានHodgkin និង Non Hodgkin lymphoma, មហារីកសួតប្រភេទ pulmonary blastoma, ហើយក៏មានមហារីកនៅហ្នឹងពោះវៀនធំដែលជាប្រភេទ Signet ring cell carcinoma ក្រៅពីនោះក៏មានជំងឺមហារីកតម្រងនោម ដែលភាគច្រើនជាប្រភេទ nephroblastoma។",
+      "tokens": [
+        "មហារីក",
+        "ដុំ",
+        "សាច់",
+        "មួយ",
+        "ចំនួន",
+        "ទៀត",
+        " ",
+        "ដូចជា",
+        " ",
+        "មហារីក",
+        "ដុំ",
+        "សាច់",
+        "ច្រមុះ",
+        " ",
+        "ប្រភេទ",
+        "ជា",
+        " ",
+        "Nasopharyngeal",
+        " ",
+        "carcinoma",
+        " ",
+        ",",
+        " ",
+        "មហារីក",
+        "កូន",
+        "កណ្តុរ",
+        " ",
+        "មាន",
+        "Hodgkin",
+        " ",
+        "និង",
+        " ",
+        "Non",
+        " ",
+        "Hodgkin",
+        " ",
+        "lymphoma",
+        ",",
+        " ",
+        "មហារីក",
+        "សួត",
+        "ប្រភេទ",
+        " ",
+        "pulmonary",
+        " ",
+        "blastoma",
+        ",",
+        " ",
+        "ហើយក៏",
+        "មាន",
+        "មហារីក",
+        "នៅ",
+        "ហ្នឹង",
+        "ពោះវៀន",
+        "ធំ",
+        "ដែល",
+        "ជា",
+        "ប្រភេទ",
+        " ",
+        "Signet",
+        " ",
+        "ring",
+        " ",
+        "cell",
+        " ",
+        "carcinoma",
+        " ",
+        "ក្រៅពី",
+        "នោះ",
+        "ក៏",
+        "មាន",
+        "ជំងឺ",
+        "មហារីក",
+        "តម្រងនោម",
+        " ",
+        "ដែល",
+        "ភាគ",
+        "ច្រើន",
+        "ជា",
+        "ប្រភេទ",
+        " ",
+        "nephroblastoma",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មហារីក នៅកោសិកាប្រសាទ ប្រភេទneuroblastoma។",
+      "tokens": [
+        "មហារីក",
+        " ",
+        "នៅ",
+        "កោសិកា",
+        "ប្រសាទ",
+        " ",
+        "ប្រភេទ",
+        "neuroblastoma",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ថ្មីៗ",
+      "tokens": [
+        "ថ្មី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះមន្ទីរពេទ្យក៏បានទទួកព្យាបាល កុមារដែលមានជំងឺមហារីកសាច់ដុំ ជាប្រភេទ rhabdomyosarcoma ។",
+      "tokens": [
+        "នេះ",
+        "មន្ទីរពេទ្យ",
+        "ក៏",
+        "បាន",
+        "ទទួក",
+        "ព្យាបាល",
+        " ",
+        "កុមារ",
+        "ដែល",
+        "មាន",
+        "ជំងឺ",
+        "មហារីក",
+        "សាច់ដុំ",
+        " ",
+        "ជា",
+        "ប្រភេទ",
+        " ",
+        "rhabdomyosarcoma",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការលើកឡើងពីអត្រាក្មេងកើតជំងឺមហារីកនេះ បន្ទាប់ពីកម្ពុជាបានប្រកាសដាក់ឱ្យអនុវត្តជាផ្លូវការ “ផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីក ឆ្នាំ២០២៥-២០៣០” នាថ្ងៃ៥ ឧសភា ក្រោមអធិបតីភាព សម្តេចធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្រ្តីកម្ពុជា ។",
+      "tokens": [
+        "ការលើកឡើង",
+        "ពី",
+        "អត្រា",
+        "ក្មេង",
+        "កើត",
+        "ជំងឺ",
+        "មហារីក",
+        "នេះ",
+        " ",
+        "បន្ទាប់ពី",
+        "កម្ពុជា",
+        "បាន",
+        "ប្រកាស",
+        "ដាក់",
+        "ឱ្យ",
+        "អនុវត្ត",
+        "ជា",
+        "ផ្លូវការ",
+        " ",
+        "“",
+        "ផែនការជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "-",
+        "២០៣០",
+        "”",
+        " ",
+        "នា",
+        "ថ្ងៃ៥",
+        " ",
+        "ឧសភា",
+        " ",
+        "ក្រោម",
+        "អធិបតីភាព",
+        " ",
+        "សម្តេច",
+        "ធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្រ្តី",
+        "កម្ពុជា",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងពិធីបើកនេះ សម្តេចនាយករដ្ឋមន្រ្តីបានប្រកាសឲ្យក្រសួងសុខាភិបាល សហការជាមួយក្រសួងពាក់ព័ន្ធ រួមគ្នាទប់ស្កាត់ និងផ្សព្វផ្សាយពីរបបអាហារដល់ពលរដ្ឋ ជៀសវាងអាហារណាមិនល្អបរិភោគហើយ នាំឲ្យប៉ះពាល់ដល់សុខភាព នឹងឈានទៅរកជំងឺមហារីក៕",
+      "tokens": [
+        "ក្នុង",
+        "ពិធី",
+        "បើក",
+        "នេះ",
+        " ",
+        "សម្តេច",
+        "នាយក",
+        "រដ្ឋមន្រ្តី",
+        "បាន",
+        "ប្រកាស",
+        "ឲ្យ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "សហការ",
+        "ជាមួយ",
+        "ក្រសួង",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "រួមគ្នា",
+        "ទប់ស្កាត់",
+        " ",
+        "និង",
+        "ផ្សព្វផ្សាយ",
+        "ពី",
+        "របប",
+        "អាហារ",
+        "ដល់",
+        "ពលរដ្ឋ",
+        " ",
+        "ជៀសវាង",
+        "អាហារ",
+        "ណា",
+        "មិន",
+        "ល្អ",
+        "បរិភោគ",
+        "ហើយ",
+        " ",
+        "នាំឲ្យ",
+        "ប៉ះពាល់",
+        "ដល់",
+        "សុខភាព",
+        " ",
+        "នឹង",
+        "ឈាន",
+        "ទៅ",
+        "រក",
+        "ជំងឺ",
+        "មហារីក",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

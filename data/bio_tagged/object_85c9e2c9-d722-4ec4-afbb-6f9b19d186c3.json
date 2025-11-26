@@ -1,0 +1,510 @@
+{
+  "id": 32538,
+  "annotations": [
+    {
+      "id": 4012,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 200,
+            "end": 229,
+            "text": "ថ្ងៃទី២៦ ខែវិច្ឆិកា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "43b70ade-3d5b-42cb-8935-9199ed7b6de7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 51,
+            "end": 69,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4ac4cf9b-c45c-4ab7-a10c-e17ed6173934",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 154,
+            "end": 164,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "3bc2731c-991a-49ab-8a81-77d23cfa1d56",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 165,
+            "end": 174,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a918e8aa-7ecb-47ad-957e-10f3ee2d8c9e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 297,
+            "end": 306,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f16d87e3-0655-450c-95fd-cc1f2c0cf223",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 190,
+            "end": 197,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2c24029e-684a-4bd2-98f1-adb243dddf85",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "44e47216-364b-4ab7-a38c-aab4965913fd",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 307,
+            "end": 322,
+            "text": "១ធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "CkOWKjlfuY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 121,
+            "end": 146,
+            "text": "តំបន់អាស៊ីប៉ា-ប៉ាស៊ីហ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "exhngIu8Fv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.470840Z",
+      "updated_at": "2025-07-10T07:47:12.470844Z",
+      "draft_created_at": null,
+      "lead_time": 13.315,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "b76155b0-bedd-4e46-a8c2-6624a365146d",
+      "import_id": 1906,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32538,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "85c9e2c9-d722-4ec4-afbb-6f9b19d186c3",
+    "title": "សម្ដេចកិត្ដិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ផ្ញើសារលិខិត ជូនបងប្អូនជនរួមជាតិ ក្នុងឱកាសទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ឆ្នាំ២០២៤ ក្រោមប្រធានបទ «សិទ្ធ ជាមាគ៌ាឆ្ពោះទៅបញ្ចប់អេដស៍»",
+    "content": "សម្ដេចកិត្ដិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ប្រធានកាកបាទក្រហមកម្ពុជា និងជាឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៃវេទិកាភាពជាអ្នកដឹកនាំតំបន់អាស៊ីប៉ា-ប៉ាស៊ីហ្វិក ឆ្លើយតបមេរោគអេដស៍ ជំងឺអេដស៍ និងការអភិវឌ្ឍនៅកម្ពុជា នៅថ្ងៃទី២៦ ខែវិច្ឆិកា ឆ្នាំ២០២៤ បានផ្ញើសារលិតខិតជូនបងប្អូនជនរួមជាតិ ក្នុងឱកាសទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ឆ្នាំ២០២៤។",
+    "datetime": "2024-11-26T18:35:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/366418-2024-11-26-04-35-54.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.104384Z",
+  "updated_at": "2025-07-10T07:47:12.104387Z",
+  "inner_id": 482,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "សម្ដេចកិត្ដិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ប្រធានកាកបាទក្រហមកម្ពុជា និងជាឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៃវេទិកាភាពជាអ្នកដឹកនាំតំបន់អាស៊ីប៉ា-ប៉ាស៊ីហ្វិក ឆ្លើយតបមេរោគអេដស៍ ជំងឺអេដស៍ និងការអភិវឌ្ឍនៅកម្ពុជា នៅថ្ងៃទី២៦ ខែវិច្ឆិកា ឆ្នាំ២០២៤ បានផ្ញើសារលិតខិតជូនបងប្អូនជនរួមជាតិ ក្នុងឱកាសទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ឆ្នាំ២០២៤។",
+      "tokens": [
+        "សម្ដេច",
+        "កិត្ដិ",
+        "ព្រឹទ្ធបណ្ឌិត",
+        " ",
+        "ប៊ុន",
+        " ",
+        "រ៉ានី",
+        " ",
+        "ហ៊ុន",
+        "សែន",
+        " ",
+        "ប្រធាន",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ជា",
+        "ឥស្សរជន",
+        "ឆ្នើម",
+        "ថ្នាក់",
+        "ជាតិ",
+        " ",
+        "នៃ",
+        "វេទិកា",
+        "ភាព",
+        "ជា",
+        "អ្នកដឹកនាំ",
+        "តំបន់",
+        "អាស៊ី",
+        "ប៉ា",
+        "-",
+        "ប៉ាស៊ីហ្វិក",
+        " ",
+        "ឆ្លើយតប",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ការអភិវឌ្ឍ",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "២៦",
+        " ",
+        "ខែវិច្ឆិកា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "បាន",
+        "ផ្ញើ",
+        "សារលិត",
+        "ខិត",
+        "ជូន",
+        "បងប្អូន",
+        "ជន",
+        "រួម",
+        "ជាតិ",
+        " ",
+        "ក្នុង",
+        "ឱកាស",
+        "ទិវា",
+        "ពិភពលោក",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "១ធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

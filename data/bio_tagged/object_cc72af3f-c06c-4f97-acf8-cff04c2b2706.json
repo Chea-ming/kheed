@@ -1,0 +1,3008 @@
+{
+  "id": 32133,
+  "annotations": [
+    {
+      "id": 3607,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 85,
+            "end": 108,
+            "text": "អាជ្ញាធរអគ្គិសនីកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "jIu5QTXbHX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 700,
+            "end": 723,
+            "text": "អាជ្ញាធរអគ្គិសនីកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "VR1ggIk2yz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1766,
+            "end": 1798,
+            "text": "មន្ទីរពេទ្យបង្អែកស្រុកភ្នំក្រវាញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6c27b4b3-820d-4b5d-8f5a-b18a296eb9b4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2185,
+            "end": 2205,
+            "text": "រាជរដ្ឋាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ca095078-d3a4-4b8f-b907-c712e3a915dc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 38,
+            "end": 53,
+            "text": "ស្រុក ភ្នំ ក្រវាញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e1bddfc0-f3f3-4905-b431-b74dea3e9e5a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 156,
+            "end": 171,
+            "text": "ស្រុក ភ្នំ ក្រវាញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a344e230-eff1-4c8f-b71b-6ceceb680606",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1280,
+            "end": 1295,
+            "text": "ស្រុក ភ្នំ ក្រវាញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2e1969fd-0769-4211-a13c-d47edf27aec9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1712,
+            "end": 1727,
+            "text": "ស្រុក ភ្នំ ក្រវាញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "36a83f21-5c2b-4ec8-a590-53ba5baec8cb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 388,
+            "end": 402,
+            "text": "ឃុំ បាក់ ចិញ្ចៀន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b8d21d83-281e-4343-9cb0-6cd428b4a149",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 477,
+            "end": 491,
+            "text": "ឃុំ បាក់ ចិញ្ចៀន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a69def13-fa79-44e1-94f8-12628bee180a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1887,
+            "end": 1901,
+            "text": "ឃុំ បាក់ ចិញ្ចៀន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "53fbe519-6e48-437c-aba5-15b19cae4345",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 350,
+            "end": 364,
+            "text": "ភូមិ ក្របៅ ជ្រុំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a1d450f1-5bdf-420e-822d-0b4429946999",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 368,
+            "end": 382,
+            "text": "ភូមិ កំពង់ខ្ទុម",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "98c9a707-adfa-48aa-bd1e-b8e703bd70cf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 339,
+            "end": 349,
+            "text": "ភូមិ ស្រែ ជង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d1e7c71a-8fa9-4b30-bd4b-5f3f2c515aa0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 921,
+            "end": 930,
+            "text": "ពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4bf53189-5c9d-4781-9124-ccc30173de91",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1216,
+            "end": 1225,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "x1OwZF-bd8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2269,
+            "end": 2276,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f9748be8-3cad-4c7a-8e73-5569f023253d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 272,
+            "end": 279,
+            "text": "ជំងឺ បឋម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b6a768b7-9eff-45de-8dd6-e2529a0e5e9c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 971,
+            "end": 978,
+            "text": "ជំងឺ បឋម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "518b80d8-26c2-4adc-a0b1-3e75200e8363",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1332,
+            "end": 1339,
+            "text": "ជំងឺ បឋម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f9f976d5-5dc2-4c8d-a2aa-b7d4596c2a9a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "866ed4fb-e96c-408a-a0e6-778cb934db3d",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 207,
+            "end": 232,
+            "text": "ថ្ងៃទី០១ ខែមីនា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "Id3WVzlRHf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 131,
+            "end": 144,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "jKWZSkn5Du",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 411,
+            "end": 418,
+            "text": "១៨៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "wElY1BlHrD",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 423,
+            "end": 430,
+            "text": "១១៤នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "lCcDH8GcrN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 326,
+            "end": 338,
+            "text": "ភូមិចាន់សេរី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "-EUY1R_11_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 463,
+            "end": 476,
+            "text": "វត្តស្តេចពពេច",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7fBNMn055F",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 564,
+            "end": 577,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5lEmmYuDsq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 746,
+            "end": 759,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "F_pDsr1Mml",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 896,
+            "end": 909,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "eYrxnnhPrW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1645,
+            "end": 1670,
+            "text": "ថ្ងៃទី០១ ខែមីនា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "M-L0L7g5kf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1500,
+            "end": 1507,
+            "text": "ជំងឺបឋម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "suNpE3_K8r",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1163,
+            "end": 1170,
+            "text": "២៣៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "e7LF9Gh1Ib",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 855,
+            "end": 873,
+            "text": "ក្រសួងរ៉ែ និងថាមពល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "vCyBNm5bpA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1910,
+            "end": 1917,
+            "text": "១៨៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "GZQoUdojhW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1922,
+            "end": 1929,
+            "text": "១១៤នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "WpDingXTDY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 26,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "CtF9qaEDJ8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1674,
+            "end": 1700,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "NkFO-nafZe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1242,
+            "end": 1268,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "kr7JMQas9f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1063,
+            "end": 1089,
+            "text": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "EsiX88kmEa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "152d7952-17d9-44b8-b237-c08c6a85531f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1806,
+            "end": 1822,
+            "text": "អាជ្ញាធរមូលដ្ឋាន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.973791Z"
+        },
+        {
+          "id": "4b31cfa0-cab5-49bd-a208-4c68ad644660",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1873,
+            "end": 1886,
+            "text": "វត្តស្តេចពពេច",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "648520fa-522c-4d4f-94ad-62377a730709",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1114,
+            "end": 1121,
+            "text": "ជំងឺបឋម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.228894Z",
+      "updated_at": "2025-07-10T07:59:04.820179Z",
+      "draft_created_at": null,
+      "lead_time": 189.833,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "59693a52-c3e3-4261-be65-4ea8fbd1fb48",
+      "import_id": 1529,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32133,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "cc72af3f-c06c-4f97-acf8-cff04c2b2706",
+    "title": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ បន្តចុះពិនិត្យ និងព្យាបាលជំងឺបឋម ដោយឥតគិតថ្លៃ ជូនប្រជាពលរដ្ឋ ក្នុងឃុំបាក់ចិញ្ចៀន បានជិត២០០នាក់",
+    "content": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ ដឹកនាំដោយលោក យឹម វិសិដ្ឋ ប្រធានអាជ្ញាធរអគ្គិសនីកម្ពុជា និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ និងលោកស្រី ប៉ែន ភគ្តី យឹមវិសិដ្ឋ នាថ្ងៃទី០១ ខែមីនា ឆ្នាំ២០២៥នេះ បានបន្តបេសកកម្មចុះពិនិត្យ និងព្យាបាលជំងឺបឋម ដោយឥតគិតថ្លៃ ជូនប្រជាពលរដ្ឋ មកពី៤ភូមិ រួមមាន៖ ភូមិចាន់សេរី ភូមិស្រែជង ភូមិក្របៅជ្រុំ និងភូមិកំពង់ខ្ទុម ក្នុងឃុំបាក់ចិញ្ចៀន បានចំនួន១៨៥នាក់ ស្រី១១៤នាក់។ ពិធីនេះត្រូវបានធ្វើឡើង នៅបរិវេណវត្តស្តេចពពេច ឃុំបាក់ចិញ្ចៀន ដោយបានការចូលរួមពី លោក ហេង សុភាណា អភិបាលរងខេត្ត លោក លោកស្រីជាក្រុុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានស្រុក ឃុំ អាជ្ញាធរស្រុក និងបងប្អូនពុកម៉ែប្រជាពលរដ្ឋយ៉ាងច្រើនកុះករ។ មានប្រសាសន៍សំេណះសំណាល លោក យឹម វិសិដ្ឋ ប្រធានអាជ្ញាធរអគ្គិសនីកម្ពុជា និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ បាននាំនូវការផ្តាំផ្ញើសាកសួរសុខទុក្ខ ពីសំណាក់លោក កែវ រតនៈ រដ្ឋមន្ត្រីក្រសួងរ៉ែ និងថាមពល និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះជួយខេត្តពោធិ៍សាត់។ លោកបានឱ្យដឹងថា ការចុះពិនិត្យ និងព្យាបាលជំងឺបឋម ដោយឥតគិតថ្លៃ ជូនប្រជាពលរដ្ឋ ក្នុងឃុំបាក់ចិញ្ចៀននាឱកាសនេះ គឺជាលើកទី២ហើយ ខណៈដែរលើកទី១ ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត បានចុះពិនិត្យ និងព្យាបាលជំងឺបឋមរួចមកហើយ ជូនបងប្អូនប្រជាពលរដ្ឋយើង បានចំនួន២៣៧នាក់ លើ៥ភូមិ។ លោកប្រធានក្រុមការងារបន្តថា គិតចាប់ពីឆ្នាំ២០២៤ រហូតមកទល់ពេលនេះ ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ បានបន្តបេសកកម្មចុះពិនិត្យ និងព្យាបាលជំងឺបឋម ដោយឥតគិត បាន៨លើករួចមកហើយ និងបន្តសកម្មភាពមនុស្សធម៌ ទៅបណ្តាឃុំដ៏ទៃផ្សេងទៀត ក្រៅពីកិច្ចការងារអភិវឌ្ឍន៍នៅមូលដ្ឋាន។ លោក យឹម វិសិដ្ឋ បានបន្ថែមថា ការពិនិត្យ និងព្យាបាលជំងឺបឋមនេះដែរ ក៏ដើម្បីផ្តល់ការយកចិត្តទុកដាក់ ចំពោះសុខមាលភាពប្រជាពលរដ្ឋ ដោយមិនប្រកាន់បក្សពួក ពូជសាសន៍ សាសនា និងនិន្នាការនយោបាយអ្វីឡើយ។ជាក់ស្តែង នាថ្ងៃទី០១ ខែមីនា ឆ្នាំ២០២៥នេះ ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ ដោយបានកិច្ចសហការជាមួយក្រុមគ្រូពេទ្យ នៃមន្ទីរពេទ្យបង្អែកស្រុកភ្នំក្រវាញ ក៏ដូចជាអាជ្ញាធរមូលដ្ឋាន និងក្រុមយុវជន បានបន្តបេសកកម្មមនុស្សធម៌នេះ នៅបរិវេណវត្តស្តេចពពេច ឃុំបាក់ចិញ្ចៀន បានចំនួន១៨៥នាក់ ស្រី១១៤នាក់។ លោកបានបន្ថែមទៀតថា ក្នុងករណីក្រុមការងារពិនិត្យឃើញថា ស្ថានភាពអ្នកជំងឺធ្ងន់ធ្ងរ ទាមទារត្រូវសម្រាកព្យាបាលនោះ យើងនឹងបញ្ជូនពួកគាត់បន្តតាមការចាំបាច់ ដោយជួយសម្រាលបន្ទុកសេវាចំណាយ ប្រកបដោយការយកចិត្តទុកដាក់ខ្ពស់។ សម្រាប់សកម្មភាពមនុស្សធម៌នេះ ក៏ជាការចូលរួមចំណែក ជាមួយរាជរដ្ឋាភិបាលកម្ពុជា ក្រោមការដឹកនាំ របស់សម្តេចបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា ដែលបាននិងកំពុងយកចិត្តទុកដាក់យ៉ាងខ្លាំង ចំពោះសុខមាលភាព របស់បងប្អូនប្រជាពលរដ្ឋផងដែរ៕",
+    "datetime": "2025-03-01T23:35:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/378376-2025-03-01-09-35-10.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.922155Z",
+  "updated_at": "2025-07-10T07:59:04.820179Z",
+  "inner_id": 77,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ ដឹកនាំដោយលោក យឹម វិសិដ្ឋ ប្រធានអាជ្ញាធរអគ្គិសនីកម្ពុជា និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ និងលោកស្រី ប៉ែន ភគ្តី យឹមវិសិដ្ឋ នាថ្ងៃទី០១ ខែមីនា ឆ្នាំ២០២៥នេះ បានបន្តបេសកកម្មចុះពិនិត្យ និងព្យាបាលជំងឺបឋម ដោយឥតគិតថ្លៃ ជូនប្រជាពលរដ្ឋ មកពី៤ភូមិ រួមមាន៖",
+      "tokens": [
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ស្រុក",
+        "ភ្នំ",
+        "ក្រវាញ",
+        " ",
+        "ដឹកនាំ",
+        "ដោយ",
+        "លោក",
+        " ",
+        "យឹម",
+        " ",
+        "វិសិដ្ឋ",
+        " ",
+        "ប្រធាន",
+        "អាជ្ញាធរ",
+        "អគ្គិសនី",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ស្រុក",
+        "ភ្នំ",
+        "ក្រវាញ",
+        " ",
+        "និង",
+        "លោកស្រី",
+        " ",
+        "ប៉ែន",
+        " ",
+        "ភគ្តី",
+        " ",
+        "យឹម",
+        "វិសិដ្ឋ",
+        " ",
+        "នា",
+        "ថ្ងៃទី",
+        "០១",
+        " ",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "បាន",
+        "បន្ត",
+        "បេសកកម្ម",
+        "ចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "បឋម",
+        " ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "មកពី",
+        "៤ភូមិ",
+        " ",
+        "រួម",
+        "មាន៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ភូមិចាន់សេរី ភូមិស្រែជង ភូមិក្របៅជ្រុំ និងភូមិកំពង់ខ្ទុម ក្នុងឃុំបាក់ចិញ្ចៀន បានចំនួន១៨៥នាក់ ស្រី១១៤នាក់។",
+      "tokens": [
+        "ភូមិ",
+        "ចាន់",
+        "សេរី",
+        " ",
+        "ភូមិ",
+        "ស្រែ",
+        "ជង",
+        " ",
+        "ភូមិ",
+        "ក្របៅ",
+        "ជ្រុំ",
+        " ",
+        "និង",
+        "ភូមិ",
+        "កំពង់ខ្ទុម",
+        " ",
+        "ក្នុង",
+        "ឃុំ",
+        "បាក់",
+        "ចិញ្ចៀន",
+        " ",
+        "បាន",
+        "ចំនួន",
+        "១៨៥",
+        "នាក់",
+        " ",
+        "ស្រី",
+        "១១៤",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិធីនេះត្រូវបានធ្វើឡើង នៅបរិវេណវត្តស្តេចពពេច ឃុំបាក់ចិញ្ចៀន ដោយបានការចូលរួមពី លោក ហេង សុភាណា អភិបាលរងខេត្ត លោក លោកស្រីជាក្រុុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានស្រុក ឃុំ អាជ្ញាធរស្រុក និងបងប្អូនពុកម៉ែប្រជាពលរដ្ឋយ៉ាងច្រើនកុះករ។",
+      "tokens": [
+        "ពិធី",
+        "នេះ",
+        "ត្រូវបាន",
+        "ធ្វើឡើង",
+        " ",
+        "នៅ",
+        "បរិវេណ",
+        "វត្ត",
+        "ស្តេច",
+        "ពពេច",
+        " ",
+        "ឃុំ",
+        "បាក់",
+        "ចិញ្ចៀន",
+        " ",
+        "ដោយ",
+        "បាន",
+        "ការចូលរួម",
+        "ពី",
+        " ",
+        "លោក",
+        " ",
+        "ហេង",
+        " ",
+        "សុភាណា",
+        " ",
+        "អភិបាល",
+        "រង",
+        "ខេត្ត",
+        " ",
+        "លោក",
+        " ",
+        "លោកស្រី",
+        "ជា",
+        "ក្រុុម",
+        "ការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ស្រុក",
+        " ",
+        "ឃុំ",
+        " ",
+        "អាជ្ញាធរ",
+        "ស្រុក",
+        " ",
+        "និង",
+        "បងប្អូន",
+        "ពុក",
+        "ម៉ែ",
+        "ប្រជាពលរដ្ឋ",
+        "យ៉ាង",
+        "ច្រើន",
+        "កុះករ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មានប្រសាសន៍សំេណះសំណាល លោក យឹម វិសិដ្ឋ ប្រធានអាជ្ញាធរអគ្គិសនីកម្ពុជា និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ បាននាំនូវការផ្តាំផ្ញើសាកសួរសុខទុក្ខ ពីសំណាក់លោក កែវ រតនៈ រដ្ឋមន្ត្រីក្រសួងរ៉ែ និងថាមពល និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះជួយខេត្តពោធិ៍សាត់។",
+      "tokens": [
+        "មានប្រសាសន៍",
+        "សំេណះ",
+        "សំណាល",
+        " ",
+        "លោក",
+        " ",
+        "យឹម",
+        " ",
+        "វិសិដ្ឋ",
+        " ",
+        "ប្រធាន",
+        "អាជ្ញាធរ",
+        "អគ្គិសនី",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ស្រុក",
+        "ភ្នំ",
+        "ក្រវាញ",
+        " ",
+        "បាន",
+        "នាំ",
+        "នូវ",
+        "ការផ្តាំផ្ញើ",
+        "សាកសួរ",
+        "សុខទុក្ខ",
+        " ",
+        "ពីសំណាក់",
+        "លោក",
+        " ",
+        "កែវ",
+        " ",
+        "រតនៈ",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "រ៉ែ",
+        " ",
+        "និង",
+        "ថាមពល",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ចុះ",
+        "ជួយ",
+        "ខេត្ត",
+        "ពោធិ៍សាត់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានឱ្យដឹងថា ការចុះពិនិត្យ និងព្យាបាលជំងឺបឋម ដោយឥតគិតថ្លៃ ជូនប្រជាពលរដ្ឋ ក្នុងឃុំបាក់ចិញ្ចៀននាឱកាសនេះ គឺជាលើកទី២ហើយ ខណៈដែរលើកទី១ ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត បានចុះពិនិត្យ និងព្យាបាលជំងឺបឋមរួចមកហើយ ជូនបងប្អូនប្រជាពលរដ្ឋយើង បានចំនួន២៣៧នាក់ លើ៥ភូមិ។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "ការចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "បឋម",
+        " ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ក្នុង",
+        "ឃុំ",
+        "បាក់",
+        "ចិញ្ចៀន",
+        "នា",
+        "ឱកាស",
+        "នេះ",
+        " ",
+        "គឺជា",
+        "លើក",
+        "ទី២ហើយ",
+        " ",
+        "ខណៈ",
+        "ដែរ",
+        "លើក",
+        "ទី១",
+        " ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "បាន",
+        "ចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "បឋម",
+        "រួច",
+        "មកហើយ",
+        " ",
+        "ជូន",
+        "បងប្អូន",
+        "ប្រជាពលរដ្ឋ",
+        "យើង",
+        " ",
+        "បាន",
+        "ចំនួន",
+        "២៣៧",
+        "នាក់",
+        " ",
+        "លើ",
+        "៥ភូមិ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកប្រធានក្រុមការងារបន្តថា គិតចាប់ពីឆ្នាំ២០២៤ រហូតមកទល់ពេលនេះ ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ បានបន្តបេសកកម្មចុះពិនិត្យ និងព្យាបាលជំងឺបឋម ដោយឥតគិត បាន៨លើករួចមកហើយ និងបន្តសកម្មភាពមនុស្សធម៌ ទៅបណ្តាឃុំដ៏ទៃផ្សេងទៀត ក្រៅពីកិច្ចការងារអភិវឌ្ឍន៍នៅមូលដ្ឋាន។",
+      "tokens": [
+        "លោក",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "បន្ត",
+        "ថា",
+        " ",
+        "គិត",
+        "ចាប់ពី",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "រហូតមកទល់",
+        "ពេលនេះ",
+        " ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ស្រុក",
+        "ភ្នំ",
+        "ក្រវាញ",
+        " ",
+        "បាន",
+        "បន្ត",
+        "បេសកកម្ម",
+        "ចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "បឋម",
+        " ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        " ",
+        "បាន",
+        "៨លើក",
+        "រួច",
+        "មកហើយ",
+        " ",
+        "និង",
+        "បន្ត",
+        "សកម្មភាព",
+        "មនុស្សធម៌",
+        " ",
+        "ទៅ",
+        "បណ្តា",
+        "ឃុំ",
+        "ដ៏",
+        "ទៃ",
+        "ផ្សេង",
+        "ទៀត",
+        " ",
+        "ក្រៅពី",
+        "កិច្ចការងារ",
+        "អភិវឌ្ឍន៍",
+        "នៅ",
+        "មូលដ្ឋាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក យឹម វិសិដ្ឋ បានបន្ថែមថា ការពិនិត្យ និងព្យាបាលជំងឺបឋមនេះដែរ ក៏ដើម្បីផ្តល់ការយកចិត្តទុកដាក់ ចំពោះសុខមាលភាពប្រជាពលរដ្ឋ ដោយមិនប្រកាន់បក្សពួក ពូជសាសន៍ សាសនា និងនិន្នាការនយោបាយអ្វីឡើយ។",
+      "tokens": [
+        "លោក",
+        " ",
+        "យឹម",
+        " ",
+        "វិសិដ្ឋ",
+        " ",
+        "បាន",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ការពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "បឋម",
+        "នេះ",
+        "ដែរ",
+        " ",
+        "ក៏",
+        "ដើម្បី",
+        "ផ្តល់",
+        "ការយកចិត្តទុកដាក់",
+        " ",
+        "ចំពោះ",
+        "សុខ",
+        "មាលភាព",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ដោយ",
+        "មិន",
+        "ប្រកាន់",
+        "បក្សពួក",
+        " ",
+        "ពូជសាសន៍",
+        " ",
+        "សាសនា",
+        " ",
+        "និង",
+        "និន្នាការ",
+        "នយោបាយ",
+        "អ្វី",
+        "ឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាក់ស្តែង នាថ្ងៃទី០១ ខែមីនា ឆ្នាំ២០២៥នេះ ក្រុមគ្រូពេទ្យស្ម័គ្រចិត្ត ចុះមូលដ្ឋានស្រុកភ្នំក្រវាញ ដោយបានកិច្ចសហការជាមួយក្រុមគ្រូពេទ្យ នៃមន្ទីរពេទ្យបង្អែកស្រុកភ្នំក្រវាញ ក៏ដូចជាអាជ្ញាធរមូលដ្ឋាន និងក្រុមយុវជន បានបន្តបេសកកម្មមនុស្សធម៌នេះ នៅបរិវេណវត្តស្តេចពពេច ឃុំបាក់ចិញ្ចៀន បានចំនួន១៨៥នាក់ ស្រី១១៤នាក់។",
+      "tokens": [
+        "ជាក់ស្តែង",
+        " ",
+        "នា",
+        "ថ្ងៃទី",
+        "០១",
+        " ",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ស្រុក",
+        "ភ្នំ",
+        "ក្រវាញ",
+        " ",
+        "ដោយ",
+        "បាន",
+        "កិច្ចសហការ",
+        "ជាមួយ",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        " ",
+        "នៃ",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ស្រុក",
+        "ភ្នំ",
+        "ក្រវាញ",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "អាជ្ញាធរ",
+        "មូលដ្ឋាន",
+        " ",
+        "និង",
+        "ក្រុម",
+        "យុវជន",
+        " ",
+        "បាន",
+        "បន្ត",
+        "បេសកកម្ម",
+        "មនុស្សធម៌",
+        "នេះ",
+        " ",
+        "នៅ",
+        "បរិវេណ",
+        "វត្ត",
+        "ស្តេច",
+        "ពពេច",
+        " ",
+        "ឃុំ",
+        "បាក់",
+        "ចិញ្ចៀន",
+        " ",
+        "បាន",
+        "ចំនួន",
+        "១៨៥",
+        "នាក់",
+        " ",
+        "ស្រី",
+        "១១៤",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានបន្ថែមទៀតថា ក្នុងករណីក្រុមការងារពិនិត្យឃើញថា ស្ថានភាពអ្នកជំងឺធ្ងន់ធ្ងរ ទាមទារត្រូវសម្រាកព្យាបាលនោះ យើងនឹងបញ្ជូនពួកគាត់បន្តតាមការចាំបាច់ ដោយជួយសម្រាលបន្ទុកសេវាចំណាយ ប្រកបដោយការយកចិត្តទុកដាក់ខ្ពស់។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "បន្ថែម",
+        "ទៀត",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "ករណី",
+        "ក្រុមការងារ",
+        "ពិនិត្យ",
+        "ឃើញ",
+        "ថា",
+        " ",
+        "ស្ថានភាព",
+        "អ្នកជំងឺ",
+        "ធ្ងន់ធ្ងរ",
+        " ",
+        "ទាមទារ",
+        "ត្រូវ",
+        "សម្រាក",
+        "ព្យាបាល",
+        "នោះ",
+        " ",
+        "យើង",
+        "នឹង",
+        "បញ្ជូន",
+        "ពួកគាត់",
+        "បន្ត",
+        "តាម",
+        "ការចាំបាច់",
+        " ",
+        "ដោយ",
+        "ជួយ",
+        "សម្រាល",
+        "បន្ទុក",
+        "សេវា",
+        "ចំណាយ",
+        " ",
+        "ប្រកបដោយ",
+        "ការយកចិត្តទុកដាក់",
+        "ខ្ពស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សម្រាប់សកម្មភាពមនុស្សធម៌នេះ ក៏ជាការចូលរួមចំណែក ជាមួយរាជរដ្ឋាភិបាលកម្ពុជា ក្រោមការដឹកនាំ របស់សម្តេចបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា ដែលបាននិងកំពុងយកចិត្តទុកដាក់យ៉ាងខ្លាំង ចំពោះសុខមាលភាព របស់បងប្អូនប្រជាពលរដ្ឋផងដែរ៕",
+      "tokens": [
+        "សម្រាប់",
+        "សកម្មភាព",
+        "មនុស្សធម៌",
+        "នេះ",
+        " ",
+        "ក៏",
+        "ជា",
+        "ការចូលរួមចំណែក",
+        " ",
+        "ជាមួយ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        " ",
+        "របស់",
+        "សម្តេច",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "នៃ",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "បាន",
+        "និង",
+        "កំពុង",
+        "យកចិត្តទុកដាក់",
+        "យ៉ាង",
+        "ខ្លាំង",
+        " ",
+        "ចំពោះ",
+        "សុខ",
+        "មាលភាព",
+        " ",
+        "របស់",
+        "បងប្អូន",
+        "ប្រជាពលរដ្ឋ",
+        "ផងដែរ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

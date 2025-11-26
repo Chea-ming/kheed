@@ -1,0 +1,1135 @@
+{
+  "id": 32198,
+  "annotations": [
+    {
+      "id": 3672,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 17,
+            "end": 44,
+            "text": "ថ្ងៃទី២៤ ខែមិថុនា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "16ad8fa1-bc40-43c7-81f8-27cd46166224",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 643,
+            "end": 665,
+            "text": "រដ្ឋបាលខេត្តត្បូងឃ្មុំ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "_te_9T8dQG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 160,
+            "end": 182,
+            "text": "រដ្ឋបាលខេត្តត្បូងឃ្មុំ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "BOgO3jVRyB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 15,
+            "text": "ខេត្តត្បូងឃ្មុំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a1c4e288-9888-49fa-913f-177210120ad0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 473,
+            "end": 488,
+            "text": "ខេត្តត្បូងឃ្មុំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "37dfab27-db29-409b-944d-d0605bfffd28",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 593,
+            "end": 608,
+            "text": "ខេត្តត្បូងឃ្មុំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2241c3b1-0fbc-44e4-a92e-2e8cf9f7b1ed",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 127,
+            "end": 142,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7a99c0b4-510f-4134-b933-956c6987779e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 457,
+            "end": 472,
+            "text": "ស្រុក ត្បូងឃ្មុំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "358f572e-6bf5-4467-9240-92d54e965443",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 435,
+            "end": 449,
+            "text": "ភូមិ ស្លាប ក្ដោង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fbae3aad-228f-42f2-9d66-cb434e7b4379",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 512,
+            "end": 525,
+            "text": "ជំងឺ មាត់ ធ្មេញ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8c3bf247-5560-4c34-a639-67fa4ddec2fd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 553,
+            "end": 565,
+            "text": "ភូមិ ស្វាយ មីង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "35fdc85a-c16c-47d7-aa0f-8d82aa749d9e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 450,
+            "end": 456,
+            "text": "ឃុំ ជប់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "87499222-1eff-4c23-8387-f15805dbabae",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "edf42a8f-b79a-488d-81b4-1692e407f3bf",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 143,
+            "end": 158,
+            "text": "មន្ទីរសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "jAMxlbK7ib",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 224,
+            "end": 238,
+            "text": "ជំងឺមាត់ ធ្មេញ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "gAa-Qe4RJ1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 579,
+            "end": 592,
+            "text": "ស្រុកអូររាំងឪ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "MrpAdywmg8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 566,
+            "end": 578,
+            "text": "ឃុំអំពិលតាពក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "YRXxFwhTNz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 626,
+            "end": 641,
+            "text": "មន្ទីរសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "QIqdRSu99J",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "1cb7dddc-2226-40e3-a25b-72b1dc848dd1",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 390,
+            "end": 404,
+            "text": "ជំងឺមាត់ ធ្មេញ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.322922Z",
+      "updated_at": "2025-07-10T07:47:12.322934Z",
+      "draft_created_at": null,
+      "lead_time": 30.633,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "d8285863-cdf1-469b-8eb8-dde6c6bea4ed",
+      "import_id": 1594,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32198,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "c8484196-cd60-45d4-aff1-4de9a9bdadbb",
+    "title": "ក្រសួងសុខាភិបាល បិទទីតាំងបន្ទប់ពិគ្រោះ ព្យាបាលជំងឺមាត់ធ្មេញ២កន្លែង ដែលមិនមានច្បាប់អនុញ្ញាតនៅខេត្តត្បូងឃ្មុំ",
+    "content": "ខេត្តត្បូងឃ្មុំ៖ ថ្ងៃទី២៤ ខែមិថុនា ឆ្នាំ២០២៤ ដោយអនុវត្តតាមអនុសាសន៍ណែនាំដ៏ខ្ពង់ខ្ពស់របស់ឯកឧត្ដមសាស្ត្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល មន្ទីរសុខាភិបាលនៃរដ្ឋបាលខេត្តត្បូងឃ្មុំ បានចុះពិនិត្យទីតាំង បន្ទប់ពិគ្រោះ ព្យាបាលជំងឺមាត់ ធ្មេញ២កន្លែង ដែលបើកដំណើរការដោយមិនមានច្បាប់អនុញ្ញាត និងបានសម្រេចចេញលិខិតបិទទីតាំងទាំងពីរខាងលើ តាមលិខិតលេខ ១៦៦៤ និង ១៦៦៥ សខ.ខតឃ រួមមាន៖ ១-កន្លែងពិគ្រោះ ព្យាបាលជំងឺមាត់ ធ្មេញ ថន ប៊ុនថេង ដែលមានទីតាំងស្ថិតនៅភូមិស្លាបក្ដោង ឃុំជប់ ស្រុកត្បូងឃ្មុំ ខេត្តត្បូងឃ្មុំ ២-កន្លែងពិគ្រោះ ព្យាបាលជំងឺមាត់ធ្មេញ ប៊ុន ណេ ដែលមានទីតាំងស្ថិតនៅភូមិស្វាយមីង ឃុំអំពិលតាពក ស្រុកអូររាំងឪ ខេត្តត្បូងឃ្មុំ។ សូមបញ្ជាក់ដែរថា មន្ទីរសុខាភិបាលនៃរដ្ឋបាលខេត្តត្បូងឃ្មុំ នឹងធ្វើការចុះពិនិត្យទីតាំងមូលដ្ឋានសុខាភិបាលឯកជនក្នុងខេត្តជាបន្តបន្ទាប់។ រក្សាសិទ្ធដោយ ៖ សុទ្ធលី",
+    "datetime": "2024-06-28T18:52:59+07:00",
+    "domain": "cen.com.kh",
+    "url": "https://cen.com.kh/archives/763448.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.943706Z",
+  "updated_at": "2025-07-10T07:47:11.943709Z",
+  "inner_id": 142,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ខេត្តត្បូងឃ្មុំ៖",
+      "tokens": [
+        "ខេត្ត",
+        "ត្បូង",
+        "ឃ្មុំ៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ]
+      ]
+    },
+    {
+      "sentence": "ថ្ងៃទី២៤ ខែមិថុនា ឆ្នាំ២០២៤ ដោយអនុវត្តតាមអនុសាសន៍ណែនាំដ៏ខ្ពង់ខ្ពស់របស់ឯកឧត្ដមសាស្ត្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល មន្ទីរសុខាភិបាលនៃរដ្ឋបាលខេត្តត្បូងឃ្មុំ បានចុះពិនិត្យទីតាំង បន្ទប់ពិគ្រោះ ព្យាបាលជំងឺមាត់ ធ្មេញ២កន្លែង ដែលបើកដំណើរការដោយមិនមានច្បាប់អនុញ្ញាត និងបានសម្រេចចេញលិខិតបិទទីតាំងទាំងពីរខាងលើ តាមលិខិតលេខ ១៦៦៤ និង ១៦៦៥ សខ.ខតឃ រួមមាន៖",
+      "tokens": [
+        "ថ្ងៃទី",
+        "២៤",
+        " ",
+        "ខែមិថុនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ដោយ",
+        "អនុវត្ត",
+        "តាម",
+        "អនុសាសន៍",
+        "ណែនាំ",
+        "ដ៏",
+        "ខ្ពង់ខ្ពស់",
+        "របស់",
+        "ឯកឧត្ដម",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "នៃ",
+        "រដ្ឋបាល",
+        "ខេត្ត",
+        "ត្បូងឃ្មុំ",
+        " ",
+        "បាន",
+        "ចុះ",
+        "ពិនិត្យ",
+        "ទីតាំង",
+        " ",
+        "បន្ទប់",
+        "ពិគ្រោះ",
+        " ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មាត់",
+        " ",
+        "ធ្មេញ",
+        "២កន្លែង",
+        " ",
+        "ដែល",
+        "បើក",
+        "ដំណើរការ",
+        "ដោយ",
+        "មិន",
+        "មាន",
+        "ច្បាប់",
+        "អនុញ្ញាត",
+        " ",
+        "និង",
+        "បាន",
+        "សម្រេច",
+        "ចេញ",
+        "លិខិត",
+        "បិទ",
+        "ទីតាំង",
+        "ទាំង",
+        "ពីរ",
+        "ខាងលើ",
+        " ",
+        "តាម",
+        "លិខិត",
+        "លេខ",
+        " ",
+        "១៦៦៤",
+        " ",
+        "និង",
+        " ",
+        "១៦៦៥",
+        " ",
+        "សខ.",
+        "ខតឃ",
+        " ",
+        "រួម",
+        "មាន៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "១-កន្លែងពិគ្រោះ ព្យាបាលជំងឺមាត់ ធ្មេញ ថន ប៊ុនថេង ដែលមានទីតាំងស្ថិតនៅភូមិស្លាបក្ដោង ឃុំជប់ ស្រុកត្បូងឃ្មុំ ខេត្តត្បូងឃ្មុំ ២-កន្លែងពិគ្រោះ ព្យាបាលជំងឺមាត់ធ្មេញ ប៊ុន ណេ ដែលមានទីតាំងស្ថិតនៅភូមិស្វាយមីង ឃុំអំពិលតាពក ស្រុកអូររាំងឪ ខេត្តត្បូងឃ្មុំ។",
+      "tokens": [
+        "១",
+        "-",
+        "កន្លែង",
+        "ពិគ្រោះ",
+        " ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មាត់",
+        " ",
+        "ធ្មេញ",
+        " ",
+        "ថន",
+        " ",
+        "ប៊ុន",
+        "ថេង",
+        " ",
+        "ដែល",
+        "មាន",
+        "ទីតាំង",
+        "ស្ថិត",
+        "នៅ",
+        "ភូមិ",
+        "ស្លាប",
+        "ក្ដោង",
+        " ",
+        "ឃុំ",
+        "ជប់",
+        " ",
+        "ស្រុក",
+        "ត្បូងឃ្មុំ",
+        " ",
+        "ខេត្ត",
+        "ត្បូងឃ្មុំ",
+        " ",
+        "២",
+        "-",
+        "កន្លែង",
+        "ពិគ្រោះ",
+        " ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មាត់",
+        "ធ្មេញ",
+        " ",
+        "ប៊ុន",
+        " ",
+        "ណេ",
+        " ",
+        "ដែល",
+        "មាន",
+        "ទីតាំង",
+        "ស្ថិត",
+        "នៅ",
+        "ភូមិ",
+        "ស្វាយ",
+        "មីង",
+        " ",
+        "ឃុំ",
+        "អំពិល",
+        "តា",
+        "ពក",
+        " ",
+        "ស្រុក",
+        "អូរ",
+        "រាំង",
+        "ឪ",
+        " ",
+        "ខេត្ត",
+        "ត្បូងឃ្មុំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមបញ្ជាក់ដែរថា មន្ទីរសុខាភិបាលនៃរដ្ឋបាលខេត្តត្បូងឃ្មុំ នឹងធ្វើការចុះពិនិត្យទីតាំងមូលដ្ឋានសុខាភិបាលឯកជនក្នុងខេត្តជាបន្តបន្ទាប់។",
+      "tokens": [
+        "សូម",
+        "បញ្ជាក់",
+        "ដែរ",
+        "ថា",
+        " ",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "នៃ",
+        "រដ្ឋបាល",
+        "ខេត្ត",
+        "ត្បូងឃ្មុំ",
+        " ",
+        "នឹង",
+        "ធ្វើ",
+        "ការចុះ",
+        "ពិនិត្យ",
+        "ទីតាំង",
+        "មូលដ្ឋាន",
+        "សុខាភិបាល",
+        "ឯកជន",
+        "ក្នុង",
+        "ខេត្ត",
+        "ជា",
+        "បន្តបន្ទាប់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រក្សាសិទ្ធដោយ ៖",
+      "tokens": [
+        "រក្សា",
+        "សិទ្ធ",
+        "ដោយ",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សុទ្ធលី",
+      "tokens": [
+        "សុទ្ធ",
+        "លី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4377 @@
+{
+  "id": 32496,
+  "annotations": [
+    {
+      "id": 3970,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 2048,
+            "end": 2080,
+            "text": "មានចំណុចពណ៌សតូចៗនៅខាងក្នុងថ្ពាល់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "mgilSmh6-R",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 19,
+            "end": 44,
+            "text": "ថ្ងៃទី២១ ខែធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "0491b9a3-3268-4a2b-afa5-92f0d802956a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 280,
+            "end": 300,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "df53546e-4476-4be4-b42d-fe027fbe105a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 841,
+            "end": 857,
+            "text": "ខែតុលា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "c8e00077-233d-480a-919b-18f3e84e09fb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 880,
+            "end": 896,
+            "text": "ខែធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "00103a2c-65f7-4cca-a6f0-f7c1dec74bef",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 45,
+            "end": 60,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "930c6374-3a51-424c-9bb6-ef8f8dff6d75",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 705,
+            "end": 720,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "801b53e9-8c79-463a-a18c-2da29cebd5b9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 987,
+            "end": 1002,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0739f097-2d0b-4046-b4df-a96142963377",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1265,
+            "end": 1280,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "17db14ee-5519-4931-8d4e-d7bd6d39744a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2660,
+            "end": 2675,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "905b5805-e2bd-406b-beb2-f31364265200",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3081,
+            "end": 3096,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "e61e6039-a39e-4f2e-be8a-dd2b0ecdaec4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3196,
+            "end": 3211,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4641d983-d4e4-4fb9-91dd-6fc36c9445e1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 510,
+            "end": 523,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2e35ff3c-47df-4226-989e-c3a1377e35bb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 900,
+            "end": 913,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5d321b58-265e-489e-bd50-7e74c847cbaf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1741,
+            "end": 1754,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3KrferXi3A",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2478,
+            "end": 2490,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "68d95619-8da1-474c-9172-586041c921f2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2521,
+            "end": 2533,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6c838c8d-21e9-4356-b895-be8c09be8e31",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2922,
+            "end": 2934,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1a086ec3-92b3-495f-9be0-84c35a10238d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1656,
+            "end": 1662,
+            "text": "១០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "e2ca7b23-d214-403f-9dcd-8c6732e22c00",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 95,
+            "end": 107,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "JXoYQB_1lm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2036,
+            "end": 2047,
+            "text": "ហូរទឹកភ្នែក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "3LcYcbmWgI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 934,
+            "end": 944,
+            "text": "ជំងឺ ក ព្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f0ad8bdb-d6fc-43ce-b325-50905fdea777",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1613,
+            "end": 1623,
+            "text": "ជំងឺ កព្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4f486934-5dbc-47c4-867c-a7ddb9f93582",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2025,
+            "end": 2035,
+            "text": "ភ្នែកក្រហម",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "Igb75bBSib",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 323,
+            "end": 332,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "757e90d2-c701-45d7-85ed-921b424a4492",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2952,
+            "end": 2961,
+            "text": "ក្តៅខ្លួន",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "K8REAtqxTI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2011,
+            "end": 2019,
+            "text": "ហៀរសំបោរ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "69a3689f-81ae-4d9f-9cc4-e689d3f06b10",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2973,
+            "end": 2981,
+            "text": "ហៀរសំបោរ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "228e2111-3cf6-4246-ae13-47ae49a77193",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 948,
+            "end": 956,
+            "text": "៣៧៥ ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "a0564c39-edf8-4beb-9a41-2d43484c7893",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 14,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "57187f5f-aa61-4ab8-bc8f-a58d31887b64",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 546,
+            "end": 553,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "af3e6fac-1c55-478e-aad9-74200c38a8f0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 181,
+            "end": 188,
+            "text": "កណ្តាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "qDh158d8Gw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1491,
+            "end": 1498,
+            "text": "កណ្តាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "WDmDUypGgd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1843,
+            "end": 1849,
+            "text": "កន្ទួល",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "ba16514f-73a0-4b15-aa3a-21c9bac9c6db",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1066,
+            "end": 1072,
+            "text": "ស្ដួច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "QoATBNtD0j",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2824,
+            "end": 2830,
+            "text": "ស្ទូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1Uuvf566yN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1703,
+            "end": 1708,
+            "text": "៩នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "247542fd-dba3-42fc-b095-823dbff5d526",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 175,
+            "end": 179,
+            "text": "ក្អក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "83e6e3fb-3cba-43ef-a694-135b8c6245d1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1485,
+            "end": 1489,
+            "text": "ក្អក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "1ad1fd5e-5ae1-4a89-bb0c-f81518cec8b0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2020,
+            "end": 2024,
+            "text": "ក្អក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "508a8ec9-1249-464f-a09b-f280c2c34b9c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2968,
+            "end": 2972,
+            "text": "ក្អក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "5de3f4f3-7ff9-4e26-a9fe-211c9e72b860",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "cdfe3ddb-5986-45c2-be38-1b8e49b25cd5",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2081,
+            "end": 2099,
+            "text": "កន្ទួលក្រហមលើស្បែក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "QBzMls1GVc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2303,
+            "end": 2320,
+            "text": "ជំងឺរលាកខួរក្បាល ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "XTYeJq6pHc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2291,
+            "end": 2301,
+            "text": "ពិការភ្នែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "k0X1AGXOWN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2379,
+            "end": 2392,
+            "text": "រាកធ្ងន់ធ្ងរ ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "jWbSrFh7ak",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1131,
+            "end": 1167,
+            "text": "ថ្ងៃព្រហស្បតិ៍ ទី៣១ ខែតុលា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "tp6r_ypAw9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 496,
+            "end": 508,
+            "text": "ជំងឺកូវីដ-១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "kGHiv9FaQl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 445,
+            "end": 457,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ktOLxWrzZl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1381,
+            "end": 1393,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "Egvud_NmxF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "de2de687-a26b-4f3b-9559-723eea430691",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3267,
+            "end": 3275,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.045901Z"
+        },
+        {
+          "id": "1984080a-fa91-4b11-9c78-dd14b25af6bc",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1623,
+            "end": 1629,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.045924Z"
+        },
+        {
+          "id": "51d56154-fb02-4ea1-b07c-caa008298afa",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 593,
+            "end": 605,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "5a9ac74a-cd07-4c75-a1bb-a8eb08baa6c9",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 742,
+            "end": 754,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "2ef5dbda-a3ca-417c-a1bf-a35957f3d3a3",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1053,
+            "end": 1065,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "7def0e6b-907b-41de-8c02-15c1413e80a6",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1454,
+            "end": 1466,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "e830b232-41d3-4f09-9553-7e2d3e41be21",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1568,
+            "end": 1580,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "56d40f07-1c4b-4225-a5dd-62192d1c3d8c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1891,
+            "end": 1903,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "ac4df851-7dc6-4613-849b-1d8768e62804",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2641,
+            "end": 2653,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "a737221c-d11b-453c-8bef-f77cc57a4be3",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2811,
+            "end": 2823,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "69f02ed5-b295-4e18-a478-fd87e7c90d5d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1805,
+            "end": 1811,
+            "text": "កន្ទួល",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "d7ee66b1-d892-478c-996f-2d2cb1531065",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2231,
+            "end": 2237,
+            "text": "កន្ទួល",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "a7c17e6a-7331-448a-828f-51299e464a54",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2985,
+            "end": 2991,
+            "text": "កន្ទួល",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.451299Z",
+      "updated_at": "2025-07-10T07:59:04.830599Z",
+      "draft_created_at": null,
+      "lead_time": 112.38,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "6fafabb9-8d36-40d7-a35b-19fa9d30f300",
+      "import_id": 1985,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32496,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "776c1858-ad27-40d5-8743-b914fa1c6e49",
+    "title": "ក្រសួងសុខាភិបាលសេចក្តីជូនព័ត៌មានស្តីពីការកើនឡើងនូវជំងឺកញ្ជ្រឹលនៅតាមបណ្តាខេត្តមួយចំនួនក្នុងព្រះរាជាណាចក្រកម្ពុជា",
+    "content": "រាជធានីភ្នំពេញ ៖ នៅថ្ងៃទី២១ ខែធ្នូ ឆ្នាំ២០២៤ ក្រសួងសុខាភិបាល សូមជម្រាបជូនសាធារណជនឱ្យបានជ្រាបថា ជំងឺកញ្ជ្រឹលគឺជាជំងឺបង្កដោយវីរុស មានលក្ខណៈឆ្លងខ្លាំង ហើយរាលដាលលឿនតាមផ្លូវដង្ហើម ក្អក ឬកណ្តាស់ វាអាចបង្កជាជំងឺធ្ងន់ធ្ងរ និងស្លាប់បាន ជាពិសេសលើកុមារតូចៗដែលខ្វះអាហារូបត្ថម្ភ។ របាយការណ៍របស់អង្គការសុខភាពពិភពលោកបានបញ្ជាក់ថា ចាប់តាំងពីឆ្នាំ២០២៣មក មានការផ្ទុះរាលដាលនៃជំងឺកញ្ជ្រោលនៅបណ្តាប្រទេសជាច្រើនក្នុងតំបន់និងលើពិភពលោក ដោយសារអត្រាគ្របដណ្តប់វ៉ាក់សាំងបង្ការជំងឺកញ្ជ្រឹលបានធ្លាក់ចុះ ក្នុងអំឡុងពេលផ្ទុះរាតត្បាតជំងឺកូវីដ-១៩។ ប្រទេសកម្ពុជារួមជាមួយនឹងប្រទេសជិតខាងកម្ពុជា កំពុងតែប្រឈមនឹងហានិភ័យ នៃការផ្ទុះរាលដាលជំងឺកញ្ជ្រឹលឡើងវិញ ជាពិសេសប្រជាជនដែលងាយរងគ្រោះ ដូចជាកុមារ ជនចំណាកស្រុក ប្រជាជនចល័ត និងសហគមន៍ នៅតាមព្រំដែនជាដើម។ ក្រសួងសុខាភិបាល កត់សំគាល់ឃើញថា ករណីនៃជំងឺកញ្ជ្រឹលមានការកើនឡើង ជា បន្តបន្ទាប់ជាពិសេសនៅតាមសាលារៀន និងខេត្តមួយចំនួននៅតាមព្រំដែន ចាប់តាំងពី ខែតុលា ឆ្នាំ២០២៤មក ក្នុងនោះពីខែមករា ដល់ខែធ្នូ ឆ្នាំ២០២៤នេះ ប្រទេសកម្ពុជា បានរកឃើញករណីវិជ្ជមានជំងឺកព្រឹលសរុប៣៧៥ ករណីក្នុងខេត្តចំនួន១៧។ ដូចនេះហើយទើបក្រសួងសុខាភិបាល បានដាក់ចេញនូវយុទ្ធនាការផ្តល់វ៉ាក់សាំងបន្ថែម បង្ការជំងឺកញ្ជ្រឹល-ស្ដួច នៅទូទាំងប្រទេសដល់កុមារដែលមានអាយុចាប់ពី៩ខែដល់៥៩ខែ ចាប់តាំងពីថ្ងៃព្រហស្បតិ៍ ទី៣១ ខែតុលា ឆ្នាំ២០២៤ រហូតដល់បច្ចុប្បន្ននេះ ដើម្បីបង្កើនភាពស៊ាំនៅក្នុងសហគមន៍របស់យើង។ កម្មវិធីជាតិ ផ្តល់ថ្នាំបង្ការ របស់ក្រសួងសុខាភិបាល បាននិងកំពុងបន្តតាមដាន ស្រាវជ្រាវយ៉ាងសកម្ម ជាប្រចាំ ដើម្បីស្វែងរក និងឆ្លើយតបជាបន្ទាន់។ ១. របៀបចម្លង៖ ជំងឺកញ្ជ្រឹលអាចប៉ះពាល់ដល់មនុស្សគ្រប់រូប ប៉ុន្តែភាគច្រើនកើតមានចំពោះកុមារ។ ជំងឺកញ្ជ្រឹលឆ្លងតាមផ្លូវដង្ហើម ក្អក ឬកណ្តាស់ មេរោគនៅតែសកម្ម និងចម្លងតាមខ្យល់ ឬលើផ្ទៃដែលមាន មេរោគរហូតដល់ទៅពីរម៉ោង។ ជំងឺកញ្ជ្រឹលឆ្លងខ្លាំងណាស់ ប្រសិនបើគេដាក់អ្នកជំងឺកព្រឹលម្នាក់នៅក្នុងបន្ទប់ជាមួយនឹងមនុស្ស១០នាក់ ផ្សេងទៀតដែលមិនបានចាក់វ៉ាក់សាំងការពារ នោះ៩នាក់ ក្នុងចំណោមពួកគេនឹងឆ្លងជំងឺកព្រឹល ជំងឺកញ្ជ្រឹលមានសមត្ថភាពឆ្លង ក្នុងអំឡុងបួនថ្ងៃមុនពេលចាប់ផ្តើមចេញកន្ទួលក្រហម រហូតដល់ទៅបួនថ្ងៃ បន្ទាប់ពីកន្ទួលក្រហមរលុបបាត់។ ២. រោគសញ្ញា៖ ជាទូទៅរោគសញ្ញាជំងឺកញ្ជ្រឹលចាប់ផ្តើមចេញក្នុងចន្លោះពី១០ថ្ងៃ ទៅ១៤ថ្ងៃ បន្ទាប់ពីឆ្លងវីរុស រោគសញ្ញាដំបូងច្រើន កើតមានក្នុងរយៈពេល ៤ ទៅ៧ ថ្ងៃ ហៀរសំបោរ ក្អក ភ្នែកក្រហម ហូរទឹកភ្នែក មានចំណុចពណ៌សតូចៗនៅខាងក្នុងថ្ពាល់ កន្ទួលក្រហមលើស្បែក គឺជារោគសញ្ញាចម្បង មានលើមុខ ផ្នែកខាងលើនៃក រោគសញ្ញានេះកើត មាន ៧ទៅ១៨ថ្ងៃបន្ទាប់ពីឆ្លង រួចរាលដាលពេញរាងកាយរហូតដល់ដៃជើងក្នុងរយៈពេល៣ថ្ងៃ។ កន្ទួលក្រហម និងរលុបបាត់ក្នុងអំឡុង ៥ទៅ៦ថ្ងៃ។ ផលវិបាករួមមាន៖ •ពិការភ្នែក •ជំងឺរលាកខួរក្បាល (ការបង្ករោគបណ្តាលឱ្យហើមខួរក្បាល និងអាចប៉ះពាល់ដល់ខួរក្បាល) •រាកធ្ងន់ធ្ងរ និងអាចបាត់បង់ជាតិទឹកក្នុងរាងកាយ ៣. របៀបបង្ការ៖ មធ្យោបាយដ៏ល្អបំផុត ក្នុងការបង្ការការកើតជំងឺកញ្ជ្រឹល និងទប់ស្កាត់នៃការផ្ទុះរាលដាលនៃជំងឺកញ្ជ្រឹល គឺ មានតែការចាក់វ៉ាក់សាំងចំនួនពីរដង ក្នុងវ័យកុមារភាព តាមរយៈកម្មវិធីជាតិផ្តល់ថ្នាំបង្ការ ដោយសារមានការកើនឡើងនៃជំងឺកញ្ជ្រឹលឡើងវិញ ក្រសួងសុខាភិបាលសូមអំពាវនាវ ដល់មាតា បិតា និង អាណាព្យាបាលកុមារ សូមនាំកុមារដែលមានអាយុចាប់ពី៩ខែដល់៥៩ខែ ដែលមានការខកខានមិនបាន ទទួលវ៉ាក់សាំង មកទទួលថ្នាំបង្ការជំងឺកញ្ជ្រឹល-ស្ទូច ឱ្យបានពីរដូស និងគ្រប់គ្នា នៅតាមមណ្ឌលសុខភាព និង មន្ទីរពេទ្យនៅទូទាំងប្រទេស ប្រសិនជួបករណីសង្ស័យជំងឺកញ្ជ្រឹល ដូចជាមានរោគសញ្ញា ក្តៅខ្លួនខ្លាំង ក្អក ហៀរសំបោរ និងកន្ទួល ក្រហម សូមនាំកុមារមកពិគ្រោះជំងឺ នៅតាមមណ្ឌលសុខភាព និង មន្ទីរពេទ្យ ដែលនៅជិតផ្ទះរបស់លោកអ្នក។ ក្រសួងសុខាភិបាលនឹងបន្តធ្វើការជូនដំណឹងដល់សាធារណជន អំពីព័ត៌មានទាក់ទងនឹងបញ្ហាសុខភាព សាធារណៈ តាមបណ្តាញសង្គមផ្លូវការរបស់ក្រសួងសុខាភិបាល ក៏ដូចជាទំព័រហ្វេសប៊ុកផ្លូវការ របស់នាយកដ្ឋាន ប្រយុទ្ធនឹងជំងឺឆ្លង និងគេហទំព័រ www.cdcmoh.gov.kh៕ រក្សាសិទ្ធដោយ៖សុទ្ធលី",
+    "datetime": "2024-12-21T09:44:20+07:00",
+    "domain": "cen.com.kh",
+    "url": "https://cen.com.kh/archives/802966.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.076264Z",
+  "updated_at": "2025-07-10T07:59:04.830599Z",
+  "inner_id": 440,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "រាជធានីភ្នំពេញ ៖",
+      "tokens": [
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅថ្ងៃទី២១ ខែធ្នូ ឆ្នាំ២០២៤ ក្រសួងសុខាភិបាល សូមជម្រាបជូនសាធារណជនឱ្យបានជ្រាបថា ជំងឺកញ្ជ្រឹលគឺជាជំងឺបង្កដោយវីរុស មានលក្ខណៈឆ្លងខ្លាំង ហើយរាលដាលលឿនតាមផ្លូវដង្ហើម ក្អក ឬកណ្តាស់ វាអាចបង្កជាជំងឺធ្ងន់ធ្ងរ និងស្លាប់បាន ជាពិសេសលើកុមារតូចៗ",
+      "tokens": [
+        "នៅ",
+        "ថ្ងៃទី",
+        "២១",
+        " ",
+        "ខែធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "សូម",
+        "ជម្រាប",
+        "ជូន",
+        "សាធារណជន",
+        "ឱ្យ",
+        "បាន",
+        "ជ្រាប",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "គឺជា",
+        "ជំងឺ",
+        "បង្ក",
+        "ដោយ",
+        "វីរុស",
+        " ",
+        "មាន",
+        "លក្ខណៈ",
+        "ឆ្លង",
+        "ខ្លាំង",
+        " ",
+        "ហើយ",
+        "រាលដាល",
+        "លឿន",
+        "តាម",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        " ",
+        "ក្អក",
+        " ",
+        "ឬ",
+        "កណ្តាស់",
+        " ",
+        "វា",
+        "អាច",
+        "បង្ក",
+        "ជា",
+        "ជំងឺ",
+        "ធ្ងន់ធ្ងរ",
+        " ",
+        "និង",
+        "ស្លាប់",
+        "បាន",
+        " ",
+        "ជាពិសេស",
+        "លើ",
+        "កុមារ",
+        "តូច",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលខ្វះអាហារូបត្ថម្ភ។",
+      "tokens": [
+        "ដែល",
+        "ខ្វះ",
+        "អាហារូបត្ថម្ភ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "របាយការណ៍របស់អង្គការសុខភាពពិភពលោកបានបញ្ជាក់ថា ចាប់តាំងពីឆ្នាំ២០២៣មក មានការផ្ទុះរាលដាលនៃជំងឺកញ្ជ្រោលនៅបណ្តាប្រទេសជាច្រើនក្នុងតំបន់និងលើពិភពលោក ដោយសារអត្រាគ្របដណ្តប់វ៉ាក់សាំងបង្ការជំងឺកញ្ជ្រឹលបានធ្លាក់ចុះ ក្នុងអំឡុងពេលផ្ទុះរាតត្បាតជំងឺកូវីដ-១៩។",
+      "tokens": [
+        "របាយការណ៍",
+        "របស់",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ចាប់តាំងពី",
+        "ឆ្នាំ",
+        "២០២៣មក",
+        " ",
+        "មាន",
+        "ការផ្ទុះ",
+        "រាលដាល",
+        "នៃ",
+        "ជំងឺ",
+        "កញ្ជ្រោល",
+        "នៅ",
+        "បណ្តា",
+        "ប្រទេស",
+        "ជាច្រើន",
+        "ក្នុង",
+        "តំបន់",
+        "និង",
+        "លើ",
+        "ពិភពលោក",
+        " ",
+        "ដោយសារ",
+        "អត្រា",
+        "គ្របដណ្តប់",
+        "វ៉ាក់សាំង",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "បាន",
+        "ធ្លាក់ចុះ",
+        " ",
+        "ក្នុង",
+        "អំឡុង",
+        "ពេល",
+        "ផ្ទុះ",
+        "រាតត្បាត",
+        "ជំងឺ",
+        "កូវីដ",
+        "-",
+        "១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រទេសកម្ពុជារួមជាមួយនឹងប្រទេសជិតខាងកម្ពុជា កំពុងតែប្រឈមនឹងហានិភ័យ នៃការផ្ទុះរាលដាលជំងឺកញ្ជ្រឹលឡើងវិញ ជាពិសេសប្រជាជនដែលងាយរងគ្រោះ ដូចជាកុមារ ជនចំណាកស្រុក ប្រជាជនចល័ត និងសហគមន៍ នៅតាមព្រំដែនជាដើម។",
+      "tokens": [
+        "ប្រទេស",
+        "កម្ពុជា",
+        "រួម",
+        "ជាមួយនឹង",
+        "ប្រទេស",
+        "ជិតខាង",
+        "កម្ពុជា",
+        " ",
+        "កំពុងតែ",
+        "ប្រឈម",
+        "នឹង",
+        "ហានិភ័យ",
+        " ",
+        "នៃ",
+        "ការផ្ទុះ",
+        "រាលដាល",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "ឡើងវិញ",
+        " ",
+        "ជាពិសេស",
+        "ប្រជាជន",
+        "ដែល",
+        "ងាយ",
+        "រងគ្រោះ",
+        " ",
+        "ដូចជា",
+        "កុមារ",
+        " ",
+        "ជន",
+        "ចំណាកស្រុក",
+        " ",
+        "ប្រជាជន",
+        "ចល័ត",
+        " ",
+        "និង",
+        "សហគមន៍",
+        " ",
+        "នៅ",
+        "តាម",
+        "ព្រំដែន",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រសួងសុខាភិបាល កត់សំគាល់ឃើញថា ករណីនៃជំងឺកញ្ជ្រឹលមានការកើនឡើង ជា បន្តបន្ទាប់ជាពិសេសនៅតាមសាលារៀន និងខេត្តមួយចំនួននៅតាមព្រំដែន ចាប់តាំងពី ខែតុលា ឆ្នាំ២០២៤មក ក្នុងនោះពីខែមករា ដល់ខែធ្នូ ឆ្នាំ២០២៤នេះ ប្រទេសកម្ពុជា បានរកឃើញករណីវិជ្ជមានជំងឺកព្រឹលសរុប៣៧៥ ករណីក្នុងខេត្តចំនួន១៧។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "កត់សំគាល់",
+        "ឃើញ",
+        "ថា",
+        " ",
+        "ករណី",
+        "នៃ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "មាន",
+        "ការកើនឡើង",
+        " ",
+        "ជា",
+        " ",
+        "បន្តបន្ទាប់",
+        "ជាពិសេស",
+        "នៅ",
+        "តាម",
+        "សាលារៀន",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "មួយចំនួន",
+        "នៅ",
+        "តាម",
+        "ព្រំដែន",
+        " ",
+        "ចាប់តាំងពី",
+        " ",
+        "ខែតុលា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤មក",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ពី",
+        "ខែមករា",
+        " ",
+        "ដល់",
+        "ខែធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        " ",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "រកឃើញ",
+        "ករណី",
+        "វិជ្ជមាន",
+        "ជំងឺ",
+        "ក",
+        "ព្រឹល",
+        "សរុប",
+        "៣៧៥",
+        " ",
+        "ករណី",
+        "ក្នុង",
+        "ខេត្ត",
+        "ចំនួន",
+        "១៧",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូចនេះហើយទើបក្រសួងសុខាភិបាល បានដាក់ចេញនូវយុទ្ធនាការផ្តល់វ៉ាក់សាំងបន្ថែម បង្ការជំងឺកញ្ជ្រឹល-ស្ដួច នៅទូទាំងប្រទេសដល់កុមារដែលមានអាយុចាប់ពី៩ខែដល់៥៩ខែ ចាប់តាំងពីថ្ងៃព្រហស្បតិ៍ ទី៣១ ខែតុលា ឆ្នាំ២០២៤ រហូតដល់បច្ចុប្បន្ននេះ ដើម្បីបង្កើនភាពស៊ាំនៅក្នុងសហគមន៍របស់យើង។",
+      "tokens": [
+        "ដូចនេះ",
+        "ហើយ",
+        "ទើប",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បាន",
+        "ដាក់ចេញ",
+        "នូវ",
+        "យុទ្ធនាការ",
+        "ផ្តល់",
+        "វ៉ាក់សាំង",
+        "បន្ថែម",
+        " ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "-",
+        "ស្ដួច",
+        " ",
+        "នៅ",
+        "ទូទាំង",
+        "ប្រទេស",
+        "ដល់",
+        "កុមារ",
+        "ដែល",
+        "មាន",
+        "អាយុ",
+        "ចាប់ពី",
+        "៩ខែ",
+        "ដល់",
+        "៥៩",
+        "ខែ",
+        " ",
+        "ចាប់តាំងពី",
+        "ថ្ងៃព្រហស្បតិ៍",
+        " ",
+        "ទី",
+        "៣១",
+        " ",
+        "ខែតុលា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "រហូតដល់",
+        "បច្ចុប្បន្ន",
+        "នេះ",
+        " ",
+        "ដើម្បី",
+        "បង្កើន",
+        "ភាពស៊ាំ",
+        "នៅក្នុង",
+        "សហគមន៍",
+        "របស់",
+        "យើង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កម្មវិធីជាតិ ផ្តល់ថ្នាំបង្ការ របស់ក្រសួងសុខាភិបាល បាននិងកំពុងបន្តតាមដាន ស្រាវជ្រាវយ៉ាងសកម្ម ជាប្រចាំ ដើម្បីស្វែងរក និងឆ្លើយតបជាបន្ទាន់។",
+      "tokens": [
+        "កម្មវិធី",
+        "ជាតិ",
+        " ",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        " ",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បាន",
+        "និង",
+        "កំពុង",
+        "បន្ត",
+        "តាមដាន",
+        " ",
+        "ស្រាវជ្រាវ",
+        "យ៉ាង",
+        "សកម្ម",
+        " ",
+        "ជាប្រចាំ",
+        " ",
+        "ដើម្បី",
+        "ស្វែងរក",
+        " ",
+        "និង",
+        "ឆ្លើយតប",
+        "ជាបន្ទាន់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "១. របៀបចម្លង៖",
+      "tokens": [
+        "១.",
+        " ",
+        "របៀប",
+        "ចម្ល",
+        "ង៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺកញ្ជ្រឹលអាចប៉ះពាល់ដល់មនុស្សគ្រប់រូប ប៉ុន្តែភាគច្រើនកើតមានចំពោះកុមារ។",
+      "tokens": [
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "អាច",
+        "ប៉ះពាល់",
+        "ដល់",
+        "មនុស្ស",
+        "គ្រប់",
+        "រូប",
+        " ",
+        "ប៉ុន្តែ",
+        "ភាគ",
+        "ច្រើន",
+        "កើតមាន",
+        "ចំពោះ",
+        "កុមារ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺកញ្ជ្រឹលឆ្លងតាមផ្លូវដង្ហើម ក្អក ឬកណ្តាស់ មេរោគនៅតែសកម្ម និងចម្លងតាមខ្យល់ ឬលើផ្ទៃដែលមាន មេរោគរហូតដល់ទៅពីរម៉ោង។",
+      "tokens": [
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "ឆ្លង",
+        "តាម",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        " ",
+        "ក្អក",
+        " ",
+        "ឬ",
+        "កណ្តាស់",
+        " ",
+        "មេរោគ",
+        "នៅតែ",
+        "សកម្ម",
+        " ",
+        "និង",
+        "ចម្លង",
+        "តាម",
+        "ខ្យល់",
+        " ",
+        "ឬ",
+        "លើ",
+        "ផ្ទៃ",
+        "ដែល",
+        "មាន",
+        " ",
+        "មេរោគ",
+        "រហូតដល់ទៅ",
+        "ពីរ",
+        "ម៉ោង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺកញ្ជ្រឹលឆ្លងខ្លាំងណាស់ ប្រសិនបើគេដាក់អ្នកជំងឺកព្រឹលម្នាក់នៅក្នុងបន្ទប់ជាមួយនឹងមនុស្ស១០នាក់ ផ្សេងទៀតដែលមិនបានចាក់វ៉ាក់សាំងការពារ នោះ៩នាក់ ក្នុងចំណោមពួកគេនឹងឆ្លងជំងឺកព្រឹល ជំងឺកញ្ជ្រឹលមានសមត្ថភាពឆ្លង ក្នុងអំឡុងបួនថ្ងៃមុនពេលចាប់ផ្តើមចេញកន្ទួលក្រហម រហូតដល់ទៅបួនថ្ងៃ បន្ទាប់ពីកន្ទួលក្រហមរលុបបាត់។",
+      "tokens": [
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "ឆ្លង",
+        "ខ្លាំង",
+        "ណាស់",
+        " ",
+        "ប្រសិនបើ",
+        "គេ",
+        "ដាក់",
+        "អ្នកជំងឺ",
+        "កព្រឹល",
+        "ម្នាក់",
+        "នៅក្នុង",
+        "បន្ទប់",
+        "ជាមួយនឹង",
+        "មនុស្ស",
+        "១០នាក់",
+        " ",
+        "ផ្សេង",
+        "ទៀត",
+        "ដែល",
+        "មិន",
+        "បាន",
+        "ចាក់",
+        "វ៉ាក់សាំង",
+        "ការពារ",
+        " ",
+        "នោះ",
+        "៩នាក់",
+        " ",
+        "ក្នុង",
+        "ចំណោម",
+        "ពួកគេ",
+        "នឹង",
+        "ឆ្លង",
+        "ជំងឺ",
+        "កព្រឹល",
+        " ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "មាន",
+        "សមត្ថភាព",
+        "ឆ្លង",
+        " ",
+        "ក្នុង",
+        "អំឡុង",
+        "បួន",
+        "ថ្ងៃ",
+        "មុនពេល",
+        "ចាប់ផ្តើម",
+        "ចេញ",
+        "កន្ទួល",
+        "ក្រហម",
+        " ",
+        "រហូតដល់ទៅ",
+        "បួន",
+        "ថ្ងៃ",
+        " ",
+        "បន្ទាប់ពី",
+        "កន្ទួល",
+        "ក្រហម",
+        "រលុប",
+        "បាត់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "២. រោគសញ្ញា៖",
+      "tokens": [
+        "២.",
+        " ",
+        "រោគស",
+        "ញ្ញា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាទូទៅរោគសញ្ញាជំងឺកញ្ជ្រឹលចាប់ផ្តើមចេញក្នុងចន្លោះពី១០ថ្ងៃ ទៅ១៤ថ្ងៃ បន្ទាប់ពីឆ្លងវីរុស រោគសញ្ញាដំបូងច្រើន កើតមានក្នុងរយៈពេល ៤ ទៅ៧ ថ្ងៃ ហៀរសំបោរ ក្អក ភ្នែកក្រហម ហូរទឹកភ្នែក មានចំណុចពណ៌សតូចៗ",
+      "tokens": [
+        "ជាទូទៅ",
+        "រោគសញ្ញា",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "ចាប់ផ្តើម",
+        "ចេញ",
+        "ក្នុង",
+        "ចន្លោះ",
+        "ពី",
+        "១០",
+        "ថ្ងៃ",
+        " ",
+        "ទៅ",
+        "១៤",
+        "ថ្ងៃ",
+        " ",
+        "បន្ទាប់ពី",
+        "ឆ្លង",
+        "វីរុស",
+        " ",
+        "រោគសញ្ញា",
+        "ដំបូង",
+        "ច្រើន",
+        " ",
+        "កើតមាន",
+        "ក្នុង",
+        "រយៈពេល",
+        " ",
+        "៤",
+        " ",
+        "ទៅ",
+        "៧",
+        " ",
+        "ថ្ងៃ",
+        " ",
+        "ហៀរ",
+        "សំបោរ",
+        " ",
+        "ក្អក",
+        " ",
+        "ភ្នែក",
+        "ក្រហម",
+        " ",
+        "ហូរ",
+        "ទឹកភ្នែក",
+        " ",
+        "មាន",
+        "ចំណុច",
+        "ពណ៌",
+        "ស",
+        "តូច",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅខាងក្នុងថ្ពាល់ កន្ទួលក្រហមលើស្បែក គឺជារោគសញ្ញាចម្បង មានលើមុខ ផ្នែកខាងលើនៃក រោគសញ្ញានេះកើត មាន ៧ទៅ១៨ថ្ងៃបន្ទាប់ពីឆ្លង រួចរាលដាលពេញរាងកាយរហូតដល់ដៃជើងក្នុងរយៈពេល៣ថ្ងៃ។",
+      "tokens": [
+        "នៅ",
+        "ខាងក្នុង",
+        "ថ្ពាល់",
+        " ",
+        "កន្ទួល",
+        "ក្រហម",
+        "លើ",
+        "ស្បែក",
+        " ",
+        "គឺជា",
+        "រោគសញ្ញា",
+        "ចម្បង",
+        " ",
+        "មាន",
+        "លើ",
+        "មុខ",
+        " ",
+        "ផ្នែក",
+        "ខាងលើ",
+        "នៃ",
+        "ក",
+        " ",
+        "រោគសញ្ញា",
+        "នេះ",
+        "កើត",
+        " ",
+        "មាន",
+        " ",
+        "៧ទៅ",
+        "១៨",
+        "ថ្ងៃ",
+        "បន្ទាប់ពី",
+        "ឆ្លង",
+        " ",
+        "រួច",
+        "រាលដាល",
+        "ពេញ",
+        "រាងកាយ",
+        "រហូតដល់",
+        "ដៃ",
+        "ជើង",
+        "ក្នុង",
+        "រយៈពេល",
+        "៣",
+        "ថ្ងៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កន្ទួលក្រហម និងរលុបបាត់ក្នុងអំឡុង ៥ទៅ៦ថ្ងៃ។",
+      "tokens": [
+        "កន្ទួល",
+        "ក្រហម",
+        " ",
+        "និង",
+        "រលុប",
+        "បាត់",
+        "ក្នុង",
+        "អំឡុង",
+        " ",
+        "៥ទៅ៦",
+        "ថ្ងៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ផលវិបាករួមមាន៖",
+      "tokens": [
+        "ផលវិបាក",
+        "រួម",
+        "មាន៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "•ពិការភ្នែក •ជំងឺរលាកខួរក្បាល (ការបង្ករោគបណ្តាលឱ្យហើមខួរក្បាល និងអាចប៉ះពាល់ដល់ខួរក្បាល) •រាកធ្ងន់ធ្ងរ និងអាចបាត់បង់ជាតិទឹកក្នុងរាងកាយ ៣. របៀបបង្ការ៖",
+      "tokens": [
+        "•ពិការ",
+        "ភ្នែក",
+        " ",
+        "•",
+        "ជំងឺ",
+        "រលាក",
+        "ខួរក្បាល",
+        " ",
+        "(",
+        "ការបង្ក",
+        "រោគ",
+        "បណ្តាលឱ្យ",
+        "ហើម",
+        "ខួរក្បាល",
+        " ",
+        "និង",
+        "អាច",
+        "ប៉ះពាល់",
+        "ដល់",
+        "ខួរក្បាល",
+        ")",
+        " ",
+        "•",
+        "រាក",
+        "ធ្ងន់ធ្ងរ",
+        " ",
+        "និង",
+        "អាច",
+        "បាត់បង់",
+        "ជាតិ",
+        "ទឹក",
+        "ក្នុង",
+        "រាងកាយ",
+        " ",
+        "៣.",
+        " ",
+        "របៀប",
+        "បង្កា",
+        "រ៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មធ្យោបាយដ៏ល្អបំផុត ក្នុងការបង្ការការកើតជំងឺកញ្ជ្រឹល និងទប់ស្កាត់នៃការផ្ទុះរាលដាលនៃជំងឺកញ្ជ្រឹល គឺ មានតែការចាក់វ៉ាក់សាំងចំនួនពីរដង ក្នុងវ័យកុមារភាព តាមរយៈកម្មវិធីជាតិផ្តល់ថ្នាំបង្ការ ដោយសារមានការកើនឡើងនៃជំងឺកញ្ជ្រឹលឡើងវិញ ក្រសួងសុខាភិបាលសូមអំពាវនាវ ដល់មាតា បិតា និង អាណាព្យាបាលកុមារ សូមនាំកុមារដែលមានអាយុចាប់ពី៩ខែដល់៥៩ខែ ដែលមានការខកខានមិនបាន ទទួលវ៉ាក់សាំង មកទទួលថ្នាំបង្ការជំងឺកញ្ជ្រឹល-ស្ទូច ឱ្យបានពីរដូស និងគ្រប់គ្នា នៅតាមមណ្ឌលសុខភាព និង មន្ទីរពេទ្យនៅទូទាំងប្រទេស ប្រសិនជួបករណីសង្ស័យជំងឺកញ្ជ្រឹល ដូចជាមានរោគសញ្ញា ក្តៅខ្លួនខ្លាំង ក្អក ហៀរសំបោរ និងកន្ទួល ក្រហម សូមនាំកុមារមកពិគ្រោះជំងឺ នៅតាមមណ្ឌលសុខភាព និង មន្ទីរពេទ្យ ដែលនៅជិតផ្ទះរបស់លោកអ្នក។",
+      "tokens": [
+        "មធ្យោបាយ",
+        "ដ៏",
+        "ល្អ",
+        "បំផុត",
+        " ",
+        "ក្នុង",
+        "ការបង្ការ",
+        "ការកើត",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "និង",
+        "ទប់ស្កាត់",
+        "នៃ",
+        "ការផ្ទុះ",
+        "រាលដាល",
+        "នៃ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "គឺ",
+        " ",
+        "មាន",
+        "តែ",
+        "ការចាក់",
+        "វ៉ាក់សាំង",
+        "ចំនួន",
+        "ពីរ",
+        "ដង",
+        " ",
+        "ក្នុង",
+        "វ័យ",
+        "កុមារភាព",
+        " ",
+        "តាមរយៈ",
+        "កម្មវិធី",
+        "ជាតិ",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        " ",
+        "ដោយសារ",
+        "មាន",
+        "ការកើនឡើង",
+        "នៃ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "ឡើងវិញ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "សូម",
+        "អំពាវនាវ",
+        " ",
+        "ដល់",
+        "មាតា",
+        " ",
+        "បិតា",
+        " ",
+        "និង",
+        " ",
+        "អាណាព្យាបាល",
+        "កុមារ",
+        " ",
+        "សូម",
+        "នាំ",
+        "កុមារ",
+        "ដែល",
+        "មាន",
+        "អាយុ",
+        "ចាប់ពី",
+        "៩ខែ",
+        "ដល់",
+        "៥៩",
+        "ខែ",
+        " ",
+        "ដែល",
+        "មាន",
+        "ការខកខាន",
+        "មិន",
+        "បាន",
+        " ",
+        "ទទួល",
+        "វ៉ាក់សាំង",
+        " ",
+        "មក",
+        "ទទួល",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "-",
+        "ស្ទូច",
+        " ",
+        "ឱ្យ",
+        "បាន",
+        "ពីរ",
+        "ដូស",
+        " ",
+        "និង",
+        "គ្រប់",
+        "គ្នា",
+        " ",
+        "នៅ",
+        "តាម",
+        "មណ្ឌល",
+        "សុខភាព",
+        " ",
+        "និង",
+        " ",
+        "មន្ទីរពេទ្យ",
+        "នៅ",
+        "ទូទាំង",
+        "ប្រទេស",
+        " ",
+        "ប្រសិន",
+        "ជួប",
+        "ករណី",
+        "សង្ស័យ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ដូចជា",
+        "មាន",
+        "រោគសញ្ញា",
+        " ",
+        "ក្តៅ",
+        "ខ្លួន",
+        "ខ្លាំង",
+        " ",
+        "ក្អក",
+        " ",
+        "ហៀរ",
+        "សំបោរ",
+        " ",
+        "និង",
+        "កន្ទួល",
+        " ",
+        "ក្រហម",
+        " ",
+        "សូម",
+        "នាំ",
+        "កុមារ",
+        "មក",
+        "ពិគ្រោះ",
+        "ជំងឺ",
+        " ",
+        "នៅ",
+        "តាម",
+        "មណ្ឌល",
+        "សុខភាព",
+        " ",
+        "និង",
+        " ",
+        "មន្ទីរពេទ្យ",
+        " ",
+        "ដែល",
+        "នៅជិត",
+        "ផ្ទះ",
+        "របស់",
+        "លោក",
+        "អ្នក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រសួងសុខាភិបាលនឹងបន្តធ្វើការជូនដំណឹងដល់សាធារណជន អំពីព័ត៌មានទាក់ទងនឹងបញ្ហាសុខភាព សាធារណៈ តាមបណ្តាញសង្គមផ្លូវការរបស់ក្រសួងសុខាភិបាល ក៏ដូចជាទំព័រហ្វេសប៊ុកផ្លូវការ របស់នាយកដ្ឋាន ប្រយុទ្ធនឹងជំងឺឆ្លង និងគេហទំព័រ www.cdcmoh.gov.kh៕",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "នឹង",
+        "បន្ត",
+        "ធ្វើ",
+        "ការជូនដំណឹង",
+        "ដល់",
+        "សាធារណជន",
+        " ",
+        "អំពី",
+        "ព័ត៌មាន",
+        "ទាក់ទង",
+        "នឹង",
+        "បញ្ហា",
+        "សុខភាព",
+        " ",
+        "សាធារណៈ",
+        " ",
+        "តាម",
+        "បណ្តាញ",
+        "សង្គម",
+        "ផ្លូវការ",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "ទំព័រ",
+        "ហ្វេសប៊ុក",
+        "ផ្លូវការ",
+        " ",
+        "របស់",
+        "នាយកដ្ឋាន",
+        " ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "និង",
+        "គេហទំព័រ",
+        " ",
+        "www",
+        ".cdcmoh",
+        ".",
+        "gov.",
+        "kh",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រក្សាសិទ្ធដោយ៖",
+      "tokens": [
+        "រក្សា",
+        "សិទ្ធ",
+        "ដោយ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សុទ្ធលី",
+      "tokens": [
+        "សុទ្ធ",
+        "លី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8670 @@
+{
+  "id": 32349,
+  "annotations": [
+    {
+      "id": 3823,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 4324,
+            "end": 4359,
+            "text": "សាកលវិទ្យាល័យ វិទ្យាសាស្ត្រ សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "d5171534-4946-4732-98fe-dd9e5178c59a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3305,
+            "end": 3324,
+            "text": "មន្ទីរពេទ្យកាល់ម៉ែត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "de34f1b0-7233-47cc-afbc-19ca66c06fb8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4727,
+            "end": 4745,
+            "text": "មន្ទីរពេទ្យ អង្គ ឌួង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "33fd7f51-7e0a-40af-bc63-152b1872828c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5055,
+            "end": 5072,
+            "text": "ជំងឺ ផ្ដាសាយ ធម្មតា",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9699ce85-8d82-4ddf-8369-11e04ed71019",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4957,
+            "end": 4974,
+            "text": "ជំងឺផ្ដាសាយធម្មតា",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1z02Y9GPKM",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5846,
+            "end": 5862,
+            "text": "ជំងឺគ្រុនផ្តាសាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8a95ff3e-b0c1-4d71-912e-3c8df4e5ba3a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5238,
+            "end": 5254,
+            "text": "ថ្នាំប៉ារ៉ាសេធមល",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "x17OFkFGp5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1495,
+            "end": 1510,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "bce89e50-c127-4b55-a75d-4d54118fee74",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4032,
+            "end": 4047,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9d4add7d-88ce-46aa-928a-4486be68821e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4813,
+            "end": 4828,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "006f0476-78d1-4874-befc-ab69fb0fc393",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2244,
+            "end": 2259,
+            "text": "ជំងឺ គ្រុន ពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fa6391d9-f0e0-4b5f-939b-aba1d0d365b3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2386,
+            "end": 2401,
+            "text": "ជំងឺ គ្រុន ពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "acb2435b-df14-4044-9c3e-e8ca31195484",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2788,
+            "end": 2803,
+            "text": "ជំងឺ គ្រុន ពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "02dfa2da-2a3b-4c27-813b-ebf84ba83ce0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4595,
+            "end": 4609,
+            "text": "ជំងឺ ភ្នែក ក្រហម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ad0b8e20-af36-4daf-989f-6e8c0bae8b44",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 127,
+            "end": 140,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3d347e01-5d3e-4d98-bd61-f41e93b6b118",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 485,
+            "end": 498,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "47731f18-fcac-46c0-a0f1-ca06c653f39d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 500,
+            "end": 513,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2ab91afe-16c0-486d-800a-11475c064137",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 712,
+            "end": 725,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bafd0d3e-81f8-4794-b8d4-0f901819d8d4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3934,
+            "end": 3947,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a3040ca6-ac2e-4b47-b447-c8e4782eaa11",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5120,
+            "end": 5133,
+            "text": "ជំងឺ ផ្ដាសាយ ធំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d9e6b3cf-b612-4dbf-b32e-cfd1d5229404",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5195,
+            "end": 5208,
+            "text": "ជំងឺ ផ្ដាសាយ ធំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e9e235e5-5346-4b07-9238-00e008ef59d0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5525,
+            "end": 5538,
+            "text": "ជំងឺ ផ្ដាសាយ ធំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4c9c1784-e462-406b-b608-d49778b09071",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1022,
+            "end": 1035,
+            "text": "មេរោគ គ្រុន ឈាម",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "085583a6-999a-4c9c-8479-f03efb8b76ea",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1069,
+            "end": 1082,
+            "text": "មេរោគ គ្រុន ឈាម",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "2d024855-5f33-4945-9912-361236d94a6f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1306,
+            "end": 1318,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2d01292a-0d34-44c1-933d-4c863122958a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1393,
+            "end": 1405,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "59f40b3e-04d1-4845-ab08-907e8ab2e38a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1432,
+            "end": 1444,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "223ba146-d336-42a8-a6ca-d12499c9d38d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1930,
+            "end": 1942,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "00a2369c-b235-498a-b9d9-51b7f8e262bb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4237,
+            "end": 4249,
+            "text": "កន្ទាលត្រអាក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "fircWf93g6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3724,
+            "end": 3734,
+            "text": "ជំងឺ រាករូស",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0fb0262d-cc26-4fe3-9d24-9efc5a5497c6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4097,
+            "end": 4107,
+            "text": "ជំងឺ រាករូស",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e94576f0-ae83-4ba6-8aa5-c3f986adafc8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5175,
+            "end": 5185,
+            "text": "អស់កម្លាំង",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "xMctQMIur6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4261,
+            "end": 4270,
+            "text": "ជំងឺ ស្រែង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fdfe37a5-68e8-468f-841f-f72c9c052eab",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4115,
+            "end": 4124,
+            "text": "អាសន្នរោគ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4ptSNfnoW-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2215,
+            "end": 2229,
+            "text": "ជំងឺរលាកពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ebbc78e6-4297-4687-a910-e76ab7a31c7e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 5,
+            "end": 13,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "51503383-5672-43e4-a845-bd6cd3437dc4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 105,
+            "end": 113,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b0ef6dbe-1cb0-4aca-8895-b1eb0b20c9e2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 200,
+            "end": 208,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "286b7b68-be93-4406-bcc1-5b524b07daec",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 337,
+            "end": 345,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "baea7821-c3f4-40b1-af39-1d8ccec8b5cb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 975,
+            "end": 983,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "62a66030-3c77-4dea-a27f-6be234a9aac6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4782,
+            "end": 4811,
+            "text": "នាយកដ្ឋានប្រយុទ្ធនឹង ជំងឺឆ្លង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4f518a83-1bca-48b0-a719-6d57dc957515",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 5155,
+            "end": 5163,
+            "text": "ហៀរសំបោរ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "d8c15bf0-4eba-4e0f-9031-c10de28b1a5f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5871,
+            "end": 5879,
+            "text": "កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "GGZVk_gPPv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5883,
+            "end": 5891,
+            "text": "អុតស្វាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "mSISsAea7S",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3250,
+            "end": 3258,
+            "text": "ឫសដូងបាត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3D2nZMty35",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4212,
+            "end": 4219,
+            "text": "សើស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "cfd840be-f162-4965-94d6-2470b0c12403",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1324,
+            "end": 1331,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e2dec2d1-4479-4fbc-862f-f7d89590a710",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1549,
+            "end": 1556,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1f40177b-d95f-4acb-b733-f9574417ba7b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5164,
+            "end": 5171,
+            "text": "ឈឺក្បាល",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "e3bd1049-9b6f-4f80-90c6-e598f64bda08",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5863,
+            "end": 5870,
+            "text": "សាឡាទែន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "PzOCCHwDb2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4108,
+            "end": 4114,
+            "text": "រាកមួរ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "Cp-LwjmC3-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4252,
+            "end": 4257,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "82940215-58de-4673-94c2-d67729305c1a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 6362,
+            "end": 6366,
+            "text": "ក្អក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "33f61949-1519-45ee-882b-2872d1f93998",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 6367,
+            "end": 6370,
+            "text": "ឈឺក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "_LQQ_QmtCt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4375,
+            "end": 4377,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c1e637e2-7fed-4afa-97d9-ec87b7995f73",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "40048dbf-527f-4168-a98f-54c26b761594",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5934,
+            "end": 5945,
+            "text": "ជំងឺផ្ដាសាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "hG1GS6-VkX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 5663,
+            "end": 5682,
+            "text": "ថ្នាំអង់ទីប៊ីយ៉ូទីក",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "SgxN2it1g2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 5691,
+            "end": 5702,
+            "text": "ប៉េនីស៊ីលីន",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "3a3906-I5R",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 5703,
+            "end": 5717,
+            "text": "តេត្រាស៊ីគ្លីន",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "6yOT1ghm5N",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 5255,
+            "end": 5266,
+            "text": "Paracetamol",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "Ybo51-OVRu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3889,
+            "end": 3907,
+            "text": "តំបន់អាស៊ីអាគ្នេយ៍",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "HA8b3C0W6I",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4284,
+            "end": 4306,
+            "text": "គ្លីនិកសើស្បែកភ្នំពេញ ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "P67d2qM0ww",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3276,
+            "end": 3288,
+            "text": "ប្រទេសបារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4mgjxlsyiR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2231,
+            "end": 2242,
+            "text": "គ្រុនពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "CUs1_HZaNA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2960,
+            "end": 2986,
+            "text": "ក្រសួងធនធានទឹក និងឧតុនិយម ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "DX0J7WcKJn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4611,
+            "end": 4625,
+            "text": "ជំងឺភ្នែកក្រហម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "Qxf2aaqaLP",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4945,
+            "end": 4955,
+            "text": " ផ្ដាសាយធំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "yXfP-BfeoE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4938,
+            "end": 4945,
+            "text": "ផ្ដាសាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "HIWwAqcr3s",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 5145,
+            "end": 5154,
+            "text": "ក្តៅខ្លួន",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "l3828TWA9K",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2100,
+            "end": 2129,
+            "text": "នាយកដ្ឋានប្រយុទ្ធ នឹងជំងឺឆ្លង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "LplL0uuYnj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 363,
+            "end": 391,
+            "text": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "gnrRafBfgp",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2031,
+            "end": 2041,
+            "text": "ក្តៅខ្លួន ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "sWLfUJ8Byn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2041,
+            "end": 2044,
+            "text": "ហត់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "465onMfwib",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2045,
+            "end": 2053,
+            "text": "ចង់តែដេក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "HXezeLTSPS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "c4b861a0-90bc-4baa-a37d-7a43fb88a91c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1912,
+            "end": 1918,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995614Z"
+        },
+        {
+          "id": "3f886353-9525-42f9-9a91-ddd36b8c1875",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 169,
+            "end": 178,
+            "text": "អាសន្នរោគ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "62d4f107-4c83-486e-88a5-ac920d55855c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 4516,
+            "end": 4523,
+            "text": "សើស្បែក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "34c90939-d953-47d3-9c11-a4d2e4193b40",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 5770,
+            "end": 5789,
+            "text": "ថ្នាំអង់ទីប៊ីយ៉ូទីក",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "11791f75-9203-4617-86e3-960811844df7",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 5899,
+            "end": 5918,
+            "text": "ថ្នាំអង់ទីប៊ីយ៉ូទីក",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "1929956c-6049-42ef-865b-b21c3bae552f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 150,
+            "end": 161,
+            "text": "គ្រុនពោះវៀន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "f8ffe57a-651f-4677-9225-0d4e6d98105e",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 186,
+            "end": 196,
+            "text": " ផ្ដាសាយធំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "b3740a34-e385-449d-a67b-043f43b833d5",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 179,
+            "end": 186,
+            "text": "ផ្ដាសាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "b6d10d78-0369-48bb-b091-bcab4cf15708",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 6346,
+            "end": 6355,
+            "text": "ក្តៅខ្លួន",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "6ffbb56d-b462-42ae-8494-4348b57e4abd",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 6374,
+            "end": 6377,
+            "text": "ហត់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.377719Z",
+      "updated_at": "2025-07-10T07:59:04.826909Z",
+      "draft_created_at": null,
+      "lead_time": 402.046,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "b5115d07-c434-40e6-bf5c-d09e49ae4a27",
+      "import_id": 1727,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32349,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "a79c33e2-7faf-49cc-98da-9600bdd2b6c2",
+    "title": "គន្លឹះការពារជំងឺ ដែលងាយឆ្លងបំផុត នៅក្នុងរដូវវស្សា",
+    "content": "តើមានជំងឺឆ្លងអ្វីដែលលោកអ្នកអាចប្រឈមមុខ ពេលមានទឹកជំនន់ក្នុងរដូវវស្សា? ទឹកជំនន់អាចបណ្ដាលឱ្យ អ្នកប្រឈមមុខនឹងជំងឺឆ្លងមួយចំនួនដូចជា ជំងឺគ្រុនចាញ់ គ្រុនឈាម គ្រុនពោះវៀន រាករូស អាសន្នរោគ ផ្ដាសាយ ផ្ដាសាយធំ និងជំងឺឆ្លងដទៃផ្សេងទៀត ដែលទាមទារឱ្យលោកអ្នកត្រូវមានវិធានការការពារ និងត្រូវមានអនាម័យគ្រប់ពេលវេលា។ តើមានមូលហេតុអ្វីខ្លះដែលអាចបណ្ដាលឱ្យ ប្រឈមនឹងជំងឺឆ្លងទាំងអស់នេះ? ប្រធាននាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង លោកវេជ្ជបណ្ឌិត លី សូវ៉ាន់ មានប្រសាសន៍ថា នៅពេលមានទឹកជំនន់ម្តងៗ ប្រជាពលរដ្ឋងាយប្រឈមនឹងការឆ្លងនៃជំងឺគ្រុនចាញ់។ ជំងឺគ្រុនចាញ់ដែលអាចឆ្លង តាមរយៈមូសដែកគោលញីខាំ។ មូសដែកគោលញី ដែលតែងខាំពេលល្ងាច ជាពិសេសក្នុងរដូវវស្សា និងពេលលោកអ្នកធ្វើដំណើរក្នុងព្រៃ។ លោកអ្នកត្រូវពាក់អាវក្រាស់និងជិតល្អ ត្រូវគេងក្នុងមុងជ្រលក់ថ្នាំ និងមិនត្រូវព្យាបាលជំងឺគ្រុនចាញ់ដោយខ្លួនឯងជាដាច់ខាត។ ជាប្រការប្រសើរ លោកអ្នកនាងប្រញាប់ទៅជួបគ្រូពេទ្យ ដែលនៅជិតលោកអ្នកបំផុត ឬអ្នកស្ម័គ្រចិត្តភូមិ ដើម្បីទទួលបានការព្យាបាលត្រឹមត្រូវតាមក្បួនពេទ្យ។ «កុំសាកល្បងព្យាបាលដោយខ្លួនឯង និងជាមួយអ្នកចាក់ថ្នាំ ព្រោះគាត់មិនជំនាញច្បាស់លាស់»។ គ្រុនឈាមជាជំងឺឆ្លង ដែលឆ្លងតាមរយៈមូសខ្លាញីខាំ អ្នកមានផ្ទុកមេរោគគ្រុនឈាម បន្ទាប់មកខាំលោកអ្នក ដែលគ្មានផ្ទុកមេរោគគ្រុនឈាម។ មូសខ្លាញីច្រើនខាំពេលថ្ងៃ យប់ កន្លែងងងឹត និងកន្លែងព្រៃស៊ុបទ្រុប។ មូសខ្លាញីកើតចេញដង្កូវទឹក។ ដង្កូវទឹកដែលភាគច្រើនកើតចេញពីទឹកដក់នៅក្នុងកង់ឡាន កំប៉ុងទឹកដោះគោ ទឹកពាងដែលមិនបានលាងសម្អាតទៀងទាត់ ជាដើម។ ប្រធានកម្មវិធីជាតិប្រយុទ្ធនឹង ជំងឺគ្រុនឈាមប្រចាំកម្ពុជា លោកវេជ្ជបណ្ឌិត លាង ឫទ្ធា មានប្រសាសន៍ថា នៅពេលពលរដ្ឋសង្ស័យថាមានជំងឺគ្រុនឈាម ពួកគាត់បានទៅរកសេវាព្យាបាល ជំងឺគ្រុនឈាមនៅមណ្ឌលសុខភាពតាមស្រុកនីមួយៗ ដែលជាដំណោះស្រាយសម្រាប់ ក្រសួងសុខាភិបាលអាចសរុបទិន្នន័យងាយស្រួល និងម្យ៉ាងដោយសារកម្ពុជា កំពុងប្រឈមនឹងជំនន់ទឹកភ្លៀង «ទឹកពាងដែលមិនប្រើប្រាស់ត្រូវលាងផ្កាប់ ទឹកពាងដែលប្រើប្រាស់ជាប្រចាំត្រូវគ្រប ថូផ្កាឧស្សាហ៍ដូរឱ្យបានញឹកញាប់ ក្មេងៗ ប្អូនៗ កូនតូចៗ ត្រូវពាក់អាវដៃវែងគ្រប់ពេល ហើយក្មេងៗមិនត្រូវលេងក្នុងទីងងឹតទេ ព្រោះអាចប្រឈមនឹងមូសខ្លាញីខាំ។ កំប៉ុងស្រាបៀ ទឹកថ្លុក កង់ឡាន ត្រូវលុបចោលកុំឱ្យមានដង្កូវទឹក ដែលជាហេតុបណ្ដាលឱ្យមានមូសខ្លាញី ហើយខាំយើងបាន»។ កុមារីម្នាក់ដែលធ្លាប់កើតជំងឺគ្រុនឈាមនិយាយថា រូបគេធ្លាប់កើតជំងឺនេះកាលពីអាយុ ១០ឆ្នាំ ដោយចូលចិត្តដើរលេងច្រើន និងមិនគេងក្នុងមុង «ក្តៅខ្លួន ហត់ ចង់តែដេក ហើយពេលយើងក្ដៅខ្លួនខ្លាំងចង់តែបិទភ្នែក»។ ប្រធាននាយកដ្ឋានប្រយុទ្ធ នឹងជំងឺឆ្លងលោកវេជ្ជបណ្ឌិត លី សូវ៉ាន់ ពន្យល់ថា នៅរដូវវស្សា និងមានទឹកជំនន់ លោកអ្នកនាងអាចប្រឈមមុខនឹងជំងឺរលាកពោះវៀន ឬគ្រុនពោះវៀន។ ជំងឺគ្រុនពោះវៀនអាចឆ្លងតាមរយៈចំណីអាហារមិនស្អាត ចំណីអាហារឆៅ ទឹកមិនស្អាត ទឹកដោះគោឆៅ ប៊័រ ទឹកកកដែលធ្វើពីទឹកមិនស្អាត ឬវត្ថុធាតុដើមមិនមានអនាម័យល្អ។ ជំងឺគ្រុនពោះវៀនអាចឆ្លងតាមរយៈលៀសហាល គ្រំ ងាវ ខ្យងខ្ចៅ ក្តាម ជាដើម។ ជំងឺនេះក៏អាចឆ្លងតាមរយៈស៊ុតទា ស៊ុតមាន់ ដែលចៀន ស្ងោរ អាំង មិនឆ្អិនល្អ ឬនៅជ័រព្នៅ។ ជំងឺនេះអាចឆ្លងដែរតាមរយៈលាមកមនុស្ស សត្វ ដែលបន្ទោបង់ចោលនៅក្នុងទឹក ឬលើដី ហើយពេលមានទឹកភ្លៀងបណ្ដាលឱ្យមេរោគបាក់តេរីក្នុងទឹកបឹង អូរ ស្ទឹង ត្រពាំង ឬអាចក្នុងអណ្ដូង ដែលទឹកលិចដោយទឹកជំនន់។ ការទទួលទានទឹកមិនមានសុវត្ថិភាព និងមិនមានអនាម័យល្អ សុទ្ធតែអាចប្រឈមមុខនឹងការឆ្លងនៃជំងឺគ្រុនពោះវៀន «ទឹកថ្លាម៉េចក៏ដោយ តែមេរោគយើងមិនអាចមើលឃើញ ដោយភ្នែកទទេបានទេ។ ត្រូវដាំទឹកឱ្យពុះយ៉ាងតិច ៥នាទី»។ ឯកសារផែនការយុទ្ធសាស្ត្រប្រែប្រួលអាកាសធាតុ សម្រាប់វិស័យធនធានទឹកនៃក្រសួងធនធានទឹក និងឧតុនិយម បញ្ជាក់ថា កាលណាល្បឿនទឹកហូរយឺត នោះវាបង្កឱ្យមានកម្រិតបាក់តេរី និងសមាសធាតុគីមីខ្ពស់នៅក្នុងទឹក បើទោះជាកករបានរងចុះទៅបាតដីក៏ដោយ ប៉ុន្តែគុណភាពទឹកកាន់តែអាក្រក់ឡើងៗ ព្រោះថាសារធាតុពុលកាន់តែ បំប្លែងខ្លួនតូចទៅៗនៅក្នុងទឹក។ លោកវេជ្ជបណ្ឌិត លាន សុភ័ក្រ ឯកទេសថ្លើម ក្រពះ ពោះវៀន និងឫសដូងបាត បញ្ចប់ការសិក្សាពីប្រទេសបារាំង និងបម្រើការងារនៅមន្ទីរពេទ្យកាល់ម៉ែត ពន្យល់ថា ទឹកជាផ្នែកមួយដ៏សំខាន់ក្នុងការទ្រទ្រង់ សុខភាពមនុស្សឱ្យមានភាពល្អប្រសើរ ប៉ុន្តែទឹកក៏ជាប្រភពនៃមេរោគដែរ បើសិនទឹកនោះមិនស្អាត និងគ្មានសុវត្ថិភាព។ លោកវេជ្ជបណ្ឌិតពន្យល់ថា នៅពេលទឹកឡើង វានឹងមានសំរាម កម្ទេចកម្ទី បាក់តេរីជាច្រើន ហើយបើទឹកនោះមានលាមកសត្វ និងមនុស្សទៀត វាគឺជាប្រភពនៃប៉ារ៉ាស៊ីត និងមេរោគឆ្លងផ្សេងៗ «ទឹកមានមេរោគ មេរោគវាចូលទៅក្នុងខ្លួនយើង ចូលទៅក្នុងឈាមយើង ហើយចូលទៅផ្លូវរំលាយអាហារយើង វាបង្កឱ្យមានជំងឺរាករូស ទី១។ ទី២ ធម្មតាលាមកមនុស្សយើង និងសំរាម វាមានផ្ទុកទៅដោយមេរោគ និងប៉ារ៉ាស៊ីត និងសត្វល្អិត ហើយសត្វល្អិតហ្នឹងវាបង្កបញ្ហាច្រើនដល់សុខភាព។ យើងមានមេរោគក្រពះនៅក្នុង តំបន់អាស៊ីអាគ្នេយ៍ប្រមាណ ៦០% ទៅ ៧០% ជាពិសេសនៅប្រទេសកម្ពុជា ហើយមេរោគក្រពះវាឆ្លងតាមរយៈមិនស្អាតហ្នឹងឯង»។ ព័ត៌មានស្ដីពីសុខភាពសាធារណៈ ដែលចេញផ្សាយដោយក្រសួងសុខាភិបាល បញ្ជាក់ថា ការទទួលទានទឹកមិនស្អាត គឺអាចបណ្ដាលឱ្យមានជំងឺរាករូស រាកមួរ អាសន្នរោគ ជាដើម។ ការណ៍ដែលត្រូវទឹកភ្លៀង ឬសើមសម្លៀកបំពាក់ខ្លួនប្រាណជាប់ជាប្រចាំ អាចបណ្ដាលឱ្យកើតជំងឺសើស្បែកមួយចំនួនដែរ ដូចជា កន្ទាលត្រអាក កមរមាស់ និងជំងឺស្រែង ជាដើម។ ប្រធានគ្លីនិកសើស្បែកភ្នំពេញ និងជាសាស្ត្រាចារ្យសាកលវិទ្យាល័យវិទ្យាសាស្ត្រសុខាភិបាល លោកវេជ្ជបណ្ឌិត ថៃ គា ពន្យល់ថា ទឹកកខ្វក់ដែលជន់គឺអាចមានផ្ទុកមេរោគបាក់តេរីនិងផ្សិត ជាដើម។ មេរោគបាក់តេរី ប៉ារ៉ាស៊ីត និងផ្សិតទាំងនោះបង្កឱ្យលោកអ្នកប្រឈមមុខនឹងជំងឺសើស្បែក។ ទន្ទឹមនឹងនេះ ទឹកជំនន់នារដូវវស្សាក៏អាចជាហេតុផលបណ្ដាលឱ្យ អ្នកនាងប្រឈមមុខជំងឺភ្នែកក្រហម។ ជំងឺភ្នែកក្រហម បណ្ដាលមកពីការយកទឹកមិនស្អាតទៅលុបមុខ និងឆ្លងមេរោគនៃផ្សេងៗចូលទៅក្នុងភ្នែក។ នេះបើតាមការបញ្ជាក់ពីអនុប្រធានមន្ទីរពេទ្យអង្គឌួង លោក គង់ ពិសិទ្ធ។ ទន្ទឹមនឹងដែរ ប្រធាននាយកដ្ឋានប្រយុទ្ធនឹង ជំងឺឆ្លងនៃក្រសួងសុខាភិបាល លោកវេជ្ជបណ្ឌិត លី សូវ៉ាន់ អះអាងថា ក្នុងរដូវវស្សា និងមានទឹកជំនន់ អាចជាហេតុផលមួយបណ្ដាលឱ្យ លោកអ្នកនាងប្រឈមមុខនឹងផ្ដាសាយ ផ្ដាសាយធំ។ ជំងឺផ្ដាសាយធម្មតា គឺកើតឡើងដោយសារការអាល្លែកហ្ស៊ីនឹងធាតុអាកាសត្រជាក់ និងផ្លាស់ប្ដូរទីតាំងនៃការស់នៅ។ ជំងឺផ្ដាសាយធម្មតាអាចជាទៅវិញលឿន និងមិនបង្កបញ្ហាអ្វីធ្ងន់នោះទេ។ រីឯជំងឺផ្ដាសាយធំ គឺមានអាការៈក្តៅខ្លួន ហៀរសំបោរ ឈឺក្បាល និងអស់កម្លាំង។ នៅពេលមានជំងឺផ្ដាសាយធំ អាចទទួលទានថ្នាំពេទ្យបាន ដូចជាថ្នាំប៉ារ៉ាសេធមល(Paracetamol)។ លោកអ្នកនាងអាចទទួលទានទឹកក្តៅ ទឹកតែ ទឹកខ្ញី និងហូបអាហារដែលមានសារជាតិ បំប៉នឱ្យច្រើនតាមចិត្តចង់ ដោយមិនចាំបាច់តមអ្វីទេ «លើកទឹកចិត្តឱ្យហូបអាហារឱ្យបានច្រើន ទាំងត្រី ទាំងសាច់ ទាំងផ្អក ដែលយើងចូលចិត្ត និងបន្លែផ្លែឈើឱ្យបានច្រើន ទឹកភេសជ្ជៈ និងទឹកដូង ជាដើម»។ តើនៅពេលមានជំងឺផ្ដាសាយធំ លោកអ្នកគួរប្រើថ្នាំផ្សះបានដែរឬទេ? សៀវភៅដែលមានចំណងជើងថា «ទីណាគ្មានវេជ្ជបណ្ឌិត» សរសេរដោយ ដេវីឌ វ័រណឺ ត្រង់ទំព័រទី១៩ បញ្ជាក់ថា ថ្នាំអង់ទីប៊ីយ៉ូទីកមានដូចជា ប៉េនីស៊ីលីន តេត្រាស៊ីគ្លីន គឺជាថ្នាំព្យាបាលជំងឺមួយចំនួន ដែលបណ្ដាលមកពីបាក់តេរី។ ថ្នាំអង់ទីប៊ីយ៉ូទីកមិនអាចប្រើដើម្បីព្យាបាលជំងឺ ដែលបង្កដោយវីរុសបានឡើយជាអាទិ៍ ជំងឺគ្រុនផ្តាសាយ សាឡាទែន កញ្ជ្រឹល និងអុតស្វាយ នោះទេ។ ថ្នាំអង់ទីប៊ីយ៉ូទីកមិនអាចជួយព្យាបាលជំងឺផ្ដាសាយទេ ប៉ុន្តែផ្ទុយទៅវិញអាចបណ្ដាលឱ្យមានគ្រោះថ្នាក់ថែមទៀតផង។ ជាមធ្យោបាយល្អប្រសើរ ដើម្បីការពារសុខភាពពេលមានទឹកជំនន់ក្នុងរដូវវស្សា លោកអ្នកត្រូវដាំទឹកហូប បើទោះបីទឹកនោះមើលទៅថ្លាស្អាតក៏ដោយ ត្រូវចម្អិនចំណីអាហារ ត្រីសាច់ បន្លែ និងម្ហូបអាហារផ្សេងទៀតឱ្យឆ្អិនបានល្អមុនទទួលទាន «ចំណីអាហារយើងត្រូវតែគ្រប ដើម្បីកុំឱ្យសត្វរុយមកទំ និងឧស្សាហ៍លាងដៃជាមួយនឹងសាប៊ូ»។ លោកអ្នកត្រូវប្រញាប់ទៅ ជួបពិភាក្សាជាមួយនឹងគ្រូពេទ្យ បើសង្ស័យថាក្តៅខ្លួនខ្លាំង ក្អក ឈឺក និងហត់ៗខុសធម្មតា។ សូមកុំបង្អង់ដោយបន់ស្រន់អារុក្ខអារក្ខអ្នកតា ឬព្យាបាលដោយខ្លួនឯងជាដាច់ខាត ព្រោះអាចបង្កឱ្យសភាពជំងឺកាន់តែធ្ងន់ឡើង។ លោកអ្នកមិនត្រូវទទួលទានថ្នាំ ដែលទិញពីឱសថស្ថានដោយខ្លួនឯង ឬគេផ្សំឱ្យនោះទេ ព្រោះវាពិតជាអាចបង្កគ្រោះថ្នាក់ ចំពោះសរីរាង្គដទៃជាក់ជាមិនខាន៕ ដោយ៖ លោក សិរី មុនី",
+    "datetime": "2024-07-30T19:58:00+07:00",
+    "domain": "dap-news.com",
+    "url": "https://dap-news.com/national/2024/07/30/435321/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.018051Z",
+  "updated_at": "2025-07-10T07:59:04.826909Z",
+  "inner_id": 293,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "តើមានជំងឺឆ្លងអ្វីដែលលោកអ្នកអាចប្រឈមមុខ ពេលមានទឹកជំនន់ក្នុងរដូវវស្សា?",
+      "tokens": [
+        "តើ",
+        "មាន",
+        "ជំងឺ",
+        "ឆ្លង",
+        "អ្វី",
+        "ដែល",
+        "លោក",
+        "អ្នក",
+        "អាច",
+        "ប្រឈមមុខ",
+        " ",
+        "ពេល",
+        "មាន",
+        "ទឹក",
+        "ជំនន់",
+        "ក្នុង",
+        "រដូវ",
+        "វស្សា",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទឹកជំនន់អាចបណ្ដាលឱ្យ អ្នកប្រឈមមុខនឹងជំងឺឆ្លងមួយចំនួនដូចជា ជំងឺគ្រុនចាញ់ គ្រុនឈាម គ្រុនពោះវៀន រាករូស អាសន្នរោគ ផ្ដាសាយ ផ្ដាសាយធំ និងជំងឺឆ្លងដទៃផ្សេងទៀត ដែលទាមទារឱ្យលោកអ្នកត្រូវមានវិធានការការពារ និងត្រូវមានអនាម័យគ្រប់ពេលវេលា។",
+      "tokens": [
+        "ទឹក",
+        "ជំនន់",
+        "អាច",
+        "បណ្ដាលឱ្យ",
+        " ",
+        "អ្នក",
+        "ប្រឈមមុខ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "មួយចំនួន",
+        "ដូចជា",
+        " ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "គ្រុន",
+        "ពោះវៀន",
+        " ",
+        "រាក",
+        "រូស",
+        " ",
+        "អាសន្ន",
+        "រោគ",
+        " ",
+        "ផ្ដាសាយ",
+        " ",
+        "ផ្ដាសាយ",
+        "ធំ",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ដទៃ",
+        "ផ្សេង",
+        "ទៀត",
+        " ",
+        "ដែល",
+        "ទាមទារ",
+        "ឱ្យ",
+        "លោក",
+        "អ្នក",
+        "ត្រូវ",
+        "មាន",
+        "វិធានការ",
+        "ការពារ",
+        " ",
+        "និង",
+        "ត្រូវ",
+        "មាន",
+        "អនាម័យ",
+        "គ្រប់",
+        "ពេលវេលា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តើមានមូលហេតុអ្វីខ្លះដែលអាចបណ្ដាលឱ្យ ប្រឈមនឹងជំងឺឆ្លងទាំងអស់នេះ?",
+      "tokens": [
+        "តើ",
+        "មាន",
+        "មូលហេតុ",
+        "អ្វី",
+        "ខ្លះ",
+        "ដែល",
+        "អាច",
+        "បណ្ដាលឱ្យ",
+        " ",
+        "ប្រឈម",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ទាំងអស់",
+        "នេះ",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រធាននាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង លោកវេជ្ជបណ្ឌិត លី សូវ៉ាន់ មានប្រសាសន៍ថា នៅពេលមានទឹកជំនន់ម្តងៗ",
+      "tokens": [
+        "ប្រធាន",
+        "នាយកដ្ឋាន",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "លី",
+        " ",
+        "សូវ៉ាន់",
+        " ",
+        "មានប្រសាសន៍",
+        "ថា",
+        " ",
+        "នៅពេល",
+        "មាន",
+        "ទឹក",
+        "ជំនន់",
+        "ម្តង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រជាពលរដ្ឋងាយប្រឈមនឹងការឆ្លងនៃជំងឺគ្រុនចាញ់។",
+      "tokens": [
+        "ប្រជាពលរដ្ឋ",
+        "ងាយ",
+        "ប្រឈម",
+        "នឹង",
+        "ការឆ្លង",
+        "នៃ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺគ្រុនចាញ់ដែលអាចឆ្លង តាមរយៈមូសដែកគោលញីខាំ។",
+      "tokens": [
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "ដែល",
+        "អាច",
+        "ឆ្លង",
+        " ",
+        "តាមរយៈ",
+        "មូស",
+        "ដែក",
+        "គោល",
+        "ញី",
+        "ខាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មូសដែកគោលញី ដែលតែងខាំពេលល្ងាច ជាពិសេសក្នុងរដូវវស្សា និងពេលលោកអ្នកធ្វើដំណើរក្នុងព្រៃ។",
+      "tokens": [
+        "មូស",
+        "ដែក",
+        "គោល",
+        "ញី",
+        " ",
+        "ដែល",
+        "តែង",
+        "ខាំ",
+        "ពេល",
+        "ល្ងាច",
+        " ",
+        "ជាពិសេស",
+        "ក្នុង",
+        "រដូវ",
+        "វស្សា",
+        " ",
+        "និង",
+        "ពេល",
+        "លោក",
+        "អ្នកធ្វើដំណើរ",
+        "ក្នុង",
+        "ព្រៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកអ្នកត្រូវពាក់អាវក្រាស់និងជិតល្អ ត្រូវគេងក្នុងមុងជ្រលក់ថ្នាំ និងមិនត្រូវព្យាបាលជំងឺគ្រុនចាញ់ដោយខ្លួនឯងជាដាច់ខាត។",
+      "tokens": [
+        "លោក",
+        "អ្នក",
+        "ត្រូវ",
+        "ពាក់",
+        "អាវ",
+        "ក្រាស់",
+        "និង",
+        "ជិត",
+        "ល្អ",
+        " ",
+        "ត្រូវ",
+        "គេង",
+        "ក្នុង",
+        "មុង",
+        "ជ្រលក់",
+        "ថ្នាំ",
+        " ",
+        "និង",
+        "មិន",
+        "ត្រូវ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "ដោយ",
+        "ខ្លួន",
+        "ឯង",
+        "ជាដាច់ខាត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាប្រការប្រសើរ លោកអ្នកនាងប្រញាប់ទៅជួបគ្រូពេទ្យ ដែលនៅជិតលោកអ្នកបំផុត ឬអ្នកស្ម័គ្រចិត្តភូមិ ដើម្បីទទួលបានការព្យាបាលត្រឹមត្រូវតាមក្បួនពេទ្យ។",
+      "tokens": [
+        "ជា",
+        "ប្រការ",
+        "ប្រសើរ",
+        " ",
+        "លោក",
+        "អ្នកនាង",
+        "ប្រញាប់",
+        "ទៅ",
+        "ជួប",
+        "គ្រូពេទ្យ",
+        " ",
+        "ដែល",
+        "នៅជិត",
+        "លោក",
+        "អ្នក",
+        "បំផុត",
+        " ",
+        "ឬ",
+        "អ្នកស្ម័គ្រចិត្ត",
+        "ភូមិ",
+        " ",
+        "ដើម្បី",
+        "ទទួលបាន",
+        "ការព្យាបាល",
+        "ត្រឹមត្រូវ",
+        "តាម",
+        "ក្បួន",
+        "ពេទ្យ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«កុំសាកល្បងព្យាបាលដោយខ្លួនឯង និងជាមួយអ្នកចាក់ថ្នាំ ព្រោះគាត់មិនជំនាញច្បាស់លាស់»។",
+      "tokens": [
+        "«",
+        "កុំ",
+        "សាកល្បង",
+        "ព្យាបាល",
+        "ដោយ",
+        "ខ្លួន",
+        "ឯង",
+        " ",
+        "និង",
+        "ជាមួយ",
+        "អ្នក",
+        "ចាក់",
+        "ថ្នាំ",
+        " ",
+        "ព្រោះ",
+        "គាត់",
+        "មិន",
+        "ជំនាញ",
+        "ច្បាស់លាស់",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គ្រុនឈាមជាជំងឺឆ្លង ដែលឆ្លងតាមរយៈមូសខ្លាញីខាំ អ្នកមានផ្ទុកមេរោគគ្រុនឈាម បន្ទាប់មកខាំលោកអ្នក ដែលគ្មានផ្ទុកមេរោគគ្រុនឈាម។",
+      "tokens": [
+        "គ្រុន",
+        "ឈាម",
+        "ជា",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "ដែល",
+        "ឆ្លង",
+        "តាមរយៈ",
+        "មូស",
+        "ខ្លាញី",
+        "ខាំ",
+        " ",
+        "អ្នក",
+        "មាន",
+        "ផ្ទុក",
+        "មេរោគ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "បន្ទាប់មក",
+        "ខាំ",
+        "លោក",
+        "អ្នក",
+        " ",
+        "ដែល",
+        "គ្មាន",
+        "ផ្ទុក",
+        "មេរោគ",
+        "គ្រុន",
+        "ឈាម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មូសខ្លាញីច្រើនខាំពេលថ្ងៃ យប់ កន្លែងងងឹត និងកន្លែងព្រៃស៊ុបទ្រុប។",
+      "tokens": [
+        "មូស",
+        "ខ្លាញី",
+        "ច្រើន",
+        "ខាំ",
+        "ពេល",
+        "ថ្ងៃ",
+        " ",
+        "យប់",
+        " ",
+        "កន្លែង",
+        "ងងឹត",
+        " ",
+        "និង",
+        "កន្លែង",
+        "ព្រៃ",
+        "ស៊ុប",
+        "ទ្រុប",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មូសខ្លាញីកើតចេញដង្កូវទឹក។",
+      "tokens": [
+        "មូស",
+        "ខ្លាញី",
+        "កើត",
+        "ចេញ",
+        "ដង្កូវ",
+        "ទឹក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដង្កូវទឹកដែលភាគច្រើនកើតចេញពីទឹកដក់នៅក្នុងកង់ឡាន កំប៉ុងទឹកដោះគោ ទឹកពាងដែលមិនបានលាងសម្អាតទៀងទាត់ ជាដើម។",
+      "tokens": [
+        "ដង្កូវ",
+        "ទឹក",
+        "ដែល",
+        "ភាគ",
+        "ច្រើន",
+        "កើត",
+        "ចេញ",
+        "ពី",
+        "ទឹក",
+        "ដក់",
+        "នៅក្នុង",
+        "កង់",
+        "ឡាន",
+        " ",
+        "កំប៉ុង",
+        "ទឹកដោះគោ",
+        " ",
+        "ទឹក",
+        "ពាង",
+        "ដែល",
+        "មិន",
+        "បាន",
+        "លាង",
+        "សម្អាត",
+        "ទៀងទាត់",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រធានកម្មវិធីជាតិប្រយុទ្ធនឹង ជំងឺគ្រុនឈាមប្រចាំកម្ពុជា លោកវេជ្ជបណ្ឌិត លាង ឫទ្ធា មានប្រសាសន៍ថា នៅពេលពលរដ្ឋសង្ស័យថាមានជំងឺគ្រុនឈាម ពួកគាត់បានទៅរកសេវាព្យាបាល ជំងឺគ្រុនឈាមនៅមណ្ឌលសុខភាពតាមស្រុកនីមួយៗ",
+      "tokens": [
+        "ប្រធាន",
+        "កម្មវិធី",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "លាង",
+        " ",
+        "ឫទ្ធា",
+        " ",
+        "មានប្រសាសន៍",
+        "ថា",
+        " ",
+        "នៅពេល",
+        "ពលរដ្ឋ",
+        "សង្ស័យ",
+        "ថា",
+        "មាន",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "ពួកគាត់",
+        "បាន",
+        "ទៅ",
+        "រក",
+        "សេវា",
+        "ព្យាបាល",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នៅ",
+        "មណ្ឌល",
+        "សុខភាព",
+        "តាម",
+        "ស្រុក",
+        "នីមួយ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលជាដំណោះស្រាយសម្រាប់ ក្រសួងសុខាភិបាលអាចសរុបទិន្នន័យងាយស្រួល និងម្យ៉ាងដោយសារកម្ពុជា កំពុងប្រឈមនឹងជំនន់ទឹកភ្លៀង «ទឹកពាងដែលមិនប្រើប្រាស់ត្រូវលាងផ្កាប់ ទឹកពាងដែលប្រើប្រាស់ជាប្រចាំត្រូវគ្រប ថូផ្កាឧស្សាហ៍ដូរឱ្យបានញឹកញាប់ ក្មេងៗ",
+      "tokens": [
+        "ដែល",
+        "ជា",
+        "ដំណោះស្រាយ",
+        "សម្រាប់",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "អាច",
+        "សរុប",
+        "ទិន្នន័យ",
+        "ងាយស្រួល",
+        " ",
+        "និង",
+        "ម្យ៉ាង",
+        "ដោយសារ",
+        "កម្ពុជា",
+        " ",
+        "កំពុង",
+        "ប្រឈម",
+        "នឹង",
+        "ជំនន់",
+        "ទឹកភ្លៀង",
+        " ",
+        "«",
+        "ទឹក",
+        "ពាង",
+        "ដែល",
+        "មិន",
+        "ប្រើប្រាស់",
+        "ត្រូវ",
+        "លាង",
+        "ផ្កាប់",
+        " ",
+        "ទឹក",
+        "ពាង",
+        "ដែល",
+        "ប្រើប្រាស់",
+        "ជា",
+        "ប្រចាំ",
+        "ត្រូវ",
+        "គ្រប",
+        " ",
+        "ថូផ្កា",
+        "ឧស្សាហ៍",
+        "ដូរ",
+        "ឱ្យ",
+        "បាន",
+        "ញឹកញាប់",
+        " ",
+        "ក្មេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្អូនៗ",
+      "tokens": [
+        "ប្អូន",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កូនតូចៗ",
+      "tokens": [
+        "កូន",
+        "តូច",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ត្រូវពាក់អាវដៃវែងគ្រប់ពេល ហើយក្មេងៗ",
+      "tokens": [
+        "ត្រូវ",
+        "ពាក់",
+        "អាវ",
+        "ដៃ",
+        "វែង",
+        "គ្រប់",
+        "ពេល",
+        " ",
+        "ហើយ",
+        "ក្មេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មិនត្រូវលេងក្នុងទីងងឹតទេ ព្រោះអាចប្រឈមនឹងមូសខ្លាញីខាំ។",
+      "tokens": [
+        "មិន",
+        "ត្រូវ",
+        "លេង",
+        "ក្នុង",
+        "ទី",
+        "ងងឹត",
+        "ទេ",
+        " ",
+        "ព្រោះ",
+        "អាច",
+        "ប្រឈម",
+        "នឹង",
+        "មូស",
+        "ខ្លាញី",
+        "ខាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កំប៉ុងស្រាបៀ ទឹកថ្លុក កង់ឡាន ត្រូវលុបចោលកុំឱ្យមានដង្កូវទឹក ដែលជាហេតុបណ្ដាលឱ្យមានមូសខ្លាញី ហើយខាំយើងបាន»។",
+      "tokens": [
+        "កំប៉ុង",
+        "ស្រាបៀ",
+        " ",
+        "ទឹក",
+        "ថ្លុក",
+        " ",
+        "កង់",
+        "ឡាន",
+        " ",
+        "ត្រូវ",
+        "លុបចោល",
+        "កុំ",
+        "ឱ្យ",
+        "មាន",
+        "ដង្កូវ",
+        "ទឹក",
+        " ",
+        "ដែល",
+        "ជា",
+        "ហេតុ",
+        "បណ្ដាលឱ្យ",
+        "មាន",
+        "មូស",
+        "ខ្លាញី",
+        " ",
+        "ហើយ",
+        "ខាំ",
+        "យើង",
+        "បាន",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កុមារីម្នាក់ដែលធ្លាប់កើតជំងឺគ្រុនឈាមនិយាយថា រូបគេធ្លាប់កើតជំងឺនេះកាលពីអាយុ ១០ឆ្នាំ ដោយចូលចិត្តដើរលេងច្រើន និងមិនគេងក្នុងមុង «ក្តៅខ្លួន ហត់ ចង់តែដេក ហើយពេលយើងក្ដៅខ្លួនខ្លាំងចង់តែបិទភ្នែក»។",
+      "tokens": [
+        "កុមារី",
+        "ម្នាក់",
+        "ដែល",
+        "ធ្លាប់",
+        "កើត",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "និយាយ",
+        "ថា",
+        " ",
+        "រូប",
+        "គេ",
+        "ធ្លាប់",
+        "កើត",
+        "ជំងឺ",
+        "នេះ",
+        "កាលពី",
+        "អាយុ",
+        " ",
+        "១០",
+        "ឆ្នាំ",
+        " ",
+        "ដោយ",
+        "ចូលចិត្ត",
+        "ដើរលេង",
+        "ច្រើន",
+        " ",
+        "និង",
+        "មិន",
+        "គេង",
+        "ក្នុង",
+        "មុង",
+        " ",
+        "«",
+        "ក្តៅ",
+        "ខ្លួន",
+        " ",
+        "ហត់",
+        " ",
+        "ចង់",
+        "តែ",
+        "ដេក",
+        " ",
+        "ហើយ",
+        "ពេល",
+        "យើង",
+        "ក្ដៅ",
+        "ខ្លួន",
+        "ខ្លាំង",
+        "ចង់តែ",
+        "បិទ",
+        "ភ្នែក",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រធាននាយកដ្ឋានប្រយុទ្ធ នឹងជំងឺឆ្លងលោកវេជ្ជបណ្ឌិត លី សូវ៉ាន់ ពន្យល់ថា នៅរដូវវស្សា និងមានទឹកជំនន់ លោកអ្នកនាងអាចប្រឈមមុខនឹងជំងឺរលាកពោះវៀន ឬគ្រុនពោះវៀន។",
+      "tokens": [
+        "ប្រធាន",
+        "នាយកដ្ឋាន",
+        "ប្រយុទ្ធ",
+        " ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "លី",
+        " ",
+        "សូវ៉ាន់",
+        " ",
+        "ពន្យល់",
+        "ថា",
+        " ",
+        "នៅ",
+        "រដូវ",
+        "វស្សា",
+        " ",
+        "និង",
+        "មាន",
+        "ទឹក",
+        "ជំនន់",
+        " ",
+        "លោក",
+        "អ្នកនាង",
+        "អាច",
+        "ប្រឈមមុខ",
+        "នឹង",
+        "ជំងឺ",
+        "រលាក",
+        "ពោះវៀន",
+        " ",
+        "ឬ",
+        "គ្រុន",
+        "ពោះវៀន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺគ្រុនពោះវៀនអាចឆ្លងតាមរយៈចំណីអាហារមិនស្អាត ចំណីអាហារឆៅ ទឹកមិនស្អាត ទឹកដោះគោឆៅ ប៊័រ ទឹកកកដែលធ្វើពីទឹកមិនស្អាត ឬវត្ថុធាតុដើមមិនមានអនាម័យល្អ។",
+      "tokens": [
+        "ជំងឺ",
+        "គ្រុន",
+        "ពោះវៀន",
+        "អាច",
+        "ឆ្លង",
+        "តាមរយៈ",
+        "ចំណីអាហារ",
+        "មិន",
+        "ស្អាត",
+        " ",
+        "ចំណីអាហារ",
+        "ឆៅ",
+        " ",
+        "ទឹក",
+        "មិន",
+        "ស្អាត",
+        " ",
+        "ទឹកដោះគោ",
+        "ឆៅ",
+        " ",
+        "ប៊័រ",
+        " ",
+        "ទឹកកក",
+        "ដែល",
+        "ធ្វើ",
+        "ពី",
+        "ទឹក",
+        "មិន",
+        "ស្អាត",
+        " ",
+        "ឬ",
+        "វត្ថុធាតុ",
+        "ដើម",
+        "មិន",
+        "មាន",
+        "អនាម័យ",
+        "ល្អ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺគ្រុនពោះវៀនអាចឆ្លងតាមរយៈលៀសហាល គ្រំ ងាវ ខ្យងខ្ចៅ ក្តាម ជាដើម។",
+      "tokens": [
+        "ជំងឺ",
+        "គ្រុន",
+        "ពោះវៀន",
+        "អាច",
+        "ឆ្លង",
+        "តាមរយៈ",
+        "លៀស",
+        "ហាល",
+        " ",
+        "គ្រំ",
+        " ",
+        "ងាវ",
+        " ",
+        "ខ្យង",
+        "ខ្ចៅ",
+        " ",
+        "ក្តាម",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺនេះក៏អាចឆ្លងតាមរយៈស៊ុតទា ស៊ុតមាន់ ដែលចៀន ស្ងោរ អាំង មិនឆ្អិនល្អ ឬនៅជ័រព្នៅ។",
+      "tokens": [
+        "ជំងឺ",
+        "នេះ",
+        "ក៏",
+        "អាច",
+        "ឆ្លង",
+        "តាមរយៈ",
+        "ស៊ុត",
+        "ទា",
+        " ",
+        "ស៊ុត",
+        "មាន់",
+        " ",
+        "ដែល",
+        "ចៀន",
+        " ",
+        "ស្ងោរ",
+        " ",
+        "អាំង",
+        " ",
+        "មិន",
+        "ឆ្អិន",
+        "ល្អ",
+        " ",
+        "ឬ",
+        "នៅ",
+        "ជ័រ",
+        "ព្នៅ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺនេះអាចឆ្លងដែរតាមរយៈលាមកមនុស្ស សត្វ ដែលបន្ទោបង់ចោលនៅក្នុងទឹក ឬលើដី ហើយពេលមានទឹកភ្លៀងបណ្ដាលឱ្យមេរោគបាក់តេរីក្នុងទឹកបឹង អូរ ស្ទឹង ត្រពាំង ឬអាចក្នុងអណ្ដូង ដែលទឹកលិចដោយទឹកជំនន់។",
+      "tokens": [
+        "ជំងឺ",
+        "នេះ",
+        "អាច",
+        "ឆ្លង",
+        "ដែរ",
+        "តាមរយៈ",
+        "លាមក",
+        "មនុស្ស",
+        " ",
+        "សត្វ",
+        " ",
+        "ដែល",
+        "បន្ទោបង់",
+        "ចោល",
+        "នៅក្នុង",
+        "ទឹក",
+        " ",
+        "ឬ",
+        "លើ",
+        "ដី",
+        " ",
+        "ហើយ",
+        "ពេល",
+        "មាន",
+        "ទឹកភ្លៀង",
+        "បណ្ដាលឱ្យ",
+        "មេរោគ",
+        "បាក់តេរី",
+        "ក្នុង",
+        "ទឹក",
+        "បឹង",
+        " ",
+        "អូរ",
+        " ",
+        "ស្ទឹង",
+        " ",
+        "ត្រពាំង",
+        " ",
+        "ឬ",
+        "អាច",
+        "ក្នុង",
+        "អណ្ដូង",
+        " ",
+        "ដែល",
+        "ទឹក",
+        "លិច",
+        "ដោយ",
+        "ទឹក",
+        "ជំនន់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការទទួលទានទឹកមិនមានសុវត្ថិភាព និងមិនមានអនាម័យល្អ សុទ្ធតែអាចប្រឈមមុខនឹងការឆ្លងនៃជំងឺគ្រុនពោះវៀន «ទឹកថ្លាម៉េចក៏ដោយ តែមេរោគយើងមិនអាចមើលឃើញ ដោយភ្នែកទទេបានទេ។",
+      "tokens": [
+        "ការទទួលទាន",
+        "ទឹក",
+        "មិន",
+        "មាន",
+        "សុវត្ថិភាព",
+        " ",
+        "និង",
+        "មិន",
+        "មាន",
+        "អនាម័យ",
+        "ល្អ",
+        " ",
+        "សុទ្ធតែ",
+        "អាច",
+        "ប្រឈមមុខ",
+        "នឹង",
+        "ការឆ្លង",
+        "នៃ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ពោះវៀន",
+        " ",
+        "«",
+        "ទឹក",
+        "ថ្លា",
+        "ម៉េច",
+        "ក៏ដោយ",
+        " ",
+        "តែ",
+        "មេរោគ",
+        "យើង",
+        "មិន",
+        "អាច",
+        "មើលឃើញ",
+        " ",
+        "ដោយ",
+        "ភ្នែក",
+        "ទទេ",
+        "បាន",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ត្រូវដាំទឹកឱ្យពុះយ៉ាងតិច ៥នាទី»។",
+      "tokens": [
+        "ត្រូវ",
+        "ដាំ",
+        "ទឹក",
+        "ឱ្យ",
+        "ពុះ",
+        "យ៉ាងតិច",
+        " ",
+        "៥នាទី",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឯកសារផែនការយុទ្ធសាស្ត្រប្រែប្រួលអាកាសធាតុ សម្រាប់វិស័យធនធានទឹកនៃក្រសួងធនធានទឹក និងឧតុនិយម បញ្ជាក់ថា កាលណាល្បឿនទឹកហូរយឺត នោះវាបង្កឱ្យមានកម្រិតបាក់តេរី និងសមាសធាតុគីមីខ្ពស់នៅក្នុងទឹក បើទោះជាកករបានរងចុះទៅបាតដីក៏ដោយ ប៉ុន្តែគុណភាពទឹកកាន់តែអាក្រក់ឡើងៗ",
+      "tokens": [
+        "ឯកសារ",
+        "ផែនការ",
+        "យុទ្ធសាស្ត្រ",
+        "ប្រែប្រួល",
+        "អាកាសធាតុ",
+        " ",
+        "សម្រាប់",
+        "វិស័យ",
+        "ធនធាន",
+        "ទឹក",
+        "នៃ",
+        "ក្រសួង",
+        "ធនធាន",
+        "ទឹក",
+        " ",
+        "និង",
+        "ឧតុនិយម",
+        " ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "កាលណា",
+        "ល្បឿន",
+        "ទឹក",
+        "ហូរ",
+        "យឺត",
+        " ",
+        "នោះ",
+        "វា",
+        "បង្កឱ្យ",
+        "មាន",
+        "កម្រិត",
+        "បាក់តេរី",
+        " ",
+        "និង",
+        "សមាសធាតុ",
+        "គីមី",
+        "ខ្ពស់",
+        "នៅក្នុង",
+        "ទឹក",
+        " ",
+        "បើ",
+        "ទោះជា",
+        "កករ",
+        "បាន",
+        "រង",
+        "ចុះ",
+        "ទៅ",
+        "បាត",
+        "ដី",
+        "ក៏ដោយ",
+        " ",
+        "ប៉ុន្តែ",
+        "គុណភាព",
+        "ទឹក",
+        "កាន់តែ",
+        "អាក្រក់",
+        "ឡើង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ព្រោះថាសារធាតុពុលកាន់តែ បំប្លែងខ្លួនតូចទៅៗ",
+      "tokens": [
+        "ព្រោះថា",
+        "សារធាតុ",
+        "ពុល",
+        "កាន់តែ",
+        " ",
+        "បំប្លែង",
+        "ខ្លួន",
+        "តូច",
+        "ទៅ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅក្នុងទឹក។",
+      "tokens": [
+        "នៅក្នុង",
+        "ទឹក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត លាន សុភ័ក្រ ឯកទេសថ្លើម ក្រពះ ពោះវៀន និងឫសដូងបាត បញ្ចប់ការសិក្សាពីប្រទេសបារាំង និងបម្រើការងារនៅមន្ទីរពេទ្យកាល់ម៉ែត ពន្យល់ថា ទឹកជាផ្នែកមួយដ៏សំខាន់ក្នុងការទ្រទ្រង់ សុខភាពមនុស្សឱ្យមានភាពល្អប្រសើរ ប៉ុន្តែទឹកក៏ជាប្រភពនៃមេរោគដែរ បើសិនទឹកនោះមិនស្អាត និងគ្មានសុវត្ថិភាព។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "លាន",
+        " ",
+        "សុភ័ក្រ",
+        " ",
+        "ឯកទេស",
+        "ថ្លើម",
+        " ",
+        "ក្រពះ",
+        " ",
+        "ពោះវៀន",
+        " ",
+        "និង",
+        "ឫស",
+        "ដូង",
+        "បាត",
+        " ",
+        "បញ្ចប់",
+        "ការសិក្សា",
+        "ពី",
+        "ប្រទេស",
+        "បារាំង",
+        " ",
+        "និង",
+        "បម្រើ",
+        "ការងារ",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "កាល់ម៉ែត",
+        " ",
+        "ពន្យល់",
+        "ថា",
+        " ",
+        "ទឹក",
+        "ជា",
+        "ផ្នែក",
+        "មួយ",
+        "ដ៏",
+        "សំខាន់",
+        "ក្នុង",
+        "ការទ្រទ្រង់",
+        " ",
+        "សុខភាព",
+        "មនុស្ស",
+        "ឱ្យ",
+        "មាន",
+        "ភាពល្អ",
+        "ប្រសើរ",
+        " ",
+        "ប៉ុន្តែ",
+        "ទឹក",
+        "ក៏",
+        "ជា",
+        "ប្រភព",
+        "នៃ",
+        "មេរោគ",
+        "ដែរ",
+        " ",
+        "បើសិន",
+        "ទឹក",
+        "នោះ",
+        "មិន",
+        "ស្អាត",
+        " ",
+        "និង",
+        "គ្មាន",
+        "សុវត្ថិភាព",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិតពន្យល់ថា នៅពេលទឹកឡើង វានឹងមានសំរាម កម្ទេចកម្ទី បាក់តេរីជាច្រើន ហើយបើទឹកនោះមានលាមកសត្វ និងមនុស្សទៀត វាគឺជាប្រភពនៃប៉ារ៉ាស៊ីត និងមេរោគឆ្លងផ្សេងៗ",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        "ពន្យល់",
+        "ថា",
+        " ",
+        "នៅពេល",
+        "ទឹក",
+        "ឡើង",
+        " ",
+        "វា",
+        "នឹង",
+        "មាន",
+        "សំរាម",
+        " ",
+        "កម្ទេចកម្ទី",
+        " ",
+        "បាក់តេរី",
+        "ជាច្រើន",
+        " ",
+        "ហើយ",
+        "បើ",
+        "ទឹក",
+        "នោះ",
+        "មាន",
+        "លាមក",
+        "សត្វ",
+        " ",
+        "និង",
+        "មនុស្ស",
+        "ទៀត",
+        " ",
+        "វា",
+        "គឺជា",
+        "ប្រភព",
+        "នៃ",
+        "ប៉ារ៉ាស៊ីត",
+        " ",
+        "និង",
+        "មេរោគ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«ទឹកមានមេរោគ មេរោគវាចូលទៅក្នុងខ្លួនយើង ចូលទៅក្នុងឈាមយើង ហើយចូលទៅផ្លូវរំលាយអាហារយើង វាបង្កឱ្យមានជំងឺរាករូស ទី១។",
+      "tokens": [
+        "«",
+        "ទឹក",
+        "មាន",
+        "មេរោគ",
+        " ",
+        "មេរោគ",
+        "វា",
+        "ចូល",
+        "ទៅក្នុង",
+        "ខ្លួន",
+        "យើង",
+        " ",
+        "ចូល",
+        "ទៅក្នុង",
+        "ឈាម",
+        "យើង",
+        " ",
+        "ហើយ",
+        "ចូលទៅ",
+        "ផ្លូវ",
+        "រំលាយ",
+        "អាហារ",
+        "យើង",
+        " ",
+        "វា",
+        "បង្កឱ្យ",
+        "មាន",
+        "ជំងឺ",
+        "រាករូស",
+        " ",
+        "ទី១",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី២ ធម្មតាលាមកមនុស្សយើង និងសំរាម វាមានផ្ទុកទៅដោយមេរោគ និងប៉ារ៉ាស៊ីត និងសត្វល្អិត ហើយសត្វល្អិតហ្នឹងវាបង្កបញ្ហាច្រើនដល់សុខភាព។",
+      "tokens": [
+        "ទី២",
+        " ",
+        "ធម្មតា",
+        "លា",
+        "មក",
+        "មនុស្ស",
+        "យើង",
+        " ",
+        "និង",
+        "សំរាម",
+        " ",
+        "វា",
+        "មាន",
+        "ផ្ទុក",
+        "ទៅ",
+        "ដោយ",
+        "មេរោគ",
+        " ",
+        "និង",
+        "ប៉ារ៉ាស៊ីត",
+        " ",
+        "និង",
+        "សត្វ",
+        "ល្អិត",
+        " ",
+        "ហើយ",
+        "សត្វ",
+        "ល្អិត",
+        "ហ្នឹង",
+        "វា",
+        "បង្ក",
+        "បញ្ហា",
+        "ច្រើន",
+        "ដល់",
+        "សុខភាព",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យើងមានមេរោគក្រពះនៅក្នុង តំបន់អាស៊ីអាគ្នេយ៍ប្រមាណ ៦០% ទៅ ៧០% ជាពិសេសនៅប្រទេសកម្ពុជា ហើយមេរោគក្រពះវាឆ្លងតាមរយៈមិនស្អាតហ្នឹងឯង»។",
+      "tokens": [
+        "យើង",
+        "មាន",
+        "មេរោគ",
+        "ក្រពះ",
+        "នៅក្នុង",
+        " ",
+        "តំបន់",
+        "អាស៊ី",
+        "អាគ្នេយ៍",
+        "ប្រមាណ",
+        " ",
+        "៦០",
+        "%",
+        " ",
+        "ទៅ",
+        " ",
+        "៧០",
+        "%",
+        " ",
+        "ជាពិសេស",
+        "នៅ",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "ហើយ",
+        "មេរោគ",
+        "ក្រពះ",
+        "វា",
+        "ឆ្លង",
+        "តាមរយៈ",
+        "មិន",
+        "ស្អាត",
+        "ហ្នឹង",
+        "ឯង",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ព័ត៌មានស្ដីពីសុខភាពសាធារណៈ ដែលចេញផ្សាយដោយក្រសួងសុខាភិបាល បញ្ជាក់ថា ការទទួលទានទឹកមិនស្អាត គឺអាចបណ្ដាលឱ្យមានជំងឺរាករូស រាកមួរ អាសន្នរោគ ជាដើម។",
+      "tokens": [
+        "ព័ត៌មាន",
+        "ស្ដីពី",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "ដែល",
+        "ចេញផ្សាយ",
+        "ដោយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ការទទួលទាន",
+        "ទឹក",
+        "មិន",
+        "ស្អាត",
+        " ",
+        "គឺ",
+        "អាច",
+        "បណ្ដាលឱ្យ",
+        "មាន",
+        "ជំងឺ",
+        "រាករូស",
+        " ",
+        "រាក",
+        "មួរ",
+        " ",
+        "អាសន្ន",
+        "រោគ",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការណ៍ដែលត្រូវទឹកភ្លៀង ឬសើមសម្លៀកបំពាក់ខ្លួនប្រាណជាប់ជាប្រចាំ អាចបណ្ដាលឱ្យកើតជំងឺសើស្បែកមួយចំនួនដែរ ដូចជា កន្ទាលត្រអាក កមរមាស់ និងជំងឺស្រែង ជាដើម។",
+      "tokens": [
+        "ការណ៍",
+        "ដែល",
+        "ត្រូវ",
+        "ទឹកភ្លៀង",
+        " ",
+        "ឬ",
+        "សើម",
+        "សម្លៀកបំពាក់",
+        "ខ្លួនប្រាណ",
+        "ជាប់",
+        "ជាប្រចាំ",
+        " ",
+        "អាច",
+        "បណ្ដាលឱ្យ",
+        "កើត",
+        "ជំងឺ",
+        "សើស្បែក",
+        "មួយចំនួន",
+        "ដែរ",
+        " ",
+        "ដូចជា",
+        " ",
+        "កន្ទាល",
+        "ត្រអាក",
+        " ",
+        "ក",
+        "មរមាស់",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ស្រែង",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រធានគ្លីនិកសើស្បែកភ្នំពេញ និងជាសាស្ត្រាចារ្យសាកលវិទ្យាល័យវិទ្យាសាស្ត្រសុខាភិបាល លោកវេជ្ជបណ្ឌិត ថៃ គា ពន្យល់ថា ទឹកកខ្វក់ដែលជន់គឺអាចមានផ្ទុកមេរោគបាក់តេរីនិងផ្សិត ជាដើម។",
+      "tokens": [
+        "ប្រធាន",
+        "គ្លីនិក",
+        "សើស្បែក",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "ជា",
+        "សាស្ត្រាចារ្យ",
+        "សាកលវិទ្យាល័យ",
+        "វិទ្យាសាស្ត្រ",
+        "សុខាភិបាល",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ថៃ",
+        " ",
+        "គា",
+        " ",
+        "ពន្យល់",
+        "ថា",
+        " ",
+        "ទឹក",
+        "កខ្វក់",
+        "ដែល",
+        "ជន់",
+        "គឺ",
+        "អាច",
+        "មាន",
+        "ផ្ទុក",
+        "មេរោគ",
+        "បាក់តេរី",
+        "និង",
+        "ផ្សិត",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មេរោគបាក់តេរី ប៉ារ៉ាស៊ីត និងផ្សិតទាំងនោះបង្កឱ្យលោកអ្នកប្រឈមមុខនឹងជំងឺសើស្បែក។",
+      "tokens": [
+        "មេរោគ",
+        "បាក់តេរី",
+        " ",
+        "ប៉ារ៉ាស៊ីត",
+        " ",
+        "និង",
+        "ផ្សិត",
+        "ទាំងនោះ",
+        "បង្កឱ្យ",
+        "លោក",
+        "អ្នកប្រឈមមុខ",
+        "នឹង",
+        "ជំងឺ",
+        "សើស្បែក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទន្ទឹមនឹងនេះ ទឹកជំនន់នារដូវវស្សាក៏អាចជាហេតុផលបណ្ដាលឱ្យ អ្នកនាងប្រឈមមុខជំងឺភ្នែកក្រហម។",
+      "tokens": [
+        "ទន្ទឹមនឹង",
+        "នេះ",
+        " ",
+        "ទឹក",
+        "ជំនន់",
+        "នា",
+        "រដូវ",
+        "វស្សា",
+        "ក៏",
+        "អាច",
+        "ជា",
+        "ហេតុផល",
+        "បណ្ដាលឱ្យ",
+        " ",
+        "អ្នកនាង",
+        "ប្រឈមមុខជំងឺ",
+        "ភ្នែក",
+        "ក្រហម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺភ្នែកក្រហម បណ្ដាលមកពីការយកទឹកមិនស្អាតទៅលុបមុខ និងឆ្លងមេរោគនៃផ្សេងៗ",
+      "tokens": [
+        "ជំងឺ",
+        "ភ្នែក",
+        "ក្រហម",
+        " ",
+        "បណ្ដាល",
+        "មកពី",
+        "ការយក",
+        "ទឹក",
+        "មិន",
+        "ស្អាត",
+        "ទៅ",
+        "លុប",
+        "មុខ",
+        " ",
+        "និង",
+        "ឆ្លង",
+        "មេរោគ",
+        "នៃ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចូលទៅក្នុងភ្នែក។",
+      "tokens": [
+        "ចូល",
+        "ទៅក្នុង",
+        "ភ្នែក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះបើតាមការបញ្ជាក់ពីអនុប្រធានមន្ទីរពេទ្យអង្គឌួង លោក គង់ ពិសិទ្ធ។",
+      "tokens": [
+        "នេះ",
+        "បើ",
+        "តាម",
+        "ការបញ្ជាក់",
+        "ពី",
+        "អនុប្រធាន",
+        "មន្ទីរពេទ្យ",
+        "អង្គ",
+        "ឌួង",
+        " ",
+        "លោក",
+        " ",
+        "គង់",
+        " ",
+        "ពិសិទ្ធ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទន្ទឹមនឹងដែរ ប្រធាននាយកដ្ឋានប្រយុទ្ធនឹង ជំងឺឆ្លងនៃក្រសួងសុខាភិបាល លោកវេជ្ជបណ្ឌិត លី សូវ៉ាន់ អះអាងថា ក្នុងរដូវវស្សា និងមានទឹកជំនន់ អាចជាហេតុផលមួយបណ្ដាលឱ្យ លោកអ្នកនាងប្រឈមមុខនឹងផ្ដាសាយ ផ្ដាសាយធំ។",
+      "tokens": [
+        "ទន្ទឹមនឹង",
+        "ដែរ",
+        " ",
+        "ប្រធាន",
+        "នាយកដ្ឋាន",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        " ",
+        "ជំងឺ",
+        "ឆ្លង",
+        "នៃ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "លី",
+        " ",
+        "សូវ៉ាន់",
+        " ",
+        "អះអាង",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "រដូវ",
+        "វស្សា",
+        " ",
+        "និង",
+        "មាន",
+        "ទឹក",
+        "ជំនន់",
+        " ",
+        "អាច",
+        "ជា",
+        "ហេតុផល",
+        "មួយ",
+        "បណ្ដាលឱ្យ",
+        " ",
+        "លោក",
+        "អ្នកនាង",
+        "ប្រឈមមុខ",
+        "នឹង",
+        "ផ្ដាសាយ",
+        " ",
+        "ផ្ដាសាយ",
+        "ធំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺផ្ដាសាយធម្មតា គឺកើតឡើងដោយសារការអាល្លែកហ្ស៊ីនឹងធាតុអាកាសត្រជាក់ និងផ្លាស់ប្ដូរទីតាំងនៃការស់នៅ។",
+      "tokens": [
+        "ជំងឺ",
+        "ផ្ដាសាយ",
+        "ធម្មតា",
+        " ",
+        "គឺ",
+        "កើតឡើង",
+        "ដោយសារ",
+        "ការ",
+        "អាល្លែកហ្ស៊ី",
+        "នឹង",
+        "ធាតុអាកាស",
+        "ត្រជាក់",
+        " ",
+        "និង",
+        "ផ្លាស់ប្ដូរ",
+        "ទីតាំង",
+        "នៃ",
+        "ការស់",
+        "នៅ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺផ្ដាសាយធម្មតាអាចជាទៅវិញលឿន និងមិនបង្កបញ្ហាអ្វីធ្ងន់នោះទេ។",
+      "tokens": [
+        "ជំងឺ",
+        "ផ្ដាសាយ",
+        "ធម្មតា",
+        "អាច",
+        "ជា",
+        "ទៅ",
+        "វិញ",
+        "លឿន",
+        " ",
+        "និង",
+        "មិន",
+        "បង្ក",
+        "បញ្ហា",
+        "អ្វី",
+        "ធ្ងន់",
+        "នោះ",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រីឯជំងឺផ្ដាសាយធំ គឺមានអាការៈក្តៅខ្លួន ហៀរសំបោរ ឈឺក្បាល និងអស់កម្លាំង។",
+      "tokens": [
+        "រីឯ",
+        "ជំងឺ",
+        "ផ្ដាសាយ",
+        "ធំ",
+        " ",
+        "គឺ",
+        "មាន",
+        "អាការៈ",
+        "ក្តៅ",
+        "ខ្លួន",
+        " ",
+        "ហៀរ",
+        "សំបោរ",
+        " ",
+        "ឈឺ",
+        "ក្បាល",
+        " ",
+        "និង",
+        "អស់",
+        "កម្លាំង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅពេលមានជំងឺផ្ដាសាយធំ អាចទទួលទានថ្នាំពេទ្យបាន ដូចជាថ្នាំប៉ារ៉ាសេធមល(Paracetamol)។",
+      "tokens": [
+        "នៅពេល",
+        "មាន",
+        "ជំងឺ",
+        "ផ្ដាសាយ",
+        "ធំ",
+        " ",
+        "អាច",
+        "ទទួលទាន",
+        "ថ្នាំ",
+        "ពេទ្យ",
+        "បាន",
+        " ",
+        "ដូចជា",
+        "ថ្នាំ",
+        "ប៉ារ៉ាសេធ",
+        "មល",
+        "(Paracetamol)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកអ្នកនាងអាចទទួលទានទឹកក្តៅ ទឹកតែ ទឹកខ្ញី និងហូបអាហារដែលមានសារជាតិ បំប៉នឱ្យច្រើនតាមចិត្តចង់ ដោយមិនចាំបាច់តមអ្វីទេ «លើកទឹកចិត្តឱ្យហូបអាហារឱ្យបានច្រើន ទាំងត្រី ទាំងសាច់ ទាំងផ្អក ដែលយើងចូលចិត្ត និងបន្លែផ្លែឈើឱ្យបានច្រើន ទឹកភេសជ្ជៈ និងទឹកដូង ជាដើម»។",
+      "tokens": [
+        "លោក",
+        "អ្នកនាង",
+        "អាច",
+        "ទទួលទាន",
+        "ទឹក",
+        "ក្តៅ",
+        " ",
+        "ទឹកតែ",
+        " ",
+        "ទឹក",
+        "ខ្ញី",
+        " ",
+        "និង",
+        "ហូប",
+        "អាហារ",
+        "ដែល",
+        "មាន",
+        "សារជាតិ",
+        " ",
+        "បំប៉ន",
+        "ឱ្យ",
+        "ច្រើន",
+        "តាមចិត្ត",
+        "ចង់",
+        " ",
+        "ដោយ",
+        "មិន",
+        "ចាំបាច់",
+        "តម",
+        "អ្វី",
+        "ទេ",
+        " ",
+        "«",
+        "លើកទឹកចិត្ត",
+        "ឱ្យ",
+        "ហូប",
+        "អាហារ",
+        "ឱ្យ",
+        "បាន",
+        "ច្រើន",
+        " ",
+        "ទាំង",
+        "ត្រី",
+        " ",
+        "ទាំង",
+        "សាច់",
+        " ",
+        "ទាំង",
+        "ផ្អក",
+        " ",
+        "ដែល",
+        "យើង",
+        "ចូលចិត្ត",
+        " ",
+        "និង",
+        "បន្លែ",
+        "ផ្លែ",
+        "ឈើ",
+        "ឱ្យ",
+        "បាន",
+        "ច្រើន",
+        " ",
+        "ទឹក",
+        "ភេសជ្ជៈ",
+        " ",
+        "និង",
+        "ទឹក",
+        "ដូង",
+        " ",
+        "ជាដើម",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តើនៅពេលមានជំងឺផ្ដាសាយធំ លោកអ្នកគួរប្រើថ្នាំផ្សះបានដែរឬទេ?",
+      "tokens": [
+        "តើ",
+        "នៅពេល",
+        "មាន",
+        "ជំងឺ",
+        "ផ្ដាសាយ",
+        "ធំ",
+        " ",
+        "លោក",
+        "អ្នក",
+        "គួរ",
+        "ប្រើ",
+        "ថ្នាំ",
+        "ផ្សះ",
+        "បាន",
+        "ដែរ",
+        "ឬ",
+        "ទេ",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សៀវភៅដែលមានចំណងជើងថា «ទីណាគ្មានវេជ្ជបណ្ឌិត» សរសេរដោយ ដេវីឌ វ័រណឺ ត្រង់ទំព័រទី១៩ បញ្ជាក់ថា ថ្នាំអង់ទីប៊ីយ៉ូទីកមានដូចជា ប៉េនីស៊ីលីន តេត្រាស៊ីគ្លីន គឺជាថ្នាំព្យាបាលជំងឺមួយចំនួន ដែលបណ្ដាលមកពីបាក់តេរី។",
+      "tokens": [
+        "សៀវភៅ",
+        "ដែល",
+        "មាន",
+        "ចំណងជើង",
+        "ថា",
+        " ",
+        "«",
+        "ទីណា",
+        "គ្មាន",
+        "វេជ្ជបណ្ឌិត",
+        "»",
+        " ",
+        "សរសេរ",
+        "ដោយ",
+        " ",
+        "ដេវីឌ",
+        " ",
+        "វ័រ",
+        "ណឺ",
+        " ",
+        "ត្រង់",
+        "ទំព័រ",
+        "ទី១៩",
+        " ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយ៉ូ",
+        "ទីក",
+        "មាន",
+        "ដូចជា",
+        " ",
+        "ប៉េនីស៊ីលីន",
+        " ",
+        "តេត្រា",
+        "ស៊ី",
+        "គ្លីន",
+        " ",
+        "គឺជា",
+        "ថ្នាំ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មួយចំនួន",
+        " ",
+        "ដែល",
+        "បណ្ដាល",
+        "មកពី",
+        "បាក់តេរី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ថ្នាំអង់ទីប៊ីយ៉ូទីកមិនអាចប្រើដើម្បីព្យាបាលជំងឺ ដែលបង្កដោយវីរុសបានឡើយជាអាទិ៍ ជំងឺគ្រុនផ្តាសាយ សាឡាទែន កញ្ជ្រឹល និងអុតស្វាយ នោះទេ។",
+      "tokens": [
+        "ថ្នាំ",
+        "អង់ទីប៊ីយ៉ូ",
+        "ទីក",
+        "មិន",
+        "អាច",
+        "ប្រើ",
+        "ដើម្បី",
+        "ព្យាបាល",
+        "ជំងឺ",
+        " ",
+        "ដែល",
+        "បង្ក",
+        "ដោយ",
+        "វីរុស",
+        "បាន",
+        "ឡើយ",
+        "ជា",
+        "អាទិ៍",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ផ្តាសាយ",
+        " ",
+        "សាឡា",
+        "ទែន",
+        " ",
+        "កញ្ជ្រឹល",
+        " ",
+        "និង",
+        "អុត",
+        "ស្វាយ",
+        " ",
+        "នោះ",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ថ្នាំអង់ទីប៊ីយ៉ូទីកមិនអាចជួយព្យាបាលជំងឺផ្ដាសាយទេ ប៉ុន្តែផ្ទុយទៅវិញអាចបណ្ដាលឱ្យមានគ្រោះថ្នាក់ថែមទៀតផង។",
+      "tokens": [
+        "ថ្នាំ",
+        "អង់ទីប៊ីយ៉ូ",
+        "ទីក",
+        "មិន",
+        "អាច",
+        "ជួយ",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ផ្ដាសាយ",
+        "ទេ",
+        " ",
+        "ប៉ុន្តែ",
+        "ផ្ទុយទៅវិញ",
+        "អាច",
+        "បណ្ដាលឱ្យ",
+        "មាន",
+        "គ្រោះថ្នាក់",
+        "ថែម",
+        "ទៀត",
+        "ផង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមធ្យោបាយល្អប្រសើរ ដើម្បីការពារសុខភាពពេលមានទឹកជំនន់ក្នុងរដូវវស្សា លោកអ្នកត្រូវដាំទឹកហូប បើទោះបីទឹកនោះមើលទៅថ្លាស្អាតក៏ដោយ ត្រូវចម្អិនចំណីអាហារ ត្រីសាច់ បន្លែ និងម្ហូបអាហារផ្សេងទៀតឱ្យឆ្អិនបានល្អមុនទទួលទាន «ចំណីអាហារយើងត្រូវតែគ្រប ដើម្បីកុំឱ្យសត្វរុយមកទំ និងឧស្សាហ៍លាងដៃជាមួយនឹងសាប៊ូ»។",
+      "tokens": [
+        "ជា",
+        "មធ្យោបាយ",
+        "ល្អ",
+        "ប្រសើរ",
+        " ",
+        "ដើម្បី",
+        "ការពារ",
+        "សុខភាព",
+        "ពេល",
+        "មាន",
+        "ទឹក",
+        "ជំនន់",
+        "ក្នុង",
+        "រដូវ",
+        "វស្សា",
+        " ",
+        "លោក",
+        "អ្នក",
+        "ត្រូវ",
+        "ដាំ",
+        "ទឹក",
+        "ហូប",
+        " ",
+        "បើ",
+        "ទោះបី",
+        "ទឹក",
+        "នោះ",
+        "មើល",
+        "ទៅ",
+        "ថ្លា",
+        "ស្អាត",
+        "ក៏ដោយ",
+        " ",
+        "ត្រូវ",
+        "ចម្អិន",
+        "ចំណីអាហារ",
+        " ",
+        "ត្រី",
+        "សាច់",
+        " ",
+        "បន្លែ",
+        " ",
+        "និង",
+        "ម្ហូប",
+        "អាហារ",
+        "ផ្សេង",
+        "ទៀត",
+        "ឱ្យ",
+        "ឆ្អិន",
+        "បាន",
+        "ល្អ",
+        "មុន",
+        "ទទួលទាន",
+        " ",
+        "«",
+        "ចំណីអាហារ",
+        "យើង",
+        "ត្រូវតែ",
+        "គ្រប",
+        " ",
+        "ដើម្បី",
+        "កុំ",
+        "ឱ្យ",
+        "សត្វ",
+        "រុយ",
+        "មក",
+        "ទំ",
+        " ",
+        "និង",
+        "ឧស្សាហ៍",
+        "លាង",
+        "ដៃ",
+        "ជាមួយនឹង",
+        "សាប៊ូ",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកអ្នកត្រូវប្រញាប់ទៅ ជួបពិភាក្សាជាមួយនឹងគ្រូពេទ្យ បើសង្ស័យថាក្តៅខ្លួនខ្លាំង ក្អក ឈឺក និងហត់ៗ",
+      "tokens": [
+        "លោក",
+        "អ្នក",
+        "ត្រូវ",
+        "ប្រញាប់",
+        "ទៅ",
+        " ",
+        "ជួប",
+        "ពិភាក្សា",
+        "ជាមួយនឹង",
+        "គ្រូពេទ្យ",
+        " ",
+        "បើ",
+        "សង្ស័យ",
+        "ថា",
+        "ក្តៅ",
+        "ខ្លួន",
+        "ខ្លាំង",
+        " ",
+        "ក្អក",
+        " ",
+        "ឈឺ",
+        "ក",
+        " ",
+        "និង",
+        "ហត់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ខុសធម្មតា។",
+      "tokens": [
+        "ខុស",
+        "ធម្មតា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមកុំបង្អង់ដោយបន់ស្រន់អារុក្ខអារក្ខអ្នកតា ឬព្យាបាលដោយខ្លួនឯងជាដាច់ខាត ព្រោះអាចបង្កឱ្យសភាពជំងឺកាន់តែធ្ងន់ឡើង។",
+      "tokens": [
+        "សូម",
+        "កុំ",
+        "បង្អង់",
+        "ដោយ",
+        "បន់ស្រន់",
+        "អារុក្ខ",
+        "អារក្ខ",
+        "អ្នកតា",
+        " ",
+        "ឬ",
+        "ព្យាបាល",
+        "ដោយ",
+        "ខ្លួន",
+        "ឯង",
+        "ជាដាច់ខាត",
+        " ",
+        "ព្រោះ",
+        "អាច",
+        "បង្កឱ្យ",
+        "សភាព",
+        "ជំងឺ",
+        "កាន់តែ",
+        "ធ្ងន់",
+        "ឡើង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកអ្នកមិនត្រូវទទួលទានថ្នាំ ដែលទិញពីឱសថស្ថានដោយខ្លួនឯង ឬគេផ្សំឱ្យនោះទេ ព្រោះវាពិតជាអាចបង្កគ្រោះថ្នាក់ ចំពោះសរីរាង្គដទៃជាក់ជាមិនខាន៕",
+      "tokens": [
+        "លោក",
+        "អ្នក",
+        "មិន",
+        "ត្រូវ",
+        "ទទួលទាន",
+        "ថ្នាំ",
+        " ",
+        "ដែល",
+        "ទិញ",
+        "ពី",
+        "ឱសថស្ថាន",
+        "ដោយ",
+        "ខ្លួន",
+        "ឯង",
+        " ",
+        "ឬ",
+        "គេ",
+        "ផ្សំ",
+        "ឱ្យ",
+        "នោះ",
+        "ទេ",
+        " ",
+        "ព្រោះ",
+        "វា",
+        "ពិតជា",
+        "អាច",
+        "បង្ក",
+        "គ្រោះថ្នាក់",
+        " ",
+        "ចំពោះ",
+        "សរីរាង្គ",
+        "ដទៃ",
+        "ជាក់",
+        "ជា",
+        "មិន",
+        "ខាន",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយ៖",
+      "tokens": [
+        "ដោយ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក សិរី មុនី",
+      "tokens": [
+        "លោក",
+        " ",
+        "សិរី",
+        " ",
+        "មុនី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

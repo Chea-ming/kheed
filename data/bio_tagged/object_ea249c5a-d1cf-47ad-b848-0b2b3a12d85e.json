@@ -1,0 +1,4696 @@
+{
+  "id": 32350,
+  "annotations": [
+    {
+      "id": 3824,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 270,
+            "end": 294,
+            "text": "ថ្ងៃទី២ ខែធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "389cb35b-3aa8-4b4f-b3c3-cf8a5f5ac25c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 981,
+            "end": 1002,
+            "text": "ព្រះរាជាណាចក្រកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b0397754-a756-46c8-acd1-313dcfc55255",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1476,
+            "end": 1497,
+            "text": "រដ្ឋបាលរាជធានីភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "JE2huviBha",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2494,
+            "end": 2512,
+            "text": "អង្គការសហប្រជាជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7821177f-41c2-4bd4-a43c-d26b63bb1f94",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1444,
+            "end": 1462,
+            "text": "ក្រសួង កិច្ចការ នារី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "713cd2a0-db67-41ca-bed8-1fe2bf99fe65",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3199,
+            "end": 3216,
+            "text": "អង្គការ ទាំងនោះ ដឹង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "d192f84a-5f9b-46ba-90ac-28d275caf9be",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1382,
+            "end": 1397,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0b8e393c-38cd-4ebd-93cc-d8eb947a5b1d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1109,
+            "end": 1123,
+            "text": "អង្គការ UNAIDS",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a5AELtmSdL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3497,
+            "end": 3511,
+            "text": "សហរដ្ឋអាម៉េរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "O9oXVH8HDu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1430,
+            "end": 1443,
+            "text": "ក្រសួងមហាផ្ទៃ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a494fed2-23c0-4fc1-93fd-7b9b0ad6982f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1463,
+            "end": 1475,
+            "text": "ក្រសួង ផែនការ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "476dbbfd-addc-456c-821c-c5306e3cd3be",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 427,
+            "end": 437,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "ce2b443f-84b8-4a08-a40f-c45a4a296984",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 708,
+            "end": 718,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "38f2adb1-f4ce-43cc-ba55-31c75eb6fadf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1320,
+            "end": 1330,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "dd9f3614-55c4-42e3-8aa9-adcbefe3d29a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1704,
+            "end": 1714,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "de0631e1-8c79-4b85-a913-3e2057051487",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1827,
+            "end": 1837,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "ea442443-8363-4c13-8987-70510033ef7d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2166,
+            "end": 2176,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "17d350e5-c51f-48ed-a9d1-dbd2e31cad5f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2518,
+            "end": 2528,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "138eb960-26e9-4333-9ddd-1518c88c0d90",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2950,
+            "end": 2960,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "e2b80227-f7f2-4607-9ae2-fba3d4b8694b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3442,
+            "end": 3452,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "7e21f70c-9b19-479f-be9a-3186348dbf47",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3575,
+            "end": 3585,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "750df4db-5c26-4443-884b-80856dcf3a65",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1263,
+            "end": 1273,
+            "text": "អូស្រ្តាលី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "lUCz1h2f8Q",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3522,
+            "end": 3532,
+            "text": "អូស្រ្តាលី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8vGMSiTLOH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 441,
+            "end": 450,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "784a795c-ca20-46a0-85a1-2bd8c5dfe72e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 721,
+            "end": 730,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f509d96c-2d06-4cc5-9977-7f8ea403f613",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1333,
+            "end": 1342,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fc4cef3d-9a51-4d9d-ae8a-1c2c7f8012cc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1717,
+            "end": 1726,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6b4775b9-3b8f-481d-98a7-e4b536ec8336",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1840,
+            "end": 1849,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "156aa570-e3ad-4701-a7a3-3386031dda17",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1992,
+            "end": 2001,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d46a8fa2-3f8a-4c5d-bd54-7d708e2da59c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2179,
+            "end": 2188,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1597de5f-0c75-47c7-b23a-30dc8e292a79",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2529,
+            "end": 2538,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "45e8079e-77cc-43da-90e7-7134b5f5d734",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2963,
+            "end": 2972,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "93a5a669-6ddc-4bdc-ad0d-fb84c687dc36",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3589,
+            "end": 3598,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "07753981-1c03-4f1e-a631-742e4d5f8f65",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 253,
+            "end": 262,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "5e6244fa-e418-4ad7-9962-3d32948b900d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 541,
+            "end": 550,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "07a3e627-89d7-4427-88da-282940e08f2d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1142,
+            "end": 1150,
+            "text": "ម៉ាឡេស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "41e5ccd1-2f29-4416-a68e-c9ce187e6179",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1244,
+            "end": 1252,
+            "text": "អាម៉េរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "xGRm0nDofk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1130,
+            "end": 1137,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6342d7f1-d245-409d-8c10-9aa1071be6e6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1728,
+            "end": 1735,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "55843f26-f406-4fb4-b8b6-b9103a0c7ffc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1851,
+            "end": 1858,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "52edc7e8-9f3f-4e22-8b5b-0b76a911bc23",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2230,
+            "end": 2237,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "19845e3b-c11d-424a-b466-215e1924e482",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3600,
+            "end": 3607,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e27cf56f-5d7b-474e-aaeb-8530c6d856b4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1253,
+            "end": 1259,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3a51b9e3-c7ff-445f-8607-18881222bc2e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2418,
+            "end": 2424,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0fce6cdd-ae22-483c-916d-8efa82d7d5c7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3512,
+            "end": 3518,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "28ae891f-76f4-46a9-9043-029a4d3808c4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 498,
+            "end": 503,
+            "text": "អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1bd04299-9029-4e01-a662-71a6130c58c0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 809,
+            "end": 814,
+            "text": "អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "14aaf44b-ae50-4db9-9604-614b253a80ca",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 832,
+            "end": 837,
+            "text": "អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bbd9f601-c00e-4578-9412-06f18c0eb3f4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1138,
+            "end": 1141,
+            "text": "ឡាវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5b936121-cddd-4306-b4ea-c460d04b93fc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "b695258e-4d05-4273-ba5c-5999a114a6a5",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1367,
+            "end": 1380,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "PeE7d6XbIJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1398,
+            "end": 1429,
+            "text": "ក្រសួងសេដ្ឋកិច្ច និងហិរញ្ញវត្ថុ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "V9lheLKzcC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1530,
+            "end": 1536,
+            "text": "UNAIDS",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "oO5PEElZs4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1538,
+            "end": 1542,
+            "text": "UNDP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "i0VxsW9L8o",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1544,
+            "end": 1549,
+            "text": "USAID",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "vwfB-DUq3i",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1551,
+            "end": 1557,
+            "text": "PEPFAR",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "yKLm3U_fyF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1559,
+            "end": 1563,
+            "text": "DFAT",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "CdukwpIx-P",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1565,
+            "end": 1569,
+            "text": "CCC,",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1Msv9YBLXj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1570,
+            "end": 1573,
+            "text": "CRS",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "r5VzhsCMYO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1575,
+            "end": 1580,
+            "text": "KHANA",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "qmY4MM0ER5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1582,
+            "end": 1586,
+            "text": "HACC",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9-nPG6u0sv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2381,
+            "end": 2395,
+            "text": "អង្គការ PEPFAR",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Md3er3rZbf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2763,
+            "end": 2776,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "qduU3UI7ym",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 844,
+            "end": 853,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "4gfw2XNH4j",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 854,
+            "end": 859,
+            "text": "២០២៨ ",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "CdaCS7vLaY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 297,
+            "end": 329,
+            "text": "អាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0y9n24GHet",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 33,
+            "end": 65,
+            "text": "អាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "-0Epi5MkLN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 179,
+            "end": 244,
+            "text": "Joint Government-Development Partners on HIV and AIDS in Cambodia",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "AebD15wIo1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 145,
+            "end": 155,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "03b87d9e-2683-4ece-9182-37806cddb0d3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 159,
+            "end": 168,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e07e35a0-39a5-4442-90e2-47ddfc0be553",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 170,
+            "end": 177,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f9c6801c-d868-4e62-afe9-044511bedb0c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "id": "16183c72-45f9-47bc-9239-4b03f7b70f70",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 109,
+            "end": 122,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995962Z"
+        },
+        {
+          "id": "a78f7f4f-5e2f-4d7f-aad4-fe0576362f72",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 454,
+            "end": 467,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995969Z"
+        },
+        {
+          "id": "243b35fb-4a5f-478f-9e81-4985fe9b8e89",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 908,
+            "end": 921,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995974Z"
+        },
+        {
+          "id": "3ee014c1-5144-41f4-b99c-45afe19add87",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1015,
+            "end": 1028,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995980Z"
+        },
+        {
+          "id": "a70f1e5e-cd05-47ed-ac33-044516313eef",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1669,
+            "end": 1682,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995987Z"
+        },
+        {
+          "id": "e3b806ab-37c5-4d80-a557-5f51dfa91c37",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1791,
+            "end": 1804,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995993Z"
+        },
+        {
+          "id": "ab60cbda-0e44-4ae6-973e-87f7120d6b62",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2112,
+            "end": 2125,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.995998Z"
+        },
+        {
+          "id": "2ff0f9c7-52fe-4e52-97ac-eaaa675987da",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3063,
+            "end": 3076,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.996005Z"
+        },
+        {
+          "id": "55af6397-31cd-4915-be9f-74df278e93e1",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3247,
+            "end": 3260,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.996011Z"
+        },
+        {
+          "id": "1cfae43e-7c30-49dd-b558-81b3032cec1d",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3361,
+            "end": 3375,
+            "text": "អង្គការ UNAIDS",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "19c2880a-cd6a-4ec9-a006-ccefc927fbd9",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2580,
+            "end": 2585,
+            "text": "អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.377837Z",
+      "updated_at": "2025-07-10T07:47:12.377840Z",
+      "draft_created_at": null,
+      "lead_time": 119.649,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "fd2cc647-a565-4add-80d3-7674be4eda33",
+      "import_id": 1728,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32350,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "ea249c5a-d1cf-47ad-b848-0b2b3a12d85e",
+    "title": "ទេសរដ្ឋមន្រ្តី អៀង មូលី ធ្វើជាសហប្រធានដឹកនាំកិច្ចប្រជុំរួមរាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍ ឆ្លើយតបនឹងមេរោគអេដស៍ និងជំងឺអេដស៍នៅកម្ពុជាលើកទី៣ ឆ្នាំ២០២៤",
+    "content": "លោកទេសរដ្ឋមន្រ្តី អៀង មូលី ប្រធានអាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ បានអញ្ជើញធ្វើជាសហប្រធានដឹកនាំកិច្ចប្រជុំរួមរាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍ ឆ្លើយតបនឹងមេរោគអេដស៍ និងជំងឺអេដស៍នៅកម្ពុជា (Joint Government-Development Partners on HIV and AIDS in Cambodia) លើកទី៣ ឆ្នាំ២០២៤ នៅព្រឹកថ្ងៃទី២ ខែធ្នូ ឆ្នាំ២០២៤ នៅអាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍។ កិច្ចប្រជុំនេះរៀបចំឡើង ដើម្បីសម្របសម្រួលឱ្យមានកិច្ចសន្ទនានយោបាយ បច្ចេកទេស និងចលនាធនធានឆ្លើយតបនឹងមេរោគអេដស៍ និងជំងឺអេដស៍រវាងរាជរដ្ឋាភិបាល និងដៃគូអភិវឌ្ឍក្នុងទិសដៅបញ្ចប់អេដស៍ ដែលជាការគំរាមកំហែងដល់សុខភាពសាធារណៈ នាឆ្នាំ២០២៥។ កិច្ចប្រជុំនេះជាវេទិកាផ្លាស់ប្តូរយោបល់ លើកឡើងពីបញ្ហាប្រឈម រាយការណ៍ពីវឌ្ឍនភាពជូនដៃគូ ដាក់ទិសដៅ ផ្តល់មតិលើចំណុចខ្វះខាត និងលើកយោបល់កែលម្អ ក្នុងការងារឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍។ ទន្ទឹមនឹងនេះ កិច្ចប្រជុំរៀបចំឡើង ដើម្បីចូលរួមធ្វើឱ្យសម្រេចគោលនយោបាយជាតិបញ្ចប់អេដស៍ និងចីរភាពកម្មវិធីអេដស៍សម្រាប់ឆ្នាំ២០២៣-២០២៨ រួមចំណែកក្នុងយុទ្ធសាស្រ្តបញ្ចកោណ ដំណាក់កាលទី១របស់រាជរដ្ឋាភិបាល ដែលដឹកនាំដោយសម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្រ្តីនៃព្រះរាជាណាចក្រកម្ពុជា។ ក្រុមការងាររាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍដឹកនាំដោយលោកទេសរដ្ឋមន្រ្តី អៀង មូលី និងលោកស្រី Patricia Ongpin នាយិកាអង្គការ UNAIDS ប្រចាំកម្ពុជា ឡាវ ម៉ាឡេស៊ី ជាសហប្រធាន។ អញ្ជើញចូលរួមក្នុងកិច្ចប្រជុំរួមមាន តំណាងស្ថានទូតប្រទេសផ្តល់ជំនួយធំដល់មូលនិធិសកល (អាម៉េរិក បារាំង និងអូស្រ្តាលី) សមាជិក សមាជិកា ក្រុមការងារបច្ចេកទេសឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍ ដែលជាតំណាងក្រសួង ស្ថាប័នរាជរដ្ឋាភិបាល (ក្រសួងសុខាភិបាល ក្រសួងសេដ្ឋកិច្ច និងហិរញ្ញវត្ថុ ក្រសួងមហាផ្ទៃ ក្រសួងកិច្ចការនារី ក្រសួងផែនការ រដ្ឋបាលរាជធានីភ្នំពេញ) ស្ថាប័ន អង្គការជាតិ អន្តរជាតិ (UNAIDS, UNDP, USAID, PEPFAR, DFAT, CCC, CRS, KHANA, HACC) ព្រមទាំងតំណាងប្រជាជនគន្លឹះ។ ទី១- ពិនិត្យ និងផ្តល់ការឯកភាពលើរបៀបវារៈកិច្ចប្រជុំរួមរាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍នៅកម្ពុជា លើកទី៣។ ទី២- ពិនិត្យ និងអនុម័តលើកំណត់ហេតុកិច្ចប្រជុំរួមរាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍ ឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍នៅកម្ពុជាលើកទី២។ ទី៣- បទបង្ហាញស្តីពីវឌ្ឍនភាពនៃក្រុមការងារផែនការយុទ្ធសាស្ត្រជាតិ ដោយលោកបណ្ឌិត ឈឹម ឃិនដារ៉េត អគ្គលេខាធិការអាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍។ ទី៤- ទបង្ហាញអំពីបច្ចុប្បន្នភាពវឌ្ឍនភាពចម្បងៗ ដោយលោកវេជ្ជបណ្ឌិត ទា ផលា អនុប្រធានទទួលបន្ទុកបច្ចេកទេស តំណាងផ្នែករាជរដ្ឋាភិបាល និងតំណាងដៃគូអភិវឌ្ឍ៖ • ការឆ្លើយតបជាតិនឹងមេរោគអេដស៍និងជំងឺអេដស៍ ដោយឯកឧត្តម ទា ផលា • ជំនួយរបស់មូលនិធិសកលនៅកម្ពុជា ដោយវេជ្ជបណ្ឌិត ឈីវ ប៊ុនធី ប្រធានលេខាធិការដ្ឋានគណៈកម្មាធិការសម្របសម្រួលមូលនិធិសកល • វឌ្ឍនភាពឆ្ពោះទៅគោលដៅ៩៥ទី១ និងរក្សាគោលដៅ៩៥ទី២ និងទី៣ ដោយតំណាងអង្គការ PEPFAR • គម្រោងផ្តួចផ្តើមរបស់បារាំង ដោយវេជ្ជបណ្ឌិត MOSNIER Emilie, អ្នកជំនាញបច្ចេកទេសអន្តរជាតិ • ក្រុមរួមអង្គការសហប្រជាជាតិស្តីពីមេរោគអេដស៍/ជំងឺអេដស៍ ដោយលោក អ៊ឹង ប៉ូលីន ទីប្រឹក្សាអង្គការយូអិនអេដស៍។ ទី៥- បទបង្ហាញបច្ចុប្បន្នភាពនៃវឌ្ឍភាពផែនទីនិរន្តរភាព និងជំហាន ដោយឯកឧត្តមវេជ្ជបណ្ឌិត ទា ផលា អនុប្រធានទទួលបន្ទុកបច្ចេកទេស។ ទី៦- បទបង្ហាញគ្រោងផែនការសកម្មភាព ក្រុមការងារបច្ចេកទេសរួមរាជរដ្ឋាភិបាលដៃគូអភិវឌ្ឍ។ ទី៧- មតិសរុប និងបិទអង្គប្រជុំរបស់ លោកទេសរដ្ឋមន្ត្រី និងលោកស្រីនាយិកាសហប្រធាន។ នៅក្នុងដំណើរការនៃកិច្ចប្រជុំ លោកទេសរដ្ឋមន្រ្តីបានគូសបញ្ជាក់ថា ក្នុងការងារឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍ យើងកំពុងស្ថិតក្នុងពេលផ្ទេរដំណាក់កាលពីការអនុវត្តកម្មវិធីរបស់អ្នកផ្តល់ជំនួយ ទៅជាកម្មវិធីរបស់រាជរដ្ឋាភិបាល។ លោកទេសរដ្ឋមន្រ្តីបានស្នើថា ក្នុងរយៈពេលអន្តរកាលនេះ បើម្ចាស់ជំនួយទទួលជួយអង្គការក្រៅរដ្ឋាភិបាល សូមជួយពង្រឹងស្ថាប័ន ដើម្បីឱ្យអង្គការទាំងនោះដឹងពីការងារដែលត្រូវធ្វើ។ បន្ទាប់មករាជរដ្ឋាភិបាល នឹងពិនិត្យលទ្ធភាពដើម្បីត្រៀមខ្លួនទទួលបន្ត។ នៅទីបញ្ចប់ លោកទេសរដ្ឋមន្រ្តីបានថ្លែងអំណរគុណ លោកស្រីនាយិកាអង្គការ UNAIDS ជាសហប្រធានតំណាងក្រសួង ស្ថាប័ន អង្គការជាតិ អន្តរជាតិ តំណាងអ្នកផ្ទុកមេរោគអេដស៍ដែលបានចូលរួម ក្នុងកិច្ចប្រជុំ ហើយជាពិសេសអរគុណសហរដ្ឋអាម៉េរិក បារាំង និងអូស្រ្តាលីដែលជាប្រទេសម្ចាស់ជំនួយធំ ក្នុងការឆ្លើយតបនឹងមេរោគអេដស៍ និងជំងឺអេដស៍នៅកម្ពុជា៕",
+    "datetime": "2024-12-03T21:48:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/367483-2024-12-03-07-48-12.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.018087Z",
+  "updated_at": "2025-07-10T07:47:12.018090Z",
+  "inner_id": 294,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "លោកទេសរដ្ឋមន្រ្តី អៀង មូលី ប្រធានអាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ បានអញ្ជើញធ្វើជាសហប្រធានដឹកនាំកិច្ចប្រជុំរួមរាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍ ឆ្លើយតបនឹងមេរោគអេដស៍ និងជំងឺអេដស៍នៅកម្ពុជា (Joint Government-Development Partners on HIV and AIDS in Cambodia) លើកទី៣ ឆ្នាំ២០២៤ នៅព្រឹកថ្ងៃទី២ ខែធ្នូ ឆ្នាំ២០២៤ នៅអាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍។",
+      "tokens": [
+        "លោក",
+        "ទេសរដ្ឋមន្រ្តី",
+        " ",
+        "អៀង",
+        " ",
+        "មូលី",
+        " ",
+        "ប្រធាន",
+        "អាជ្ញាធរ",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "បាន",
+        "អញ្ជើញ",
+        "ធ្វើជា",
+        "សហ",
+        "ប្រធាន",
+        "ដឹកនាំ",
+        "កិច្ចប្រជុំ",
+        "រួម",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "-",
+        "ដៃគូ",
+        "អភិវឌ្ឍ",
+        " ",
+        "ឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "(Joint",
+        " ",
+        "Government-Development",
+        " ",
+        "Partners",
+        " ",
+        "on",
+        " ",
+        "HIV",
+        " ",
+        "and",
+        " ",
+        "AIDS",
+        " ",
+        "in",
+        " ",
+        "Cambodia)",
+        " ",
+        "លើក",
+        "ទី៣",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "នៅ",
+        "ព្រឹក",
+        "ថ្ងៃទី",
+        "២",
+        " ",
+        "ខែធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "នៅ",
+        "អាជ្ញាធរ",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កិច្ចប្រជុំនេះរៀបចំឡើង ដើម្បីសម្របសម្រួលឱ្យមានកិច្ចសន្ទនានយោបាយ បច្ចេកទេស និងចលនាធនធានឆ្លើយតបនឹងមេរោគអេដស៍ និងជំងឺអេដស៍រវាងរាជរដ្ឋាភិបាល និងដៃគូអភិវឌ្ឍក្នុងទិសដៅបញ្ចប់អេដស៍ ដែលជាការគំរាមកំហែងដល់សុខភាពសាធារណៈ នាឆ្នាំ២០២៥។",
+      "tokens": [
+        "កិច្ចប្រជុំ",
+        "នេះ",
+        "រៀបចំឡើង",
+        " ",
+        "ដើម្បី",
+        "សម្របសម្រួល",
+        "ឱ្យ",
+        "មាន",
+        "កិច្ចសន្ទនា",
+        "នយោបាយ",
+        " ",
+        "បច្ចេកទេស",
+        " ",
+        "និង",
+        "ចលនា",
+        "ធនធាន",
+        "ឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        "រវាង",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "និង",
+        "ដៃគូ",
+        "អភិវឌ្ឍ",
+        "ក្នុង",
+        "ទិសដៅ",
+        "បញ្ចប់",
+        "អេដស៍",
+        " ",
+        "ដែល",
+        "ជា",
+        "ការគំរាមកំហែង",
+        "ដល់",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "នា",
+        "ឆ្នាំ",
+        "២០២៥",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កិច្ចប្រជុំនេះជាវេទិកាផ្លាស់ប្តូរយោបល់ លើកឡើងពីបញ្ហាប្រឈម រាយការណ៍ពីវឌ្ឍនភាពជូនដៃគូ ដាក់ទិសដៅ ផ្តល់មតិលើចំណុចខ្វះខាត និងលើកយោបល់កែលម្អ ក្នុងការងារឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍។",
+      "tokens": [
+        "កិច្ចប្រជុំ",
+        "នេះ",
+        "ជា",
+        "វេទិកា",
+        "ផ្លាស់ប្តូរ",
+        "យោបល់",
+        " ",
+        "លើកឡើង",
+        "ពី",
+        "បញ្ហា",
+        "ប្រឈម",
+        " ",
+        "រាយការណ៍",
+        "ពី",
+        "វឌ្ឍនភាព",
+        "ជូន",
+        "ដៃគូ",
+        " ",
+        "ដាក់",
+        "ទិសដៅ",
+        " ",
+        "ផ្តល់",
+        "មតិ",
+        "លើ",
+        "ចំណុច",
+        "ខ្វះខាត",
+        " ",
+        "និង",
+        "លើក",
+        "យោបល់",
+        "កែលម្អ",
+        " ",
+        "ក្នុង",
+        "ការងារ",
+        "ឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទន្ទឹមនឹងនេះ កិច្ចប្រជុំរៀបចំឡើង ដើម្បីចូលរួមធ្វើឱ្យសម្រេចគោលនយោបាយជាតិបញ្ចប់អេដស៍ និងចីរភាពកម្មវិធីអេដស៍សម្រាប់ឆ្នាំ២០២៣-២០២៨ រួមចំណែកក្នុងយុទ្ធសាស្រ្តបញ្ចកោណ ដំណាក់កាលទី១របស់រាជរដ្ឋាភិបាល ដែលដឹកនាំដោយសម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្រ្តីនៃព្រះរាជាណាចក្រកម្ពុជា។",
+      "tokens": [
+        "ទន្ទឹមនឹង",
+        "នេះ",
+        " ",
+        "កិច្ចប្រជុំ",
+        "រៀបចំឡើង",
+        " ",
+        "ដើម្បី",
+        "ចូលរួម",
+        "ធ្វើឱ្យ",
+        "សម្រេច",
+        "គោល",
+        "នយោបាយ",
+        "ជាតិ",
+        "បញ្ចប់",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ចីរភាព",
+        "កម្មវិធី",
+        "អេដស៍",
+        "សម្រាប់",
+        "ឆ្នាំ",
+        "២០២៣",
+        "-",
+        "២០២៨",
+        " ",
+        "រួមចំណែក",
+        "ក្នុង",
+        "យុទ្ធសាស្រ្ត",
+        "បញ្ចកោណ",
+        " ",
+        "ដំណាក់កាល",
+        "ទី១",
+        "របស់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ដែល",
+        "ដឹកនាំ",
+        "ដោយ",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្រ្តី",
+        "នៃ",
+        "ព្រះរាជាណាចក្រ",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រុមការងាររាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍដឹកនាំដោយលោកទេសរដ្ឋមន្រ្តី អៀង មូលី និងលោកស្រី Patricia Ongpin នាយិកាអង្គការ UNAIDS ប្រចាំកម្ពុជា ឡាវ ម៉ាឡេស៊ី ជាសហប្រធាន។",
+      "tokens": [
+        "ក្រុមការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "-",
+        "ដៃគូ",
+        "អភិវឌ្ឍ",
+        "ដឹកនាំ",
+        "ដោយ",
+        "លោក",
+        "ទេសរដ្ឋមន្រ្តី",
+        " ",
+        "អៀង",
+        " ",
+        "មូលី",
+        " ",
+        "និង",
+        "លោកស្រី",
+        " ",
+        "Patricia",
+        " ",
+        "Ongpin",
+        " ",
+        "នាយិកា",
+        "អង្គការ",
+        " ",
+        "UNAIDS",
+        " ",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "ឡាវ",
+        " ",
+        "ម៉ាឡេស៊ី",
+        " ",
+        "ជា",
+        "សហ",
+        "ប្រធាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អញ្ជើញចូលរួមក្នុងកិច្ចប្រជុំរួមមាន តំណាងស្ថានទូតប្រទេសផ្តល់ជំនួយធំដល់មូលនិធិសកល (អាម៉េរិក បារាំង និងអូស្រ្តាលី) សមាជិក សមាជិកា ក្រុមការងារបច្ចេកទេសឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍ ដែលជាតំណាងក្រសួង ស្ថាប័នរាជរដ្ឋាភិបាល (ក្រសួងសុខាភិបាល ក្រសួងសេដ្ឋកិច្ច និងហិរញ្ញវត្ថុ ក្រសួងមហាផ្ទៃ ក្រសួងកិច្ចការនារី ក្រសួងផែនការ រដ្ឋបាលរាជធានីភ្នំពេញ) ស្ថាប័ន អង្គការជាតិ អន្តរជាតិ (UNAIDS, UNDP, USAID, PEPFAR, DFAT, CCC, CRS, KHANA, HACC) ព្រមទាំងតំណាងប្រជាជនគន្លឹះ។",
+      "tokens": [
+        "អញ្ជើញ",
+        "ចូលរួម",
+        "ក្នុង",
+        "កិច្ចប្រជុំ",
+        "រួម",
+        "មាន",
+        " ",
+        "តំណាង",
+        "ស្ថានទូត",
+        "ប្រទេស",
+        "ផ្តល់",
+        "ជំនួយ",
+        "ធំ",
+        "ដល់",
+        "មូលនិធិ",
+        "សកល",
+        " ",
+        "(",
+        "អាម៉េរិក",
+        " ",
+        "បារាំង",
+        " ",
+        "និង",
+        "អូស្រ្តាលី",
+        ")",
+        " ",
+        "សមាជិក",
+        " ",
+        "សមាជិកា",
+        " ",
+        "ក្រុមការងារ",
+        "បច្ចេកទេស",
+        "ឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ដែល",
+        "ជា",
+        "តំណាង",
+        "ក្រសួង",
+        " ",
+        "ស្ថាប័ន",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "(",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ក្រសួង",
+        "សេដ្ឋកិច្ច",
+        " ",
+        "និង",
+        "ហិរញ្ញវត្ថុ",
+        " ",
+        "ក្រសួង",
+        "មហាផ្ទៃ",
+        " ",
+        "ក្រសួង",
+        "កិច្ចការ",
+        "នារី",
+        " ",
+        "ក្រសួង",
+        "ផែនការ",
+        " ",
+        "រដ្ឋបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        ")",
+        " ",
+        "ស្ថាប័ន",
+        " ",
+        "អង្គការ",
+        "ជាតិ",
+        " ",
+        "អន្តរជាតិ",
+        " ",
+        "(UNAIDS",
+        ",",
+        " ",
+        "UNDP,",
+        " ",
+        "USAID",
+        ",",
+        " ",
+        "PEPFAR,",
+        " ",
+        "DFAT,",
+        " ",
+        "CCC,",
+        " ",
+        "CRS,",
+        " ",
+        "KHANA",
+        ",",
+        " ",
+        "HACC)",
+        " ",
+        "ព្រមទាំង",
+        "តំណាង",
+        "ប្រជាជន",
+        "គន្លឹះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី១- ពិនិត្យ និងផ្តល់ការឯកភាពលើរបៀបវារៈកិច្ចប្រជុំរួមរាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍នៅកម្ពុជា លើកទី៣។",
+      "tokens": [
+        "ទី១",
+        "-",
+        " ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ផ្តល់",
+        "ការឯកភាព",
+        "លើ",
+        "របៀបវារៈ",
+        "កិច្ចប្រជុំ",
+        "រួម",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "-",
+        "ដៃគូ",
+        "អភិវឌ្ឍ",
+        "ឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "លើក",
+        "ទី៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី២- ពិនិត្យ និងអនុម័តលើកំណត់ហេតុកិច្ចប្រជុំរួមរាជរដ្ឋាភិបាល-ដៃគូអភិវឌ្ឍ ឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍នៅកម្ពុជាលើកទី២។",
+      "tokens": [
+        "ទី២",
+        "-",
+        " ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "អនុម័ត",
+        "លើ",
+        "កំណត់ហេតុ",
+        "កិច្ចប្រជុំ",
+        "រួម",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "-",
+        "ដៃគូ",
+        "អភិវឌ្ឍ",
+        " ",
+        "ឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "កម្ពុជា",
+        "លើក",
+        "ទី២",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី៣- បទបង្ហាញស្តីពីវឌ្ឍនភាពនៃក្រុមការងារផែនការយុទ្ធសាស្ត្រជាតិ ដោយលោកបណ្ឌិត ឈឹម ឃិនដារ៉េត អគ្គលេខាធិការអាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍។",
+      "tokens": [
+        "ទី៣",
+        "-",
+        " ",
+        "បទ",
+        "បង្ហាញ",
+        "ស្តីពី",
+        "វឌ្ឍនភាព",
+        "នៃ",
+        "ក្រុមការងារ",
+        "ផែនការ",
+        "យុទ្ធសាស្ត្រ",
+        "ជាតិ",
+        " ",
+        "ដោយ",
+        "លោក",
+        "បណ្ឌិត",
+        " ",
+        "ឈឹម",
+        " ",
+        "ឃិន",
+        "ដារ៉េត",
+        " ",
+        "អគ្គ",
+        "លេខាធិការ",
+        "អាជ្ញាធរ",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី៤- ទបង្ហាញអំពីបច្ចុប្បន្នភាពវឌ្ឍនភាពចម្បងៗ",
+      "tokens": [
+        "ទី៤",
+        "-",
+        " ",
+        "ទបង្ហាញ",
+        "អំពី",
+        "បច្ចុប្បន្នភាព",
+        "វឌ្ឍនភាព",
+        "ចម្បង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយលោកវេជ្ជបណ្ឌិត ទា ផលា អនុប្រធានទទួលបន្ទុកបច្ចេកទេស តំណាងផ្នែករាជរដ្ឋាភិបាល និងតំណាងដៃគូអភិវឌ្ឍ៖",
+      "tokens": [
+        "ដោយ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ទា",
+        " ",
+        "ផលា",
+        " ",
+        "អនុប្រធាន",
+        "ទទួលបន្ទុក",
+        "បច្ចេកទេស",
+        " ",
+        "តំណាង",
+        "ផ្នែក",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "និង",
+        "តំណាង",
+        "ដៃគូ",
+        "អភិវឌ្ឍ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "• ការឆ្លើយតបជាតិនឹងមេរោគអេដស៍និងជំងឺអេដស៍ ដោយឯកឧត្តម ទា ផលា • ជំនួយរបស់មូលនិធិសកលនៅកម្ពុជា ដោយវេជ្ជបណ្ឌិត ឈីវ ប៊ុនធី ប្រធានលេខាធិការដ្ឋានគណៈកម្មាធិការសម្របសម្រួលមូលនិធិសកល • វឌ្ឍនភាពឆ្ពោះទៅគោលដៅ៩៥ទី១ និងរក្សាគោលដៅ៩៥ទី២ និងទី៣ ដោយតំណាងអង្គការ PEPFAR • គម្រោងផ្តួចផ្តើមរបស់បារាំង ដោយវេជ្ជបណ្ឌិត MOSNIER Emilie, អ្នកជំនាញបច្ចេកទេសអន្តរជាតិ • ក្រុមរួមអង្គការសហប្រជាជាតិស្តីពីមេរោគអេដស៍/ជំងឺអេដស៍ ដោយលោក អ៊ឹង ប៉ូលីន ទីប្រឹក្សាអង្គការយូអិនអេដស៍។",
+      "tokens": [
+        "•",
+        " ",
+        "ការឆ្លើយតប",
+        "ជាតិ",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ដោយ",
+        "ឯកឧត្តម",
+        " ",
+        "ទា",
+        " ",
+        "ផលា",
+        " ",
+        "•",
+        " ",
+        "ជំនួយ",
+        "របស់",
+        "មូលនិធិ",
+        "សកល",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "ដោយ",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ឈីវ",
+        " ",
+        "ប៊ុន",
+        "ធី",
+        " ",
+        "ប្រធាន",
+        "លេខាធិការដ្ឋាន",
+        "គណៈកម្មាធិការ",
+        "សម្របសម្រួល",
+        "មូលនិធិ",
+        "សកល",
+        " ",
+        "•",
+        " ",
+        "វឌ្ឍនភាព",
+        "ឆ្ពោះទៅ",
+        "គោលដៅ",
+        "៩៥ទី១",
+        " ",
+        "និង",
+        "រក្សា",
+        "គោលដៅ",
+        "៩៥ទី២",
+        " ",
+        "និង",
+        "ទី៣",
+        " ",
+        "ដោយ",
+        "តំណាង",
+        "អង្គការ",
+        " ",
+        "PEPFAR",
+        " ",
+        "•",
+        " ",
+        "គម្រោង",
+        "ផ្តួចផ្តើម",
+        "របស់",
+        "បារាំង",
+        " ",
+        "ដោយ",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "MOSNIER",
+        " ",
+        "Emilie",
+        ",",
+        " ",
+        "អ្នកជំនាញ",
+        "បច្ចេកទេស",
+        "អន្តរជាតិ",
+        " ",
+        "•",
+        " ",
+        "ក្រុម",
+        "រួម",
+        "អង្គការ",
+        "សហ",
+        "ប្រជាជាតិ",
+        "ស្តីពី",
+        "មេរោគ",
+        "អេដស៍",
+        "/",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ដោយ",
+        "លោក",
+        " ",
+        "អ៊ឹង",
+        " ",
+        "ប៉ូលីន",
+        " ",
+        "ទីប្រឹក្សា",
+        "អង្គការ",
+        "យូ",
+        "អិន",
+        "អេដស៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី៥- បទបង្ហាញបច្ចុប្បន្នភាពនៃវឌ្ឍភាពផែនទីនិរន្តរភាព និងជំហាន ដោយឯកឧត្តមវេជ្ជបណ្ឌិត ទា ផលា អនុប្រធានទទួលបន្ទុកបច្ចេកទេស។",
+      "tokens": [
+        "ទី៥",
+        "-",
+        " ",
+        "បទបង្ហាញ",
+        "បច្ចុប្បន្នភាព",
+        "នៃ",
+        "វឌ្ឍ",
+        "ភាព",
+        "ផែនទី",
+        "និរន្តរភាព",
+        " ",
+        "និង",
+        "ជំហាន",
+        " ",
+        "ដោយ",
+        "ឯកឧត្តម",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ទា",
+        " ",
+        "ផលា",
+        " ",
+        "អនុប្រធាន",
+        "ទទួលបន្ទុក",
+        "បច្ចេកទេស",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី៦- បទបង្ហាញគ្រោងផែនការសកម្មភាព ក្រុមការងារបច្ចេកទេសរួមរាជរដ្ឋាភិបាលដៃគូអភិវឌ្ឍ។",
+      "tokens": [
+        "ទី៦",
+        "-",
+        " ",
+        "បទ",
+        "បង្ហាញ",
+        "គ្រោង",
+        "ផែនការ",
+        "សកម្មភាព",
+        " ",
+        "ក្រុមការងារ",
+        "បច្ចេកទេស",
+        "រួម",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "ដៃគូ",
+        "អភិវឌ្ឍ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី៧- មតិសរុប និងបិទអង្គប្រជុំរបស់ លោកទេសរដ្ឋមន្ត្រី និងលោកស្រីនាយិកាសហប្រធាន។",
+      "tokens": [
+        "ទី៧",
+        "-",
+        " ",
+        "មតិ",
+        "សរុប",
+        " ",
+        "និង",
+        "បិទ",
+        "អង្គប្រជុំ",
+        "របស់",
+        " ",
+        "លោក",
+        "ទេសរដ្ឋមន្ត្រី",
+        " ",
+        "និង",
+        "លោកស្រី",
+        "នាយិកា",
+        "សហ",
+        "ប្រធាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅក្នុងដំណើរការនៃកិច្ចប្រជុំ លោកទេសរដ្ឋមន្រ្តីបានគូសបញ្ជាក់ថា ក្នុងការងារឆ្លើយតបនឹងមេរោគអេដស៍និងជំងឺអេដស៍ យើងកំពុងស្ថិតក្នុងពេលផ្ទេរដំណាក់កាលពីការអនុវត្តកម្មវិធីរបស់អ្នកផ្តល់ជំនួយ ទៅជាកម្មវិធីរបស់រាជរដ្ឋាភិបាល។",
+      "tokens": [
+        "នៅក្នុង",
+        "ដំណើរការ",
+        "នៃ",
+        "កិច្ចប្រជុំ",
+        " ",
+        "លោក",
+        "ទេសរដ្ឋមន្រ្តី",
+        "បាន",
+        "គូសបញ្ជាក់",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "ការងារ",
+        "ឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "យើង",
+        "កំពុង",
+        "ស្ថិត",
+        "ក្នុង",
+        "ពេល",
+        "ផ្ទេរ",
+        "ដំណាក់កាលពី",
+        "ការអនុវត្ត",
+        "កម្មវិធី",
+        "របស់",
+        "អ្នក",
+        "ផ្តល់",
+        "ជំនួយ",
+        " ",
+        "ទៅជា",
+        "កម្មវិធី",
+        "របស់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកទេសរដ្ឋមន្រ្តីបានស្នើថា ក្នុងរយៈពេលអន្តរកាលនេះ បើម្ចាស់ជំនួយទទួលជួយអង្គការក្រៅរដ្ឋាភិបាល សូមជួយពង្រឹងស្ថាប័ន ដើម្បីឱ្យអង្គការទាំងនោះដឹងពីការងារដែលត្រូវធ្វើ។",
+      "tokens": [
+        "លោក",
+        "ទេសរដ្ឋមន្រ្តី",
+        "បាន",
+        "ស្នើ",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "រយៈពេល",
+        "អន្តរកាល",
+        "នេះ",
+        " ",
+        "បើ",
+        "ម្ចាស់",
+        "ជំនួយ",
+        "ទទួល",
+        "ជួយ",
+        "អង្គការ",
+        "ក្រៅ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "សូម",
+        "ជួយ",
+        "ពង្រឹង",
+        "ស្ថាប័ន",
+        " ",
+        "ដើម្បីឱ្យ",
+        "អង្គការ",
+        "ទាំងនោះ",
+        "ដឹង",
+        "ពី",
+        "ការងារ",
+        "ដែល",
+        "ត្រូវ",
+        "ធ្វើ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បន្ទាប់មករាជរដ្ឋាភិបាល នឹងពិនិត្យលទ្ធភាពដើម្បីត្រៀមខ្លួនទទួលបន្ត។",
+      "tokens": [
+        "បន្ទាប់មក",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "នឹង",
+        "ពិនិត្យ",
+        "លទ្ធភាព",
+        "ដើម្បី",
+        "ត្រៀមខ្លួន",
+        "ទទួល",
+        "បន្ត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅទីបញ្ចប់ លោកទេសរដ្ឋមន្រ្តីបានថ្លែងអំណរគុណ លោកស្រីនាយិកាអង្គការ UNAIDS ជាសហប្រធានតំណាងក្រសួង ស្ថាប័ន អង្គការជាតិ អន្តរជាតិ តំណាងអ្នកផ្ទុកមេរោគអេដស៍ដែលបានចូលរួម ក្នុងកិច្ចប្រជុំ ហើយជាពិសេសអរគុណសហរដ្ឋអាម៉េរិក បារាំង និងអូស្រ្តាលីដែលជាប្រទេសម្ចាស់ជំនួយធំ ក្នុងការឆ្លើយតបនឹងមេរោគអេដស៍ និងជំងឺអេដស៍នៅកម្ពុជា៕",
+      "tokens": [
+        "នៅ",
+        "ទីបញ្ចប់",
+        " ",
+        "លោក",
+        "ទេសរដ្ឋមន្រ្តី",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        " ",
+        "លោកស្រី",
+        "នាយិកា",
+        "អង្គការ",
+        " ",
+        "UNAIDS",
+        " ",
+        "ជា",
+        "សហ",
+        "ប្រធាន",
+        "តំណាង",
+        "ក្រសួង",
+        " ",
+        "ស្ថាប័ន",
+        " ",
+        "អង្គការ",
+        "ជាតិ",
+        " ",
+        "អន្តរជាតិ",
+        " ",
+        "តំណាង",
+        "អ្នក",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        "ដែល",
+        "បាន",
+        "ចូលរួម",
+        " ",
+        "ក្នុង",
+        "កិច្ចប្រជុំ",
+        " ",
+        "ហើយ",
+        "ជាពិសេស",
+        "អរគុណ",
+        "សហរដ្ឋ",
+        "អាម៉េរិក",
+        " ",
+        "បារាំង",
+        " ",
+        "និង",
+        "អូស្រ្តាលី",
+        "ដែល",
+        "ជា",
+        "ប្រទេស",
+        "ម្ចាស់",
+        "ជំនួយ",
+        "ធំ",
+        " ",
+        "ក្នុង",
+        "ការឆ្លើយតប",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "កម្ពុជា",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

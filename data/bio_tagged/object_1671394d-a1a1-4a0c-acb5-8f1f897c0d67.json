@@ -1,0 +1,3501 @@
+{
+  "id": 32163,
+  "annotations": [
+    {
+      "id": 3637,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 1236,
+            "end": 1261,
+            "text": "ថ្ងៃទី១១ ខែមករា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "abbc211d-44af-4107-9814-46cc4186d02f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1764,
+            "end": 1793,
+            "text": "មន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6940d693-c5fb-41eb-a8af-c63719ba2b1f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 9,
+            "end": 30,
+            "text": "អាជ្ញាធរ ខណ្ឌ ច្បារអំពៅ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "134ec2fa-09ee-4d92-94fb-f375c51d696d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1986,
+            "end": 2009,
+            "text": "ភូមិសង្កាត់គីឡូម៉ែតលេខ៦",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d01dc9b3-1ab0-4365-9f39-fa9cd52c5737",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 185,
+            "end": 204,
+            "text": "សង្កាត់ ច្បារអំពៅ ទី១",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9f28aae8-8ce9-4ed9-8ec2-11fc974e6e40",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 320,
+            "end": 339,
+            "text": "សង្កាត់ ច្បារអំពៅ ទី១",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6876d8ff-1123-4915-896a-9117b73b48c0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 343,
+            "end": 362,
+            "text": "សង្កាត់ ច្បារអំពៅ ទី២",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "eab06f46-1882-4bb4-bae2-186bffe180d3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2159,
+            "end": 2177,
+            "text": "ភូមិ នៅក្នុង សង្កាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7a6ec604-39cf-41bf-8c5d-554d10cb70bc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 241,
+            "end": 261,
+            "text": "សង្កាត់ច្បារអំពៅទី ២",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "39bbd763-969a-4dd9-94f4-27cf68bc23b0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 652,
+            "end": 670,
+            "text": "សង្កាត់ ទន្លេបាសាក់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b9d4ec93-582d-465b-96af-39a41ab24082",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1685,
+            "end": 1703,
+            "text": "សង្កាត់ ចាក់អង្រែលើ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5f1b4863-f98d-4a71-9a05-1d4062081bab",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2254,
+            "end": 2272,
+            "text": "សង្កាត់ ទួល សង្កែទី១",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a3cd5ae6-d094-4c4e-9212-1b83f83eca23",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1832,
+            "end": 1863,
+            "text": "ថ្ងៃទី២ និងទី៣ ខែមករា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "cfd4900f-b851-4205-a421-12942f5fff4d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 628,
+            "end": 643,
+            "text": "សង្កាត់ ផ្សារ ដើម",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8482ca63-f7ca-473d-885c-71b1a08c8132",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 826,
+            "end": 846,
+            "text": "សង្កាត់ផ្សារដើមថ្កូវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "792ad9d4-7f9f-4aff-8e6c-5b6a93be1c71",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 868,
+            "end": 888,
+            "text": "សង្កាត់ផ្សារដើមថ្កូវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4fa4aa2c-5f39-4c07-8a9f-1fac2c427c17",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2038,
+            "end": 2053,
+            "text": "សង្កាត់ ឫស្សីកែវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0df7053f-a439-4ea8-8340-61b983739dd0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 228,
+            "end": 240,
+            "text": "ភូមិ ដើម ចាន់១",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9c3b5175-f0bf-494b-b10b-add121f518c7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 213,
+            "end": 224,
+            "text": "ភូមិ ដើម ចាន់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fd1553ad-d0f9-4089-80aa-5f29c7ce555b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 809,
+            "end": 820,
+            "text": "ភូមិ ២",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "dd4b54ee-48cf-4062-b60a-d019416c39f7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1670,
+            "end": 1684,
+            "text": "ភូមិព្រែកតានូ១",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "26240a7d-f433-4feb-a599-2bc467199541",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 175,
+            "end": 184,
+            "text": "ភូមិ ព្រែក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fb46576e-f377-403f-8cac-afe6d1471ff2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 444,
+            "end": 458,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5d5a3883-11c7-453c-88ef-348ea3da59b5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1715,
+            "end": 1729,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "759357d2-f8f1-4f6f-bf1d-4a5eb03a8163",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2139,
+            "end": 2155,
+            "text": "បុរីអង្គរភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f01bf27e-aad2-45bd-a39c-4e392e3ad342",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 856,
+            "end": 862,
+            "text": "ភូមិ ១៦",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b252a4a0-9088-465b-97bb-88470dbf982c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 729,
+            "end": 735,
+            "text": "១៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "8a99cc28-7f6d-4422-ac2f-f902e44b1260",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 850,
+            "end": 855,
+            "text": "ភូមិ ៩",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "df1e17e5-a36a-401a-9d50-383920853576",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 752,
+            "end": 757,
+            "text": "២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "1aabb775-a2cd-4d50-b001-90be380df03b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "2608edb3-5b0a-4650-8c32-03a105be9a71",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 36,
+            "end": 47,
+            "text": "ថ្ងៃ ១១មករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "fHgob_IKtR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 73,
+            "end": 86,
+            "text": "ខណ្ឌច្បារអំពៅ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "-cGKdCd3KR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 516,
+            "end": 527,
+            "text": "ខណ្ឌចំការមន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "o6MB0NqlFT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 551,
+            "end": 562,
+            "text": "ខណ្ឌចំការមន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "GzNZIjEuOW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 768,
+            "end": 781,
+            "text": "ថ្ងៃទី១០ មករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "Kl1MRfS9FC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 917,
+            "end": 935,
+            "text": "រដ្ឋបាលខណ្ឌចំការមន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "RshJlKM3Ou",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 995,
+            "end": 1006,
+            "text": "ខណ្ឌចំការមន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "btPy_bGkXa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1078,
+            "end": 1089,
+            "text": "ខណ្ឌចំការមន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "NjN25w0Bi5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1108,
+            "end": 1126,
+            "text": "រដ្ឋបាលខណ្ឌចំការមន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "H4EgPzRc-p",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1211,
+            "end": 1222,
+            "text": "ខណ្ឌចំការមន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "CqNJv388Gt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1262,
+            "end": 1284,
+            "text": "រដ្ឋបាលខណ្ឌពោធិ៍សែនជ័យ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "OnFNp5z8pE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1324,
+            "end": 1339,
+            "text": "ខណ្ឌពោធិ៍សែនជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "X9cz0o5IcH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1419,
+            "end": 1434,
+            "text": "សង្កាត់កាកាបទី១",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "CraNhV_gOi",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1435,
+            "end": 1450,
+            "text": "ខណ្ឌពោធិ៍សែនជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "VyiilhDTv2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1470,
+            "end": 1482,
+            "text": "ថ្ងៃទី១១មករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "rJZjdisPnI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1502,
+            "end": 1512,
+            "text": "ខណ្ឌមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "hnujBWhQgj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1546,
+            "end": 1556,
+            "text": "ខណ្ឌមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "aHSEmT-WVl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1578,
+            "end": 1596,
+            "text": "សង្កាត់ចាក់អង្រែលើ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Cx1mvQR6vh",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1653,
+            "end": 1666,
+            "text": "ភូមិព្រែកតានូ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "-9JCZd_xIc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1704,
+            "end": 1714,
+            "text": "ខណ្ឌមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ayFMeCFjgN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1811,
+            "end": 1817,
+            "text": "ខែមករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "l5ckphdpYI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1881,
+            "end": 1905,
+            "text": "ការិយាល័យសុខាភិបាលមេគង្គ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2EoGbJm6LF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1906,
+            "end": 1929,
+            "text": "មណ្ឌលសុខភាពគីឡូម៉ែតលេខ៦",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "WEYQkdGr-P",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2010,
+            "end": 2022,
+            "text": "ខណ្ឌឫស្សីកែវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ja48MG0dfs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2054,
+            "end": 2066,
+            "text": "ខណ្ឌឫស្សីកែវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "A3QxxoNJVk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2177,
+            "end": 2188,
+            "text": "ទួលសង្កែទី២",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "AdCvkoFPEg",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2192,
+            "end": 2204,
+            "text": "ថ្ងៃទី៦ មករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "rvwjizdmOk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2273,
+            "end": 2285,
+            "text": "ខណ្ឌឫស្សីកែវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "pbpsktHpV-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2296,
+            "end": 2307,
+            "text": "ថ្ងៃទី៨មករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "9b498kMnNd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2365,
+            "end": 2375,
+            "text": "ផ្សារAEON2",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "u56DSFK8qC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2332,
+            "end": 2350,
+            "text": "បូរីពិភពថ្មីសែនសុខ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "hUAUrmx6DY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2215,
+            "end": 2231,
+            "text": "ថ្នាំសម្លាប់មូស ",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "aDYVZZ-6jd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2093,
+            "end": 2108,
+            "text": "ថ្នាំសម្លាប់មូស",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "ryEFpXorq_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1607,
+            "end": 1622,
+            "text": "ថ្នាំសម្លាប់មូស",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "ym_vFktqj9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 945,
+            "end": 960,
+            "text": "ថ្នាំសម្លាប់មូស",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "sAyZqX0kCL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2315,
+            "end": 2323,
+            "text": "ថ្នាំមូស",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "eaW4LfU18-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 610,
+            "end": 618,
+            "text": "ថ្នាំមូស",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "K-CEuz6xlk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 584,
+            "end": 602,
+            "text": "រដ្ឋបាលខណ្ឌចំការមន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "CEjkkk-WVO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 126,
+            "end": 145,
+            "text": "ថ្នាំសម្លាប់សត្វមូស",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "Edp-mFv83g",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.293508Z",
+      "updated_at": "2025-07-10T07:59:04.821089Z",
+      "draft_created_at": null,
+      "lead_time": 334.072,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "dbb3dba1-e504-457f-9a60-ee74cd8ac970",
+      "import_id": 1559,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32163,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "1671394d-a1a1-4a0c-acb5-8f1f897c0d67",
+    "title": "អាជ្ញាធរខណ្ឌទាំង១៤ និងមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ ចាប់ផ្តេីមចុះបាញ់ថ្នាំសម្លាប់មូស បង្កាជំងឺគ្រុនឈាម ជូនពលរដ្ឋនៅក្នុងមូលដ្ឋាន",
+    "content": "ជាក់ស្ដែងអាជ្ញាធរខណ្ឌច្បារអំពៅ កាលពីថ្ងៃ ១១មករានេះ លោក ចេង មុនីរ៉ា អភិបាលខណ្ឌច្បារអំពៅ បានណែនាំឱ្យកម្លាំងសណ្ដាប់ធ្នាប់ ចុះបាញ់ថ្នាំសម្លាប់សត្វមូស តាមបណ្ដោយផ្លូវមាត់ទន្លេ ក្នុងភូមិព្រែក សង្កាត់ច្បារអំពៅទី១ និងក្នុងភូមិដើមចាន់ និងភូមិដើមចាន់១ សង្កាត់ច្បារអំពៅទី ២ ។ ក្នុងឱកាសនោះលោក ចេង មុនីរ៉ា បានលេីកឡេីងថា ប្រជាពលរដ្ឋ នៅសង្កាត់ច្បារអំពៅទី១ និងសង្កាត់ច្បារអំពៅទី២ បានសម្តែងការរីករាយជាខ្លាំង នឹងថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅ ចំពោះលោក ឃួង ស្រេង អភិបាលរាជធានីភ្នំពេញ ដែលបានយកចិត្តទុកដាក់គិតគូពីសុខទុក្ខពួកគាត់។ ចំណែកឯរដ្ឋបាលខណ្ឌចំការមនវិញ លោក កៀង ល័ក្ស អភិបាលខណ្ឌចំការមន បានចាត់ឱ្យក្រុមការងាររដ្ឋបាលខណ្ឌចំការមន ចុះបាញ់ថ្នាំមូសនៅមូលដ្ឋានសង្កាត់ផ្សារដើមថ្កូវ និងសង្កាត់ទន្លេបាសាក់។ ការបាញ់នេះ ដោយមានការចូលរួមពីកម្លាំងខណ្ឌ សង្កាត់-ភូមិសរុប ១៥នាក់ និងអ្នកបាញ់ថ្នាំ២នាក់ កាលពីល្ងាចថ្ងៃទី១០ មករា បានចាប់ផ្តេីមបាញ់នៅតាមបណ្តាភូមិ១ ភូមិ២ ក្នុងសង្កាត់ផ្សារដើមថ្កូវ និងភូមិ៩ ភូមិ១៦ ក្នុងសង្កាត់ផ្សារដើមថ្កូវ។ ក្រោយពីកម្លាំងបាញ់ថ្នាំរបស់រដ្ឋបាលខណ្ឌចំការមន ចុះទៅបាញ់ថ្នាំសម្លាប់មូសរួចរាល់ ប្រជាពលរដ្ឋ នៅក្នុងមូលដ្ឋានខណ្ឌចំការមន ក៏បានថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅចំពោះលោក ឃួង ស្រេង និងលោកកៀង ល័ក្ស អភិបាលខណ្ឌចំការមន និងក្រុមការងាររបស់រដ្ឋបាលខណ្ឌចំការមន ដែលតែងតែគិតគូរពីសុខភាពសាធារណៈរបស់បងប្អូនអាជីវករ ប្រជាពលរដ្ឋ ដែលស្ថិតនៅក្នុងមូលដ្ឋាន​ខណ្ឌចំការមន។ ដោយឡែកនៅរសៀលថ្ងៃទី១១ ខែមករា ឆ្នាំ២០២៥ រដ្ឋបាលខណ្ឌពោធិ៍សែនជ័យ ដឹកនាំដោយលោក សក់ ច័ន្ទកញ្ញារិទ្ធ អភិបាលខណ្ឌពោធិ៍សែនជ័យ បានឱ្យកម្លាំងចុះបាញ់ថ្នាំសម្លាប់មូល តាមបណ្តោយផ្លូវរថភ្លើង បានចំនួន៣ភូមិ ស្ថិតនៅសង្កាត់កាកាបទី១ ខណ្ឌពោធិ៍សែនជ័យ។ ជាមួយគ្នានេះ នៅយប់ថ្ងៃទី១១មករា លោក សេង គន្ធ អភិបាលខណ្ឌមានជ័យ បានដឹកនាំកម្លាំងគណៈបញ្ជាការឯកាភាពខណ្ឌមានជ័យ សហការជាមួយកម្លាំងរបស់សង្កាត់ចាក់អង្រែលើ បានចុះបាញ់ថ្នាំសម្លាប់មូស ជូនដល់បងប្អូនប្រជាពលរដ្ឋ ក្នុងភូមិព្រែកតានូ និងភូមិព្រែកតានូ១ សង្កាត់ចាក់អង្រែលើ ខណ្ឌមានជ័យ រាជធានីភ្នំពេញ ។ លោកវិជ្ជបណ្ឌិត ងី មាន ហេង ប្រធានមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ បានឱ្យដឹងថា នៅដើមខែមករានេះ ចាប់ពីល្ងាចថ្ងៃទី២ និងទី៣ ខែមករា ឆ្នាំ២០២៥ ដោយមានការចូលរួមពីការិយាល័យសុខាភិបាលមេគង្គ មណ្ឌលសុខភាពគីឡូម៉ែតលេខ៦ បានសហកាណ៍ជាមួយសង្កាត់ ភូមិចុះបាញ់ថ្នាំសម្លាប់ តាមប្រឡាយ ភូមិសង្កាត់គីឡូម៉ែតលេខ៦ ខណ្ឌឫស្សីកែវ និងតាមប្រឡាយ នៅសង្កាត់ឫស្សីកែវ ខណ្ឌឫស្សីកែវ ។ ជាបន្តបន្ទាប់ បានចុះបាញ់ថ្នាំសម្លាប់មូស ពីប្រឡាយជិតកាំកូ រហូតដល់ប្រឡាយបុរីអង្គរភ្នំពេញ និងភូមិនៅក្នុងសង្កាត់ទួលសង្កែទី២ និងថ្ងៃទី៦ មករា បានចុះបាញ់ថ្នាំសម្លាប់មូស តាមប្រឡាយ និងភូមិ ក្នុងសង្កាត់ទួលសង្កែទី១ ខណ្ឌឫស្សីកែវ។​ ចុងក្រោយថ្ងៃទី៨មករា បានបាញ់ថ្នាំមូស នៅប្រឡាយបូរីពិភពថ្មីសែនសុខ និងប្រឡាយក្រោយផ្សារAEON2 ៕",
+    "datetime": "2025-01-12T17:54:00+07:00",
+    "domain": "dap-news.com",
+    "url": "https://dap-news.com/national/2025/01/12/479831/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.923040Z",
+  "updated_at": "2025-07-10T07:59:04.821089Z",
+  "inner_id": 107,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ជាក់ស្ដែងអាជ្ញាធរខណ្ឌច្បារអំពៅ កាលពីថ្ងៃ ១១មករានេះ លោក ចេង មុនីរ៉ា អភិបាលខណ្ឌច្បារអំពៅ បានណែនាំឱ្យកម្លាំងសណ្ដាប់ធ្នាប់ ចុះបាញ់ថ្នាំសម្លាប់សត្វមូស តាមបណ្ដោយផ្លូវមាត់ទន្លេ ក្នុងភូមិព្រែក សង្កាត់ច្បារអំពៅទី១ និងក្នុងភូមិដើមចាន់ និងភូមិដើមចាន់១ សង្កាត់ច្បារអំពៅទី ២ ។",
+      "tokens": [
+        "ជាក់ស្ដែង",
+        "អាជ្ញាធរ",
+        "ខណ្ឌ",
+        "ច្បារអំពៅ",
+        " ",
+        "កាលពី",
+        "ថ្ងៃ",
+        " ",
+        "១១មករា",
+        "នេះ",
+        " ",
+        "លោក",
+        " ",
+        "ចេង",
+        " ",
+        "មុនីរ៉ា",
+        " ",
+        "អភិបាល",
+        "ខណ្ឌ",
+        "ច្បារអំពៅ",
+        " ",
+        "បាន",
+        "ណែនាំ",
+        "ឱ្យ",
+        "កម្លាំង",
+        "សណ្ដាប់ធ្នាប់",
+        " ",
+        "ចុះ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "សត្វ",
+        "មូស",
+        " ",
+        "តាម",
+        "បណ្ដោយ",
+        "ផ្លូវ",
+        "មាត់",
+        "ទន្លេ",
+        " ",
+        "ក្នុង",
+        "ភូមិ",
+        "ព្រែក",
+        " ",
+        "សង្កាត់",
+        "ច្បារអំពៅ",
+        "ទី១",
+        " ",
+        "និង",
+        "ក្នុង",
+        "ភូមិ",
+        "ដើម",
+        "ចាន់",
+        " ",
+        "និង",
+        "ភូមិ",
+        "ដើម",
+        "ចាន់១",
+        " ",
+        "សង្កាត់",
+        "ច្បារអំពៅ",
+        "ទី",
+        " ",
+        "២",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងឱកាសនោះលោក ចេង មុនីរ៉ា បានលេីកឡេីងថា ប្រជាពលរដ្ឋ នៅសង្កាត់ច្បារអំពៅទី១ និងសង្កាត់ច្បារអំពៅទី២ បានសម្តែងការរីករាយជាខ្លាំង នឹងថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅ ចំពោះលោក ឃួង ស្រេង អភិបាលរាជធានីភ្នំពេញ ដែលបានយកចិត្តទុកដាក់គិតគូពីសុខទុក្ខពួកគាត់។",
+      "tokens": [
+        "ក្នុង",
+        "ឱកាស",
+        "នោះ",
+        "លោក",
+        " ",
+        "ចេង",
+        " ",
+        "មុនីរ៉ា",
+        " ",
+        "បាន",
+        "លេីក",
+        "ឡេីង",
+        "ថា",
+        " ",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "នៅ",
+        "សង្កាត់",
+        "ច្បារអំពៅ",
+        "ទី១",
+        " ",
+        "និង",
+        "សង្កាត់",
+        "ច្បារអំពៅ",
+        "ទី២",
+        " ",
+        "បាន",
+        "សម្តែង",
+        "ការរីករាយ",
+        "ជាខ្លាំង",
+        " ",
+        "នឹង",
+        "ថ្លែងអំណរគុណ",
+        "យ៉ាង",
+        "ជ្រាលជ្រៅ",
+        " ",
+        "ចំពោះ",
+        "លោក",
+        " ",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        " ",
+        "អភិបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ដែល",
+        "បាន",
+        "យកចិត្តទុកដាក់",
+        "គិត",
+        "គូ",
+        "ពី",
+        "សុខ",
+        "ទុក្ខ",
+        "ពួក",
+        "គាត់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែកឯរដ្ឋបាលខណ្ឌចំការមនវិញ លោក កៀង ល័ក្ស អភិបាលខណ្ឌចំការមន បានចាត់ឱ្យក្រុមការងាររដ្ឋបាលខណ្ឌចំការមន ចុះបាញ់ថ្នាំមូសនៅមូលដ្ឋានសង្កាត់ផ្សារដើមថ្កូវ និងសង្កាត់ទន្លេបាសាក់។",
+      "tokens": [
+        "ចំណែកឯ",
+        "រដ្ឋបាល",
+        "ខណ្ឌ",
+        "ចំការមន",
+        "វិញ",
+        " ",
+        "លោក",
+        " ",
+        "កៀង",
+        " ",
+        "ល័ក្ស",
+        " ",
+        "អភិបាល",
+        "ខណ្ឌ",
+        "ចំការមន",
+        " ",
+        "បាន",
+        "ចាត់",
+        "ឱ្យ",
+        "ក្រុមការងារ",
+        "រដ្ឋបាល",
+        "ខណ្ឌ",
+        "ចំការមន",
+        " ",
+        "ចុះ",
+        "បាញ់",
+        "ថ្នាំ",
+        "មូស",
+        "នៅ",
+        "មូលដ្ឋាន",
+        "សង្កាត់",
+        "ផ្សារ",
+        "ដើម",
+        "ថ្កូវ",
+        " ",
+        "និង",
+        "សង្កាត់",
+        "ទន្លេបាសាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការបាញ់នេះ ដោយមានការចូលរួមពីកម្លាំងខណ្ឌ សង្កាត់-ភូមិសរុប ១៥នាក់ និងអ្នកបាញ់ថ្នាំ២នាក់ កាលពីល្ងាចថ្ងៃទី១០ មករា បានចាប់ផ្តេីមបាញ់នៅតាមបណ្តាភូមិ១ ភូមិ២ ក្នុងសង្កាត់ផ្សារដើមថ្កូវ និងភូមិ៩ ភូមិ១៦ ក្នុងសង្កាត់ផ្សារដើមថ្កូវ។",
+      "tokens": [
+        "ការបាញ់",
+        "នេះ",
+        " ",
+        "ដោយ",
+        "មាន",
+        "ការចូលរួម",
+        "ពី",
+        "កម្លាំង",
+        "ខណ្ឌ",
+        " ",
+        "សង្កាត់",
+        "-",
+        "ភូមិ",
+        "សរុប",
+        " ",
+        "១៥នាក់",
+        " ",
+        "និង",
+        "អ្នក",
+        "បាញ់",
+        "ថ្នាំ",
+        "២នាក់",
+        " ",
+        "កាលពី",
+        "ល្ងាច",
+        "ថ្ងៃទី",
+        "១០",
+        " ",
+        "មករា",
+        " ",
+        "បាន",
+        "ចាប់ផ្តេីម",
+        "បាញ់",
+        "នៅ",
+        "តាម",
+        "បណ្តា",
+        "ភូមិ១",
+        " ",
+        "ភូមិ",
+        "២",
+        " ",
+        "ក្នុង",
+        "សង្កាត់",
+        "ផ្សារ",
+        "ដើម",
+        "ថ្កូវ",
+        " ",
+        "និង",
+        "ភូមិ",
+        "៩",
+        " ",
+        "ភូមិ",
+        "១៦",
+        " ",
+        "ក្នុង",
+        "សង្កាត់",
+        "ផ្សារ",
+        "ដើម",
+        "ថ្កូវ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រោយពីកម្លាំងបាញ់ថ្នាំរបស់រដ្ឋបាលខណ្ឌចំការមន ចុះទៅបាញ់ថ្នាំសម្លាប់មូសរួចរាល់ ប្រជាពលរដ្ឋ នៅក្នុងមូលដ្ឋានខណ្ឌចំការមន ក៏បានថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅចំពោះលោក ឃួង ស្រេង និងលោកកៀង ល័ក្ស អភិបាលខណ្ឌចំការមន និងក្រុមការងាររបស់រដ្ឋបាលខណ្ឌចំការមន ដែលតែងតែគិតគូរពីសុខភាពសាធារណៈរបស់បងប្អូនអាជីវករ ប្រជាពលរដ្ឋ ដែលស្ថិតនៅក្នុងមូលដ្ឋាន​ខណ្ឌចំការមន។",
+      "tokens": [
+        "ក្រោយពី",
+        "កម្លាំង",
+        "បាញ់",
+        "ថ្នាំ",
+        "របស់",
+        "រដ្ឋបាល",
+        "ខណ្ឌ",
+        "ចំការមន",
+        " ",
+        "ចុះ",
+        "ទៅ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "មូស",
+        "រួចរាល់",
+        " ",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "នៅក្នុង",
+        "មូលដ្ឋាន",
+        "ខណ្ឌ",
+        "ចំការមន",
+        " ",
+        "ក៏",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        "យ៉ាង",
+        "ជ្រាលជ្រៅ",
+        "ចំពោះ",
+        "លោក",
+        " ",
+        "ឃួង",
+        " ",
+        "ស្រេង",
+        " ",
+        "និង",
+        "លោក",
+        "កៀង",
+        " ",
+        "ល័ក្ស",
+        " ",
+        "អភិបាល",
+        "ខណ្ឌ",
+        "ចំការមន",
+        " ",
+        "និង",
+        "ក្រុមការងារ",
+        "របស់",
+        "រដ្ឋបាល",
+        "ខណ្ឌ",
+        "ចំការ",
+        "មន",
+        " ",
+        "ដែល",
+        "តែងតែ",
+        "គិតគូរ",
+        "ពី",
+        "សុខភាព",
+        "សាធារណៈ",
+        "របស់",
+        "បងប្អូន",
+        "អាជីវករ",
+        " ",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ដែល",
+        "ស្ថិត",
+        "នៅក្នុង",
+        "មូលដ្ឋាន",
+        "ខណ្ឌ",
+        "ចំការមន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដោយឡែកនៅរសៀលថ្ងៃទី១១ ខែមករា ឆ្នាំ២០២៥ រដ្ឋបាលខណ្ឌពោធិ៍សែនជ័យ ដឹកនាំដោយលោក សក់ ច័ន្ទកញ្ញារិទ្ធ អភិបាលខណ្ឌពោធិ៍សែនជ័យ បានឱ្យកម្លាំងចុះបាញ់ថ្នាំសម្លាប់មូល តាមបណ្តោយផ្លូវរថភ្លើង បានចំនួន៣ភូមិ ស្ថិតនៅសង្កាត់កាកាបទី១ ខណ្ឌពោធិ៍សែនជ័យ។",
+      "tokens": [
+        "ដោយឡែក",
+        "នៅ",
+        "រសៀល",
+        "ថ្ងៃទី",
+        "១១",
+        " ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "រដ្ឋបាល",
+        "ខណ្ឌ",
+        "ពោធិ៍សែនជ័យ",
+        " ",
+        "ដឹកនាំ",
+        "ដោយ",
+        "លោក",
+        " ",
+        "សក់",
+        " ",
+        "ច័ន្ទ",
+        "កញ្ញា",
+        "រិទ្ធ",
+        " ",
+        "អភិបាល",
+        "ខណ្ឌ",
+        "ពោធិ៍សែនជ័យ",
+        " ",
+        "បាន",
+        "ឱ្យ",
+        "កម្លាំង",
+        "ចុះ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "មូល",
+        " ",
+        "តាម",
+        "បណ្តោយ",
+        "ផ្លូវ",
+        "រថភ្លើង",
+        " ",
+        "បាន",
+        "ចំនួន",
+        "៣ភូមិ",
+        " ",
+        "ស្ថិត",
+        "នៅ",
+        "សង្កាត់",
+        "កាកាបទី១",
+        " ",
+        "ខណ្ឌ",
+        "ពោធិ៍សែនជ័យ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានេះ នៅយប់ថ្ងៃទី១១មករា លោក សេង គន្ធ អភិបាលខណ្ឌមានជ័យ បានដឹកនាំកម្លាំងគណៈបញ្ជាការឯកាភាពខណ្ឌមានជ័យ សហការជាមួយកម្លាំងរបស់សង្កាត់ចាក់អង្រែលើ បានចុះបាញ់ថ្នាំសម្លាប់មូស ជូនដល់បងប្អូនប្រជាពលរដ្ឋ ក្នុងភូមិព្រែកតានូ និងភូមិព្រែកតានូ១ សង្កាត់ចាក់អង្រែលើ ខណ្ឌមានជ័យ រាជធានីភ្នំពេញ ។",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នេះ",
+        " ",
+        "នៅ",
+        "យប់",
+        "ថ្ងៃទី",
+        "១១មករា",
+        " ",
+        "លោក",
+        " ",
+        "សេង",
+        " ",
+        "គន្ធ",
+        " ",
+        "អភិបាល",
+        "ខណ្ឌ",
+        "មានជ័យ",
+        " ",
+        "បាន",
+        "ដឹកនាំ",
+        "កម្លាំង",
+        "គណៈ",
+        "បញ្ជាការ",
+        "ឯកាភាព",
+        "ខណ្ឌ",
+        "មានជ័យ",
+        " ",
+        "សហការ",
+        "ជាមួយ",
+        "កម្លាំង",
+        "របស់",
+        "សង្កាត់",
+        "ចាក់អង្រែ",
+        "លើ",
+        " ",
+        "បាន",
+        "ចុះ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "មូស",
+        " ",
+        "ជូន",
+        "ដល់",
+        "បងប្អូន",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ក្នុង",
+        "ភូមិ",
+        "ព្រែក",
+        "តា",
+        "នូ",
+        " ",
+        "និង",
+        "ភូមិ",
+        "ព្រែក",
+        "តា",
+        "នូ១",
+        " ",
+        "សង្កាត់",
+        "ចាក់អង្រែលើ",
+        " ",
+        "ខណ្ឌ",
+        "មានជ័យ",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវិជ្ជបណ្ឌិត ងី មាន ហេង ប្រធានមន្ទីរសុខាភិបាលរាជធានីភ្នំពេញ បានឱ្យដឹងថា នៅដើមខែមករានេះ ចាប់ពីល្ងាចថ្ងៃទី២ និងទី៣ ខែមករា ឆ្នាំ២០២៥ ដោយមានការចូលរួមពីការិយាល័យសុខាភិបាលមេគង្គ មណ្ឌលសុខភាពគីឡូម៉ែតលេខ៦ បានសហកាណ៍ជាមួយសង្កាត់ ភូមិចុះបាញ់ថ្នាំសម្លាប់ តាមប្រឡាយ ភូមិសង្កាត់គីឡូម៉ែតលេខ៦ ខណ្ឌឫស្សីកែវ និងតាមប្រឡាយ នៅសង្កាត់ឫស្សីកែវ ខណ្ឌឫស្សីកែវ ។",
+      "tokens": [
+        "លោក",
+        "វិជ្ជបណ្ឌិត",
+        " ",
+        "ងី",
+        " ",
+        "មាន",
+        " ",
+        "ហេង",
+        " ",
+        "ប្រធាន",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "នៅ",
+        "ដើម",
+        "ខែមករា",
+        "នេះ",
+        " ",
+        "ចាប់ពី",
+        "ល្ងាច",
+        "ថ្ងៃទី",
+        "២",
+        " ",
+        "និង",
+        "ទី៣",
+        " ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "ដោយ",
+        "មាន",
+        "ការចូលរួម",
+        "ពី",
+        "ការិយាល័យ",
+        "សុខាភិបាល",
+        "មេគង្គ",
+        " ",
+        "មណ្ឌល",
+        "សុខភាព",
+        "គីឡូម៉ែត",
+        "លេខ",
+        "៦",
+        " ",
+        "បាន",
+        "សហកាណ៍",
+        "ជាមួយ",
+        "សង្កាត់",
+        " ",
+        "ភូមិ",
+        "ចុះ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        " ",
+        "តាម",
+        "ប្រឡាយ",
+        " ",
+        "ភូមិ",
+        "សង្កាត់",
+        "គីឡូម៉ែត",
+        "លេខ",
+        "៦",
+        " ",
+        "ខណ្ឌ",
+        "ឫស្សីកែវ",
+        " ",
+        "និង",
+        "តាម",
+        "ប្រឡាយ",
+        " ",
+        "នៅ",
+        "សង្កាត់",
+        "ឫស្សីកែវ",
+        " ",
+        "ខណ្ឌ",
+        "ឫស្សីកែវ",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាបន្តបន្ទាប់ បានចុះបាញ់ថ្នាំសម្លាប់មូស ពីប្រឡាយជិតកាំកូ រហូតដល់ប្រឡាយបុរីអង្គរភ្នំពេញ និងភូមិនៅក្នុងសង្កាត់ទួលសង្កែទី២ និងថ្ងៃទី៦ មករា បានចុះបាញ់ថ្នាំសម្លាប់មូស តាមប្រឡាយ និងភូមិ ក្នុងសង្កាត់ទួលសង្កែទី១ ខណ្ឌឫស្សីកែវ។",
+      "tokens": [
+        "ជា",
+        "បន្តបន្ទាប់",
+        " ",
+        "បាន",
+        "ចុះ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "មូស",
+        " ",
+        "ពី",
+        "ប្រឡាយ",
+        "ជិត",
+        "កាំកូ",
+        " ",
+        "រហូតដល់",
+        "ប្រឡាយ",
+        "បុរី",
+        "អង្គរ",
+        "ភ្នំពេញ",
+        " ",
+        "និង",
+        "ភូមិ",
+        "នៅក្នុង",
+        "សង្កាត់",
+        "ទួល",
+        "សង្កែ",
+        "ទី២",
+        " ",
+        "និង",
+        "ថ្ងៃទី",
+        "៦",
+        " ",
+        "មករា",
+        " ",
+        "បាន",
+        "ចុះ",
+        "បាញ់",
+        "ថ្នាំ",
+        "សម្លាប់",
+        "មូស",
+        " ",
+        "តាម",
+        "ប្រឡាយ",
+        " ",
+        "និង",
+        "ភូមិ",
+        " ",
+        "ក្នុង",
+        "សង្កាត់",
+        "ទួល",
+        "សង្កែទី១",
+        " ",
+        "ខណ្ឌ",
+        "ឫស្សីកែវ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ចុងក្រោយថ្ងៃទី៨មករា បានបាញ់ថ្នាំមូស នៅប្រឡាយបូរីពិភពថ្មីសែនសុខ និងប្រឡាយក្រោយផ្សារAEON2 ៕",
+      "tokens": [
+        "ចុងក្រោយ",
+        "ថ្ងៃទី",
+        "៨មករា",
+        " ",
+        "បាន",
+        "បាញ់",
+        "ថ្នាំ",
+        "មូស",
+        " ",
+        "នៅ",
+        "ប្រឡាយ",
+        "បូរី",
+        "ពិភព",
+        "ថ្មី",
+        "សែន",
+        "សុខ",
+        " ",
+        "និង",
+        "ប្រឡាយ",
+        "ក្រោយ",
+        "ផ្សារ",
+        "AEON2",
+        " ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

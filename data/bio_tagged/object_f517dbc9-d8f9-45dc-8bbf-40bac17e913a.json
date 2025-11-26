@@ -1,0 +1,698 @@
+{
+  "id": 32383,
+  "annotations": [
+    {
+      "id": 3857,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 34,
+            "end": 61,
+            "text": "ថ្ងៃទី០៣ ខែកក្កដា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "7ee5eebb-442b-411f-9bdd-a73373def1d8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 289,
+            "end": 316,
+            "text": "ថ្ងៃទី០៣ ខែកក្កដា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "eea43ee0-1a22-4833-b229-3964b4876199",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 271,
+            "end": 285,
+            "text": "ថ្ងៃទី១ ខែមករា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "6b13a9a6-4f59-439b-9413-dd1b67cd9f66",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 371,
+            "end": 380,
+            "text": "១៣១៣៦នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "6881ebd5-2e82-4e6d-9c7a-b92980d1ef49",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 353,
+            "end": 361,
+            "text": "៥២៩៩ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "d9a4e778-52fc-44bb-be73-f8d7bbe083e9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 386,
+            "end": 394,
+            "text": "១០៤៦នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "653728a4-38bb-4ce3-9d75-b6ca31c54b88",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 105,
+            "end": 111,
+            "text": "៣៧ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "e634f288-c63a-4647-a0ef-29b6c718354d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 129,
+            "end": 135,
+            "text": "៩៣នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "f6d473c7-bf85-4902-807e-57ab06c91ca6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 161,
+            "end": 167,
+            "text": "២៣ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "1de6790f-0922-4cf9-8fa2-0bb84e07e2d1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 177,
+            "end": 183,
+            "text": "៤១នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "98654002-635c-4c9c-a6ec-a8e376d2c375",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 202,
+            "end": 208,
+            "text": "១១ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "1a62ef2f-4408-44a3-ad32-17d4282c693f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 213,
+            "end": 219,
+            "text": "៤៩នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "59f09a3d-bef6-4b52-9c4d-202cea4102f3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 233,
+            "end": 238,
+            "text": "៣ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "7404f636-1201-4f18-a6d0-7c8c75bfebfc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 243,
+            "end": 248,
+            "text": "៣នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "4f91390c-4f7d-4aca-a3bc-2f68e414593f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "86d1be80-e0aa-4ce3-9355-4de33ad15a73",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.379575Z",
+      "updated_at": "2025-07-10T07:59:04.828059Z",
+      "draft_created_at": null,
+      "lead_time": 5.208,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "5f4c33e7-64e6-4b45-a952-f15035ad8720",
+      "import_id": 1753,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32383,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "f517dbc9-d8f9-45dc-8bbf-40bac17e913a",
+    "title": "ភាពញៀនគ្រឿងញៀន ជាជំងឺខួរក្បាលអាចព្យាបាលបាន ! បង្ក្រាបគ្រឿងញៀនទូទាំងប្រទេស នៅថ្ងៃទី៣ ខែកក្កដា៖ បង្ក្រាប៣៧ករណី ឃាត់ខ្លួន៩៣នាក់",
+    "content": "ការបង្ក្រាបគ្រឿងញៀនទូទាំងប្រទេស នៅថ្ងៃទី០៣ ខែកក្កដា ឆ្នាំ២០២៤នេះ បានបង្ហាញថា កម្លាំងសមត្ថកិច្ចបានបង្ក្រាប៣៧ករណី ឃាត់ខ្លួនជនសង្ស័យ៩៣នាក់។ * ករណីដឹកជញ្ជូន រក្សាទុក២៣ករណី ឃាត់ខ្លួន៤១នាក់ * ⁠ករណីប្រេីប្រាស់១១ករណី ឃាត់៤៩នាក់ * ⁠ករណីជួញដូរ៣ករណី ឃាត់៣នាក់។ លទ្ធផលអនុវត្តច្បាប់ពីថ្ងៃទី១ ខែមករា ដល់ថ្ងៃទី០៣ ខែកក្កដា ឆ្នាំ២០២៤នេះ កម្លាំងសមត្ថកិច្ចបានបង្ក្រាបចំនួន៥២៩៩ករណី ឃាត់ខ្លួន១៣១៣៦នាក់ (ស្រី១០៤៦នាក់)៕",
+    "datetime": "2024-07-04T00:30:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/347231-2024-07-03-10-30-17.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.019051Z",
+  "updated_at": "2025-07-10T07:59:04.828059Z",
+  "inner_id": 327,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ការបង្ក្រាបគ្រឿងញៀនទូទាំងប្រទេស នៅថ្ងៃទី០៣ ខែកក្កដា ឆ្នាំ២០២៤នេះ បានបង្ហាញថា កម្លាំងសមត្ថកិច្ចបានបង្ក្រាប៣៧ករណី ឃាត់ខ្លួនជនសង្ស័យ៩៣នាក់។",
+      "tokens": [
+        "ការបង្ក្រាប",
+        "គ្រឿងញៀន",
+        "ទូទាំង",
+        "ប្រទេស",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "០៣",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        " ",
+        "បាន",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "កម្លាំង",
+        "សមត្ថកិច្ច",
+        "បាន",
+        "បង្ក្រាប",
+        "៣៧ករណី",
+        " ",
+        "ឃាត់ខ្លួន",
+        "ជនសង្ស័យ",
+        "៩៣",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "* ករណីដឹកជញ្ជូន រក្សាទុក២៣ករណី ឃាត់ខ្លួន៤១នាក់ * ⁠ករណីប្រេីប្រាស់១១ករណី ឃាត់៤៩នាក់ * ⁠ករណីជួញដូរ៣ករណី ឃាត់៣នាក់។",
+      "tokens": [
+        "*",
+        " ",
+        "ករណី",
+        "ដឹកជញ្ជូន",
+        " ",
+        "រក្សាទុក",
+        "២៣",
+        "ករណី",
+        " ",
+        "ឃាត់ខ្លួន",
+        "៤១",
+        "នាក់",
+        " ",
+        "*",
+        " ",
+        "⁠",
+        "ករណី",
+        "ប្រេី",
+        "ប្រាស់",
+        "១១ករណី",
+        " ",
+        "ឃាត់",
+        "៤៩",
+        "នាក់",
+        " ",
+        "*",
+        " ",
+        "⁠",
+        "ករណី",
+        "ជួញដូរ",
+        "៣ករណី",
+        " ",
+        "ឃាត់",
+        "៣នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លទ្ធផលអនុវត្តច្បាប់ពីថ្ងៃទី១ ខែមករា ដល់ថ្ងៃទី០៣ ខែកក្កដា ឆ្នាំ២០២៤នេះ កម្លាំងសមត្ថកិច្ចបានបង្ក្រាបចំនួន៥២៩៩ករណី ឃាត់ខ្លួន១៣១៣៦នាក់ (ស្រី១០៤៦នាក់)៕",
+      "tokens": [
+        "លទ្ធផល",
+        "អនុវត្ត",
+        "ច្បាប់",
+        "ពី",
+        "ថ្ងៃទី១",
+        " ",
+        "ខែមករា",
+        " ",
+        "ដល់",
+        "ថ្ងៃទី",
+        "០៣",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        " ",
+        "កម្លាំង",
+        "សមត្ថកិច្ច",
+        "បាន",
+        "បង្ក្រាប",
+        "ចំនួន",
+        "៥២៩៩",
+        "ករណី",
+        " ",
+        "ឃាត់ខ្លួន",
+        "១៣១៣៦",
+        "នាក់",
+        " ",
+        "(",
+        "ស្រី",
+        "១០៤៦",
+        "នាក់",
+        ")៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

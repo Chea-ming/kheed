@@ -1,0 +1,4592 @@
+{
+  "id": 32506,
+  "annotations": [
+    {
+      "id": 3980,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 387,
+            "end": 413,
+            "text": "ថ្ងៃទី២៤ ខែមីនា​ ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "97-_9-KjXe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2110,
+            "end": 2131,
+            "text": "ព្រះរាជាណាចក្រកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "34743a8f-b21b-438d-be92-665b0f6f185a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4213,
+            "end": 4234,
+            "text": "ព្រះរាជាណាចក្រកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3922381a-5ac2-49fd-9ca1-f4fe736027cb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 773,
+            "end": 793,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "57541bee-5b4d-4a6d-8b83-6201d5020619",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 537,
+            "end": 553,
+            "text": "ជំងឺ ព្រូន ស៊ីស្តូ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b3d23987-3cb1-4fbd-952b-213ed076289c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1261,
+            "end": 1277,
+            "text": "ជំងឺ ព្រូន ស៊ីស្តូ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e3e52735-b2df-4465-a340-b797e8eed805",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 45,
+            "end": 60,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "539eee87-bcde-408c-8ab4-7999358dbc6e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 665,
+            "end": 680,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7129e583-a861-42e1-8f65-2459a4a80c7d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1194,
+            "end": 1209,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6894f4fc-d9f1-44be-9f65-343fb40fc631",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 244,
+            "end": 259,
+            "text": "ជំងឺ ដង្កូវ ព្រូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9a111083-ba40-4721-a4e6-bae3286635aa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1320,
+            "end": 1335,
+            "text": "ជំងឺ ដង្កូវ ព្រូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "891690d1-be6a-4b6b-817a-e997c1685d3e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3760,
+            "end": 3775,
+            "text": "ជំងឺ ដង្កូវ ព្រូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c63ddb49-f1aa-47ab-b7ab-3e01a0f47ae1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 98,
+            "end": 111,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3e0b9f7c-2bcb-4254-b8c8-ad28d026049f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 520,
+            "end": 533,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0c48f171-4800-4d2c-8fe2-6e948ec8b830",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 593,
+            "end": 663,
+            "text": "មជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺគ្រុនចាញ់ ប៉ារ៉ាស៊ីតសាស្រ្ត និងបាណកសាស្រ្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "243ece1b-eb00-429d-9cfb-7cda1bc23b20",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1245,
+            "end": 1258,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c44800ba-59c5-4674-9583-afb6953c4442",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2565,
+            "end": 2578,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2bbc069d-cc2a-4f28-802c-24f3e254d5ea",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2681,
+            "end": 2694,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "85084d7b-74a9-4c6e-bdf8-8846d226d813",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2743,
+            "end": 2756,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "087f047d-eb40-462c-b41f-18272b934447",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2836,
+            "end": 2849,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2b379537-def9-41cc-b5e5-73f0b0204e27",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3101,
+            "end": 3114,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ebe51e23-f6b1-4c71-b621-10f0c3fbe2b0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3730,
+            "end": 3743,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a37600a9-01b7-43d6-a4d8-0f28f43a07d2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3800,
+            "end": 3813,
+            "text": "ជំងឺគ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6a572f5a-cece-4c6f-a0ce-0f4c8e722639",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4063,
+            "end": 4076,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b6869740-13ee-4559-8782-8921ce1d91e9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1681,
+            "end": 1694,
+            "text": "មជ្ឈមណ្ឌល ជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "f957c45b-7711-4579-8068-1070a0dba57e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2970,
+            "end": 2983,
+            "text": "មជ្ឈមណ្ឌល ជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "348daf94-1125-4a89-882a-964c09f2732a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2439,
+            "end": 2448,
+            "text": "គ្រុនចាញ់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8114397d-62a0-4996-8562-06d72c8b5961",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 143,
+            "end": 152,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "D76KqOUDYf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 456,
+            "end": 465,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8v-ZQNyolA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 483,
+            "end": 492,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "LfkMCyOcUJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 559,
+            "end": 568,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "1gZmzLX4Bu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3835,
+            "end": 3844,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "jXLyNI9g8D",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 219,
+            "end": 231,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "64ab0007-2854-481c-9c9e-4069ca2b57d7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1299,
+            "end": 1307,
+            "text": "គ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1f7c6610-3c85-461b-97e6-f1026ec6c1e6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 232,
+            "end": 240,
+            "text": "គ្រុនឈីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "nMsYb7jKCU",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1308,
+            "end": 1316,
+            "text": "គ្រុនឈីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "XVPON9LE9Q",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 733,
+            "end": 747,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e658f6ea-61c8-4d55-8311-de1f993b184e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 309,
+            "end": 316,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3a5310b5-2650-4bee-82ef-1f5219285e94",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 508,
+            "end": 515,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "67a8dc39-bf2a-4321-9992-cb9305188922",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 799,
+            "end": 806,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "bcf72ecf-532a-4e7c-ab10-9c7a6f1ea9bc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 850,
+            "end": 857,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "307d64e2-f317-46bc-9661-002230f16ba9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "e8a62300-efe1-4ebf-b34e-4bdccaec11fc",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2378,
+            "end": 2402,
+            "text": "ថ្ងៃទី៤ ខែមីនា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "Vzm70zjMPd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 112,
+            "end": 135,
+            "text": "ជំងឺដង្កូវព្រូនស៊ីស្តូ ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "Jj7VXBOBV1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 830,
+            "end": 843,
+            "text": "អង្គការ UNOPS",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "fTHrfkPAuy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3822,
+            "end": 3833,
+            "text": "ជំងឺស៊ីស្តូ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "vdZQzsmDSr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3744,
+            "end": 3756,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "pCYBfSOQJ-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "7b980ecf-8d13-48e0-b0aa-94ed2aa578e1",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1935,
+            "end": 1948,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.046643Z"
+        },
+        {
+          "id": "b8123bf1-0884-4d83-95e8-046d2c631eef",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3475,
+            "end": 3488,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.046648Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.451784Z",
+      "updated_at": "2025-07-10T07:47:12.451787Z",
+      "draft_created_at": null,
+      "lead_time": 117.291,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "5482b131-40b8-43b4-bddf-0abadb87ba18",
+      "import_id": 1874,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32506,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "19e6f4da-d997-47e1-9da5-2de845477391",
+    "title": "លោកស្រី យក់ សម្បត្តិ ជំរុញឱ្យលុបបំបាត់ជំងឺគ្រុនចាញ់ និងជំងឺដង្កូវព្រូនស៊ីស្តូ ឱ្យខានតែបាន ដើម្បីលើកកម្ពស់សុខភាព និងសុខមាលភាពប្រជាជន",
+    "content": "លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ រដ្ឋលេខាធិការក្រសួងសុខាភិបាល បានលើកឡើងថា ត្រូវតែលុបបំបាត់ឱ្យបាននូវជំងឺគ្រុនចាញ់ ជំងឺដង្កូវព្រូនស៊ីស្តូ នាដំណាច់ឆ្នាំ២០២៥នេះ ក៏ដូចជាត្រូវតែគ្រប់គ្រងឱ្យខានតែបានលើសពីលទ្ធភាពដែលមានប្រយុទ្ធនឹងជំងឺគ្រុនឈាម គ្រុនឈីក និងជំងឺដង្កូវព្រូនផ្សេងទៀត ដើម្បីលើកកម្ពស់សុខភាព និងសុខមាលភាពប្រជាជនកម្ពុជា។ ការលើកឡើងបែបនេះរបស់ លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ បានធ្វើឡើងនៅព្រឹកថ្ងៃទី២៤ ខែមីនា​ ឆ្នាំ២០២៥នេះ ក្នុងពិធីបើកសន្និបាតបូកសរុបលទ្ធផលការងារឆ្នាំ២០២៤ និងលើកទិសដៅការងារឆ្នាំ២០២៥ ក្រោមប្រធានបទ «កម្ពុជាគ្មានជំងឺគ្រុនចាញ់ និងជំងឺព្រូនស៊ីស្តូ ត្រឹមឆ្នាំ២០២៥ ប្រកបដោយនិរន្តរភាព» របស់មជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺគ្រុនចាញ់ ប៉ារ៉ាស៊ីតសាស្រ្ត និងបាណកសាស្រ្តនៃក្រសួងសុខាភិបាល។ ពិធីនេះដោយមានការចូលពី លោក អ៊ីមរ៉ន ហាស្សាន់ អភិបាលរងរាជធានីភ្នំពេញ លោក Pascal Ringwald តំណាងអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជា លោក Naeem Durrani តំណាងអង្គការ UNOPS ប្រចាំកម្ពុជា ព្រមទាងតំណាងក្រសួង-ស្ថាប័នពាក់ព័ន្ធ និង ដៃគូអភិវឌ្ឍ ភ្ញៀវកិត្តិយសជាតិ និងអន្តរជាតិជាច្រើននាក់។ លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ ក៏បានពាំនាំនូវការផ្តាំផ្ញើសួរសុខទុក្ខ ការនឹករលឹក ការថ្លែងអំណរគុណ និងវាយតម្លៃខ្ពស់កោតសរសើរដោយស្មោះពី សំណាក់ លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ជូនដល់លោក លោកស្រី អ្នកនាងកញ្ញា ទាំងអស់ ដែលបានសហប្រតិបត្តិការ និងសហការជាមួយក្រសួងសុខាភិបាល ក៏ដូចជា ការវិនិយោគលើការងារលុបបំបាត់ជំងឺគ្រុនចាញ់និងជំងឺព្រូនស៊ីស្តូ ការងារប្រយុទ្ធនឹងជំងឺគ្រុនឈាម គ្រុនឈីក និងជំងឺដង្កូវព្រូនផ្សេងទៀត ទាំងកម្លាំងកាយ កម្លាំងចិត្ត ប្រាជ្ញា និងស្មារតី ដើម្បីនាំមកនូវសមិទ្ធផលវិជ្ជមានជាច្រើនគួរជាទីមោទនៈខ្ពស់។ លោកស្រីវេជ្ជបណ្ឌិត បានបញ្ជាក់យ៉ាងដូច្នេះថា៖ ។ លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ ក៏សូមគាំទ្រនូវរបាយការណ៍នេះ និងសូមសម្តែងនូវការកោតសរសើរ វាយតម្លៃខ្ពស់ ចំពោះភាពជាអ្នកដឹកនាំ ភាពជាម្ចាស់ការ ការប៉ិនប្រសប់បត់បែនបែបបុរេសកម្ម និងនវានុវត្តន៍ របស់មជ្ឈមណ្ឌលជាតិ កម្មវិធីជាតិ ព្រមទាំងអ្នកពាក់ព័ន្ធគ្រប់កម្រិតទាំងអស់ ដែលបានប្រតិបត្តិការអភិក្រមសកម្មភាពយុទ្ធសាស្រ្តពេញលេញគ្រប់ជ្រុងជ្រោយសមស្របតាមផែនការយុទ្ធសាស្រ្តជាតិ ចូលរួមចំណែកគាំទ្រគោលនយោបាយសុខាភិបាលគ្របដណ្តប់សុខភាពសកលជាអាទិភាពនៃយុទ្ធសាស្រ្តបញ្ចកោណរបស់រាជរដ្ឋាភិបាលនីតិកាលទី៧ ដំណាក់កាលទីមួយ ក្រោមការដឹកនាំដ៏មានថាមពល ឈ្លាសវៃ គតិបណ្ឌិតមិនរីងស្ងួត និងជាមគ្គុទេសក៏បន្តវេនដ៏ឆ្នើមរបស់ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រី នៃព្រះរាជាណាចក្រកម្ពុជា ក្នុងការថែរក្សាម្លប់សន្តិភាពពេញលេញ សេរីភាព ឯករាជជាតិ និងការអភិវឌ្ឍន៍ ស្មើមុខមាត់ទាំងក្នុងតំបន់ និងសកលលោក។ លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ បានពាំនាំនូវ ការណែនាំទាំង ៥ចំណុច របស់លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ថ្លែងក្នុងឱកាសសន្និបាតការងារសុខាភិបាល កាលពីថ្ងៃទី៤ ខែមីនា ឆ្នាំ២០២៥ ៖ ១៖ ត្រូវស្រាវជ្រាវរកឱ្យឃើញរាល់ករណីគ្រុនចាញ់ ហើយព្យាបាលផ្តាច់ ២៖ ត្រូវបន្តធ្វើការបណ្តុះបណ្តាលពី ការចម្លងជំងឺ រោគសញ្ញា ការធ្វើរោគវិនិច្ឆ័យ ការព្យាបាល និងការបង្ការជំងឺគ្រុនចាញ់ ដល់គ្រូពេទ្យ ឬអ្នកពាក់ព័ន្ធនៅតាមសហគមន៍ ឬកងកម្លាំង ៣៖ ត្រូវផ្តល់ថ្នាំបង្ការ នៅគ្រប់តំបន់មានហានិភ័យចម្លងជំងឺគ្រុនចាញ់ ៤៖ គ្រប់អង្គភាពទាំងអស់ ត្រូវធានាមិនឱ្យមានការឆ្លងជំងឺគ្រុនចាញ់នៅក្នុងតំបន់គ្រប់គ្រងរបស់ខ្លួន និង៥៖ បង្ការករណីនាំចូលពីអ្នកដំណើរមកពីប្រទេសដែលមានជំងឺគ្រុនចាញ់៖ តាមរយៈការចូលរួមសហការជាមួយក្រុមចត្តាឡីស័ក្កនៅតាមច្រកចេញ-ចូលអន្តរជាតិ។ ជាមួយគ្នានេះដែរ លោកបណ្ឌិត ហ៊ុយ រ៉េកុល បានបន្ថែមថា មជ្ឈមណ្ឌលជាតិ ក៏សូមថ្លែងអំណរគុណ ដល់ តំណាងក្រសួង-ស្ថាប័នពាក់ព័ន្ធ ដៃគូវិនិយោគ ដៃគូអភិឌ្ឍ ដៃគូអនុវត្ត ប្រធានក្រុមការងារពិសេសលុបបំបាត់ជំងឺគ្រុនចាញ់ថ្នាក់ខេត្ត ស្រុក អជ្ញាធរមូលដ្ឋាន ថ្នាក់ដឹកនាំ និងមន្រ្តីសុខាភិបាលមូលដ្ឋាន និងអ្នកស្ម័គ្រចិត្តភូមិ ដែលបានចូលរួមវិនិយោគ គាំទ្រ និងសហការអនុវត្ត ប្រកបដោយស្មារតីទទួលខុសត្រូវខ្ពស់ តស៊ូអត់ធ្មត់ ភាតរភាពសាមគ្គីភាព និងឆន្ទៈមនសិការម្ចាស់ការ ដើម្បីលើកកម្ពស់សុខភាព និងសុខមាលភាពប្រជាជន ដែលជាមូលដ្ឋាននៃការអភិវឌ្ឍមូលធនមនុស្ស (ដូចបានចែងក្នុងយុទ្ធសាស្រ្តបញ្ចកោណដំណាក់កាលទី១ របស់រាជរដ្ឋាភិបាល)។ លោកបណ្ឌិត បានជឿជាក់ថា ស្មារតី សកម្មភាពដ៏ប្រពៃថ្លៃថ្លា និងការប្រកាន់ខ្ជាប់នូវការចូលរួមចំណែកអនុវត្ត ទទួលខុសត្រូវទាំងនេះ នឹងនៅតែកើតមានជាបន្តបន្ទាប់ ក្នុងការវិនិយោគប្រតិបត្តិការលើកម្មវិធីជាតិទាំងបី ក្នុងទិសដៅ កាត់បន្ថយអត្រាឈឺ និងអត្រាស្លាប់ដោយជំងឺគ្រុនចាញ់ ជំងឺគ្រុនឈាម និងជំងឺដង្កូវព្រូន ពិសេស ការឈានឆ្ពោះទៅគ្មានជំងឺគ្រុនចាញ់ និងគ្មានជំងឺស៊ីស្តូនាឆ្នាំ២០២៥ ដែលជាការចូលរួមចំណែកលើកកម្ពស់សេដ្ឋកិច្ចគ្រួសារ-សង្គម របស់ប្រជាជន ដែលកំពុងរស់នៅយ៉ាងសប្បាយរីករាយក្នុងបរិបថសេរីភាព សាមគ្គីភាព សេចក្តីថ្លៃថ្នូ វឌ្ឍនភាព និងសុខដុមរមនីយកម្មពេញលេញទូទាំងប្រទេស ដ៏ត្រចះត្រចង់ក្នុងទឹកដីអច្ឆរិយរបស់ប្រទេសកម្ពុជា ក្រោមការដឹកនាំបន្តវេនដ៏ឆ្នើមត្រឹមត្រូវ ប្រកបដោយថាមពល និងគតិបណ្ឌិតឈ្លាសវៃមិនរីងស្ងួត របស់ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្រ្តីនៃព្រះរាជាណាចក្រកម្ពុជា៕",
+    "datetime": "2025-03-24T22:45:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/381298-2025-03-24-08-45-53.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.076541Z",
+  "updated_at": "2025-07-10T07:47:12.076544Z",
+  "inner_id": 450,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ រដ្ឋលេខាធិការក្រសួងសុខាភិបាល បានលើកឡើងថា ត្រូវតែលុបបំបាត់ឱ្យបាននូវជំងឺគ្រុនចាញ់ ជំងឺដង្កូវព្រូនស៊ីស្តូ នាដំណាច់ឆ្នាំ២០២៥នេះ ក៏ដូចជាត្រូវតែគ្រប់គ្រងឱ្យខានតែបានលើសពីលទ្ធភាពដែលមានប្រយុទ្ធនឹងជំងឺគ្រុនឈាម គ្រុនឈីក និងជំងឺដង្កូវព្រូនផ្សេងទៀត ដើម្បីលើកកម្ពស់សុខភាព និងសុខមាលភាពប្រជាជនកម្ពុជា។",
+      "tokens": [
+        "លោកស្រី",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "យក់",
+        " ",
+        "សម្បត្តិ",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បាន",
+        "លើកឡើង",
+        "ថា",
+        " ",
+        "ត្រូវតែ",
+        "លុបបំបាត់",
+        "ឱ្យ",
+        "បាន",
+        "នូវ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "ជំងឺ",
+        "ដង្កូវ",
+        "ព្រូន",
+        "ស៊ីស្តូ",
+        " ",
+        "នា",
+        "ដំណាច់",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "ត្រូវតែ",
+        "គ្រប់គ្រង",
+        "ឱ្យ",
+        "ខាន",
+        "តែ",
+        "បាន",
+        "លើស",
+        "ពី",
+        "លទ្ធភាព",
+        "ដែល",
+        "មាន",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "គ្រុន",
+        "ឈីក",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ដង្កូវ",
+        "ព្រូន",
+        "ផ្សេង",
+        "ទៀត",
+        " ",
+        "ដើម្បី",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        " ",
+        "និង",
+        "សុខ",
+        "មាលភាព",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការលើកឡើងបែបនេះរបស់ លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ បានធ្វើឡើងនៅព្រឹកថ្ងៃទី២៤ ខែមីនា​ ឆ្នាំ២០២៥នេះ ក្នុងពិធីបើកសន្និបាតបូកសរុបលទ្ធផលការងារឆ្នាំ២០២៤ និងលើកទិសដៅការងារឆ្នាំ២០២៥ ក្រោមប្រធានបទ «កម្ពុជាគ្មានជំងឺគ្រុនចាញ់ និងជំងឺព្រូនស៊ីស្តូ ត្រឹមឆ្នាំ២០២៥ ប្រកបដោយនិរន្តរភាព» របស់មជ្ឈមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺគ្រុនចាញ់ ប៉ារ៉ាស៊ីតសាស្រ្ត និងបាណកសាស្រ្តនៃក្រសួងសុខាភិបាល។",
+      "tokens": [
+        "ការលើកឡើង",
+        "បែប",
+        "នេះ",
+        "របស់",
+        " ",
+        "លោកស្រី",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "យក់",
+        " ",
+        "សម្បត្តិ",
+        " ",
+        "បាន",
+        "ធ្វើឡើង",
+        "នៅ",
+        "ព្រឹក",
+        "ថ្ងៃទី",
+        "២៤",
+        " ",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "ក្នុង",
+        "ពិធី",
+        "បើក",
+        "សន្និបាត",
+        "បូកសរុប",
+        "លទ្ធផល",
+        "ការងារ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "និង",
+        "លើក",
+        "ទិសដៅ",
+        "ការងារ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "ក្រោម",
+        "ប្រធានបទ",
+        " ",
+        "«",
+        "កម្ពុជា",
+        "គ្មាន",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ព្រូន",
+        "ស៊ីស្តូ",
+        " ",
+        "ត្រឹម",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "ប្រកបដោយ",
+        "និរន្តរភាព",
+        "»",
+        " ",
+        "របស់",
+        "មជ្ឈមណ្ឌល",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "ប៉ារ៉ាស៊ីត",
+        "សាស្រ្ត",
+        " ",
+        "និង",
+        "បាណក",
+        "សាស្រ្ត",
+        "នៃ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិធីនេះដោយមានការចូលពី លោក អ៊ីមរ៉ន ហាស្សាន់ អភិបាលរងរាជធានីភ្នំពេញ លោក Pascal Ringwald តំណាងអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជា លោក Naeem Durrani តំណាងអង្គការ UNOPS ប្រចាំកម្ពុជា ព្រមទាងតំណាងក្រសួង-ស្ថាប័នពាក់ព័ន្ធ និង ដៃគូអភិវឌ្ឍ ភ្ញៀវកិត្តិយសជាតិ និងអន្តរជាតិជាច្រើននាក់។",
+      "tokens": [
+        "ពិធី",
+        "នេះ",
+        "ដោយ",
+        "មាន",
+        "ការចូល",
+        "ពី",
+        " ",
+        "លោក",
+        " ",
+        "អ៊ីម",
+        "រ៉ន",
+        " ",
+        "ហាស្សាន់",
+        " ",
+        "អភិបាល",
+        "រង",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "លោក",
+        " ",
+        "Pascal",
+        " ",
+        "Ringwald",
+        " ",
+        "តំណាង",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "លោក",
+        " ",
+        "Naeem",
+        " ",
+        "Durrani",
+        " ",
+        "តំណាង",
+        "អង្គការ",
+        " ",
+        "UNOPS",
+        " ",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "ព្រម",
+        "ទាង",
+        "តំណាង",
+        "ក្រសួង",
+        "-",
+        "ស្ថាប័ន",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "និង",
+        " ",
+        "ដៃគូ",
+        "អភិវឌ្ឍ",
+        " ",
+        "ភ្ញៀវ",
+        "កិត្តិយស",
+        "ជាតិ",
+        " ",
+        "និង",
+        "អន្តរជាតិ",
+        "ជាច្រើន",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ ក៏បានពាំនាំនូវការផ្តាំផ្ញើសួរសុខទុក្ខ ការនឹករលឹក ការថ្លែងអំណរគុណ និងវាយតម្លៃខ្ពស់កោតសរសើរដោយស្មោះពី សំណាក់ លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ជូនដល់លោក លោកស្រី អ្នកនាងកញ្ញា ទាំងអស់ ដែលបានសហប្រតិបត្តិការ និងសហការជាមួយក្រសួងសុខាភិបាល ក៏ដូចជា ការវិនិយោគលើការងារលុបបំបាត់ជំងឺគ្រុនចាញ់និងជំងឺព្រូនស៊ីស្តូ ការងារប្រយុទ្ធនឹងជំងឺគ្រុនឈាម គ្រុនឈីក និងជំងឺដង្កូវព្រូនផ្សេងទៀត ទាំងកម្លាំងកាយ កម្លាំងចិត្ត ប្រាជ្ញា និងស្មារតី ដើម្បីនាំមកនូវសមិទ្ធផលវិជ្ជមានជាច្រើនគួរជាទីមោទនៈខ្ពស់។",
+      "tokens": [
+        "លោកស្រី",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "យក់",
+        " ",
+        "សម្បត្តិ",
+        " ",
+        "ក៏",
+        "បាន",
+        "ពាំនាំ",
+        "នូវ",
+        "ការផ្តាំផ្ញើ",
+        "សួរសុខទុក្ខ",
+        " ",
+        "ការនឹករលឹក",
+        " ",
+        "ការថ្លែងអំណរគុណ",
+        " ",
+        "និង",
+        "វាយតម្លៃ",
+        "ខ្ពស់",
+        "កោតសរសើរ",
+        "ដោយ",
+        "ស្មោះ",
+        "ពី",
+        " ",
+        "សំណាក់",
+        " ",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        "រដ្ឋមន្រ្តី",
+        " ",
+        "ជូន",
+        "ដល់",
+        "លោក",
+        " ",
+        "លោកស្រី",
+        " ",
+        "អ្នកនាង",
+        "កញ្ញា",
+        " ",
+        "ទាំងអស់",
+        " ",
+        "ដែល",
+        "បាន",
+        "សហប្រតិបត្តិការ",
+        " ",
+        "និង",
+        "សហការ",
+        "ជាមួយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        " ",
+        "ការវិនិយោគ",
+        "លើ",
+        "ការងារ",
+        "លុបបំបាត់",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "និង",
+        "ជំងឺ",
+        "ព្រូន",
+        "ស៊ីស្តូ",
+        " ",
+        "ការងារ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "គ្រុន",
+        "ឈីក",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ដង្កូវ",
+        "ព្រូន",
+        "ផ្សេង",
+        "ទៀត",
+        " ",
+        "ទាំង",
+        "កម្លាំង",
+        "កាយ",
+        " ",
+        "កម្លាំងចិត្ត",
+        " ",
+        "ប្រាជ្ញា",
+        " ",
+        "និង",
+        "ស្មារតី",
+        " ",
+        "ដើម្បី",
+        "នាំមក",
+        "នូវ",
+        "សមិទ្ធផល",
+        "វិជ្ជមាន",
+        "ជាច្រើន",
+        "គួរ",
+        "ជា",
+        "ទី",
+        "មោទនៈ",
+        "ខ្ពស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីវេជ្ជបណ្ឌិត បានបញ្ជាក់យ៉ាងដូច្នេះថា៖",
+      "tokens": [
+        "លោកស្រី",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "បាន",
+        "បញ្ជាក់",
+        "យ៉ាង",
+        "ដូច្នេះ",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "។",
+      "tokens": [
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ ក៏សូមគាំទ្រនូវរបាយការណ៍នេះ និងសូមសម្តែងនូវការកោតសរសើរ វាយតម្លៃខ្ពស់ ចំពោះភាពជាអ្នកដឹកនាំ ភាពជាម្ចាស់ការ ការប៉ិនប្រសប់បត់បែនបែបបុរេសកម្ម និងនវានុវត្តន៍ របស់មជ្ឈមណ្ឌលជាតិ កម្មវិធីជាតិ ព្រមទាំងអ្នកពាក់ព័ន្ធគ្រប់កម្រិតទាំងអស់ ដែលបានប្រតិបត្តិការអភិក្រមសកម្មភាពយុទ្ធសាស្រ្តពេញលេញគ្រប់ជ្រុងជ្រោយសមស្របតាមផែនការយុទ្ធសាស្រ្តជាតិ ចូលរួមចំណែកគាំទ្រគោលនយោបាយសុខាភិបាលគ្របដណ្តប់សុខភាពសកលជាអាទិភាពនៃយុទ្ធសាស្រ្តបញ្ចកោណរបស់រាជរដ្ឋាភិបាលនីតិកាលទី៧ ដំណាក់កាលទីមួយ ក្រោមការដឹកនាំដ៏មានថាមពល ឈ្លាសវៃ គតិបណ្ឌិតមិនរីងស្ងួត និងជាមគ្គុទេសក៏បន្តវេនដ៏ឆ្នើមរបស់ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រី នៃព្រះរាជាណាចក្រកម្ពុជា ក្នុងការថែរក្សាម្លប់សន្តិភាពពេញលេញ សេរីភាព ឯករាជជាតិ និងការអភិវឌ្ឍន៍ ស្មើមុខមាត់ទាំងក្នុងតំបន់ និងសកលលោក។",
+      "tokens": [
+        "លោកស្រី",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "យក់",
+        " ",
+        "សម្បត្តិ",
+        " ",
+        "ក៏",
+        "សូម",
+        "គាំទ្រ",
+        "នូវ",
+        "របាយការណ៍",
+        "នេះ",
+        " ",
+        "និង",
+        "សូម",
+        "សម្តែង",
+        "នូវ",
+        "ការកោតសរសើរ",
+        " ",
+        "វាយតម្លៃ",
+        "ខ្ពស់",
+        " ",
+        "ចំពោះ",
+        "ភាព",
+        "ជា",
+        "អ្នកដឹកនាំ",
+        " ",
+        "ភាព",
+        "ជា",
+        "ម្ចាស់",
+        "ការ",
+        " ",
+        "ការប៉ិនប្រសប់",
+        "បត់បែន",
+        "បែប",
+        "បុរេសកម្ម",
+        " ",
+        "និង",
+        "ន",
+        "វានុវត្តន៍",
+        " ",
+        "របស់",
+        "មជ្ឈមណ្ឌល",
+        "ជាតិ",
+        " ",
+        "កម្មវិធី",
+        "ជាតិ",
+        " ",
+        "ព្រមទាំង",
+        "អ្នក",
+        "ពាក់ព័ន្ធ",
+        "គ្រប់",
+        "កម្រិត",
+        "ទាំងអស់",
+        " ",
+        "ដែល",
+        "បាន",
+        "ប្រតិបត្តិការ",
+        "អភិក្រម",
+        "សកម្មភាព",
+        "យុទ្ធសាស្រ្ត",
+        "ពេញលេញ",
+        "គ្រប់",
+        "ជ្រុងជ្រោយ",
+        "សមស្រប",
+        "តាម",
+        "ផែនការ",
+        "យុទ្ធសាស្រ្ត",
+        "ជាតិ",
+        " ",
+        "ចូលរួមចំណែក",
+        "គាំទ្រ",
+        "គោល",
+        "នយោបាយ",
+        "សុខាភិបាល",
+        "គ្របដណ្តប់",
+        "សុខភាព",
+        "សកល",
+        "ជា",
+        "អាទិភាព",
+        "នៃ",
+        "យុទ្ធសាស្រ្ត",
+        "បញ្ចកោណ",
+        "របស់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "នីតិកាល",
+        "ទី៧",
+        " ",
+        "ដំណាក់កាល",
+        "ទី",
+        "មួយ",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        "ដ៏",
+        "មាន",
+        "ថាមពល",
+        " ",
+        "ឈ្លាសវៃ",
+        " ",
+        "គតិបណ្ឌិត",
+        "មិន",
+        "រីងស្ងួត",
+        " ",
+        "និង",
+        "ជា",
+        "មគ្គុទេស",
+        "ក៏",
+        "បន្ត",
+        "វេន",
+        "ដ៏",
+        "ឆ្នើម",
+        "របស់",
+        " ",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "នៃ",
+        "ព្រះរាជាណាចក្រ",
+        "កម្ពុជា",
+        " ",
+        "ក្នុង",
+        "ការថែរក្សា",
+        "ម្លប់",
+        "សន្តិភាព",
+        "ពេញលេញ",
+        " ",
+        "សេរីភាព",
+        " ",
+        "ឯករាជ",
+        "ជាតិ",
+        " ",
+        "និង",
+        "ការអភិវឌ្ឍន៍",
+        " ",
+        "ស្មើ",
+        "មុខមាត់",
+        "ទាំង",
+        "ក្នុង",
+        "តំបន់",
+        " ",
+        "និង",
+        "សកលលោក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីវេជ្ជបណ្ឌិត យក់ សម្បត្តិ បានពាំនាំនូវ ការណែនាំទាំង ៥ចំណុច របស់លោកសាស្រ្តាចារ្យរដ្ឋមន្រ្តី ថ្លែងក្នុងឱកាសសន្និបាតការងារសុខាភិបាល កាលពីថ្ងៃទី៤ ខែមីនា ឆ្នាំ២០២៥ ៖",
+      "tokens": [
+        "លោកស្រី",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "យក់",
+        " ",
+        "សម្បត្តិ",
+        " ",
+        "បាន",
+        "ពាំនាំ",
+        "នូវ",
+        " ",
+        "ការណែនាំ",
+        "ទាំង",
+        " ",
+        "៥",
+        "ចំណុច",
+        " ",
+        "របស់",
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        "រដ្ឋមន្រ្តី",
+        " ",
+        "ថ្លែង",
+        "ក្នុង",
+        "ឱកាស",
+        "សន្និបាត",
+        "ការងារ",
+        "សុខាភិបាល",
+        " ",
+        "កាលពី",
+        "ថ្ងៃទី",
+        "៤",
+        " ",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "១៖",
+      "tokens": [
+        "១៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ត្រូវស្រាវជ្រាវរកឱ្យឃើញរាល់ករណីគ្រុនចាញ់ ហើយព្យាបាលផ្តាច់ ២៖",
+      "tokens": [
+        "ត្រូវ",
+        "ស្រាវជ្រាវ",
+        "រក",
+        "ឱ្យ",
+        "ឃើញ",
+        "រាល់",
+        "ករណី",
+        "គ្រុនចាញ់",
+        " ",
+        "ហើយ",
+        "ព្យាបាល",
+        "ផ្តាច់",
+        " ",
+        "២៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ត្រូវបន្តធ្វើការបណ្តុះបណ្តាលពី ការចម្លងជំងឺ រោគសញ្ញា ការធ្វើរោគវិនិច្ឆ័យ ការព្យាបាល និងការបង្ការជំងឺគ្រុនចាញ់ ដល់គ្រូពេទ្យ ឬអ្នកពាក់ព័ន្ធនៅតាមសហគមន៍ ឬកងកម្លាំង ៣៖",
+      "tokens": [
+        "ត្រូវ",
+        "បន្ត",
+        "ធ្វើ",
+        "ការបណ្តុះបណ្តាល",
+        "ពី",
+        " ",
+        "ការចម្លង",
+        "ជំងឺ",
+        " ",
+        "រោគសញ្ញា",
+        " ",
+        "ការធ្វើ",
+        "រោគវិនិច្ឆ័យ",
+        " ",
+        "ការព្យាបាល",
+        " ",
+        "និង",
+        "ការបង្ការ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "ដល់",
+        "គ្រូពេទ្យ",
+        " ",
+        "ឬ",
+        "អ្នក",
+        "ពាក់ព័ន្ធ",
+        "នៅ",
+        "តាម",
+        "សហគមន៍",
+        " ",
+        "ឬ",
+        "កងកម្លាំង",
+        " ",
+        "៣៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ត្រូវផ្តល់ថ្នាំបង្ការ នៅគ្រប់តំបន់មានហានិភ័យចម្លងជំងឺគ្រុនចាញ់ ៤៖",
+      "tokens": [
+        "ត្រូវ",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        " ",
+        "នៅ",
+        "គ្រប់",
+        "តំបន់",
+        "មាន",
+        "ហានិភ័យ",
+        "ចម្លង",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "៤៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គ្រប់អង្គភាពទាំងអស់ ត្រូវធានាមិនឱ្យមានការឆ្លងជំងឺគ្រុនចាញ់នៅក្នុងតំបន់គ្រប់គ្រងរបស់ខ្លួន និង៥៖",
+      "tokens": [
+        "គ្រប់",
+        "អង្គភាព",
+        "ទាំងអស់",
+        " ",
+        "ត្រូវ",
+        "ធានា",
+        "មិន",
+        "ឱ្យ",
+        "មាន",
+        "ការឆ្លង",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "នៅក្នុង",
+        "តំបន់",
+        "គ្រប់គ្រង",
+        "របស់",
+        "ខ្លួន",
+        " ",
+        "និង",
+        "៥៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បង្ការករណីនាំចូលពីអ្នកដំណើរមកពីប្រទេសដែលមានជំងឺគ្រុនចាញ់៖",
+      "tokens": [
+        "បង្ការ",
+        "ករណី",
+        "នាំចូល",
+        "ពី",
+        "អ្នកដំណើរ",
+        "មកពី",
+        "ប្រទេស",
+        "ដែល",
+        "មាន",
+        "ជំងឺ",
+        "គ្រុនចាញ់៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមរយៈការចូលរួមសហការជាមួយក្រុមចត្តាឡីស័ក្កនៅតាមច្រកចេញ-ចូលអន្តរជាតិ។",
+      "tokens": [
+        "តាមរយៈ",
+        "ការចូលរួម",
+        "សហការ",
+        "ជាមួយ",
+        "ក្រុម",
+        "ចត្តា",
+        "ឡី",
+        "ស័ក្ក",
+        "នៅ",
+        "តាម",
+        "ច្រក",
+        "ចេញ",
+        "-",
+        "ចូល",
+        "អន្តរជាតិ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានេះដែរ លោកបណ្ឌិត ហ៊ុយ រ៉េកុល បានបន្ថែមថា មជ្ឈមណ្ឌលជាតិ ក៏សូមថ្លែងអំណរគុណ ដល់ តំណាងក្រសួង-ស្ថាប័នពាក់ព័ន្ធ ដៃគូវិនិយោគ ដៃគូអភិឌ្ឍ ដៃគូអនុវត្ត ប្រធានក្រុមការងារពិសេសលុបបំបាត់ជំងឺគ្រុនចាញ់ថ្នាក់ខេត្ត ស្រុក អជ្ញាធរមូលដ្ឋាន ថ្នាក់ដឹកនាំ និងមន្រ្តីសុខាភិបាលមូលដ្ឋាន និងអ្នកស្ម័គ្រចិត្តភូមិ ដែលបានចូលរួមវិនិយោគ គាំទ្រ និងសហការអនុវត្ត ប្រកបដោយស្មារតីទទួលខុសត្រូវខ្ពស់ តស៊ូអត់ធ្មត់ ភាតរភាពសាមគ្គីភាព និងឆន្ទៈមនសិការម្ចាស់ការ ដើម្បីលើកកម្ពស់សុខភាព និងសុខមាលភាពប្រជាជន ដែលជាមូលដ្ឋាននៃការអភិវឌ្ឍមូលធនមនុស្ស (ដូចបានចែងក្នុងយុទ្ធសាស្រ្តបញ្ចកោណដំណាក់កាលទី១ របស់រាជរដ្ឋាភិបាល)។",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នេះ",
+        "ដែរ",
+        " ",
+        "លោក",
+        "បណ្ឌិត",
+        " ",
+        "ហ៊ុយ",
+        " ",
+        "រ៉េកុល",
+        " ",
+        "បាន",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "មជ្ឈមណ្ឌល",
+        "ជាតិ",
+        " ",
+        "ក៏",
+        "សូម",
+        "ថ្លែងអំណរគុណ",
+        " ",
+        "ដល់",
+        " ",
+        "តំណាង",
+        "ក្រសួង",
+        "-",
+        "ស្ថាប័ន",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "ដៃគូ",
+        "វិនិយោគ",
+        " ",
+        "ដៃគូ",
+        "អភិឌ្ឍ",
+        " ",
+        "ដៃគូ",
+        "អនុវត្ត",
+        " ",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "ពិសេស",
+        "លុបបំបាត់",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        "ថ្នាក់",
+        "ខេត្ត",
+        " ",
+        "ស្រុក",
+        " ",
+        "អជ្ញាធរ",
+        "មូលដ្ឋាន",
+        " ",
+        "ថ្នាក់ដឹកនាំ",
+        " ",
+        "និង",
+        "មន្រ្តី",
+        "សុខាភិបាល",
+        "មូលដ្ឋាន",
+        " ",
+        "និង",
+        "អ្នកស្ម័គ្រចិត្ត",
+        "ភូមិ",
+        " ",
+        "ដែល",
+        "បាន",
+        "ចូលរួម",
+        "វិនិយោគ",
+        " ",
+        "គាំទ្រ",
+        " ",
+        "និង",
+        "សហការ",
+        "អនុវត្ត",
+        " ",
+        "ប្រកបដោយ",
+        "ស្មារតី",
+        "ទទួលខុសត្រូវ",
+        "ខ្ពស់",
+        " ",
+        "ត",
+        "ស៊ូ",
+        "អត់ធ្មត់",
+        " ",
+        "ភាតរភាព",
+        "សាមគ្គីភាព",
+        " ",
+        "និង",
+        "ឆន្ទៈ",
+        "មនសិការ",
+        "ម្ចាស់",
+        "ការ",
+        " ",
+        "ដើម្បី",
+        "លើកកម្ពស់",
+        "សុខភាព",
+        " ",
+        "និង",
+        "សុខ",
+        "មាលភាព",
+        "ប្រជាជន",
+        " ",
+        "ដែល",
+        "ជា",
+        "មូលដ្ឋាន",
+        "នៃ",
+        "ការអភិវឌ្ឍ",
+        "មូលធន",
+        "មនុស្ស",
+        " ",
+        "(",
+        "ដូច",
+        "បាន",
+        "ចែង",
+        "ក្នុង",
+        "យុទ្ធសាស្រ្ត",
+        "បញ្ចកោណ",
+        "ដំណាក់កាល",
+        "ទី១",
+        " ",
+        "របស់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        ")",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបណ្ឌិត បានជឿជាក់ថា ស្មារតី សកម្មភាពដ៏ប្រពៃថ្លៃថ្លា និងការប្រកាន់ខ្ជាប់នូវការចូលរួមចំណែកអនុវត្ត ទទួលខុសត្រូវទាំងនេះ នឹងនៅតែកើតមានជាបន្តបន្ទាប់ ក្នុងការវិនិយោគប្រតិបត្តិការលើកម្មវិធីជាតិទាំងបី ក្នុងទិសដៅ កាត់បន្ថយអត្រាឈឺ និងអត្រាស្លាប់ដោយជំងឺគ្រុនចាញ់ ជំងឺគ្រុនឈាម និងជំងឺដង្កូវព្រូន ពិសេស ការឈានឆ្ពោះទៅគ្មានជំងឺគ្រុនចាញ់ និងគ្មានជំងឺស៊ីស្តូនាឆ្នាំ២០២៥ ដែលជាការចូលរួមចំណែកលើកកម្ពស់សេដ្ឋកិច្ចគ្រួសារ-សង្គម របស់ប្រជាជន ដែលកំពុងរស់នៅយ៉ាងសប្បាយរីករាយក្នុងបរិបថសេរីភាព សាមគ្គីភាព សេចក្តីថ្លៃថ្នូ វឌ្ឍនភាព និងសុខដុមរមនីយកម្មពេញលេញទូទាំងប្រទេស ដ៏ត្រចះត្រចង់ក្នុងទឹកដីអច្ឆរិយរបស់ប្រទេសកម្ពុជា ក្រោមការដឹកនាំបន្តវេនដ៏ឆ្នើមត្រឹមត្រូវ ប្រកបដោយថាមពល និងគតិបណ្ឌិតឈ្លាសវៃមិនរីងស្ងួត របស់ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្រ្តីនៃព្រះរាជាណាចក្រកម្ពុជា៕",
+      "tokens": [
+        "លោក",
+        "បណ្ឌិត",
+        " ",
+        "បាន",
+        "ជឿជាក់",
+        "ថា",
+        " ",
+        "ស្មារតី",
+        " ",
+        "សកម្មភាព",
+        "ដ៏",
+        "ប្រពៃ",
+        "ថ្លៃថ្លា",
+        " ",
+        "និង",
+        "ការប្រកាន់ខ្ជាប់",
+        "នូវ",
+        "ការចូលរួមចំណែក",
+        "អនុវត្ត",
+        " ",
+        "ទទួលខុសត្រូវ",
+        "ទាំងនេះ",
+        " ",
+        "នឹង",
+        "នៅតែ",
+        "កើតមាន",
+        "ជា",
+        "បន្តបន្ទាប់",
+        " ",
+        "ក្នុង",
+        "ការវិនិយោគ",
+        "ប្រតិបត្តិការ",
+        "លើ",
+        "កម្មវិធី",
+        "ជាតិ",
+        "ទាំង",
+        "បី",
+        " ",
+        "ក្នុង",
+        "ទិសដៅ",
+        " ",
+        "កាត់បន្ថយ",
+        "អត្រា",
+        "ឈឺ",
+        " ",
+        "និង",
+        "អត្រា",
+        "ស្លាប់",
+        "ដោយ",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "ដង្កូវ",
+        "ព្រូន",
+        " ",
+        "ពិសេស",
+        " ",
+        "ការឈាន",
+        "ឆ្ពោះទៅ",
+        "គ្មាន",
+        "ជំងឺ",
+        "គ្រុនចាញ់",
+        " ",
+        "និង",
+        "គ្មាន",
+        "ជំងឺ",
+        "ស៊ីស្តូនា",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "ដែល",
+        "ជា",
+        "ការចូលរួមចំណែក",
+        "លើកកម្ពស់",
+        "សេដ្ឋកិច្ច",
+        "គ្រួសារ",
+        "-",
+        "សង្គម",
+        " ",
+        "របស់",
+        "ប្រជាជន",
+        " ",
+        "ដែល",
+        "កំពុង",
+        "រស់",
+        "នៅ",
+        "យ៉ាង",
+        "សប្បាយរីករាយ",
+        "ក្នុង",
+        "បរិបថ",
+        "សេរីភាព",
+        " ",
+        "សាមគ្គីភាព",
+        " ",
+        "សេចក្តីថ្លៃថ្នូ",
+        " ",
+        "វឌ្ឍនភាព",
+        " ",
+        "និង",
+        "សុខដុមរមនីយកម្ម",
+        "ពេញលេញ",
+        "ទូទាំង",
+        "ប្រទេស",
+        " ",
+        "ដ៏",
+        "ត្រចះត្រចង់",
+        "ក្នុង",
+        "ទឹកដី",
+        "អច្ឆរិយ",
+        "របស់",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        "បន្ត",
+        "វេន",
+        "ដ៏",
+        "ឆ្នើម",
+        "ត្រឹមត្រូវ",
+        " ",
+        "ប្រកបដោយ",
+        "ថាមពល",
+        " ",
+        "និង",
+        "គតិបណ្ឌិត",
+        "ឈ្លាសវៃ",
+        "មិន",
+        "រីងស្ងួត",
+        " ",
+        "របស់",
+        " ",
+        "សម្តេច",
+        "មហា",
+        "បវរធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្រ្តី",
+        "នៃ",
+        "ព្រះរាជាណាចក្រ",
+        "កម្ពុជា",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

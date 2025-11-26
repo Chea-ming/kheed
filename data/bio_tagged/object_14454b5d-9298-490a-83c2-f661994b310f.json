@@ -1,0 +1,4597 @@
+{
+  "id": 32162,
+  "annotations": [
+    {
+      "id": 3636,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 2,
+            "end": 31,
+            "text": "ថ្ងៃទី២៣ ខែវិច្ឆិកា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "f75d66b3-4766-4684-b821-5d45ee0587c8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 39,
+            "end": 72,
+            "text": "កាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "e5a7616e-d18a-4e67-a41e-376ee2eb2672",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 329,
+            "end": 347,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9eba7bee-cea4-42d1-bd5c-dae98e429312",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 464,
+            "end": 482,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "da2ff9cb-197f-4d50-8bb9-e3863e309c59",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 676,
+            "end": 709,
+            "text": "កាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5d0f39f9-b08d-4ac6-99f0-d9de27d66738",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 809,
+            "end": 839,
+            "text": "កាកបាទក្រហមកម្ពុជា ខេត្តសៀមរាប",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7f372bbf-1015-4fa6-8950-b1e8580a38b9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 967,
+            "end": 985,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1a214b75-549f-49f3-ad24-007d920156bd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1170,
+            "end": 1188,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "75196e0d-4571-4425-8cb1-1db2cdfc7cc8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1289,
+            "end": 1322,
+            "text": "កាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1d92ec1c-6636-4e1e-97f6-dd139db8efdd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1425,
+            "end": 1443,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cb846432-41d4-4009-97eb-aa62b95272fb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1722,
+            "end": 1755,
+            "text": "កាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9fb12924-e656-4e87-abfa-5ae75f3b13fb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2258,
+            "end": 2276,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "132cd155-8213-4807-b0d8-9c2695b83ce6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3751,
+            "end": 3769,
+            "text": "កាកបាទក្រហមកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "03f64196-8f04-415e-a6b0-98012ad2d814",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3939,
+            "end": 3945,
+            "text": "៥០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "0ceccff1-1492-4dc5-a87c-d4a7a17e2de3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 563,
+            "end": 573,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "20c9c684-bb9c-4853-9b82-b722f005a9c9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1063,
+            "end": 1073,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "efa5267d-d44a-40c0-8400-dd2308217236",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1605,
+            "end": 1615,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "513ff83f-cb06-4698-ad2f-2f9ff3350765",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2480,
+            "end": 2490,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "7bc31899-4f25-4673-9bf7-fff5924220fd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2585,
+            "end": 2595,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "a86cc268-2e68-445b-99d2-1b16abeb1c57",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2760,
+            "end": 2770,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "a6f5cf5e-3e7d-47ba-9c3a-ce40e1ad3a82",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3043,
+            "end": 3053,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "2815b021-1ea3-4fe8-87bd-f02c00a0941d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3130,
+            "end": 3140,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "6e93db42-0b57-4ac4-a327-450e57dc3083",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3923,
+            "end": 3933,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "80ecad61-de82-44aa-9521-d09e1e2bc1a3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 153,
+            "end": 162,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b998d71a-b9e7-4014-b9bb-fe5a4f755b06",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 574,
+            "end": 583,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "249fde32-667c-4ee8-b89d-4984d5f1401a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1619,
+            "end": 1628,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3051475d-0b7e-4c1d-af80-9f8b596a2b9a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2333,
+            "end": 2342,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b927d609-8120-400e-90ef-44a98960a369",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2596,
+            "end": 2605,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f4dc807f-80c1-498d-93a3-98110288c5b8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3628,
+            "end": 3637,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2b3ae90b-0b17-49d3-b135-f1d5c85229d1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3711,
+            "end": 3720,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "32432289-9d97-471d-97df-6959f6c54ef6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3825,
+            "end": 3834,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "381e6251-1eff-47d3-af30-2ebd32a444e2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3836,
+            "end": 3845,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "7bb932a9-0e68-492d-85b9-c70156e18937",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 599,
+            "end": 606,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "499d0407-06a8-44e3-a60f-ed787d8c35f8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3473,
+            "end": 3480,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8e90d469-79a3-44a0-9cba-c795988379bd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3722,
+            "end": 3729,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5ffa9349-5900-47ce-aca4-c4e28f72c082",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1117,
+            "end": 1130,
+            "text": "យុវជន ស.ស.យ.ក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9785b770-ea30-4d73-9b79-cc66ea1fd1ba",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 3466,
+            "end": 3471,
+            "text": "អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "83GgesjR46",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2032,
+            "end": 2037,
+            "text": "អេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "lNa9ThjF0J",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "c63b9ce8-27fd-415b-8f6e-631e42d57807",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3638,
+            "end": 3653,
+            "text": "១ធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "WfDJ92EkPt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 163,
+            "end": 178,
+            "text": "១ធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "T5wR-ENg1L",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 76,
+            "end": 109,
+            "text": "ក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2z45WiPWDd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 112,
+            "end": 122,
+            "text": "ថ្នាក់សាខា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Df29Rouo0e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 237,
+            "end": 251,
+            "text": "ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "JigXOWGMvc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 533,
+            "end": 555,
+            "text": "តំបន់អាស៊ី-ប៉ាស៊ីហ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ruHNicqzR2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1132,
+            "end": 1143,
+            "text": "យុវជន អ.ម.ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "YCQl73m92p",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1090,
+            "end": 1115,
+            "text": "យុវជនកាយរិទ្ធិជាតិកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "NhZeJNACeI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 986,
+            "end": 997,
+            "text": "ខេត្តសៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "edyCKiEZ5N",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1001,
+            "end": 1015,
+            "text": "ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "sedfDFukcV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 211,
+            "end": 236,
+            "text": "មជ្ឈមណ្ឌលមង្គលសេដ្ឋាច័ន្ទ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1bFKjqREnT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1038,
+            "end": 1052,
+            "text": "ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5swtqZ_lbh",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1206,
+            "end": 1215,
+            "text": "១.០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "tgwha6dk2s",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1455,
+            "end": 1488,
+            "text": "ក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0QRr-M50B6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "c6743148-1761-493c-b344-d85f1aa2b4c0",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3434,
+            "end": 3447,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.976472Z"
+        },
+        {
+          "id": "5d9aad68-e587-4359-92b7-75d193459727",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3789,
+            "end": 3802,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.976478Z"
+        },
+        {
+          "id": "6abb9100-4d99-4c6c-b68a-68655f5bc09e",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2789,
+            "end": 2795,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.976497Z"
+        },
+        {
+          "id": "7caf935d-09a6-47df-b567-77dc4e3ca1ad",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2277,
+            "end": 2291,
+            "text": "ខេត្តព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.976528Z"
+        },
+        {
+          "id": "ca13fabd-a5c0-46b6-bfc9-661bd50e52c8",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 362,
+            "end": 395,
+            "text": "ក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "3ef99320-bae1-44cf-be9f-7932c500d8df",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 888,
+            "end": 921,
+            "text": "ក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "edb07032-becb-46c8-a535-4a32dea23db3",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1764,
+            "end": 1797,
+            "text": "ក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "6322532e-bbd6-45ba-b961-5d81372bae9e",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1800,
+            "end": 1810,
+            "text": "ថ្នាក់សាខា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.293410Z",
+      "updated_at": "2025-07-10T07:59:04.821037Z",
+      "draft_created_at": null,
+      "lead_time": 247.519,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "32dbe4d3-8552-4076-93c7-46c0afb6cf80",
+      "import_id": 1558,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32162,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "14454b5d-9298-490a-83c2-f661994b310f",
+    "title": "សាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ និងក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ ប្រារព្ធទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ២០២៤",
+    "content": "នៅថ្ងៃទី២៣ ខែវិច្ឆិកា ឆ្នាំ២០២៤នេះ សាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ និងក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៃថ្នាក់សាខា បានរៀបចំទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ឆ្នាំ២០២៤ ក្រោមប្រធានបទ៖ ដែលប្រព្រឹត្តទៅនៅមជ្ឈមណ្ឌលមង្គលសេដ្ឋាច័ន្ទ ខេត្តព្រះសីហនុ។ ពិធីនេះប្រព្រឹត្តទៅក្រោមអធិបតីភាព លោកស្រី ម៉ែន នារីសោភ័គ អគ្គលេខាធិការរងទី១ កាកបាទក្រហមកម្ពុជា និងជាអនុប្រធានក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ តំណាងដ៏ខ្ពង់ខ្ពស់សម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ប្រធានកាកបាទក្រហមកម្ពុជា និងជាឥស្សរជនឆ្នើមថ្នាក់ជាតិនៃវេទិកាភាពជាអ្នកដឹកនាំតំបន់អាស៊ី-ប៉ាស៊ីហ្វិក ឆ្លើយតបមេរោគអេដស៍ ជំងឺអេដស៍ និងការអភិវឌ្ឍនៅកម្ពុជា។ ពិធីនេះក៏មានការអញ្ជើញពីលោកស្រី ម៉ាក សំណាង អនុប្រធានគណៈកម្មាធិការសាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ តំណាងឯកឧត្តម ម៉ាង ស៊ីណេត ប្រធានគណៈកម្មាធិការ, លោកស្រី ទុយ ជិ ប្រាក់សោភ័ណ អនុប្រធានគណៈកម្មាធិការសាខាកាកបាទក្រហមកម្ពុជា ខេត្តសៀមរាប ព្រមទាំងអញ្ជើញចូលរួមពីសំណាក់ អនុប្រធាន និងសមាជិកក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៃទីស្នាក់ការកណ្តាល, ថ្នាក់ដឹកនាំ-មន្ត្រីសាខាកាកបាទក្រហមកម្ពុជា ខេត្តសៀមរាប និងខេត្តព្រះសីហនុ, តំណាងមន្ទីរ/អង្គភាពនៃខេត្តព្រះសីហនុ, អ្នកផ្ទុកមេរោគអេដស៍, សិស្ស-និស្សិត, យុវជនកាយរិទ្ធិជាតិកម្ពុជា, យុវជន ស.ស.យ.ក, យុវជន អ.ម.ត, យុវជន និងអ្នកស្ម័គ្រចិត្តកាកបាទក្រហមកម្ពុជា ចូលរួមសរុបប្រមាណ ១.០០០នាក់។ បន្ទាប់ពីមានមតិស្វាគមន៍ដោយលោក សែជូ សិទ្ធិជោតិ លេខាធិការគណៈកម្មាធិការសាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ, អង្គពិធីទាំងមូលបានស្តាប់នូវបាឋកថារបស់ លោកសាស្ត្រាចារ្យមហាបរិញ្ញា ហោ ប៊ុនឡេង សមាជិកគណៈកម្មាធិការកណ្តាលកាកបាទក្រហមកម្ពុជា និងជាសមាជិកក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ ដែលបានថ្លែងអំពី ដែលមានគោលបំណងលើកកម្ពស់ចំណេះដឹងយុវជនឱ្យមានសមត្ថភាពក្នុងការប្រកាន់យកនូវឥរិយាបថវិជ្ជមាន ក្នុងការឆ្លើយតបមេរោគអេដស៍ និងជំងឺអេដស៍ប្រកបដោយទំនុកចិត្ត និងប្រសិទ្ធភាពខ្ពស់។ លោកស្រី ម៉ាក សំណាង បានថ្លែងពីសកម្មភាពមនុស្សធម៌របស់សាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ ជាមួយនឹងក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៅថ្នាក់សាខាខេត្ត ដែលបានខិតខំយ៉ាងសកម្មក្នុងការអនុវត្តគោលនយោបាយ និងផែនការយុទ្ធសាស្ត្រជាតិ ដើម្បីបំផុសស្មារតីបងប្អូនជនរួមជាតិគ្រប់មជ្ឈដ្ឋាន ជាពិសេសក្មួយៗជាយុវជន ដែលជាអ្នកប្រឈមខ្ពស់ ឱ្យចូលរួមក្នុងចរន្តជាតិតែមួយដើម្បីឈានឆ្ពោះទៅរកការបញ្ចប់អេដស៍ តាមរយៈការអប់រំផ្សព្វផ្សាយជាប្រចាំក្នុងពេលចុះសួរសុខទុក្ខផ្ទាល់ ពេលចែកអំណោយ ពេលវគ្គបណ្តុះបណ្តាលនានា និងមិត្តអប់រំមិត្តនៅតាមសាលារៀន និងសហគមន៍ជាដេីម។ ថ្លែងក្នុងឱកាសនោះដែរ លោកស្រី ម៉ែន នារីសោភ័គ បានថ្លែងអំណរគុណជាអនេកចំពោះសាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ ដែលបានរៀបចំប្រារព្ធទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍នេះឡើង ដើម្បីទាញការយកចិត្តទុកដាក់របស់បងប្អូនរួមជាតិ ជាពិសេសយុវជន និងសហគមន៍ងាយរងគ្រោះឱ្យបន្តការប្រុងប្រយ័ត្នក្នុងការបង្ការទប់ស្កាត់ការចម្លងមេរោគអេដស៍ និងចូលរួមក្នុងកិច្ចខិតខំប្រឹងប្រែងអភិវឌ្ឍន៍ប្រទេស និងកសាងសង្គមជាតិមួយ ដែលពុំមានការគំរាមកំហែងពីមេរោគអេដស៍/ជំងឺអេដស៍។ ជាមួយគ្នានេះលោកស្រី ក៏បានថ្លែងអំណរគុណចំពោះ ឯកឧត្តមសាស្ត្រាចារ្យមហាបរិញ្ញា ហោ ប៊ុនឡេង ដែលបានធ្វើបាឋកថា បកស្រាយជូនអង្គពិធីបានជ្រាបអំពីស្ថានភាពបច្ចុប្បន្ននៃមេរោគអេដស៍ និងប្រការដែលពលរដ្ឋម្នាក់ៗ ជាពិសេសយុវជនត្រូវលើកកម្ពស់ស្មារតីប្រុងប្រយ័ត្នការពារខ្លួនមិនឱ្យធ្លាក់ខ្លួនឆ្លងពីគេ ឬចម្លងទៅកាន់អ្នកដទៃ។ លោកស្រីបានគូសបញ្ជាក់ពីគំរូវីរភាពរបស់សម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ដែលមានក្តីអាណិត -ស្រឡាញ់ បង្ហាញពីការមិនរេីសអេីងចំពោះអ្នកផ្ទុកមេរោគអេដស៍ លេីកកម្ពស់សិទ្ធិស្មេីមុខស្មេីមាត់ក្នុងសង្គមជាតិ និងការទប់ស្កាត់ការឆ្លងរាលដាលមេរោគអេដស៍ពីម្តាយទៅកូនជាដេីម-ល-។ លោកស្រី ក៏បានទាញចំណាប់អារម្មណ៍ពីការចាប់យកកម្លាំងយុវជន មកធ្វេីជាគោលដៅចម្បងក្នុងការអប់រំផ្សព្វផ្សាយ លេីកកម្ពស់ការយល់ដឹង ព្រោះថាយុវជនត្រូវកសាងខ្លួនឱ្យក្លាយជាអ្នកបន្តវេន ជាធនធានមនុស្សដែលប្រកបដោយសមត្ថភាពនិងសុខភាពល្អ សម្រាប់ជាកម្លាំងចលករក្នុងការចូលរួមអភិវឌ្ឍជាតិ និងចូលរួមជាមួយរាជរដ្ឋាភិបាលក្នុងការបញ្ចប់បញ្ហាអេដស៍នៅកម្ពុជាទៅតាមការរំពឹងទុក។ ឆ្លៀតក្នុងឱកាសនោះដែរ លោកស្រីក៏បានអានជូននូវសារលិខិតរបស់សម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ក្នុងឱកាសទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ឆ្នាំ២០២៤ ដែលផ្តាំផ្ញេី និងអំពាវនាវជូនបងប្អូនជនរួមជាតិ ចូលរួមបញ្ចប់ជំងឺអេដស៍នៅកម្ពុជា និងបន្តភាពជាដៃគូជាមួយកាកបាទក្រហមកម្ពុជា ដើម្បីរួមចំណែកជាមួយរាជរដ្ឋាភិបាលសម្រេចឱ្យបានគោលដៅបញ្ចប់ជំងឺអេដស៍នាឆ្នាំ២០២៥។ សូមបញ្ជាក់ថា ចុងបញ្ចប់នៃកម្មវិធីនេះ ក៏មានការចែកអំណោយមនុស្សធម៌ជូនដល់អ្នកផ្ទុកមេរោគអេដស៍ចំនួន ៥០នាក់ ដែលបានចូលរួមក្នុងកម្មវិធីនេះផងដែរ៕",
+    "datetime": "2024-11-23T20:11:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/365960-2024-11-23-06-11-59.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.923005Z",
+  "updated_at": "2025-07-10T07:59:04.821037Z",
+  "inner_id": 106,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "នៅថ្ងៃទី២៣ ខែវិច្ឆិកា ឆ្នាំ២០២៤នេះ សាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ និងក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៃថ្នាក់សាខា បានរៀបចំទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ឆ្នាំ២០២៤ ក្រោមប្រធានបទ៖",
+      "tokens": [
+        "នៅ",
+        "ថ្ងៃទី",
+        "២៣",
+        " ",
+        "ខែវិច្ឆិកា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        " ",
+        "សាខា",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        " ",
+        "និង",
+        "ក្រុមការងារ",
+        "ឥស្សរជន",
+        "ឆ្នើម",
+        "ថ្នាក់",
+        "ជាតិ",
+        " ",
+        "នៃ",
+        "ថ្នាក់",
+        "សាខា",
+        " ",
+        "បាន",
+        "រៀបចំ",
+        "ទិវា",
+        "ពិភពលោក",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "១ធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ក្រោម",
+        "ប្រធានបទ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលប្រព្រឹត្តទៅនៅមជ្ឈមណ្ឌលមង្គលសេដ្ឋាច័ន្ទ ខេត្តព្រះសីហនុ។",
+      "tokens": [
+        "ដែល",
+        "ប្រព្រឹត្តទៅ",
+        "នៅ",
+        "មជ្ឈមណ្ឌល",
+        "មង្គល",
+        "សេដ្ឋា",
+        "ច័ន្ទ",
+        " ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិធីនេះប្រព្រឹត្តទៅក្រោមអធិបតីភាព លោកស្រី ម៉ែន នារីសោភ័គ អគ្គលេខាធិការរងទី១ កាកបាទក្រហមកម្ពុជា និងជាអនុប្រធានក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ តំណាងដ៏ខ្ពង់ខ្ពស់សម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ប្រធានកាកបាទក្រហមកម្ពុជា និងជាឥស្សរជនឆ្នើមថ្នាក់ជាតិនៃវេទិកាភាពជាអ្នកដឹកនាំតំបន់អាស៊ី-ប៉ាស៊ីហ្វិក ឆ្លើយតបមេរោគអេដស៍ ជំងឺអេដស៍ និងការអភិវឌ្ឍនៅកម្ពុជា។",
+      "tokens": [
+        "ពិធី",
+        "នេះ",
+        "ប្រព្រឹត្តទៅ",
+        "ក្រោម",
+        "អធិបតីភាព",
+        " ",
+        "លោកស្រី",
+        " ",
+        "ម៉ែន",
+        " ",
+        "នារី",
+        "សោភ័គ",
+        " ",
+        "អគ្គ",
+        "លេខាធិការ",
+        "រង",
+        "ទី១",
+        " ",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ជា",
+        "អនុប្រធាន",
+        "ក្រុមការងារ",
+        "ឥស្សរជន",
+        "ឆ្នើម",
+        "ថ្នាក់",
+        "ជាតិ",
+        " ",
+        "តំណាង",
+        "ដ៏",
+        "ខ្ពង់ខ្ពស់",
+        "សម្តេច",
+        "កិត្តិព្រឹទ្ធបណ្ឌិត",
+        " ",
+        "ប៊ុន",
+        " ",
+        "រ៉ានី",
+        " ",
+        "ហ៊ុន",
+        "សែន",
+        " ",
+        "ប្រធាន",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ជា",
+        "ឥស្សរជន",
+        "ឆ្នើម",
+        "ថ្នាក់",
+        "ជាតិ",
+        "នៃ",
+        "វេទិកា",
+        "ភាព",
+        "ជា",
+        "អ្នកដឹកនាំ",
+        "តំបន់",
+        "អាស៊ី",
+        "-",
+        "ប៉ាស៊ីហ្វិក",
+        " ",
+        "ឆ្លើយតប",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ការអភិវឌ្ឍ",
+        "នៅ",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិធីនេះក៏មានការអញ្ជើញពីលោកស្រី ម៉ាក សំណាង អនុប្រធានគណៈកម្មាធិការសាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ តំណាងឯកឧត្តម ម៉ាង ស៊ីណេត ប្រធានគណៈកម្មាធិការ, លោកស្រី ទុយ ជិ ប្រាក់សោភ័ណ អនុប្រធានគណៈកម្មាធិការសាខាកាកបាទក្រហមកម្ពុជា ខេត្តសៀមរាប ព្រមទាំងអញ្ជើញចូលរួមពីសំណាក់ អនុប្រធាន និងសមាជិកក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៃទីស្នាក់ការកណ្តាល, ថ្នាក់ដឹកនាំ-មន្ត្រីសាខាកាកបាទក្រហមកម្ពុជា ខេត្តសៀមរាប និងខេត្តព្រះសីហនុ, តំណាងមន្ទីរ/អង្គភាពនៃខេត្តព្រះសីហនុ, អ្នកផ្ទុកមេរោគអេដស៍, សិស្ស-និស្សិត, យុវជនកាយរិទ្ធិជាតិកម្ពុជា, យុវជន ស.ស.យ.ក, យុវជន អ.ម.ត, យុវជន និងអ្នកស្ម័គ្រចិត្តកាកបាទក្រហមកម្ពុជា ចូលរួមសរុបប្រមាណ ១.០០០នាក់។",
+      "tokens": [
+        "ពិធី",
+        "នេះ",
+        "ក៏",
+        "មាន",
+        "ការអញ្ជើញ",
+        "ពី",
+        "លោកស្រី",
+        " ",
+        "ម៉ាក",
+        " ",
+        "សំណាង",
+        " ",
+        "អនុប្រធាន",
+        "គណៈកម្មាធិការ",
+        "សាខា",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        " ",
+        "តំណាង",
+        "ឯកឧត្តម",
+        " ",
+        "ម៉ាង",
+        " ",
+        "ស៊ីណេត",
+        " ",
+        "ប្រធាន",
+        "គណៈកម្មាធិការ",
+        ",",
+        " ",
+        "លោកស្រី",
+        " ",
+        "ទុយ",
+        " ",
+        "ជិ",
+        " ",
+        "ប្រាក់",
+        "សោភ័ណ",
+        " ",
+        "អនុប្រធាន",
+        "គណៈកម្មាធិការ",
+        "សាខា",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ខេត្ត",
+        "សៀមរាប",
+        " ",
+        "ព្រមទាំងអញ្ជើញ",
+        "ចូលរួម",
+        "ពីសំណាក់",
+        " ",
+        "អនុប្រធាន",
+        " ",
+        "និង",
+        "សមាជិក",
+        "ក្រុមការងារ",
+        "ឥស្សរជន",
+        "ឆ្នើម",
+        "ថ្នាក់",
+        "ជាតិ",
+        " ",
+        "នៃ",
+        "ទីស្នាក់ការ",
+        "កណ្តាល",
+        ",",
+        " ",
+        "ថ្នាក់ដឹកនាំ",
+        "-",
+        "មន្ត្រី",
+        "សាខា",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ខេត្ត",
+        "សៀមរាប",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        ",",
+        " ",
+        "តំណាង",
+        "មន្ទីរ",
+        "/",
+        "អង្គភាព",
+        "នៃ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        ",",
+        " ",
+        "អ្នក",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        ",",
+        " ",
+        "សិស្ស",
+        "-",
+        "និស្សិត",
+        ",",
+        " ",
+        "យុវជន",
+        "កាយ",
+        "រិទ្ធិ",
+        "ជាតិ",
+        "កម្ពុជា",
+        ",",
+        " ",
+        "យុវជន",
+        " ",
+        "ស",
+        ".ស",
+        ".យ",
+        ".ក",
+        ",",
+        " ",
+        "យុវជន",
+        " ",
+        "អ.",
+        "ម.ត",
+        ",",
+        " ",
+        "យុវជន",
+        " ",
+        "និង",
+        "អ្នកស្ម័គ្រចិត្ត",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ចូលរួម",
+        "សរុប",
+        "ប្រមាណ",
+        " ",
+        "១.០០០",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បន្ទាប់ពីមានមតិស្វាគមន៍ដោយលោក សែជូ សិទ្ធិជោតិ លេខាធិការគណៈកម្មាធិការសាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ, អង្គពិធីទាំងមូលបានស្តាប់នូវបាឋកថារបស់ លោកសាស្ត្រាចារ្យមហាបរិញ្ញា ហោ ប៊ុនឡេង សមាជិកគណៈកម្មាធិការកណ្តាលកាកបាទក្រហមកម្ពុជា និងជាសមាជិកក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ ដែលបានថ្លែងអំពី ដែលមានគោលបំណងលើកកម្ពស់ចំណេះដឹងយុវជនឱ្យមានសមត្ថភាពក្នុងការប្រកាន់យកនូវឥរិយាបថវិជ្ជមាន ក្នុងការឆ្លើយតបមេរោគអេដស៍ និងជំងឺអេដស៍ប្រកបដោយទំនុកចិត្ត និងប្រសិទ្ធភាពខ្ពស់។",
+      "tokens": [
+        "បន្ទាប់ពី",
+        "មាន",
+        "មតិ",
+        "ស្វាគមន៍",
+        "ដោយ",
+        "លោក",
+        " ",
+        "សែជូ",
+        " ",
+        "សិទ្ធិ",
+        "ជោតិ",
+        " ",
+        "លេខាធិការ",
+        "គណៈកម្មាធិការ",
+        "សាខា",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        ",",
+        " ",
+        "អង្គ",
+        "ពិធី",
+        "ទាំងមូល",
+        "បាន",
+        "ស្តាប់",
+        "នូវ",
+        "បាឋ",
+        "កថា",
+        "របស់",
+        " ",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        "មហា",
+        "បរិញ្ញា",
+        " ",
+        "ហោ",
+        " ",
+        "ប៊ុន",
+        "ឡេង",
+        " ",
+        "សមាជិក",
+        "គណៈកម្មាធិការ",
+        "កណ្តាល",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ជា",
+        "សមាជិក",
+        "ក្រុមការងារ",
+        "ឥស្សរជន",
+        "ឆ្នើម",
+        "ថ្នាក់",
+        "ជាតិ",
+        " ",
+        "ដែល",
+        "បាន",
+        "ថ្លែង",
+        "អំពី",
+        " ",
+        "ដែល",
+        "មាន",
+        "គោលបំណង",
+        "លើកកម្ពស់",
+        "ចំណេះដឹង",
+        "យុវជន",
+        "ឱ្យ",
+        "មាន",
+        "សមត្ថភាព",
+        "ក្នុង",
+        "ការប្រកាន់",
+        "យក",
+        "នូវ",
+        "ឥរិយាបថ",
+        "វិជ្ជមាន",
+        " ",
+        "ក្នុង",
+        "ការឆ្លើយតប",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "អេដស៍",
+        "ប្រកបដោយ",
+        "ទំនុកចិត្ត",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        "ខ្ពស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រី ម៉ាក សំណាង បានថ្លែងពីសកម្មភាពមនុស្សធម៌របស់សាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ ជាមួយនឹងក្រុមការងារឥស្សរជនឆ្នើមថ្នាក់ជាតិ នៅថ្នាក់សាខាខេត្ត ដែលបានខិតខំយ៉ាងសកម្មក្នុងការអនុវត្តគោលនយោបាយ និងផែនការយុទ្ធសាស្ត្រជាតិ ដើម្បីបំផុសស្មារតីបងប្អូនជនរួមជាតិគ្រប់មជ្ឈដ្ឋាន ជាពិសេសក្មួយៗ",
+      "tokens": [
+        "លោកស្រី",
+        " ",
+        "ម៉ាក",
+        " ",
+        "សំណាង",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ពី",
+        "សកម្មភាព",
+        "មនុស្សធម៌",
+        "របស់",
+        "សាខា",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        " ",
+        "ជាមួយនឹង",
+        "ក្រុមការងារ",
+        "ឥស្សរជន",
+        "ឆ្នើម",
+        "ថ្នាក់",
+        "ជាតិ",
+        " ",
+        "នៅ",
+        "ថ្នាក់",
+        "សាខា",
+        "ខេត្ត",
+        " ",
+        "ដែល",
+        "បាន",
+        "ខិតខំ",
+        "យ៉ាង",
+        "សកម្ម",
+        "ក្នុង",
+        "ការអនុវត្ត",
+        "គោល",
+        "នយោបាយ",
+        " ",
+        "និង",
+        "ផែនការ",
+        "យុទ្ធសាស្ត្រ",
+        "ជាតិ",
+        " ",
+        "ដើម្បី",
+        "បំផុស",
+        "ស្មារតី",
+        "បងប្អូន",
+        "ជន",
+        "រួម",
+        "ជាតិ",
+        "គ្រប់",
+        "មជ្ឈដ្ឋាន",
+        " ",
+        "ជាពិសេស",
+        "ក្មួយ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាយុវជន ដែលជាអ្នកប្រឈមខ្ពស់ ឱ្យចូលរួមក្នុងចរន្តជាតិតែមួយដើម្បីឈានឆ្ពោះទៅរកការបញ្ចប់អេដស៍ តាមរយៈការអប់រំផ្សព្វផ្សាយជាប្រចាំក្នុងពេលចុះសួរសុខទុក្ខផ្ទាល់ ពេលចែកអំណោយ ពេលវគ្គបណ្តុះបណ្តាលនានា និងមិត្តអប់រំមិត្តនៅតាមសាលារៀន និងសហគមន៍ជាដេីម។",
+      "tokens": [
+        "ជា",
+        "យុវជន",
+        " ",
+        "ដែល",
+        "ជា",
+        "អ្នក",
+        "ប្រឈម",
+        "ខ្ពស់",
+        " ",
+        "ឱ្យ",
+        "ចូលរួម",
+        "ក្នុង",
+        "ចរន្ត",
+        "ជាតិ",
+        "តែ",
+        "មួយ",
+        "ដើម្បី",
+        "ឈាន",
+        "ឆ្ពោះ",
+        "ទៅរក",
+        "ការបញ្ចប់",
+        "អេដស៍",
+        " ",
+        "តាមរយៈ",
+        "ការអប់រំ",
+        "ផ្សព្វផ្សាយ",
+        "ជាប្រចាំ",
+        "ក្នុង",
+        "ពេល",
+        "ចុះ",
+        "សួរសុខទុក្ខ",
+        "ផ្ទាល់",
+        " ",
+        "ពេល",
+        "ចែក",
+        "អំណោយ",
+        " ",
+        "ពេល",
+        "វគ្គ",
+        "បណ្តុះបណ្តាល",
+        "នានា",
+        " ",
+        "និង",
+        "មិត្ត",
+        "អប់រំ",
+        "មិត្ត",
+        "នៅ",
+        "តាម",
+        "សាលារៀន",
+        " ",
+        "និង",
+        "សហគមន៍",
+        "ជា",
+        "ដេីម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ថ្លែងក្នុងឱកាសនោះដែរ លោកស្រី ម៉ែន នារីសោភ័គ បានថ្លែងអំណរគុណជាអនេកចំពោះសាខាកាកបាទក្រហមកម្ពុជា ខេត្តព្រះសីហនុ ដែលបានរៀបចំប្រារព្ធទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍នេះឡើង ដើម្បីទាញការយកចិត្តទុកដាក់របស់បងប្អូនរួមជាតិ ជាពិសេសយុវជន និងសហគមន៍ងាយរងគ្រោះឱ្យបន្តការប្រុងប្រយ័ត្នក្នុងការបង្ការទប់ស្កាត់ការចម្លងមេរោគអេដស៍ និងចូលរួមក្នុងកិច្ចខិតខំប្រឹងប្រែងអភិវឌ្ឍន៍ប្រទេស និងកសាងសង្គមជាតិមួយ ដែលពុំមានការគំរាមកំហែងពីមេរោគអេដស៍/ជំងឺអេដស៍។",
+      "tokens": [
+        "ថ្លែង",
+        "ក្នុង",
+        "ឱកាស",
+        "នោះ",
+        "ដែរ",
+        " ",
+        "លោកស្រី",
+        " ",
+        "ម៉ែន",
+        " ",
+        "នារី",
+        "សោភ័គ",
+        " ",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        "ជា",
+        "អនេក",
+        "ចំពោះ",
+        "សាខា",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ខេត្ត",
+        "ព្រះសីហនុ",
+        " ",
+        "ដែល",
+        "បាន",
+        "រៀបចំ",
+        "ប្រារព្ធ",
+        "ទិវា",
+        "ពិភពលោក",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        "នេះ",
+        "ឡើង",
+        " ",
+        "ដើម្បី",
+        "ទាញការយកចិត្តទុកដាក់",
+        "របស់",
+        "បងប្អូន",
+        "រួម",
+        "ជាតិ",
+        " ",
+        "ជាពិសេស",
+        "យុវជន",
+        " ",
+        "និង",
+        "សហគមន៍",
+        "ងាយ",
+        "រងគ្រោះ",
+        "ឱ្យ",
+        "បន្ត",
+        "ការប្រុងប្រយ័ត្ន",
+        "ក្នុង",
+        "ការបង្ការ",
+        "ទប់ស្កាត់",
+        "ការចម្លង",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ចូលរួម",
+        "ក្នុង",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "អភិវឌ្ឍន៍",
+        "ប្រទេស",
+        " ",
+        "និង",
+        "កសាង",
+        "សង្គមជាតិ",
+        "មួយ",
+        " ",
+        "ដែល",
+        "ពុំ",
+        "មាន",
+        "ការគំរាមកំហែង",
+        "ពី",
+        "មេរោគ",
+        "អេដស៍",
+        "/",
+        "ជំងឺ",
+        "អេដស៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានេះលោកស្រី ក៏បានថ្លែងអំណរគុណចំពោះ ឯកឧត្តមសាស្ត្រាចារ្យមហាបរិញ្ញា ហោ ប៊ុនឡេង ដែលបានធ្វើបាឋកថា បកស្រាយជូនអង្គពិធីបានជ្រាបអំពីស្ថានភាពបច្ចុប្បន្ននៃមេរោគអេដស៍ និងប្រការដែលពលរដ្ឋម្នាក់ៗ",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នេះ",
+        "លោកស្រី",
+        " ",
+        "ក៏",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        "ចំពោះ",
+        " ",
+        "ឯកឧត្តម",
+        "សាស្ត្រាចារ្យ",
+        "មហា",
+        "បរិញ្ញា",
+        " ",
+        "ហោ",
+        " ",
+        "ប៊ុន",
+        "ឡេង",
+        " ",
+        "ដែល",
+        "បាន",
+        "ធ្វើបាឋ",
+        "កថា",
+        " ",
+        "បកស្រាយ",
+        "ជូន",
+        "អង្គ",
+        "ពិធី",
+        "បាន",
+        "ជ្រាប",
+        "អំពី",
+        "ស្ថានភាព",
+        "បច្ចុប្បន្ន",
+        "នៃ",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "និង",
+        "ប្រការ",
+        "ដែល",
+        "ពលរដ្ឋ",
+        "ម្នាក់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាពិសេសយុវជនត្រូវលើកកម្ពស់ស្មារតីប្រុងប្រយ័ត្នការពារខ្លួនមិនឱ្យធ្លាក់ខ្លួនឆ្លងពីគេ ឬចម្លងទៅកាន់អ្នកដទៃ។",
+      "tokens": [
+        "ជាពិសេស",
+        "យុវជន",
+        "ត្រូវ",
+        "លើកកម្ពស់",
+        "ស្មារតី",
+        "ប្រុងប្រយ័ត្ន",
+        "ការពារ",
+        "ខ្លួន",
+        "មិន",
+        "ឱ្យ",
+        "ធ្លាក់ខ្លួន",
+        "ឆ្លង",
+        "ពី",
+        "គេ",
+        " ",
+        "ឬ",
+        "ចម្លង",
+        "ទៅកាន់",
+        "អ្នកដទៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រីបានគូសបញ្ជាក់ពីគំរូវីរភាពរបស់សម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ដែលមានក្តីអាណិត -ស្រឡាញ់ បង្ហាញពីការមិនរេីសអេីងចំពោះអ្នកផ្ទុកមេរោគអេដស៍ លេីកកម្ពស់សិទ្ធិស្មេីមុខស្មេីមាត់ក្នុងសង្គមជាតិ និងការទប់ស្កាត់ការឆ្លងរាលដាលមេរោគអេដស៍ពីម្តាយទៅកូនជាដេីម-ល-។",
+      "tokens": [
+        "លោកស្រី",
+        "បាន",
+        "គូសបញ្ជាក់",
+        "ពី",
+        "គំរូវីរភាព",
+        "របស់",
+        "សម្តេច",
+        "កិត្តិព្រឹទ្ធបណ្ឌិត",
+        " ",
+        "ប៊ុន",
+        " ",
+        "រ៉ានី",
+        " ",
+        "ហ៊ុន",
+        "សែន",
+        " ",
+        "ដែល",
+        "មាន",
+        "ក្តី",
+        "អាណិត",
+        " ",
+        "-",
+        "ស្រឡាញ់",
+        " ",
+        "បង្ហាញ",
+        "ពី",
+        "ការ",
+        "មិន",
+        "រេីស",
+        "អេីង",
+        "ចំពោះ",
+        "អ្នក",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "លេីក",
+        "កម្ពស់",
+        "សិទ្ធិ",
+        "ស្មេី",
+        "មុខ",
+        "ស្មេី",
+        "មាត់",
+        "ក្នុង",
+        "សង្គមជាតិ",
+        " ",
+        "និង",
+        "ការទប់ស្កាត់",
+        "ការឆ្លង",
+        "រាលដាល",
+        "មេរោគ",
+        "អេដស៍",
+        "ពី",
+        "ម្តាយ",
+        "ទៅ",
+        "កូន",
+        "ជា",
+        "ដេីម",
+        "-",
+        "ល",
+        "-",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកស្រី ក៏បានទាញចំណាប់អារម្មណ៍ពីការចាប់យកកម្លាំងយុវជន មកធ្វេីជាគោលដៅចម្បងក្នុងការអប់រំផ្សព្វផ្សាយ លេីកកម្ពស់ការយល់ដឹង ព្រោះថាយុវជនត្រូវកសាងខ្លួនឱ្យក្លាយជាអ្នកបន្តវេន ជាធនធានមនុស្សដែលប្រកបដោយសមត្ថភាពនិងសុខភាពល្អ សម្រាប់ជាកម្លាំងចលករក្នុងការចូលរួមអភិវឌ្ឍជាតិ និងចូលរួមជាមួយរាជរដ្ឋាភិបាលក្នុងការបញ្ចប់បញ្ហាអេដស៍នៅកម្ពុជាទៅតាមការរំពឹងទុក។",
+      "tokens": [
+        "លោកស្រី",
+        " ",
+        "ក៏",
+        "បាន",
+        "ទាញ",
+        "ចំណាប់អារម្មណ៍",
+        "ពី",
+        "ការចាប់យក",
+        "កម្លាំង",
+        "យុវជន",
+        " ",
+        "មក",
+        "ធ្វេី",
+        "ជា",
+        "គោលដៅ",
+        "ចម្បង",
+        "ក្នុង",
+        "ការអប់រំ",
+        "ផ្សព្វផ្សាយ",
+        " ",
+        "លេីក",
+        "កម្ពស់",
+        "ការយល់ដឹង",
+        " ",
+        "ព្រោះថា",
+        "យុវជន",
+        "ត្រូវ",
+        "កសាង",
+        "ខ្លួន",
+        "ឱ្យ",
+        "ក្លាយជា",
+        "អ្នក",
+        "បន្ត",
+        "វេន",
+        " ",
+        "ជា",
+        "ធនធាន",
+        "មនុស្ស",
+        "ដែល",
+        "ប្រកបដោយ",
+        "សមត្ថភាព",
+        "និង",
+        "សុខភាព",
+        "ល្អ",
+        " ",
+        "សម្រាប់",
+        "ជា",
+        "កម្លាំង",
+        "ចលករ",
+        "ក្នុង",
+        "ការចូលរួម",
+        "អភិវឌ្ឍ",
+        "ជាតិ",
+        " ",
+        "និង",
+        "ចូលរួម",
+        "ជាមួយ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "ក្នុង",
+        "ការបញ្ចប់",
+        "បញ្ហា",
+        "អេដស៍",
+        "នៅ",
+        "កម្ពុជា",
+        "ទៅ",
+        "តាម",
+        "ការរំពឹងទុក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឆ្លៀតក្នុងឱកាសនោះដែរ លោកស្រីក៏បានអានជូននូវសារលិខិតរបស់សម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត ប៊ុន រ៉ានី ហ៊ុនសែន ក្នុងឱកាសទិវាពិភពលោកប្រយុទ្ធនឹងជំងឺអេដស៍ ១ធ្នូ ឆ្នាំ២០២៤ ដែលផ្តាំផ្ញេី និងអំពាវនាវជូនបងប្អូនជនរួមជាតិ ចូលរួមបញ្ចប់ជំងឺអេដស៍នៅកម្ពុជា និងបន្តភាពជាដៃគូជាមួយកាកបាទក្រហមកម្ពុជា ដើម្បីរួមចំណែកជាមួយរាជរដ្ឋាភិបាលសម្រេចឱ្យបានគោលដៅបញ្ចប់ជំងឺអេដស៍នាឆ្នាំ២០២៥។",
+      "tokens": [
+        "ឆ្លៀត",
+        "ក្នុង",
+        "ឱកាស",
+        "នោះ",
+        "ដែរ",
+        " ",
+        "លោកស្រី",
+        "ក៏",
+        "បាន",
+        "អាន",
+        "ជូន",
+        "នូវ",
+        "សារលិខិត",
+        "របស់",
+        "សម្តេច",
+        "កិត្តិព្រឹទ្ធបណ្ឌិត",
+        " ",
+        "ប៊ុន",
+        " ",
+        "រ៉ានី",
+        " ",
+        "ហ៊ុន",
+        "សែន",
+        " ",
+        "ក្នុង",
+        "ឱកាស",
+        "ទិវា",
+        "ពិភពលោក",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "១ធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ដែល",
+        "ផ្តាំ",
+        "ផ្ញេី",
+        " ",
+        "និង",
+        "អំពាវនាវ",
+        "ជូន",
+        "បងប្អូន",
+        "ជន",
+        "រួម",
+        "ជាតិ",
+        " ",
+        "ចូលរួម",
+        "បញ្ចប់",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "បន្ត",
+        "ភាពជាដៃគូ",
+        "ជាមួយ",
+        "កាកបាទ",
+        "ក្រហម",
+        "កម្ពុជា",
+        " ",
+        "ដើម្បី",
+        "រួមចំណែក",
+        "ជាមួយ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "សម្រេច",
+        "ឱ្យ",
+        "បាន",
+        "គោលដៅ",
+        "បញ្ចប់",
+        "ជំងឺ",
+        "អេដស៍",
+        "នា",
+        "ឆ្នាំ",
+        "២០២៥",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមបញ្ជាក់ថា ចុងបញ្ចប់នៃកម្មវិធីនេះ ក៏មានការចែកអំណោយមនុស្សធម៌ជូនដល់អ្នកផ្ទុកមេរោគអេដស៍ចំនួន ៥០នាក់ ដែលបានចូលរួមក្នុងកម្មវិធីនេះផងដែរ៕",
+      "tokens": [
+        "សូម",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ចុងបញ្ចប់",
+        "នៃ",
+        "កម្មវិធី",
+        "នេះ",
+        " ",
+        "ក៏",
+        "មាន",
+        "ការចែក",
+        "អំណោយ",
+        "មនុស្សធម៌",
+        "ជូន",
+        "ដល់",
+        "អ្នក",
+        "ផ្ទុក",
+        "មេរោគ",
+        "អេដស៍",
+        "ចំនួន",
+        " ",
+        "៥០",
+        "នាក់",
+        " ",
+        "ដែល",
+        "បាន",
+        "ចូលរួម",
+        "ក្នុង",
+        "កម្មវិធី",
+        "នេះ",
+        "ផងដែរ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

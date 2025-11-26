@@ -1,0 +1,1429 @@
+{
+  "id": 32244,
+  "annotations": [
+    {
+      "id": 3718,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 659,
+            "end": 686,
+            "text": "បាក់តេរី Bacillus anthracis",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "6eMzeTUaQT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 49,
+            "end": 74,
+            "text": "ថ្ងៃទី០៥ ខែឧសភា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "I-cX9tKfcB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 138,
+            "end": 155,
+            "text": "ជំងឺ ជំងឺ អង់ត្រាក់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "098c20bc-e44f-4e99-96a1-14e4c25af0fb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 31,
+            "end": 46,
+            "text": "ក្រសួង សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3d3fcb49-fc19-4ac6-b9bc-c28848bd5f8e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 281,
+            "end": 295,
+            "text": "ជំងឺ​អង់ត្រាក់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "E2rbH1erwJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 607,
+            "end": 620,
+            "text": "ជំងឺ ​Anthrax",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "98f59ad2-ccbc-41cb-8b9b-929beb5ccdaa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 241,
+            "end": 253,
+            "text": "ខេត្ត មុដា ហាន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7741ea9c-a6cc-477f-b610-64fae1b4043d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 298,
+            "end": 306,
+            "text": "ពិសធ្យូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "st30MTO0cD",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 255,
+            "end": 263,
+            "text": "ប្រទេសថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1035VLGRPC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 623,
+            "end": 631,
+            "text": "ពិសធ្យូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "zYNlLRvmQ1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 187,
+            "end": 195,
+            "text": "ប្រទេសថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "eExD3pY_Fa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 158,
+            "end": 166,
+            "text": "ពិសធ្យូង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "W_egMk5sAm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 335,
+            "end": 342,
+            "text": "មួយករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "z1jY_yZPQ4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "af667da7-019b-4d13-993a-9f653f33a1c6",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 28,
+            "text": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6CKjcVLuIj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 197,
+            "end": 225,
+            "text": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9l0elqfjBJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 226,
+            "end": 229,
+            "text": "CDC",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ChRkiom85y",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 573,
+            "end": 601,
+            "text": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "mF18KdvT7M",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 602,
+            "end": 605,
+            "text": "CDC",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5UZIjOGtec",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 478,
+            "end": 502,
+            "text": "មេរោគបាក់តេរី​ អង់ត្រាក់",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "d7_dKyFT6e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 843,
+            "end": 861,
+            "text": "ថ្នាំអង់ទីប៊ីយោទិច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "fOsBwW0l2r",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "9c60508d-ec7d-4db4-8e00-9630919cc07e",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 638,
+            "end": 646,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.983822Z"
+        },
+        {
+          "id": "ad576cf0-dedc-440b-b60b-9d9ec4e59750",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 377,
+            "end": 383,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.983834Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.325314Z",
+      "updated_at": "2025-07-10T07:59:04.824131Z",
+      "draft_created_at": null,
+      "lead_time": 48.966,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "ba91f159-7cfc-4391-996c-053d2a21fcf8",
+      "import_id": 1640,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32244,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "3d96937b-7113-493e-b355-4c818487c478",
+    "title": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លងនៃក្រសួងសុខាភិបាលកម្ពុជា បង្ហាញពីជំងឺអង់ត្រាក់​ (ពិសធ្យូង) ដែលធ្វើឱ្យមានអ្នកស្លាប់នៅប្រទេសថៃ !",
+    "content": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង នៃក្រសួងសុខាភិបាល នៅថ្ងៃទី០៥ ខែឧសភា ឆ្នាំ២០២៥នេះ តាមរយៈបណ្តាញទំនាក់ទំនងសង្គមផ្លូវការរបស់ខ្លួន បានបង្ហាញពីករណីជំងឺជំងឺអង់ត្រាក់​ (ពិសធ្យូង) ដែលកំពុងកើតមានឡើងនៅប្រទេសថៃ។ នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង CDC បានសរសេរថា ខេត្តមុដាហាន​ ប្រទេសថៃ​ បានរកឃើញវិជ្ជមានជំងឺ​អង់ត្រាក់​ (ពិសធ្យូង)​ ពីរ​ករណី​លើមនុស្ស ក្នុងនោះមួយករណី បានស្លាប់អាយុ៥៣ឆ្នាំ ភេទប្រុស​ និងម្នាក់ទៀត កំពុងព្យាបាលនៅមន្ទីរពេទ្យ​។ មូលហេតុ​ដែលឆ្លងជំងឺនេះ​ ដោយសារពួកគាត់បរិភោគសាច់គោឆៅ​ ដែលមានឆ្លងមេរោគបាក់តេរី​ អង់ត្រាក់​។ ជំងឺនេះ មានឱសថព្យាបាលជាបាន​ ក្រោយធ្វើវិនិច្ឆ័យជំងឺច្បាស់លាស់​។ បើតាមនាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង CDC, ជំងឺ ​Anthrax ​(ពិសធ្យូង)​ គឺជាជំងឺឆ្លងដែលបណ្តាលមកពីបាក់តេរី Bacillus anthracis។ ការឆ្លងបណ្តាលមកពីបរិភោគសាច់ឆៅ​ ឬប៉ះពាល់នឺងប្រភេទសត្វស៊ីស្មៅ ដូចជាគោ​ ក្របី​ ជាដើម​។ ស្បែក (ស្បែក) ដង្ហើមចូល (សួត) និងក្រពះពោះវៀន។ ការព្យាបាលភ្លាមៗ ជាមួយនឹងថ្នាំអង់ទីប៊ីយោទិច គឺមានសារៈសំខាន់ណាស់ សម្រាប់ការរស់រានមានជីវិត។ ព័ត៌មាន​បន្ថែម​សូម​ទាក់ទង​លេខ​ទូរស័ព្ទ១១៥៕",
+    "datetime": "2025-05-05T21:36:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/386372-2025-05-05-07-36-01.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.975989Z",
+  "updated_at": "2025-07-10T07:59:04.824131Z",
+  "inner_id": 188,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង នៃក្រសួងសុខាភិបាល នៅថ្ងៃទី០៥ ខែឧសភា ឆ្នាំ២០២៥នេះ តាមរយៈបណ្តាញទំនាក់ទំនងសង្គមផ្លូវការរបស់ខ្លួន បានបង្ហាញពីករណីជំងឺជំងឺអង់ត្រាក់​ (ពិសធ្យូង) ដែលកំពុងកើតមានឡើងនៅប្រទេសថៃ។",
+      "tokens": [
+        "នាយកដ្ឋាន",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "នៃ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "០៥",
+        " ",
+        "ខែឧសភា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "តាមរយៈ",
+        "បណ្តាញ",
+        "ទំនាក់ទំនង",
+        "សង្គម",
+        "ផ្លូវការ",
+        "របស់",
+        "ខ្លួន",
+        " ",
+        "បាន",
+        "បង្ហាញ",
+        "ពី",
+        "ករណី",
+        "ជំងឺ",
+        "ជំងឺ",
+        "អង់ត្រាក់",
+        " ",
+        "(",
+        "ពិស",
+        "ធ្យូង",
+        ")",
+        " ",
+        "ដែល",
+        "កំពុង",
+        "កើត",
+        "មាន",
+        "ឡើង",
+        "នៅ",
+        "ប្រទេស",
+        "ថៃ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង CDC បានសរសេរថា ខេត្តមុដាហាន​ ប្រទេសថៃ​ បានរកឃើញវិជ្ជមានជំងឺ​អង់ត្រាក់​ (ពិសធ្យូង)​ ពីរ​ករណី​លើមនុស្ស ក្នុងនោះមួយករណី បានស្លាប់អាយុ៥៣ឆ្នាំ ភេទប្រុស​ និងម្នាក់ទៀត កំពុងព្យាបាលនៅមន្ទីរពេទ្យ​។",
+      "tokens": [
+        "នាយកដ្ឋាន",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "CDC",
+        " ",
+        "បាន",
+        "សរសេរ",
+        "ថា",
+        " ",
+        "ខេត្ត",
+        "មុដា",
+        "ហាន",
+        " ",
+        "ប្រទេស",
+        "ថៃ",
+        " ",
+        "បាន",
+        "រកឃើញ",
+        "វិជ្ជមាន",
+        "ជំងឺ",
+        "អង់ត្រាក់",
+        " ",
+        "(",
+        "ពិស",
+        "ធ្យូង",
+        ")",
+        " ",
+        "ពីរ",
+        "ករណី",
+        "លើ",
+        "មនុស្ស",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "មួយ",
+        "ករណី",
+        " ",
+        "បាន",
+        "ស្លាប់",
+        "អាយុ",
+        "៥៣",
+        "ឆ្នាំ",
+        " ",
+        "ភេទ",
+        "ប្រុស",
+        " ",
+        "និង",
+        "ម្នាក់",
+        "ទៀត",
+        " ",
+        "កំពុង",
+        "ព្យាបាល",
+        "នៅ",
+        "មន្ទីរពេទ្យ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មូលហេតុ​ដែលឆ្លងជំងឺនេះ​ ដោយសារពួកគាត់បរិភោគសាច់គោឆៅ​ ដែលមានឆ្លងមេរោគបាក់តេរី​ អង់ត្រាក់​។",
+      "tokens": [
+        "មូលហេតុ",
+        "ដែល",
+        "ឆ្លង",
+        "ជំងឺ",
+        "នេះ",
+        " ",
+        "ដោយសារ",
+        "ពួកគាត់",
+        "បរិភោគ",
+        "សាច់",
+        "គោ",
+        "ឆៅ",
+        " ",
+        "ដែល",
+        "មាន",
+        "ឆ្លង",
+        "មេរោគ",
+        "បាក់តេរី",
+        " ",
+        "អង់ត្រាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជំងឺនេះ មានឱសថព្យាបាលជាបាន​ ក្រោយធ្វើវិនិច្ឆ័យជំងឺច្បាស់លាស់​។",
+      "tokens": [
+        "ជំងឺ",
+        "នេះ",
+        " ",
+        "មាន",
+        "ឱសថ",
+        "ព្យាបាល",
+        "ជា",
+        "បាន",
+        " ",
+        "ក្រោយ",
+        "ធ្វើ",
+        "វិនិច្ឆ័យ",
+        "ជំងឺ",
+        "ច្បាស់លាស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បើតាមនាយកដ្ឋានប្រយុទ្ធនឹងជំងឺឆ្លង CDC, ជំងឺ ​Anthrax ​(ពិសធ្យូង)​ គឺជាជំងឺឆ្លងដែលបណ្តាលមកពីបាក់តេរី Bacillus anthracis។",
+      "tokens": [
+        "បើ",
+        "តាម",
+        "នាយកដ្ឋាន",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "ឆ្លង",
+        " ",
+        "CDC",
+        ",",
+        " ",
+        "ជំងឺ",
+        " ",
+        "Anthrax",
+        " ",
+        "(",
+        "ពិស",
+        "ធ្យូង",
+        ")",
+        " ",
+        "គឺជា",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ដែល",
+        "បណ្តាល",
+        "មកពី",
+        "បាក់តេរី",
+        " ",
+        "Bacillus",
+        " ",
+        "anthracis",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការឆ្លងបណ្តាលមកពីបរិភោគសាច់ឆៅ​ ឬប៉ះពាល់នឺងប្រភេទសត្វស៊ីស្មៅ ដូចជាគោ​ ក្របី​ ជាដើម​។",
+      "tokens": [
+        "ការឆ្លង",
+        "បណ្តាល",
+        "មកពី",
+        "បរិភោគ",
+        "សាច់",
+        "ឆៅ",
+        " ",
+        "ឬ",
+        "ប៉ះពាល់",
+        "នឺង",
+        "ប្រភេទ",
+        "សត្វ",
+        "ស៊ី",
+        "ស្មៅ",
+        " ",
+        "ដូចជា",
+        "គោ",
+        " ",
+        "ក្របី",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ស្បែក (ស្បែក) ដង្ហើមចូល (សួត) និងក្រពះពោះវៀន។",
+      "tokens": [
+        "ស្បែក",
+        " ",
+        "(",
+        "ស្បែក",
+        ")",
+        " ",
+        "ដង្ហើម",
+        "ចូល",
+        " ",
+        "(",
+        "សួត",
+        ")",
+        " ",
+        "និង",
+        "ក្រពះ",
+        "ពោះវៀន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការព្យាបាលភ្លាមៗ",
+      "tokens": [
+        "ការព្យាបាល",
+        "ភ្លាម",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយនឹងថ្នាំអង់ទីប៊ីយោទិច គឺមានសារៈសំខាន់ណាស់ សម្រាប់ការរស់រានមានជីវិត។",
+      "tokens": [
+        "ជាមួយនឹង",
+        "ថ្នាំ",
+        "អង់ទីប៊ីយោទិច",
+        " ",
+        "គឺ",
+        "មាន",
+        "សារៈសំខាន់",
+        "ណាស់",
+        " ",
+        "សម្រាប់",
+        "ការរស់រាន",
+        "មាន",
+        "ជីវិត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ព័ត៌មាន​បន្ថែម​សូម​ទាក់ទង​លេខ​ទូរស័ព្ទ១១៥៕",
+      "tokens": [
+        "ព័ត៌មាន",
+        "បន្ថែម",
+        "សូម",
+        "ទាក់ទង",
+        "លេខ",
+        "ទូរស័ព្ទ",
+        "១១៥",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3691 @@
+{
+  "id": 32292,
+  "annotations": [
+    {
+      "id": 3766,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 2267,
+            "end": 2305,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Cp4bVA8159",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 564,
+            "end": 591,
+            "text": "ថ្ងៃទី២៤ ខែកក្កដា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "ac629322-ce2a-49c4-86bf-f3b624e545b0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3156,
+            "end": 3176,
+            "text": "ក្រុមហ៊ុន Big Pharma",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ulohot88Gq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 38,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "07a93c04-9dd8-49f4-bdc0-2c5fa5964b67",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 988,
+            "end": 1033,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍កម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7407b08a-e278-45fd-ad1b-4620a3b29d32",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1266,
+            "end": 1304,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4acb42da-cf74-4638-9aac-8a714d3ea538",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1459,
+            "end": 1497,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "397188a6-42ad-4b7c-ac30-d658fdeb7a18",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1626,
+            "end": 1664,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "28465967-09f8-4777-94a4-650cb0758329",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 874,
+            "end": 888,
+            "text": "ភូមិ ព្រែក ត្រែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4241540b-a63e-4922-8c03-4486fd11adc7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 82,
+            "end": 96,
+            "text": "ទ្វីបអាហ្រ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "iqvJqoHSPW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 901,
+            "end": 914,
+            "text": "សុ្រកកៀនស្វាយ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "qFFMRM0cRO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 889,
+            "end": 900,
+            "text": "ឃុំ សម្រោង ធំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7f1cc92a-bacb-457c-a2c5-b55cf744b900",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 690,
+            "end": 697,
+            "text": "១៥០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "f31b63c9-8b9f-482a-9ffb-a037c027530f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1092,
+            "end": 1099,
+            "text": "១៥០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "63eec9ea-830e-417f-97b5-1a26922268d9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 333,
+            "end": 343,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "d8837aea-d89c-42e1-9338-ba62eb856674",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 757,
+            "end": 767,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "a53b8634-b68e-464c-a4b5-f0576f407de9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1191,
+            "end": 1201,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "df13b898-3917-4074-9b5d-f174566caa87",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1966,
+            "end": 1976,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "be8451a6-826c-4961-99d9-88b1d4ba7642",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2245,
+            "end": 2255,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "2b54bd9f-0ff0-4faa-83ff-807a68c5a1ed",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2824,
+            "end": 2834,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "f52f2cf2-a89e-4064-a25f-911f93d4b63b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2984,
+            "end": 2994,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "7c624649-2dca-4c6b-a287-32bcf468568e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3102,
+            "end": 3112,
+            "text": "មេរោគអេដស៍",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "23ae9217-2c4b-411f-90fd-9cb10ffa357e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3246,
+            "end": 3256,
+            "text": "អង្គការ AHF",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2c2f9cc6-54de-467b-9b49-7e1fd559100c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1209,
+            "end": 1216,
+            "text": "២០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "381f1eda-819e-41d6-a9a8-5c4fd73cc570",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 415,
+            "end": 424,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7772a86b-2b65-412a-8da8-abeee720240a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 540,
+            "end": 549,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9654fed5-4076-45e9-9397-68a610b56dd6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1812,
+            "end": 1821,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f480cc7d-4009-486b-8f8d-ee4480959264",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1897,
+            "end": 1935,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1646d621-86f4-4010-9d79-c2f1560851fd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1977,
+            "end": 1986,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2337ed45-25bf-4919-8002-d4008b6ac455",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2256,
+            "end": 2265,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0d0ee055-c8c8-4838-a86c-b15cd84d73e1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2453,
+            "end": 2462,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "25003623-329d-4ebf-9825-1187bbdf5c5b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2904,
+            "end": 2942,
+            "text": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "183d3759-5e8b-4f49-9b43-405cf2d1fb1e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 2996,
+            "end": 3005,
+            "text": "ជំងឺអេដស៍",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "29bea25a-8458-448f-ba52-fffca8c2b119",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1823,
+            "end": 1832,
+            "text": "ឆ្នាំ២០៣០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "26657647-0566-48bb-af4d-a22306d85a07",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1887,
+            "end": 1896,
+            "text": "ឆ្នាំ១៩៨៧",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "1b2fe949-4a7c-4716-8a17-e1fa6427db3b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2464,
+            "end": 2473,
+            "text": "ឆ្នាំ២០៣០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "525dc732-ad52-4a5a-bace-be0b388fa79d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2369,
+            "end": 2377,
+            "text": "២លាននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "Wu_-XPBjPC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 428,
+            "end": 436,
+            "text": "២លាននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "14m4r_DI1v",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 549,
+            "end": 556,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3f89ff55-fd4e-4b2f-9ce3-172a0ff004bd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 103,
+            "end": 110,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3a3f0e46-ef8f-4c82-bd7f-777c1dd8a818",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2588,
+            "end": 2595,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e80f4c78-aad5-479f-b38c-de3329632733",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 114,
+            "end": 120,
+            "text": "អឺរ៉ុប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "wVt3t8fTy2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 97,
+            "end": 102,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "icrL02ng2U",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "28c61b64-7095-4aab-ab44-6e21c172bd87",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 915,
+            "end": 926,
+            "text": "ខេត្តកណ្តាល",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "qmwriuoiEd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1351,
+            "end": 1359,
+            "text": "២លាននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "pKf01tLcct",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2599,
+            "end": 2605,
+            "text": "អឺរ៉ុប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "skntfuNZIT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2582,
+            "end": 2587,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "R95B96DaxN",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2567,
+            "end": 2581,
+            "text": "ទ្វីបអាហ្រ្វិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "z2gxW9_DSS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2089,
+            "end": 2101,
+            "text": "ជំងឺរាតត្បាត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "lwXZI82_Gw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2972,
+            "end": 2984,
+            "text": "ជំងឺរាតត្បាត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e8tSoCbTCc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "9e3207f2-24e3-41eb-9806-b071d6f62974",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 981,
+            "end": 986,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.988515Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.361589Z",
+      "updated_at": "2025-07-10T07:59:04.825404Z",
+      "draft_created_at": null,
+      "lead_time": 113.392,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "6af819ba-d21a-4f5d-a3da-5317259b3d88",
+      "import_id": 1963,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32292,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "fee2d332-050c-4ec9-9bf8-511b310c7fbc",
+    "title": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ទូទាំងពិភពលោក រៀបចំពិធីអបអរសមិទ្ធផលជាប្រវត្តិសាស្រ្ត ដែលបានផ្តល់ឱសថនិងការថែទាំអ្នកជំងឺអេដស៍បាន ២លាននាក់ ដោយមិនគិតលទ្ធភាពបង់ប្រាក់",
+    "content": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍នៅទូទាំងពិភពលោក ដែលមាននៅក្នុង ៤៧ប្រទេស ក្នុងទ្វីបអាហ្រ្វិក អាស៊ី អាមេរិក និងអឺរ៉ុប ជាមួយនឹងការបន្តប្រើប្រាស់គំរូនៃការផ្តល់សេវាថែទាំសុខភាព ប្រកបដោយភាពច្នៃប្រឌិត ដើម្បីពង្រីកលទ្ធភាព និងប្រសិទ្ធភាពទៅដល់សហគមន៍ ដែលមានតម្រូវការដោយការផ្តល់នូវការថែទាំវេជ្ជសាស្រ្តគ្រប់ជ្រុងជ្រោយ ការព្យាបាលការធ្វើតេស្តរកមេរោគអេដស៍ បានសម្រេចសមិទ្ធផលជាប្រវត្តិសាស្រ្តរបស់ខ្លួន ដែលបានផ្តល់ឱសថ និងថែទាំអ្នកជំងឺអេដស៍បាន ២លាននាក់ ដោយមិនគិតលទ្ធភាពបង់ប្រាក់។ ដើម្បីជាការអបអរនូវសមិទ្ធផលជាប្រវត្តិសាស្ត្រនេះ អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍កម្ពុជា នៅព្រឹកថ្ងៃទី២៤ ខែកក្កដា ឆ្នាំ២០២៤ បានរៀបចំពិធីអបអរជាមួយនឹងការផ្តល់ជាអំណោយ ជាផលិតផលអាហារសុខភាពរបស់គម្រោងអាហារសុខភាពដល់ប្រជាពលរដ្ឋជាង ១៥០នាក់ រួមមាននៅក្នុងមណ្ឌលកុមារកំព្រា អ្នករងផលប៉ះពាល់ និងរស់នៅជាមួយមេរោគអេដស៍ ដែលកំពុងត្រូវការការថែទាំ និងព្យាបាល។ ពិធីនេះដែរបានធ្វើឡើងកសិដ្ឋានអាហារសុខភាពនៅកសិដ្ឋានគម្រោងអាហារសុខភាព នៅភូមិព្រែកត្រែង ឃុំសម្រោងធំ សុ្រកកៀនស្វាយ ខេត្តកណ្តាល ក្រោមវត្តមានលោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ នាយកប្រចំាតំបន់អាស៊ីនៃអង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍កម្ពុជា រួមទាំងមានការចូលរួមពីបុគ្គលិករដ្ឋាភិបាល និងប្រជាពលរដ្ឋជាង ១៥០នាក់ រួមមាន៖ មណ្ឌលកុមារកំព្រាចំនួន៣ ក្មេងស្រី ក្រុមបុរសស្រឡាញ់បុរស អ្នករងផលប៉ះពាល់ និងរស់នៅជាមួយមេរោគអេដស៍ចំនួនជាង២០០នាក់។ នាឱកាសនោះលោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ បានឱ្យដឹងថា អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍បានឈានដល់ដំណាក់កាលដ៏អស្ចារ្យដែលបានជួយដល់មនុស្ស ២លាននាក់ក្នុងការថែទាំទូទាំងពិភពលោក ដែលអាចធ្វើទៅបានដោយសារតែការដឹកនាំប្រកបដោយចក្ខុវិស័យដែលបានប្តេជ្ញាចិត្តរបស់អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ទាំងមូល រួមទាំងលោក Michael Weinstein ជាប្រមុខដឹកនាំផងដែរ។ លោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ ក៏បានថ្លែងអំណរគុណដល់ដៃគូ អតិថិជន និងបុគ្គលិកអង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ទាំងអស់ជុំវិញពិភពលោក សម្រាប់ការលះបង់ខ្ពស់ក្នុងកិច្ចសហប្រតិបត្តិការ និងកិច្ចសហការជាដៃគូ យើងសូមអបអររួមគ្នានិងត្រួសត្រាយផ្លូវដើម្បីសម្រេចក្នុងការបញ្ចប់ជំងឺអេដស៍នៅឆ្នាំ២០៣០។ លោកវេជ្ជបណ្ឌិត បានបន្ថែមថាចាប់តាំងពីការបង្កើតឡើងក្នុងឆ្នាំ១៩៨៧ អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ បានឈានមុខគេក្នុងការប្រយុទ្ធនឹងមេរោគអេដស៍/ជំងឺអេដស៍ជាសកល ដោយផ្តល់នូវសេវាកម្មសំខាន់ៗ ការតស៊ូមតិ និងដំណោះស្រាយប្រកបដោយភាពច្នៃប្រឌិត ដើម្បីប្រយុទ្ធប្រឆាំងនឹងជំងឺរាតត្បាតនេះ។ ព្រឹត្ដិការណ៍ដ៏សំខាន់នេះបញ្ជាក់ពីការប្តេជ្ញាចិត្តដ៏មុះមុតរបស់អង្គការ ក្នុងការធ្វើឱ្យប្រសើរឡើងនូវជីវិតរបស់អ្នកដែលរងផលប៉ះពាល់ និងអ្នករស់នៅដោយមេរោគអេដស៍/ជំងឺអេដស៍។ អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍នៅក្នុងប្រទេស និងទូទាំងពិភពលោក បានបោះជំហានដល់ការទទួលបានសមិទ្ធផល ២លាននាក់ រស់នៅក្នុងការថែទាំ គឺជាសមិទ្ធិផលដ៏អស្ចារ្យសម្រាប់ទាំងអស់គ្នា​ក្នុងការបញ្ចប់ជំងឺអេដស៍នៅឆ្នាំ២០៣០។ ជាមួយនឹងហេដ្ឋារចនាសម្ព័ន្ធគ្លីនិក និងសម្ភារៈបរិក្ខារដែលមាននៅប្រទេសចំនួន៤៧ ទូទាំងពិភពលោកក្នុងទ្វីបអាហ្រ្វិក អាស៊ី អាមេរិក និងអឺរ៉ុប អង្គការនៅតែបន្តប្រើប្រាស់​គំរូនៃការផ្តល់សេវាថែទាំសុខភាពប្រកបដោយភាពច្នៃប្រឌិត ដើម្បីពង្រីកលទ្ធភាព និងប្រសិទ្ធភាព និងទៅដល់សហគមន៍ដែលមានតម្រូវការដោយការផ្តល់នូវការថែទាំវេជ្ជសាស្រ្តដ៏គ្រប់ជ្រុងជ្រោយ ការព្យាបាល ការធ្វើតេស្តរកមេរោគអេដស៍ ការបង្ការ និងថែទាំគាំទ្រ។ លោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ បានបន្តថា ពេលនេះអង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ នៅតែបន្តការប្រយុទ្ធប្រឆាំងនឹងជំងឺរាតត្បាតមេរោគអេដស៍/ ជំងឺអេដស៍ នៅតែប្រកាន់ខ្ជាប់នូវការប្តេជ្ញាចិត្តរបស់ខ្លួន ក្នុងការតស៊ូមតិដើម្បីទទួលបានការព្យាបាល និងការថែទាំមេរោគអេដស៍សម្រាប់អ្នកគ្រប់គ្នាដែលត្រូវការ ហើយទាមទារឲ្យក្រុមហ៊ុន Big Pharma ត្រូវទទួលខុសត្រូវចំពោះការសម្រេចចិត្តរបស់គេ។ ដើម្បីស្វែងយល់បន្ថែមអំពី អង្គការAHF សូមចូលទៅកាន់គេហទំព័រ៖ www.aidshealth.org ៕",
+    "datetime": "2024-07-25T16:51:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/350119-2024-07-25-02-51-47.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.999418Z",
+  "updated_at": "2025-07-10T07:59:04.825404Z",
+  "inner_id": 236,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍នៅទូទាំងពិភពលោក ដែលមាននៅក្នុង ៤៧ប្រទេស ក្នុងទ្វីបអាហ្រ្វិក អាស៊ី អាមេរិក និងអឺរ៉ុប ជាមួយនឹងការបន្តប្រើប្រាស់គំរូនៃការផ្តល់សេវាថែទាំសុខភាព ប្រកបដោយភាពច្នៃប្រឌិត ដើម្បីពង្រីកលទ្ធភាព និងប្រសិទ្ធភាពទៅដល់សហគមន៍ ដែលមានតម្រូវការដោយការផ្តល់នូវការថែទាំវេជ្ជសាស្រ្តគ្រប់ជ្រុងជ្រោយ ការព្យាបាលការធ្វើតេស្តរកមេរោគអេដស៍ បានសម្រេចសមិទ្ធផលជាប្រវត្តិសាស្រ្តរបស់ខ្លួន ដែលបានផ្តល់ឱសថ និងថែទាំអ្នកជំងឺអេដស៍បាន ២លាននាក់ ដោយមិនគិតលទ្ធភាពបង់ប្រាក់។",
+      "tokens": [
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "ទូទាំង",
+        "ពិភពលោក",
+        " ",
+        "ដែល",
+        "មាន",
+        "នៅក្នុង",
+        " ",
+        "៤៧",
+        "ប្រទេស",
+        " ",
+        "ក្នុង",
+        "ទ្វីប",
+        "អាហ្រ្វិក",
+        " ",
+        "អាស៊ី",
+        " ",
+        "អាមេរិក",
+        " ",
+        "និង",
+        "អឺរ៉ុប",
+        " ",
+        "ជាមួយនឹង",
+        "ការបន្ត",
+        "ប្រើប្រាស់",
+        "គំរូ",
+        "នៃ",
+        "ការផ្តល់",
+        "សេវា",
+        "ថែទាំ",
+        "សុខភាព",
+        " ",
+        "ប្រកបដោយ",
+        "ភាពច្នៃប្រឌិត",
+        " ",
+        "ដើម្បី",
+        "ពង្រីក",
+        "លទ្ធភាព",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        "ទៅដល់",
+        "សហគមន៍",
+        " ",
+        "ដែល",
+        "មាន",
+        "តម្រូវការ",
+        "ដោយ",
+        "ការផ្តល់",
+        "នូវ",
+        "ការថែទាំ",
+        "វេជ្ជសាស្រ្ត",
+        "គ្រប់",
+        "ជ្រុងជ្រោយ",
+        " ",
+        "ការព្យាបាល",
+        "ការធ្វើតេស្ត",
+        "រក",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "បាន",
+        "សម្រេច",
+        "សមិទ្ធផល",
+        "ជា",
+        "ប្រវត្តិសាស្រ្ត",
+        "របស់",
+        "ខ្លួន",
+        " ",
+        "ដែល",
+        "បាន",
+        "ផ្តល់",
+        "ឱសថ",
+        " ",
+        "និង",
+        "ថែទាំ",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "បាន",
+        " ",
+        "២លាន",
+        "នាក់",
+        " ",
+        "ដោយ",
+        "មិន",
+        "គិត",
+        "លទ្ធភាព",
+        "បង់ប្រាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដើម្បីជាការអបអរនូវសមិទ្ធផលជាប្រវត្តិសាស្ត្រនេះ អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍កម្ពុជា នៅព្រឹកថ្ងៃទី២៤ ខែកក្កដា ឆ្នាំ២០២៤ បានរៀបចំពិធីអបអរជាមួយនឹងការផ្តល់ជាអំណោយ ជាផលិតផលអាហារសុខភាពរបស់គម្រោងអាហារសុខភាពដល់ប្រជាពលរដ្ឋជាង ១៥០នាក់ រួមមាននៅក្នុងមណ្ឌលកុមារកំព្រា អ្នករងផលប៉ះពាល់ និងរស់នៅជាមួយមេរោគអេដស៍ ដែលកំពុងត្រូវការការថែទាំ និងព្យាបាល។",
+      "tokens": [
+        "ដើម្បី",
+        "ជា",
+        "ការអបអរ",
+        "នូវ",
+        "សមិទ្ធផល",
+        "ជា",
+        "ប្រវត្តិសាស្ត្រ",
+        "នេះ",
+        " ",
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "កម្ពុជា",
+        " ",
+        "នៅ",
+        "ព្រឹក",
+        "ថ្ងៃទី",
+        "២៤",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "បាន",
+        "រៀបចំ",
+        "ពិធី",
+        "អបអរ",
+        "ជាមួយនឹង",
+        "ការផ្តល់",
+        "ជា",
+        "អំណោយ",
+        " ",
+        "ជា",
+        "ផលិតផល",
+        "អាហារ",
+        "សុខភាព",
+        "របស់",
+        "គម្រោង",
+        "អាហារ",
+        "សុខភាព",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "ជាង",
+        " ",
+        "១៥០",
+        "នាក់",
+        " ",
+        "រួម",
+        "មាន",
+        "នៅក្នុង",
+        "មណ្ឌលកុមារ",
+        "កំព្រា",
+        " ",
+        "អ្នក",
+        "រង",
+        "ផល",
+        "ប៉ះពាល់",
+        " ",
+        "និង",
+        "រស់",
+        "នៅ",
+        "ជាមួយ",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ដែល",
+        "កំពុង",
+        "ត្រូវការការថែទាំ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពិធីនេះដែរបានធ្វើឡើងកសិដ្ឋានអាហារសុខភាពនៅកសិដ្ឋានគម្រោងអាហារសុខភាព នៅភូមិព្រែកត្រែង ឃុំសម្រោងធំ សុ្រកកៀនស្វាយ ខេត្តកណ្តាល ក្រោមវត្តមានលោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ នាយកប្រចំាតំបន់អាស៊ីនៃអង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍កម្ពុជា រួមទាំងមានការចូលរួមពីបុគ្គលិករដ្ឋាភិបាល និងប្រជាពលរដ្ឋជាង ១៥០នាក់ រួមមាន៖",
+      "tokens": [
+        "ពិធី",
+        "នេះ",
+        "ដែរ",
+        "បាន",
+        "ធ្វើឡើង",
+        "កសិដ្ឋាន",
+        "អាហារ",
+        "សុខភាព",
+        "នៅ",
+        "កសិដ្ឋាន",
+        "គម្រោង",
+        "អាហារ",
+        "សុខភាព",
+        " ",
+        "នៅ",
+        "ភូមិ",
+        "ព្រែក",
+        "ត្រែង",
+        " ",
+        "ឃុំ",
+        "សម្រោង",
+        "ធំ",
+        " ",
+        "សុ្រក",
+        "កៀនស្វាយ",
+        " ",
+        "ខេត្ត",
+        "កណ្តាល",
+        " ",
+        "ក្រោម",
+        "វត្តមាន",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ឈឹម",
+        " ",
+        "សារ៉ាត់",
+        " ",
+        "នាយក",
+        "ប្រចំា",
+        "តំបន់",
+        "អាស៊ី",
+        "នៃ",
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "កម្ពុជា",
+        " ",
+        "រួមទាំង",
+        "មាន",
+        "ការចូលរួម",
+        "ពី",
+        "បុគ្គលិក",
+        "រដ្ឋាភិបាល",
+        " ",
+        "និង",
+        "ប្រជាពលរដ្ឋ",
+        "ជាង",
+        " ",
+        "១៥០",
+        "នាក់",
+        " ",
+        "រួម",
+        "មាន៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មណ្ឌលកុមារកំព្រាចំនួន៣ ក្មេងស្រី ក្រុមបុរសស្រឡាញ់បុរស អ្នករងផលប៉ះពាល់ និងរស់នៅជាមួយមេរោគអេដស៍ចំនួនជាង២០០នាក់។",
+      "tokens": [
+        "មណ្ឌលកុមារ",
+        "កំព្រា",
+        "ចំនួន",
+        "៣",
+        " ",
+        "ក្មេងស្រី",
+        " ",
+        "ក្រុម",
+        "បុរស",
+        "ស្រឡាញ់",
+        "បុរស",
+        " ",
+        "អ្នក",
+        "រង",
+        "ផល",
+        "ប៉ះពាល់",
+        " ",
+        "និង",
+        "រស់",
+        "នៅ",
+        "ជាមួយ",
+        "មេរោគ",
+        "អេដស៍",
+        "ចំនួន",
+        "ជាង",
+        "២០០",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាឱកាសនោះលោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ បានឱ្យដឹងថា អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍បានឈានដល់ដំណាក់កាលដ៏អស្ចារ្យដែលបានជួយដល់មនុស្ស ២លាននាក់ក្នុងការថែទាំទូទាំងពិភពលោក ដែលអាចធ្វើទៅបានដោយសារតែការដឹកនាំប្រកបដោយចក្ខុវិស័យដែលបានប្តេជ្ញាចិត្តរបស់អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ទាំងមូល រួមទាំងលោក Michael Weinstein ជាប្រមុខដឹកនាំផងដែរ។",
+      "tokens": [
+        "នា",
+        "ឱកាស",
+        "នោះ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ឈឹម",
+        " ",
+        "សារ៉ាត់",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "បាន",
+        "ឈានដល់",
+        "ដំណាក់កាល",
+        "ដ៏",
+        "អស្ចារ្យ",
+        "ដែល",
+        "បាន",
+        "ជួយ",
+        "ដល់",
+        "មនុស្ស",
+        " ",
+        "២លាន",
+        "នាក់",
+        "ក្នុង",
+        "ការថែទាំ",
+        "ទូទាំង",
+        "ពិភពលោក",
+        " ",
+        "ដែល",
+        "អាច",
+        "ធ្វើ",
+        "ទៅ",
+        "បាន",
+        "ដោយសារតែ",
+        "ការដឹកនាំ",
+        "ប្រកបដោយ",
+        "ចក្ខុវិស័យ",
+        "ដែល",
+        "បាន",
+        "ប្តេជ្ញាចិត្ត",
+        "របស់",
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "ទាំងមូល",
+        " ",
+        "រួមទាំង",
+        "លោក",
+        " ",
+        "Michael",
+        " ",
+        "Weinstein",
+        " ",
+        "ជា",
+        "ប្រមុខ",
+        "ដឹកនាំ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ ក៏បានថ្លែងអំណរគុណដល់ដៃគូ អតិថិជន និងបុគ្គលិកអង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ទាំងអស់ជុំវិញពិភពលោក សម្រាប់ការលះបង់ខ្ពស់ក្នុងកិច្ចសហប្រតិបត្តិការ និងកិច្ចសហការជាដៃគូ យើងសូមអបអររួមគ្នានិងត្រួសត្រាយផ្លូវដើម្បីសម្រេចក្នុងការបញ្ចប់ជំងឺអេដស៍នៅឆ្នាំ២០៣០។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ឈឹម",
+        " ",
+        "សារ៉ាត់",
+        " ",
+        "ក៏",
+        "បាន",
+        "ថ្លែងអំណរគុណ",
+        "ដល់",
+        "ដៃគូ",
+        " ",
+        "អតិថិជន",
+        " ",
+        "និង",
+        "បុគ្គលិក",
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "ទាំងអស់",
+        "ជុំវិញ",
+        "ពិភពលោក",
+        " ",
+        "សម្រាប់",
+        "ការលះបង់",
+        "ខ្ពស់",
+        "ក្នុង",
+        "កិច្ចសហប្រតិបត្តិការ",
+        " ",
+        "និង",
+        "កិច្ចសហការ",
+        "ជា",
+        "ដៃគូ",
+        " ",
+        "យើង",
+        "សូម",
+        "អបអរ",
+        "រួមគ្នា",
+        "និង",
+        "ត្រួសត្រាយ",
+        "ផ្លូវ",
+        "ដើម្បី",
+        "សម្រេច",
+        "ក្នុង",
+        "ការបញ្ចប់",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០៣០",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត បានបន្ថែមថាចាប់តាំងពីការបង្កើតឡើងក្នុងឆ្នាំ១៩៨៧ អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ បានឈានមុខគេក្នុងការប្រយុទ្ធនឹងមេរោគអេដស៍/ជំងឺអេដស៍ជាសកល ដោយផ្តល់នូវសេវាកម្មសំខាន់ៗ",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "បាន",
+        "បន្ថែម",
+        "ថា",
+        "ចាប់តាំងពី",
+        "ការបង្កើតឡើង",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "១៩៨៧",
+        " ",
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        " ",
+        "បាន",
+        "ឈាន",
+        "មុខ",
+        "គេ",
+        "ក្នុង",
+        "ការប្រយុទ្ធ",
+        "នឹង",
+        "មេរោគ",
+        "អេដស៍",
+        "/",
+        "ជំងឺ",
+        "អេដស៍",
+        "ជា",
+        "សកល",
+        " ",
+        "ដោយ",
+        "ផ្តល់",
+        "នូវ",
+        "សេវាកម្ម",
+        "សំខាន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការតស៊ូមតិ និងដំណោះស្រាយប្រកបដោយភាពច្នៃប្រឌិត ដើម្បីប្រយុទ្ធប្រឆាំងនឹងជំងឺរាតត្បាតនេះ។",
+      "tokens": [
+        "ការតស៊ូ",
+        "មតិ",
+        " ",
+        "និង",
+        "ដំណោះស្រាយ",
+        "ប្រកបដោយ",
+        "ភាពច្នៃប្រឌិត",
+        " ",
+        "ដើម្បី",
+        "ប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ជំងឺ",
+        "រាតត្បាត",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ព្រឹត្ដិការណ៍ដ៏សំខាន់នេះបញ្ជាក់ពីការប្តេជ្ញាចិត្តដ៏មុះមុតរបស់អង្គការ ក្នុងការធ្វើឱ្យប្រសើរឡើងនូវជីវិតរបស់អ្នកដែលរងផលប៉ះពាល់ និងអ្នករស់នៅដោយមេរោគអេដស៍/ជំងឺអេដស៍។",
+      "tokens": [
+        "ព្រឹត្ដិការណ៍",
+        "ដ៏",
+        "សំខាន់",
+        "នេះ",
+        "បញ្ជាក់",
+        "ពី",
+        "ការប្តេជ្ញាចិត្ត",
+        "ដ៏",
+        "មុះ",
+        "មុត",
+        "របស់",
+        "អង្គការ",
+        " ",
+        "ក្នុង",
+        "ការធ្វើឱ្យ",
+        "ប្រសើរឡើង",
+        "នូវ",
+        "ជីវិត",
+        "របស់",
+        "អ្នក",
+        "ដែល",
+        "រង",
+        "ផល",
+        "ប៉ះពាល់",
+        " ",
+        "និង",
+        "អ្នក",
+        "រស់",
+        "នៅ",
+        "ដោយ",
+        "មេរោគ",
+        "អេដស៍",
+        "/",
+        "ជំងឺ",
+        "អេដស៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍នៅក្នុងប្រទេស និងទូទាំងពិភពលោក បានបោះជំហានដល់ការទទួលបានសមិទ្ធផល ២លាននាក់ រស់នៅក្នុងការថែទាំ គឺជាសមិទ្ធិផលដ៏អស្ចារ្យសម្រាប់ទាំងអស់គ្នា​ក្នុងការបញ្ចប់ជំងឺអេដស៍នៅឆ្នាំ២០៣០។",
+      "tokens": [
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        "នៅក្នុង",
+        "ប្រទេស",
+        " ",
+        "និង",
+        "ទូទាំង",
+        "ពិភពលោក",
+        " ",
+        "បាន",
+        "បោះជំហាន",
+        "ដល់",
+        "ការទទួលបាន",
+        "សមិទ្ធផល",
+        " ",
+        "២លាន",
+        "នាក់",
+        " ",
+        "រស់",
+        "នៅក្នុង",
+        "ការថែទាំ",
+        " ",
+        "គឺជា",
+        "សមិទ្ធិផល",
+        "ដ៏",
+        "អស្ចារ្យ",
+        "សម្រាប់",
+        "ទាំងអស់",
+        "គ្នា",
+        "ក្នុង",
+        "ការបញ្ចប់",
+        "ជំងឺ",
+        "អេដស៍",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០៣០",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយនឹងហេដ្ឋារចនាសម្ព័ន្ធគ្លីនិក និងសម្ភារៈបរិក្ខារដែលមាននៅប្រទេសចំនួន៤៧ ទូទាំងពិភពលោកក្នុងទ្វីបអាហ្រ្វិក អាស៊ី អាមេរិក និងអឺរ៉ុប អង្គការនៅតែបន្តប្រើប្រាស់​គំរូនៃការផ្តល់សេវាថែទាំសុខភាពប្រកបដោយភាពច្នៃប្រឌិត ដើម្បីពង្រីកលទ្ធភាព និងប្រសិទ្ធភាព និងទៅដល់សហគមន៍ដែលមានតម្រូវការដោយការផ្តល់នូវការថែទាំវេជ្ជសាស្រ្តដ៏គ្រប់ជ្រុងជ្រោយ ការព្យាបាល ការធ្វើតេស្តរកមេរោគអេដស៍ ការបង្ការ និងថែទាំគាំទ្រ។",
+      "tokens": [
+        "ជាមួយនឹង",
+        "ហេដ្ឋារចនាសម្ព័ន្ធ",
+        "គ្លីនិក",
+        " ",
+        "និង",
+        "សម្ភារៈ",
+        "បរិក្ខារ",
+        "ដែល",
+        "មាន",
+        "នៅ",
+        "ប្រទេស",
+        "ចំនួន",
+        "៤៧",
+        " ",
+        "ទូទាំង",
+        "ពិភពលោក",
+        "ក្នុង",
+        "ទ្វីប",
+        "អាហ្រ្វិក",
+        " ",
+        "អាស៊ី",
+        " ",
+        "អាមេរិក",
+        " ",
+        "និង",
+        "អឺរ៉ុប",
+        " ",
+        "អង្គការ",
+        "នៅតែ",
+        "បន្ត",
+        "ប្រើប្រាស់",
+        "គំរូ",
+        "នៃ",
+        "ការផ្តល់",
+        "សេវា",
+        "ថែទាំ",
+        "សុខភាព",
+        "ប្រកបដោយ",
+        "ភាពច្នៃប្រឌិត",
+        " ",
+        "ដើម្បី",
+        "ពង្រីក",
+        "លទ្ធភាព",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        " ",
+        "និង",
+        "ទៅដល់",
+        "សហគមន៍",
+        "ដែល",
+        "មាន",
+        "តម្រូវការ",
+        "ដោយ",
+        "ការផ្តល់",
+        "នូវ",
+        "ការថែទាំ",
+        "វេជ្ជសាស្រ្ត",
+        "ដ៏",
+        "គ្រប់",
+        "ជ្រុងជ្រោយ",
+        " ",
+        "ការព្យាបាល",
+        " ",
+        "ការធ្វើតេស្ត",
+        "រក",
+        "មេរោគ",
+        "អេដស៍",
+        " ",
+        "ការបង្ការ",
+        " ",
+        "និង",
+        "ថែទាំ",
+        "គាំទ្រ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកវេជ្ជបណ្ឌិត ឈឹម សារ៉ាត់ បានបន្តថា ពេលនេះអង្គការមូលនិធិថែទាំសុខភាពអ្នកជំងឺអេដស៍ នៅតែបន្តការប្រយុទ្ធប្រឆាំងនឹងជំងឺរាតត្បាតមេរោគអេដស៍/ ជំងឺអេដស៍ នៅតែប្រកាន់ខ្ជាប់នូវការប្តេជ្ញាចិត្តរបស់ខ្លួន ក្នុងការតស៊ូមតិដើម្បីទទួលបានការព្យាបាល និងការថែទាំមេរោគអេដស៍សម្រាប់អ្នកគ្រប់គ្នាដែលត្រូវការ ហើយទាមទារឲ្យក្រុមហ៊ុន Big Pharma ត្រូវទទួលខុសត្រូវចំពោះការសម្រេចចិត្តរបស់គេ។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "ឈឹម",
+        " ",
+        "សារ៉ាត់",
+        " ",
+        "បាន",
+        "បន្ត",
+        "ថា",
+        " ",
+        "ពេលនេះ",
+        "អង្គការ",
+        "មូលនិធិ",
+        "ថែទាំ",
+        "សុខភាព",
+        "អ្នកជំងឺ",
+        "អេដស៍",
+        " ",
+        "នៅតែ",
+        "បន្ត",
+        "ការប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ជំងឺ",
+        "រាតត្បាត",
+        "មេរោគ",
+        "អេដស៍",
+        "/",
+        " ",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "នៅតែ",
+        "ប្រកាន់ខ្ជាប់",
+        "នូវ",
+        "ការប្តេជ្ញាចិត្ត",
+        "របស់",
+        "ខ្លួន",
+        " ",
+        "ក្នុង",
+        "ការតស៊ូ",
+        "មតិ",
+        "ដើម្បី",
+        "ទទួលបាន",
+        "ការព្យាបាល",
+        " ",
+        "និង",
+        "ការថែទាំ",
+        "មេរោគ",
+        "អេដស៍",
+        "សម្រាប់",
+        "អ្នកគ្រប់",
+        "គ្នា",
+        "ដែល",
+        "ត្រូវការ",
+        " ",
+        "ហើយ",
+        "ទាមទារ",
+        "ឲ្យ",
+        "ក្រុមហ៊ុន",
+        " ",
+        "Big",
+        " ",
+        "Pharma",
+        " ",
+        "ត្រូវ",
+        "ទទួលខុសត្រូវ",
+        "ចំពោះ",
+        "ការសម្រេចចិត្ត",
+        "របស់",
+        "គេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដើម្បីស្វែងយល់បន្ថែមអំពី អង្គការAHF សូមចូលទៅកាន់គេហទំព័រ៖",
+      "tokens": [
+        "ដើម្បី",
+        "ស្វែងយល់",
+        "បន្ថែម",
+        "អំពី",
+        " ",
+        "អង្គការ",
+        "AHF",
+        " ",
+        "សូម",
+        "ចូល",
+        "ទៅកាន់",
+        "គេហទំព័រ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "www.aidshealth.org ៕",
+      "tokens": [
+        "www.",
+        "aidshealth.",
+        "org",
+        " ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "id": 32465,
+  "annotations": [
+    {
+      "id": 3939,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 0,
+            "end": 15,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "62cd5c03-d9e0-4d29-a486-d9f8f84e08de",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 170,
+            "end": 185,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "02a3a7c5-2884-4b7d-9f47-1b9edac48731",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "9de2375a-3c6a-4e37-9131-eb3287482125",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 18,
+            "end": 43,
+            "text": "ថ្ងៃទី២៣ ខែមីនា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "uhAuGC1T0P",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 93,
+            "end": 109,
+            "text": "ជំងឺផ្តាសាយបក្សី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "BSwAJ80NKJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 74,
+            "end": 85,
+            "text": "ខេត្តក្រចេះ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7I7TPtdbHA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "088b4188-3aef-44eb-816a-dc71a9ae3cde",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 66,
+            "end": 72,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:12.043336Z"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.432085Z",
+      "updated_at": "2025-07-10T07:59:04.829874Z",
+      "draft_created_at": null,
+      "lead_time": 29.94,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "edd2807d-c6f5-4081-821c-77dfee033851",
+      "import_id": 1835,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32465,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "bd1d4295-ac9d-45bc-879e-e7320f901d1b",
+    "title": "ក្រសួងសុខាភិបាល អំពាវនាវឲ្យមានប្រុងប្រយ័ត្ន ខណៈជំងឺផ្តាសាយបក្សី កើតលើកុមារាអាយុ ៣ឆ្នាំ ៦ខែ យ៉ាងធ្ងន់ធ្ងរ (Video inside)",
+    "content": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី២៣ ខែមីនា ឆ្នាំ២០២៥នេះ បានប្រកាសរកឃើញកុមារម្នាក់នៅខេត្តក្រចេះ បានឆ្លងជំងឺផ្តាសាយបក្សី ដែលបណ្តាលឲ្យមានគ្រោះថ្នាក់ធ្ងន់ធ្ងរដល់ជីវិត។ អាស្រ័យហេតុនេះ ក្រសួងសុខាភិបាល អំពាវនាវដល់ប្រជាពលរដ្ឋបន្តប្រុងប្រយ័ត្នខ្ពស់។",
+    "datetime": "2025-03-23T21:17:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/381201-2025-03-23-07-17-54.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.075339Z",
+  "updated_at": "2025-07-10T07:59:04.829874Z",
+  "inner_id": 409,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី២៣ ខែមីនា ឆ្នាំ២០២៥នេះ បានប្រកាសរកឃើញកុមារម្នាក់នៅខេត្តក្រចេះ បានឆ្លងជំងឺផ្តាសាយបក្សី ដែលបណ្តាលឲ្យមានគ្រោះថ្នាក់ធ្ងន់ធ្ងរដល់ជីវិត។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "២៣",
+        " ",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "រកឃើញ",
+        "កុមារ",
+        "ម្នាក់",
+        "នៅ",
+        "ខេត្ត",
+        "ក្រចេះ",
+        " ",
+        "បាន",
+        "ឆ្លង",
+        "ជំងឺ",
+        "ផ្តាសាយ",
+        "បក្សី",
+        " ",
+        "ដែល",
+        "បណ្តាលឲ្យ",
+        "មាន",
+        "គ្រោះថ្នាក់",
+        "ធ្ងន់ធ្ងរ",
+        "ដល់",
+        "ជីវិត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អាស្រ័យហេតុនេះ ក្រសួងសុខាភិបាល អំពាវនាវដល់ប្រជាពលរដ្ឋបន្តប្រុងប្រយ័ត្នខ្ពស់។",
+      "tokens": [
+        "អាស្រ័យ",
+        "ហេតុ",
+        "នេះ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "អំពាវនាវ",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "បន្ត",
+        "ប្រុងប្រយ័ត្ន",
+        "ខ្ពស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

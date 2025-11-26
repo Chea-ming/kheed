@@ -1,0 +1,3952 @@
+{
+  "id": 32134,
+  "annotations": [
+    {
+      "id": 3608,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 671,
+            "end": 698,
+            "text": "ថ្ងៃទី២៩ ខែកក្កដា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "9c16a0e3-7558-4aae-b2ac-07f5995ebcd9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2726,
+            "end": 2748,
+            "text": "គណៈកម្មាធិការសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "kCt6DlGFhp",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 20,
+            "text": "រាជរដ្ឋាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "c89f0680-70c9-4ff6-af89-8d7118c60b72",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2207,
+            "end": 2227,
+            "text": "រាជរដ្ឋាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "cc4a27ef-dd15-45a5-b888-304a078b9b5d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 701,
+            "end": 721,
+            "text": "អគារវឌ្ឍនៈកាប់ពីតាល់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "URXqXygNLK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2748,
+            "end": 2767,
+            "text": "តំបន់ស្វ័យតក្វាងស៉ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Jx2AVNyYTI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 537,
+            "end": 552,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "8ca73c32-41b6-4288-a626-b10e025c9623",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1156,
+            "end": 1178,
+            "text": "ក្រសួងសុខាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "eda35da8-6f25-4d34-897b-c47b416c0382",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 118,
+            "end": 130,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4d972467-aec2-422a-8a8d-0330d0c5d709",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 790,
+            "end": 802,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "59aa2a39-fbd4-40e1-86b1-195267a6b9e2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1211,
+            "end": 1223,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3eb3fa68-b9e6-4d85-b1d5-dfe350078fdf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1341,
+            "end": 1353,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "90d6805c-acb5-49d8-80e8-20f3b86d8ead",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1557,
+            "end": 1569,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8abeae4c-fcd5-4ec6-82b0-98d9801144ff",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2099,
+            "end": 2111,
+            "text": "ជំងឺ គ្រុន ឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "691dc2f4-29b4-4ca6-9516-6381b1b442d0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2618,
+            "end": 2633,
+            "text": "ជំងឺភ្នែកឡើងបាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c7179836-e2f3-4144-8208-1c8096e7366a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 3071,
+            "end": 3086,
+            "text": "ជំងឺភ្នែកឡើងបាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f9fa076e-ed6a-4064-8262-b8b41e469ede",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 24,
+            "end": 35,
+            "text": "មូលនិធិ GX",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "_YUiMXwMPr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1098,
+            "end": 1109,
+            "text": "មូលនិធិ GX",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "q_E0uxqwOw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3118,
+            "end": 3129,
+            "text": "មូលនិធិ GX",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "J2-EpxdsDt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2829,
+            "end": 2839,
+            "text": "ចំនួន៦៣រូប",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "e8a758ca-4dee-4bfa-819c-597732530c67",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 596,
+            "end": 606,
+            "text": "មូលនិធិ GX",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ezKd60GmTL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2712,
+            "end": 2722,
+            "text": "មូលនិធិ GX",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "GdsEV9dhu_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3153,
+            "end": 3166,
+            "text": "ខេត្តកំពង់ចាម",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3f2b23a1-ae65-46b6-a479-4ccbfc44cdd0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 481,
+            "end": 488,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c225fa1e-fdbc-45f7-892f-9551288267d7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 932,
+            "end": 939,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "dfe71413-75fb-43b0-badd-9ecc06ad78a6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1040,
+            "end": 1047,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ca345cce-a20a-4598-aa8d-91654f539c3b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2362,
+            "end": 2369,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4399daae-8ccb-4b3a-a432-a39e3d1910d7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 865,
+            "end": 869,
+            "text": "២០១៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "5177ee36-56a4-4cdf-ac70-8ad7e30ae962",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 870,
+            "end": 874,
+            "text": "២០២៦",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "0deda276-4819-4177-8f17-c0c7af04e6c3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 947,
+            "end": 950,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8acc19a8-4a98-45d2-a9a4-f119a9496412",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1048,
+            "end": 1051,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1cc850fe-4246-488b-8331-aa19a0edeb49",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "0e7b5ba6-7adf-462b-862e-b1d8cefa4825",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 132,
+            "end": 147,
+            "text": "ខេត្តកំពង់ស្ពឺ ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "pE5nv09O2P",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 319,
+            "end": 344,
+            "text": "ក្រសួងក្រសួងមុខងារសាធារណៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "MmECadYyk_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 367,
+            "end": 380,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "iM_Vu4_WsQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 193,
+            "end": 208,
+            "text": "ជំងឺភ្នែកឡើងបាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "8GIREzRjJZ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 39,
+            "end": 62,
+            "text": "សាធារណរដ្ឋប្រជាមានិតចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "NYfUVdnwd0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 210,
+            "end": 222,
+            "text": "ខេត្តព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "UptID9z8cb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 391,
+            "end": 405,
+            "text": "ខេត្តកំពង់ស្ពឺ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "mcwo4QMuwM",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 452,
+            "end": 475,
+            "text": "សាធារណរដ្ឋប្រជាមានិតចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6akhX7UKH4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 636,
+            "end": 663,
+            "text": "សភាប្រឹក្សានយោបាយប្រជាជនចិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "CX3V0eJM1d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 722,
+            "end": 736,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2XiXm4x59P",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 804,
+            "end": 818,
+            "text": "ខេត្តកំពង់ស្ពឺ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "-UnsglliN2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1225,
+            "end": 1239,
+            "text": "ខេត្តកំពង់ស្ពឺ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "PP4TXDCeBV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1385,
+            "end": 1398,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "_wyHe01XE6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1510,
+            "end": 1525,
+            "text": "រាជ​រដ្ឋា​ភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1obW-kvl9c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2113,
+            "end": 2127,
+            "text": "ខេត្តកំពង់ស្ពឺ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "jmSns0b-TD",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2231,
+            "end": 2264,
+            "text": "រដ្ឋាភិបាលសាធារណរដ្ឋប្រជាមានិតចិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "wz3-PINvb0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2635,
+            "end": 2647,
+            "text": "ខេត្តព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2sDisNLscS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2053,
+            "end": 2065,
+            "text": "ខេត្តព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "k04UmkeNwk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2768,
+            "end": 2777,
+            "text": "ប្រទេសចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "Gva0s_kbc2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2962,
+            "end": 2971,
+            "text": "៣,៨៩១ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "3_5GXeeCf9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3017,
+            "end": 3026,
+            "text": "៥,៣៦៧នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "wJOfA9JYox",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3241,
+            "end": 3250,
+            "text": "៦,០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "c7lvaTJvUl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3088,
+            "end": 3100,
+            "text": "ខេត្តព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "IQaj1-_-MT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2923,
+            "end": 2935,
+            "text": "ខេត្តព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "F7I81_rj87",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2884,
+            "end": 2899,
+            "text": "ជំងឺផ្នែកឡើងបាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "21cjvfvlBd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2036,
+            "end": 2051,
+            "text": "ជំងឺភ្នែកឡើងបាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6OFBnZ_iLz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.228986Z",
+      "updated_at": "2025-07-10T07:59:04.820227Z",
+      "draft_created_at": null,
+      "lead_time": 279.348,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "c8510b8b-52e6-4d51-b380-7333cfddd2a3",
+      "import_id": 1530,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32134,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "4bac200f-4e69-4798-9d35-c642ca97cd2b",
+    "title": "កម្ពុជា-ចិន ព្រមព្រៀងអនុវត្តគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺ បន្ទាប់ពីបញ្ចប់គម្រោងព្យាបាលភ្នែកឡើងបាយនៅខេត្តព្រៃវែង",
+    "content": "រាជរដ្ឋាភិបាលកម្ពុជា និងមូលនិធិ GX របស់សាធារណរដ្ឋប្រជាមានិតចិន បានចុះអនុស្សារណៈនៃការយោគយល់គ្នាអនុវត្តគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺ បន្ទាប់ពីបញ្ចប់គម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង។ ការចុះអនុស្សរណៈនេះធ្វើឡើងក្រោមអធិបតីភាពជាសាក្សីរបស់លោក ហ៊ុន ម៉ានី ឧបនាយករដ្ឋមន្ត្រី រដ្ឋមន្ត្រីក្រសួងក្រសួងមុខងារសាធារណៈ និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាលចុះមូលដ្ឋានខេត្តកំពង់ស្ពឺ និងលោក វ៉ាង វិនពីន (Wang Wenbin) ឯកអគ្គរដ្ឋទូតសាធារណរដ្ឋប្រជាមានិតចិនប្រចាំកម្ពុជា អមដោយវត្តមានលោកសាស្ត្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល និងលោក លាំង ជុនយីង (Leung Chun Ying) ប្រធានមូលនិធិ GX និងជាអនុប្រធានគណៈកម្មាធិការនៃសភាប្រឹក្សានយោបាយប្រជាជនចិន នាព្រឹកថ្ងៃទី២៩ ខែកក្កដា ឆ្នាំ២០២៤ នៅអគារវឌ្ឍនៈកាប់ពីតាល់ រាជធានីភ្នំពេញ។ លោករដ្ឋមន្ត្រី ឈាង រ៉ា បានឱ្យដឹងថា គម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺ ដែលបានចុះអនុស្សរណៈនាពេលនេះ គឺមានរយៈពេល២ឆ្នាំ (២០១៤-២០២៦)។ កិច្ចសហប្រតិបត្តិការនេះបង្ហាញពីការប្ដេជ្ញាចិត្តរបស់ភាគីកម្ពុជា និងភាគីចិន ក៏ដូចជាកិច្ចខិតខំប្រឹងប្រែងដើម្បីអនុវត្តឱ្យសម្រេចតាមផែនការសកម្មភាពនៃការកសាងសហគមន៍វាសនារួមកម្ពុជា-ចិនក្នុងយុគសម័យថ្មី។ លោក លាំង ជុនយីង បានបញ្ជាក់ថា មូលនិធិ GX ប្តេជ្ញាចិត្តពង្រឹកកិច្ចសហប្រតិបត្តិការនេះជាមួយក្រសួងសុខាភិបាលកម្ពុជា ក្នុងការអនុវត្តគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺនេះ។ នាឱកាសនោះ លោកឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី បានកោតសរសើរចំពោះកិច្ចសហប្រតិបត្តិការលើគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនេះ គឺដើរស្របទៅនឹងទៅនឹងទិសដៅរបស់រាជរដ្ឋាភិបាលក្នុងការចូលរួមពង្រឹង និងលើកម្ពស់​សុខ​ភាព​សាធារណៈ ដែលជាផ្នែកមួយនៃការគាំទ្រគោលនយោបាយអភិវឌ្ឍន៍សម្រាប់អាណត្តិទី៧ ​នៃរាជ​រដ្ឋា​ភិបាល។ លោកឧបនាយករដ្ឋមន្ត្រីបានបន្តថា ជំងឺគ្រុនឈាមនេះនៅតែជាបញ្ហាសុខភាពសាធារណៈ ដោយបន្តប៉ះពាល់ដល់មនុស្សគ្របវ័យ គ្រប់ពេលវេលា ជាពិសេសនៅរដូវវស្សា ដែលមានអត្រាចម្លងជំងឺខ្ពស់ និងតម្រូវឱ្យមានការចូលរួមទប់ស្កាត់ទាំងអស់គ្នា និងពីគ្រប់ភាគីពាក់ព័ន្ធ តាមរយៈការពង្រឹងសមត្ថភាពឆ្លើយតបប្រកបដោយប្រសិទ្ធភាព និងបង្កើនការយល់ដឹងក្នុងសហគមន៍មូលដ្ឋាន ដើម្បីកាត់បន្ថយហានិភ័យ អត្រាឆ្លង និងមរណភាព ព្រមទាំងការរាតត្បាតទ្រង់ទ្រាយធំជាយថាហេតុ។ ចំណែកលោកឯកអគ្គរដ្ឋទូត វ៉ាង វិនពីន បង្ហាញទស្សនៈយល់ឃើញថា កិច្ចសហប្រតិបត្តិការលើគម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង ដែលបានបញ្ចប់ និងគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺ ដែលត្រូវបន្តអនុវត្តនោះ គឺពិតជាបានរួមចំណែកធ្វើឱ្យមានភាពប្រសើរឡើងនៃទំនាក់ទំនងរវាងរាជរដ្ឋាភិបាលកម្ពុជា និងរដ្ឋាភិបាលសាធារណរដ្ឋប្រជាមានិតចិន។ លោកឯកអគ្គរដ្ឋទូតបានបន្តថា ការអនុវត្តគម្រោងទាំង២នេះពិតជាបានផ្ដល់ប្រយោជន៍ដោយផ្ទាល់ទៅដល់ប្រជាពលរដ្ឋកម្ពុជានៅមូលដ្ឋានផងដែរ ដូច្នេះលោកបានលើកទឹកចិត្តឱ្យក្រុមប្រតិបត្តិករពាក់ព័ន្ធបន្តខិតខំអនុវត្តកិច្ចការងារជួយប្រជាជនឱ្យបានច្រើនទៀត ដើម្បីរួមចំណែកក្នុងកិច្ចគាំពារសុខភាពសកល។ សូមជម្រាបថា បើតាមការបញ្ជាក់របស់លោកសាស្ត្រាចារ្យ ឈាង រ៉ា គម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង ដែលបានបញ្ចប់ទៅនោះ គឺមានរយៈពេល១៨ខែ ដោយទទួលបានលទ្ធផលគួរជាទីមោទនៈ។ មូលនិធិ GX និងគណៈកម្មាធិការសុខាភិបាលតំបន់ស្វ័យតក្វាងស៉ី ប្រទេសចិន បានបញ្ជូនក្រុមគ្រូពេទ្យវះកាត់ចំនួន៨លើកមកហើយ សរុបមានចំនួន៦៣រូប ដែលមួយលើកៗមានរយៈពេល៤-៦សប្ដាហ៍ ផ្ដល់ការវះកាត់ជំងឺផ្នែកឡើងបាយដោយឥតគិតថ្លៃដល់ប្រជាជននៅខេត្តព្រៃវែង និងប្ដាខេត្តជុំវិញបានចំនួន៣,៨៩១ករណី និងពិនិត្យព្យាបាលសុខភាពភ្នែកផ្សេងៗទៀតបានចំនួន៥,៣៦៧នាក់។មុនការអនុវត្តគម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង ដែលជាគម្រោងទី២នោះ មូលនិធិ GX ក៏បានអនុវត្តគម្រោងទី១នៅខេត្តកំពង់ចាមរួចហើយដែរ ដោយបានផ្ដល់ការវះកាត់ភ្នែកឡើងបាយជូនប្រជាពលរដ្ឋដោយឥតគិតថ្លៃចំនួនជាង៦,០០០នាក់៕",
+    "datetime": "2024-07-30T00:46:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/350645-2024-07-29-10-46-08.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.922191Z",
+  "updated_at": "2025-07-10T07:59:04.820227Z",
+  "inner_id": 78,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "រាជរដ្ឋាភិបាលកម្ពុជា និងមូលនិធិ GX របស់សាធារណរដ្ឋប្រជាមានិតចិន បានចុះអនុស្សារណៈនៃការយោគយល់គ្នាអនុវត្តគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺ បន្ទាប់ពីបញ្ចប់គម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង។",
+      "tokens": [
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "មូលនិធិ",
+        " ",
+        "GX",
+        " ",
+        "របស់",
+        "សាធារណរដ្ឋ",
+        "ប្រជាមានិត",
+        "ចិន",
+        " ",
+        "បាន",
+        "ចុះ",
+        "អនុស្សារណៈ",
+        "នៃ",
+        "ការយោគយល់",
+        "គ្នា",
+        "អនុវត្ត",
+        "គម្រោង",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នៅ",
+        "ខេត្ត",
+        "កំពង់ស្ពឺ",
+        " ",
+        "បន្ទាប់ពី",
+        "បញ្ចប់",
+        "គម្រោង",
+        "លុបបំបាត់",
+        "ពិការ",
+        "ភាព",
+        "ភ្នែក",
+        "ដោយ",
+        "ជំងឺ",
+        "ភ្នែក",
+        "ឡើង",
+        "បាយ",
+        "នៅ",
+        "ខេត្ត",
+        "ព្រៃវែង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការចុះអនុស្សរណៈនេះធ្វើឡើងក្រោមអធិបតីភាពជាសាក្សីរបស់លោក ហ៊ុន ម៉ានី ឧបនាយករដ្ឋមន្ត្រី រដ្ឋមន្ត្រីក្រសួងក្រសួងមុខងារសាធារណៈ និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាលចុះមូលដ្ឋានខេត្តកំពង់ស្ពឺ និងលោក វ៉ាង វិនពីន (Wang Wenbin) ឯកអគ្គរដ្ឋទូតសាធារណរដ្ឋប្រជាមានិតចិនប្រចាំកម្ពុជា អមដោយវត្តមានលោកសាស្ត្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល និងលោក លាំង ជុនយីង (Leung Chun Ying) ប្រធានមូលនិធិ GX និងជាអនុប្រធានគណៈកម្មាធិការនៃសភាប្រឹក្សានយោបាយប្រជាជនចិន នាព្រឹកថ្ងៃទី២៩ ខែកក្កដា ឆ្នាំ២០២៤ នៅអគារវឌ្ឍនៈកាប់ពីតាល់ រាជធានីភ្នំពេញ។",
+      "tokens": [
+        "ការចុះអនុស្សរណៈ",
+        "នេះ",
+        "ធ្វើឡើង",
+        "ក្រោម",
+        "អធិបតីភាព",
+        "ជា",
+        "សាក្សី",
+        "របស់",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "ឧប",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "ក្រសួង",
+        "មុខងារ",
+        "សាធារណៈ",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ខេត្ត",
+        "កំពង់ស្ពឺ",
+        " ",
+        "និង",
+        "លោក",
+        " ",
+        "វ៉ាង",
+        " ",
+        "វិន",
+        "ពីន",
+        " ",
+        "(Wang",
+        " ",
+        "Wenbin)",
+        " ",
+        "ឯក",
+        "អគ្គ",
+        "រដ្ឋទូត",
+        "សាធារណរដ្ឋ",
+        "ប្រជាមានិត",
+        "ចិន",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "អម",
+        "ដោយ",
+        "វត្តមាន",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "លោក",
+        " ",
+        "លាំង",
+        " ",
+        "ជុន",
+        "យីង",
+        " ",
+        "(Leung",
+        " ",
+        "Chun",
+        " ",
+        "Ying)",
+        " ",
+        "ប្រធាន",
+        "មូលនិធិ",
+        " ",
+        "GX",
+        " ",
+        "និង",
+        "ជា",
+        "អនុប្រធាន",
+        "គណៈកម្មាធិការ",
+        "នៃ",
+        "សភា",
+        "ប្រឹក្សា",
+        "នយោបាយ",
+        "ប្រជាជន",
+        "ចិន",
+        " ",
+        "នា",
+        "ព្រឹក",
+        "ថ្ងៃទី",
+        "២៩",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "នៅ",
+        "អគារ",
+        "វឌ្ឍនៈ",
+        "កាប់",
+        "ពី",
+        "តាល់",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោករដ្ឋមន្ត្រី ឈាង រ៉ា បានឱ្យដឹងថា គម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺ ដែលបានចុះអនុស្សរណៈនាពេលនេះ គឺមានរយៈពេល២ឆ្នាំ (២០១៤-២០២៦)។",
+      "tokens": [
+        "លោក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "បាន",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "គម្រោង",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នៅ",
+        "ខេត្ត",
+        "កំពង់ស្ពឺ",
+        " ",
+        "ដែល",
+        "បាន",
+        "ចុះ",
+        "អនុស្សរណៈ",
+        "នា",
+        "ពេលនេះ",
+        " ",
+        "គឺ",
+        "មាន",
+        "រយៈពេល",
+        "២",
+        "ឆ្នាំ",
+        " ",
+        "(",
+        "២០១៤",
+        "-",
+        "២០២៦)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កិច្ចសហប្រតិបត្តិការនេះបង្ហាញពីការប្ដេជ្ញាចិត្តរបស់ភាគីកម្ពុជា និងភាគីចិន ក៏ដូចជាកិច្ចខិតខំប្រឹងប្រែងដើម្បីអនុវត្តឱ្យសម្រេចតាមផែនការសកម្មភាពនៃការកសាងសហគមន៍វាសនារួមកម្ពុជា-ចិនក្នុងយុគសម័យថ្មី។",
+      "tokens": [
+        "កិច្ចសហប្រតិបត្តិការ",
+        "នេះ",
+        "បង្ហាញ",
+        "ពី",
+        "ការប្ដេជ្ញាចិត្ត",
+        "របស់",
+        "ភាគី",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ភាគី",
+        "ចិន",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "ដើម្បី",
+        "អនុវត្ត",
+        "ឱ្យ",
+        "សម្រេច",
+        "តាម",
+        "ផែនការ",
+        "សកម្មភាព",
+        "នៃ",
+        "ការកសាង",
+        "សហគមន៍",
+        "វាសនា",
+        "រួម",
+        "កម្ពុជា",
+        "-",
+        "ចិន",
+        "ក្នុង",
+        "យុគសម័យ",
+        "ថ្មី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក លាំង ជុនយីង បានបញ្ជាក់ថា មូលនិធិ GX ប្តេជ្ញាចិត្តពង្រឹកកិច្ចសហប្រតិបត្តិការនេះជាមួយក្រសួងសុខាភិបាលកម្ពុជា ក្នុងការអនុវត្តគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺនេះ។",
+      "tokens": [
+        "លោក",
+        " ",
+        "លាំង",
+        " ",
+        "ជុន",
+        "យីង",
+        " ",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "មូលនិធិ",
+        " ",
+        "GX",
+        " ",
+        "ប្តេជ្ញាចិត្ត",
+        "ពង្រឹក",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "នេះ",
+        "ជាមួយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "ក្នុង",
+        "ការអនុវត្ត",
+        "គម្រោង",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នៅ",
+        "ខេត្ត",
+        "កំពង់ស្ពឺ",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នាឱកាសនោះ លោកឧបនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ានី បានកោតសរសើរចំពោះកិច្ចសហប្រតិបត្តិការលើគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនេះ គឺដើរស្របទៅនឹងទៅនឹងទិសដៅរបស់រាជរដ្ឋាភិបាលក្នុងការចូលរួមពង្រឹង និងលើកម្ពស់​សុខ​ភាព​សាធារណៈ ដែលជាផ្នែកមួយនៃការគាំទ្រគោលនយោបាយអភិវឌ្ឍន៍សម្រាប់អាណត្តិទី៧ ​នៃរាជ​រដ្ឋា​ភិបាល។",
+      "tokens": [
+        "នា",
+        "ឱកាស",
+        "នោះ",
+        " ",
+        "លោក",
+        "ឧប",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ានី",
+        " ",
+        "បាន",
+        "កោតសរសើរ",
+        "ចំពោះ",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "លើ",
+        "គម្រោង",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នេះ",
+        " ",
+        "គឺ",
+        "ដើរ",
+        "ស្រប",
+        "ទៅនឹង",
+        "ទៅនឹង",
+        "ទិសដៅ",
+        "របស់",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "ក្នុង",
+        "ការចូលរួម",
+        "ពង្រឹង",
+        " ",
+        "និង",
+        "លើកម្ពស់",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "ដែល",
+        "ជា",
+        "ផ្នែក",
+        "មួយ",
+        "នៃ",
+        "ការគាំទ្រ",
+        "គោល",
+        "នយោបាយ",
+        "អភិវឌ្ឍន៍",
+        "សម្រាប់",
+        "អាណត្តិ",
+        "ទី៧",
+        " ",
+        "នៃ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកឧបនាយករដ្ឋមន្ត្រីបានបន្តថា ជំងឺគ្រុនឈាមនេះនៅតែជាបញ្ហាសុខភាពសាធារណៈ ដោយបន្តប៉ះពាល់ដល់មនុស្សគ្របវ័យ គ្រប់ពេលវេលា ជាពិសេសនៅរដូវវស្សា ដែលមានអត្រាចម្លងជំងឺខ្ពស់ និងតម្រូវឱ្យមានការចូលរួមទប់ស្កាត់ទាំងអស់គ្នា និងពីគ្រប់ភាគីពាក់ព័ន្ធ តាមរយៈការពង្រឹងសមត្ថភាពឆ្លើយតបប្រកបដោយប្រសិទ្ធភាព និងបង្កើនការយល់ដឹងក្នុងសហគមន៍មូលដ្ឋាន ដើម្បីកាត់បន្ថយហានិភ័យ អត្រាឆ្លង និងមរណភាព ព្រមទាំងការរាតត្បាតទ្រង់ទ្រាយធំជាយថាហេតុ។",
+      "tokens": [
+        "លោក",
+        "ឧប",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "បាន",
+        "បន្ត",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នេះ",
+        "នៅតែ",
+        "ជា",
+        "បញ្ហា",
+        "សុខភាព",
+        "សាធារណៈ",
+        " ",
+        "ដោយ",
+        "បន្ត",
+        "ប៉ះពាល់",
+        "ដល់",
+        "មនុស្ស",
+        "គ្រប",
+        "វ័យ",
+        " ",
+        "គ្រប់",
+        "ពេលវេលា",
+        " ",
+        "ជាពិសេស",
+        "នៅ",
+        "រដូវ",
+        "វស្សា",
+        " ",
+        "ដែល",
+        "មាន",
+        "អត្រា",
+        "ចម្លង",
+        "ជំងឺ",
+        "ខ្ពស់",
+        " ",
+        "និង",
+        "តម្រូវ",
+        "ឱ្យ",
+        "មាន",
+        "ការចូលរួម",
+        "ទប់ស្កាត់",
+        "ទាំងអស់",
+        "គ្នា",
+        " ",
+        "និង",
+        "ពី",
+        "គ្រប់",
+        "ភាគី",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "តាមរយៈ",
+        "ការពង្រឹង",
+        "សមត្ថភាព",
+        "ឆ្លើយតប",
+        "ប្រកបដោយ",
+        "ប្រសិទ្ធភាព",
+        " ",
+        "និង",
+        "បង្កើន",
+        "ការយល់ដឹង",
+        "ក្នុង",
+        "សហគមន៍",
+        "មូលដ្ឋាន",
+        " ",
+        "ដើម្បី",
+        "កាត់បន្ថយ",
+        "ហានិភ័យ",
+        " ",
+        "អត្រា",
+        "ឆ្លង",
+        " ",
+        "និង",
+        "មរណភាព",
+        " ",
+        "ព្រមទាំង",
+        "ការរាតត្បាត",
+        "ទ្រង់ទ្រាយ",
+        "ធំ",
+        "ជា",
+        "យថាហេតុ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែកលោកឯកអគ្គរដ្ឋទូត វ៉ាង វិនពីន បង្ហាញទស្សនៈយល់ឃើញថា កិច្ចសហប្រតិបត្តិការលើគម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង ដែលបានបញ្ចប់ និងគម្រោងប្រយុទ្ធនឹងជំងឺគ្រុនឈាមនៅខេត្តកំពង់ស្ពឺ ដែលត្រូវបន្តអនុវត្តនោះ គឺពិតជាបានរួមចំណែកធ្វើឱ្យមានភាពប្រសើរឡើងនៃទំនាក់ទំនងរវាងរាជរដ្ឋាភិបាលកម្ពុជា និងរដ្ឋាភិបាលសាធារណរដ្ឋប្រជាមានិតចិន។",
+      "tokens": [
+        "ចំណែក",
+        "លោក",
+        "ឯក",
+        "អគ្គ",
+        "រដ្ឋទូត",
+        " ",
+        "វ៉ាង",
+        " ",
+        "វិន",
+        "ពីន",
+        " ",
+        "បង្ហាញ",
+        "ទស្សនៈ",
+        "យល់ឃើញ",
+        "ថា",
+        " ",
+        "កិច្ចសហប្រតិបត្តិការ",
+        "លើ",
+        "គម្រោង",
+        "លុបបំបាត់",
+        "ពិការ",
+        "ភាព",
+        "ភ្នែក",
+        "ដោយ",
+        "ជំងឺ",
+        "ភ្នែក",
+        "ឡើង",
+        "បាយ",
+        "នៅ",
+        "ខេត្ត",
+        "ព្រៃវែង",
+        " ",
+        "ដែល",
+        "បាន",
+        "បញ្ចប់",
+        " ",
+        "និង",
+        "គម្រោង",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "នៅ",
+        "ខេត្ត",
+        "កំពង់ស្ពឺ",
+        " ",
+        "ដែល",
+        "ត្រូវ",
+        "បន្ត",
+        "អនុវត្ត",
+        "នោះ",
+        " ",
+        "គឺ",
+        "ពិតជា",
+        "បាន",
+        "រួមចំណែក",
+        "ធ្វើឱ្យ",
+        "មាន",
+        "ភាពប្រសើរឡើង",
+        "នៃ",
+        "ទំនាក់ទំនង",
+        "រវាង",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "រដ្ឋាភិបាល",
+        "សាធារណរដ្ឋ",
+        "ប្រជាមានិត",
+        "ចិន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកឯកអគ្គរដ្ឋទូតបានបន្តថា ការអនុវត្តគម្រោងទាំង២នេះពិតជាបានផ្ដល់ប្រយោជន៍ដោយផ្ទាល់ទៅដល់ប្រជាពលរដ្ឋកម្ពុជានៅមូលដ្ឋានផងដែរ ដូច្នេះលោកបានលើកទឹកចិត្តឱ្យក្រុមប្រតិបត្តិករពាក់ព័ន្ធបន្តខិតខំអនុវត្តកិច្ចការងារជួយប្រជាជនឱ្យបានច្រើនទៀត ដើម្បីរួមចំណែកក្នុងកិច្ចគាំពារសុខភាពសកល។",
+      "tokens": [
+        "លោក",
+        "ឯក",
+        "អគ្គ",
+        "រដ្ឋទូត",
+        "បាន",
+        "បន្ត",
+        "ថា",
+        " ",
+        "ការអនុវត្ត",
+        "គម្រោង",
+        "ទាំង២",
+        "នេះ",
+        "ពិតជា",
+        "បាន",
+        "ផ្ដល់",
+        "ប្រយោជន៍",
+        "ដោយ",
+        "ផ្ទាល់",
+        "ទៅដល់",
+        "ប្រជាពលរដ្ឋ",
+        "កម្ពុជា",
+        "នៅ",
+        "មូលដ្ឋាន",
+        "ផងដែរ",
+        " ",
+        "ដូច្នេះ",
+        "លោក",
+        "បាន",
+        "លើកទឹកចិត្ត",
+        "ឱ្យ",
+        "ក្រុម",
+        "ប្រតិបត្តិករ",
+        "ពាក់ព័ន្ធ",
+        "បន្ត",
+        "ខិតខំ",
+        "អនុវត្ត",
+        "កិច្ចការងារ",
+        "ជួយ",
+        "ប្រជាជន",
+        "ឱ្យ",
+        "បាន",
+        "ច្រើន",
+        "ទៀត",
+        " ",
+        "ដើម្បី",
+        "រួមចំណែក",
+        "ក្នុង",
+        "កិច្ច",
+        "គាំពារ",
+        "សុខភាព",
+        "សកល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមជម្រាបថា បើតាមការបញ្ជាក់របស់លោកសាស្ត្រាចារ្យ ឈាង រ៉ា គម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង ដែលបានបញ្ចប់ទៅនោះ គឺមានរយៈពេល១៨ខែ ដោយទទួលបានលទ្ធផលគួរជាទីមោទនៈ។",
+      "tokens": [
+        "សូម",
+        "ជម្រាប",
+        "ថា",
+        " ",
+        "បើ",
+        "តាម",
+        "ការបញ្ជាក់",
+        "របស់",
+        "លោក",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "គម្រោង",
+        "លុបបំបាត់",
+        "ពិការ",
+        "ភាព",
+        "ភ្នែក",
+        "ដោយ",
+        "ជំងឺ",
+        "ភ្នែក",
+        "ឡើង",
+        "បាយ",
+        "នៅ",
+        "ខេត្ត",
+        "ព្រៃវែង",
+        " ",
+        "ដែល",
+        "បាន",
+        "បញ្ចប់",
+        "ទៅ",
+        "នោះ",
+        " ",
+        "គឺ",
+        "មាន",
+        "រយៈពេល",
+        "១៨",
+        "ខែ",
+        " ",
+        "ដោយ",
+        "ទទួលបាន",
+        "លទ្ធផល",
+        "គួរ",
+        "ជា",
+        "ទី",
+        "មោទនៈ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មូលនិធិ GX និងគណៈកម្មាធិការសុខាភិបាលតំបន់ស្វ័យតក្វាងស៉ី ប្រទេសចិន បានបញ្ជូនក្រុមគ្រូពេទ្យវះកាត់ចំនួន៨លើកមកហើយ សរុបមានចំនួន៦៣រូប ដែលមួយលើកៗ",
+      "tokens": [
+        "មូលនិធិ",
+        " ",
+        "GX",
+        " ",
+        "និង",
+        "គណៈកម្មាធិការ",
+        "សុខាភិបាល",
+        "តំបន់",
+        "ស្វ័យ",
+        "តក្វាង",
+        "ស៉ី",
+        " ",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "បាន",
+        "បញ្ជូន",
+        "ក្រុម",
+        "គ្រូពេទ្យ",
+        "វះកាត់",
+        "ចំនួន",
+        "៨លើក",
+        "មក",
+        "ហើយ",
+        " ",
+        "សរុប",
+        "មាន",
+        "ចំនួន",
+        "៦៣",
+        "រូប",
+        " ",
+        "ដែល",
+        "មួយ",
+        "លើក",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មានរយៈពេល៤-៦សប្ដាហ៍ ផ្ដល់ការវះកាត់ជំងឺផ្នែកឡើងបាយដោយឥតគិតថ្លៃដល់ប្រជាជននៅខេត្តព្រៃវែង និងប្ដាខេត្តជុំវិញបានចំនួន៣,៨៩១ករណី និងពិនិត្យព្យាបាលសុខភាពភ្នែកផ្សេងៗ",
+      "tokens": [
+        "មាន",
+        "រយៈពេល",
+        "៤-",
+        "៦សប្ដាហ៍",
+        " ",
+        "ផ្ដល់",
+        "ការវះកាត់",
+        "ជំងឺ",
+        "ផ្នែក",
+        "ឡើង",
+        "បាយ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "ដល់",
+        "ប្រជាជន",
+        "នៅ",
+        "ខេត្ត",
+        "ព្រៃវែង",
+        " ",
+        "និង",
+        "ប្ដា",
+        "ខេត្ត",
+        "ជុំវិញ",
+        "បាន",
+        "ចំនួន",
+        "៣,",
+        "៨៩១ករណី",
+        " ",
+        "និង",
+        "ពិនិត្យ",
+        "ព្យាបាល",
+        "សុខភាព",
+        "ភ្នែក",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទៀតបានចំនួន៥,៣៦៧នាក់។",
+      "tokens": [
+        "ទៀត",
+        "បាន",
+        "ចំនួន",
+        "៥,",
+        "៣៦៧នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មុនការអនុវត្តគម្រោងលុបបំបាត់ពិការភាពភ្នែកដោយជំងឺភ្នែកឡើងបាយនៅខេត្តព្រៃវែង ដែលជាគម្រោងទី២នោះ មូលនិធិ GX ក៏បានអនុវត្តគម្រោងទី១នៅខេត្តកំពង់ចាមរួចហើយដែរ ដោយបានផ្ដល់ការវះកាត់ភ្នែកឡើងបាយជូនប្រជាពលរដ្ឋដោយឥតគិតថ្លៃចំនួនជាង៦,០០០នាក់៕",
+      "tokens": [
+        "មុន",
+        "ការអនុវត្ត",
+        "គម្រោង",
+        "លុបបំបាត់",
+        "ពិការ",
+        "ភាព",
+        "ភ្នែក",
+        "ដោយ",
+        "ជំងឺ",
+        "ភ្នែក",
+        "ឡើង",
+        "បាយ",
+        "នៅ",
+        "ខេត្ត",
+        "ព្រៃវែង",
+        " ",
+        "ដែល",
+        "ជា",
+        "គម្រោង",
+        "ទី២",
+        "នោះ",
+        " ",
+        "មូលនិធិ",
+        " ",
+        "GX",
+        " ",
+        "ក៏",
+        "បាន",
+        "អនុវត្ត",
+        "គម្រោង",
+        "ទី១",
+        "នៅ",
+        "ខេត្ត",
+        "កំពង់ចាម",
+        "រួចហើយ",
+        "ដែរ",
+        " ",
+        "ដោយ",
+        "បាន",
+        "ផ្ដល់",
+        "ការវះកាត់",
+        "ភ្នែក",
+        "ឡើង",
+        "បាយ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        "ចំនួន",
+        "ជាង៦,០០០នាក់",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

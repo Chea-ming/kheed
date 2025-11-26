@@ -1,0 +1,373 @@
+{
+  "id": 32507,
+  "annotations": [
+    {
+      "id": 3981,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 201,
+            "end": 227,
+            "text": "ថ្ងៃទី៤ ខែកុម្ភៈ ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "fe97efab-113f-4401-ab44-8567bb2aff47",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 15,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a9f5417c-2d61-467a-a7f5-850e919a2cb8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 145,
+            "end": 160,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7ca77558-3b03-4181-b42a-eba863f61a5f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 102,
+            "end": 111,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "d8268ad1-4fa7-43ab-b7a1-9ef44915a8b4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "9292b542-709f-4ad6-b7ec-e03dc9b2ce6b",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 84,
+            "end": 96,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a1iSliTULe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.451810Z",
+      "updated_at": "2025-07-10T07:47:12.451813Z",
+      "draft_created_at": null,
+      "lead_time": 14.376,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "3f84144c-5341-476c-8363-182b137b1d58",
+      "import_id": 1875,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32507,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "36df60cd-1185-4a6a-a7f7-ff79e1c46736",
+    "title": "ក្រសួងសុខាភិបាល ក្រើនរំលឹកដល់បងប្អូនប្រជាពលរដ្ឋ សូមប្រុងប្រយ័ត្ន និងបង្ការការចម្លងជំងឺគ្រុនឈាម នាដើមឆ្នាំ២០២៥ (Video inside)",
+    "content": "ក្រសួងសុខាភិបាល បានក្រើនរំលឹកជាថ្មីដល់ប្រជាពលរដ្ឋ ឲ្យប្រុងប្រយ័ត្ន និងបង្ការការចម្លងជំងឺគ្រុនឈាម នាដើមឆ្នាំ២០២៥។ នេះបើតាមសេចក្តីប្រកាសព័ត៌មានរបស់ក្រសួងសុខាភិបាល ដែលបណ្តាញព័ត៌មាន Fresh News ទទួលបាននៅយប់ថ្ងៃទី៤ ខែកុម្ភៈ ឆ្នាំ២០២៥នេះ៕​",
+    "datetime": "2025-02-05T04:06:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/375307-2025-02-04-14-06-23.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.076561Z",
+  "updated_at": "2025-07-10T07:47:12.076565Z",
+  "inner_id": 451,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្រសួងសុខាភិបាល បានក្រើនរំលឹកជាថ្មីដល់ប្រជាពលរដ្ឋ ឲ្យប្រុងប្រយ័ត្ន និងបង្ការការចម្លងជំងឺគ្រុនឈាម នាដើមឆ្នាំ២០២៥។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បាន",
+        "ក្រើន",
+        "រំលឹក",
+        "ជាថ្មី",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        " ",
+        "ឲ្យ",
+        "ប្រុងប្រយ័ត្ន",
+        " ",
+        "និង",
+        "បង្ការ",
+        "ការចម្លង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "នា",
+        "ដើម",
+        "ឆ្នាំ",
+        "២០២៥",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះបើតាមសេចក្តីប្រកាសព័ត៌មានរបស់ក្រសួងសុខាភិបាល ដែលបណ្តាញព័ត៌មាន Fresh News ទទួលបាននៅយប់ថ្ងៃទី៤ ខែកុម្ភៈ ឆ្នាំ២០២៥នេះ៕",
+      "tokens": [
+        "នេះ",
+        "បើ",
+        "តាម",
+        "សេចក្តីប្រកាស",
+        "ព័ត៌មាន",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ដែល",
+        "បណ្តាញ",
+        "ព័ត៌មាន",
+        " ",
+        "Fresh",
+        " ",
+        "News",
+        " ",
+        "ទទួលបាន",
+        "នៅ",
+        "យប់",
+        "ថ្ងៃទី៤",
+        " ",
+        "ខែកុម្ភៈ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​",
+      "tokens": [],
+      "bio_tags": []
+    }
+  ]
+}

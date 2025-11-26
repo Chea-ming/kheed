@@ -1,0 +1,5337 @@
+{
+  "id": 32482,
+  "annotations": [
+    {
+      "id": 3956,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 3938,
+            "end": 3967,
+            "text": "ថ្ងៃទី១៣ ខែវិច្ឆិកា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "7f692378-0e5e-4262-8ddb-7314636ba898",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 7,
+            "end": 32,
+            "text": "ថ្ងៃទី៣១ ខែតុលា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "94d203b0-ed63-4145-8744-e585ab358fe9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4156,
+            "end": 4180,
+            "text": "ថ្ងៃទី៦ ខែធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "a6f5ee18-6245-4a9a-90ff-452a07dc0de3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 455,
+            "end": 475,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "38bf176e-f9b7-42ef-a0e3-385f9feaa392",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1802,
+            "end": 1822,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a0596a1f-1e61-4534-a73a-d5c54e1de57a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3065,
+            "end": 3085,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1b0d9c47-463d-4dc2-9e43-a3169cdf776e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4133,
+            "end": 4152,
+            "text": "ថ្ងៃទី២៥ ខែវិច្ឆិកា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "9d347e98-c738-4006-816c-b3481fc44bd5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 511,
+            "end": 529,
+            "text": "អង្គការសហប្រជាជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "858f2600-9b38-4b7d-840b-fa2496b16da4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2318,
+            "end": 2334,
+            "text": "អង្គការយូនីសេហ្វ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ab09f6d9-43df-45a8-b124-8a41057eebcc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2545,
+            "end": 2561,
+            "text": "អាជ្ញាធរ មូលដ្ឋាន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "aadf875e-d922-4d33-a742-2ed02a475102",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 37,
+            "end": 52,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7c0fc80d-84d3-41ae-bb06-9161882aeabe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 259,
+            "end": 274,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "16777d18-7bb5-42ef-bd61-c7fc5e04762e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 307,
+            "end": 322,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "b8763e9f-c515-4ed2-870c-e11a469614ab",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1478,
+            "end": 1493,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a96ddf15-4364-4b02-b38c-b007dd483763",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 155,
+            "end": 165,
+            "text": "១.៥លាននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "RwDu32Lc2k",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1020,
+            "end": 1033,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1e6eded6-29f4-4d0f-accb-0ae0bea35919",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1897,
+            "end": 1910,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "43e978a4-af05-4864-851b-7ea90acff699",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3789,
+            "end": 3801,
+            "text": "បន្ទាយមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c3ead849-6a51-4668-8777-929aa2e35549",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 98,
+            "end": 110,
+            "text": "ជំងឺ កញ្រ្ជឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "422f6598-d187-4a59-94f8-e357c1167aaf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 627,
+            "end": 639,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "14337f75-79e4-4b14-bb76-f04eb67f4a5e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1093,
+            "end": 1105,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1eb97ae0-bae4-4bd4-9936-98493663ee48",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1257,
+            "end": 1269,
+            "text": "ជំងឺ កញ្រ្ជឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e85464bd-7643-4759-a23b-288ea74b578b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1428,
+            "end": 1440,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3fe933d0-3e58-47c8-804c-55949296db4a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1767,
+            "end": 1779,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "906f03ef-c967-4e80-ab56-a31f8ff0ee96",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2202,
+            "end": 2214,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "305033ed-7600-4d01-b040-15ea3bbb703c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2249,
+            "end": 2261,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ba7d608c-8a41-4b0b-b6ae-eba9739a15f4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3342,
+            "end": 3354,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d14f6439-5de3-4a82-a1ba-270e318d7978",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3456,
+            "end": 3468,
+            "text": "ជំងឺ កញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "cbc100c7-ee2a-49cf-b8db-92f2b55c8aa8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3852,
+            "end": 3863,
+            "text": "ឧត្តរមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9fd1aafc-1661-4e09-8d7b-600b63b6b948",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4088,
+            "end": 4098,
+            "text": "ស្ទឹងត្រែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "bca81539-2a73-4b9c-8bb7-3071cf352342",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3820,
+            "end": 3829,
+            "text": "កំពង់ស្ពឺ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1b25717b-007a-4b02-9cc4-80b045c52f2d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4042,
+            "end": 4051,
+            "text": "មណ្ឌលគិរី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "35137632-db69-4b64-b8a6-f7615d8e96d9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4052,
+            "end": 4061,
+            "text": "ព្រះវិហារ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4caf9568-22f8-468a-aa0a-760cc71135db",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4078,
+            "end": 4087,
+            "text": "ព្រះសីហនុ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e48062a6-5b6b-4f7f-975e-91288c7eee25",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3879,
+            "end": 3888,
+            "text": "ពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "05504efb-779c-4f50-ba47-f2361d5c23de",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 871,
+            "end": 880,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "3c28b7f0-2b1b-42ce-991e-a30213161ca4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 902,
+            "end": 911,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "4d801a19-a25d-4174-998f-95e079277189",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2061,
+            "end": 2070,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "b5ccf86c-d604-41d7-8458-4a8306efa766",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3811,
+            "end": 3819,
+            "text": "កំពង់ចាម",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b23edd1e-e508-4c14-801e-b05944212a49",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3802,
+            "end": 3810,
+            "text": "បាត់ដំបង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c3490514-c4f6-4323-a086-299d1c541de3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4099,
+            "end": 4107,
+            "text": "ស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e88c5fc3-728b-4030-80a1-c4f593350e8d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3830,
+            "end": 3837,
+            "text": "កំពង់ធំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3d021217-1fa2-4e88-8e2e-c2d5fa77d050",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4062,
+            "end": 4069,
+            "text": "ព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a86b2129-d6b3-4ec5-82d6-83b744aff452",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4070,
+            "end": 4077,
+            "text": "រតនគិរី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "32a8777f-e2bf-4842-b408-50a9eeeaad0c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 52,
+            "end": 59,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7745bd13-42e1-4ef6-95be-c1719523eabf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1389,
+            "end": 1396,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7ef7c75c-83ab-4309-9d55-69c8b1fea5e9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2340,
+            "end": 2347,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "995752e7-79a5-4803-80d5-a46856006641",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2845,
+            "end": 2852,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "202ab8fc-b66c-47d4-8401-ed34f5353208",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3563,
+            "end": 3570,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "48b9d084-038e-48e4-8838-7bdde2b1406e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3838,
+            "end": 3844,
+            "text": "កណ្តាល",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a9d5af0e-95d6-468b-9ea2-7b8715cf4693",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4035,
+            "end": 4041,
+            "text": "កោះកុង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "be66356b-b8af-4576-9a08-c888d6db665a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3845,
+            "end": 3851,
+            "text": "ក្រចេះ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c86c5326-aa2b-41ad-9d2b-f693bc1653f2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3896,
+            "end": 3902,
+            "text": "ប៉ៃលិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "88ff5f05-ca5c-42e2-a957-54699b8e1bf7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3889,
+            "end": 3895,
+            "text": "សៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ffa63f68-f74d-44ce-b931-9fad9fe29630",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2262,
+            "end": 2268,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "gTKQFYZO4k",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4108,
+            "end": 4113,
+            "text": "តាកែវ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "60c73468-3615-49c4-acb9-812c9eb04d86",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 111,
+            "end": 116,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "g-unmgtJP-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1106,
+            "end": 1111,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "bFDVy44_J4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1270,
+            "end": 1275,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aPcBJzEJeM",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2215,
+            "end": 2220,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "-2duugZgok",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1780,
+            "end": 1785,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "T7kxTqR1Dd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4030,
+            "end": 4034,
+            "text": "កំពត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "00573ecc-c773-4532-9c54-3eb0fc89b5b0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "a7c49f59-7a49-406e-a497-f9d443430b62",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 531,
+            "end": 537,
+            "text": "UNICEF",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "mAlNMH_dWT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 358,
+            "end": 415,
+            "text": "អង្គការសម្ព័ន្ឋសកលសម្រាប់វ៉ាក់សាំង និងការផ្ដល់ថ្នាំបង្ការ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "DsqlQu2nEu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 477,
+            "end": 480,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "FaqB9VhYoE",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 482,
+            "end": 508,
+            "text": "អង្គការមូលនិធិសម្រាប់កុមារ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "MdlNPMeqUz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 542,
+            "end": 584,
+            "text": "អង្គការគ្លីនតុនហែល្ស អែកសេស អ៊ីនីតស៊ីអេធីវ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "oJL0fUWAq-",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 586,
+            "end": 590,
+            "text": "CHAI",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4Hoxd8Pdgx",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 417,
+            "end": 421,
+            "text": "Gavi",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ZnyAPc-mE0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 702,
+            "end": 714,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fUWvdUY4So",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 820,
+            "end": 832,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "j_Um-K9jJD",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 854,
+            "end": 865,
+            "text": "១៧០,០០០ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "-UrpXQ2TgO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 885,
+            "end": 896,
+            "text": "៣២០,០០០ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "SEE4b6rAHg",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1005,
+            "end": 1018,
+            "text": "វីរុសកូវីដ-១៩",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "6r9b8lrkRs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1926,
+            "end": 1959,
+            "text": "វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "VMg76AM_Zn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1854,
+            "end": 1874,
+            "text": "អង្គការ សហប្រជាជាតិ ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "JZO4sLi_Xp",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1826,
+            "end": 1852,
+            "text": "អង្គការមូលនិធិសម្រាប់កុមារ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5qWYY0UDsh",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1875,
+            "end": 1881,
+            "text": "WUENIC",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Xqs5bqRpzY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1969,
+            "end": 1972,
+            "text": "MR1",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "9ehdmNPZlZ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1999,
+            "end": 2032,
+            "text": "វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "SqO0Utn0Wc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2109,
+            "end": 2136,
+            "text": "វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "heoxMya3tw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2737,
+            "end": 2766,
+            "text": "ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "LFyuezLnzi",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2962,
+            "end": 2991,
+            "text": "ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "70A0LL3af6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3688,
+            "end": 3717,
+            "text": "ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "kk4A2vA-k6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3371,
+            "end": 3404,
+            "text": "វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "rbEKngs6w4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3087,
+            "end": 3090,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "tZkH3ggqdB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3093,
+            "end": 3126,
+            "text": "វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូច",
+            "labels": [
+              "Medication"
+            ]
+          },
+          "id": "2KOrPju1wG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3864,
+            "end": 3878,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "LA8Y-s8WA3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3906,
+            "end": 3921,
+            "text": "ខេត្តត្បូងឃ្មុំ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "81YDZImEL8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3927,
+            "end": 3934,
+            "text": "ថ្ងៃទី១",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "AyB58DUY-A",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4013,
+            "end": 4029,
+            "text": "ខេត្តកំពង់ឆ្នាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "qPLrGcKcV3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4117,
+            "end": 4125,
+            "text": "ខេត្តកែប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "n5Swax-xVu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3653,
+            "end": 3665,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "FDsbwGloOK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "ea49eb61-14bc-47fc-b79b-05a1f73c6440",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2137,
+            "end": 2142,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "7b3454b0-7f61-4097-8306-acaae67c5c39",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3469,
+            "end": 3474,
+            "text": "ស្អូច",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "558b25f8-35a5-4338-b16c-c4ae0d5a9f4f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 783,
+            "end": 795,
+            "text": "ជំងឺកញ្ជ្រឹល",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.450610Z",
+      "updated_at": "2025-07-10T07:59:04.830270Z",
+      "draft_created_at": null,
+      "lead_time": 276.028,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "7ee00027-7ceb-48b6-a127-3c26d5dc8df6",
+      "import_id": 1852,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32482,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "fa97738a-cc9f-4f7e-b561-dd769304b652",
+    "title": "កម្ពុជាបើកយុទ្ធនាការផ្តល់ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូចបន្ថែម នៅទូទាំងប្រទេស ដើម្បីការពារកុមារជាង ១.៥លាននាក់",
+    "content": "នៅព្រឹកថ្ងៃទី៣១ ខែតុលា ឆ្នាំ២០២៤នេះ​ ក្រសួងសុខាភិបាលកម្ពុជា បានប្រកាសបើកយុទ្ធនាការផ្តល់ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូចបន្ថែ មនៅទូទាំងប្រទេស ដល់កុមារចំនួនជាង ១.៥លាននាក់ ដែលមានអាយុចាប់ពី ៩ខែ ដល់ ៥៩ខែ ដែលព្រឹត្ដទៅក្រោមអធិបតីភាព លោកសាស្ដ្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ដ្រីក្រសួងសុខាភិបាល។ យុទ្ធនាការនេះបានដឹកនាំផ្ទាល់ដោយក្រសួងសុខាភិបាល និងមានការគាំទ្រផ្នែកហិរញ្ញវត្ថុ ដោយអង្គការសម្ព័ន្ឋសកលសម្រាប់វ៉ាក់សាំង និងការផ្ដល់ថ្នាំបង្ការ (Gavi) និងមានការគាំទ្រផ្នែកបច្ចេកទេស ពីអង្គការសុខភាពពិភពលោក (WHO) អង្គការមូលនិធិសម្រាប់កុមារ នៃអង្គការសហប្រជាជាតិ (UNICEF) និងអង្គការគ្លីនតុនហែល្ស អែកសេស អ៊ីនីតស៊ីអេធីវ (CHAI)។ ដើម្បីឆ្លើយតបទៅនឹងការផ្ទុះរាតត្បាតជំងឺកញ្ជ្រឹល នៅលើទូទាំងពិភពលោក ជាពិសេសចំពោះប្រជាជនដែលមានភាពស៊ាំការពារ ទៅនឹងជំងឺកញ្ជ្រឹលទាប ដូច្នេះយុទ្ធនាការនេះជាដំណោះស្រាយបន្ទាន់មួយ ដើម្បីការពារពីការចម្លងជំងឺកញ្ជ្រឹលនេះ។ នៅលើសកលលោក ចំនួនករណីជំងឺកញ្ជ្រឹលមានការកើនឡើងទ្វេរដងពី ១៧០,០០០ករណី ក្នុងឆ្នាំ២០២២ ដល់ ៣២០,០០០ករណី ក្នុងឆ្នាំ២០២៣។ ដែលនេះជាមូលហេតុចម្បង ដោយសារតែការរំខានដល់ការផ្តល់ថ្នាំបង្ការជាប្រចាំ ក្នុងអំឡុងពេលរីករាលដាលនៃវីរុសកូវីដ-១៩។ ប្រទេសកម្ពុជា និងប្រទេសជិតខាងកំពុងប្រឈមនឹងភាពងាយរងគ្រោះនៃការឆ្លងរីករាលដាលជំងឺកញ្ជ្រឹល ស្អូចនេះ ជាពិសេសចំពោះប្រជាជនដែលងាយរងគ្រោះ ដូចជាកុមារ ជនអន្តោប្រវេសន៍ ប្រជាជនចល័ត និងសហគមន៍នៅតាមតំបន់ព្រំដែន។ យុទ្ធនាការយុទ្ធនាការផ្តល់បន្ថែមថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូច ទូទាំងប្រទេសនេះ គឺជាវិធានការសំខាន់មួយ ដើម្បីពង្រឹងសុវត្ថិភាពសុខាភិបាល ការពារពីការរីករាលដាលនៃជំងឺនានា និងគាំទ្រដល់កម្ពុជាដើម្បីក្លាយជាប្រទេសដែលមិនមានករណីជំងឺកញ្ជ្រឹល។ លោកសាស្រ្តាចារ្យ ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល បានលើកទឹកចិត្តដល់បុគ្គលិកសុខាភិបាល និងដៃគូអភិវឌ្ឍន៍ទាំងអស់ ប្រឹងប្រែងសហការរួមគ្នាដើម្បីធានាបានថា អត្រាការគ្របដណ្តប់វ៉ាក់សាំងខ្ពស់ ដើម្បីការពារកុមារទាំងអស់ទូរទាំងប្រទេសជៀសផុតពីជំងឺទាំងពីរនេះ។ លោកសាស្រ្តាចារ្យ បានបន្ថែមទៀតថា ។ តាមការប៉ាន់ប្រមាណអត្រាគ្របដណ្តប់ផ្តល់ថ្នាំបង្ការជំងឺកញ្ជ្រឹល ស្អូច នៅថ្នាក់ជាតិរបស់អង្គការសុខភាពពិភពលោក និងអង្គការមូលនិធិសម្រាប់កុមារនៃអង្គការ សហប្រជាជាតិ (WUENIC) បានបង្ហាញថា នៅប្រទេសកម្ពុជា អត្រាគ្របដណ្តប់វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចដូសទីមួយ (MR1) មាន៧៩% និងអត្រាគ្របដណ្តប់វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចដូសទីពីរមានតែ ៦៤% ប៉ុណ្ណោះ នៅឆ្នាំ២០២៣។ ដែលទិន្នន័យនេះបង្ហាញថា អត្រាគ្របដណ្តបវ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចគឺស្ថិតនៅកម្រិតក្រោមតម្រូវការ សម្រាប់ការបង្ការការផ្ទុះរាលដាលជំងឺកញ្ជ្រឹល ស្អូច និងការជៀសវាងការស្លាប់ ដោយសារជំងឺកញ្ជ្រឹល ស្អូច នៅឡើយ។ ក្នុងឱកាសនោះលោកវេជ្ជបណ្ឌិត Will Parks តំណាងអង្គការយូនីសេហ្វប្រចាំកម្ពុជាបានថ្លែងថា «ការផ្តល់ថ្នាំបង្ការ គឺជាការងារនាំមុខមួយក្នុងការខិតខំប្រឹងប្រែងរបស់យើង ដើម្បីការពារកុមារដែលខ្វះខាតបំផុត។ តាមរយៈបទពិសោធន៍នេះ យើងបានដឹងថាការប្រាស្រ័យទាក់ទងប្រកបដោយប្រសិទ្ធភាពជាមួយសហគមន៍ និងអាជ្ញាធរមូលដ្ឋាន គឺជាគន្លឹះមួយដ៏សំខាន់ក្នុងការធ្វើឱ្យប្រាកដថា ឪពុកម្តាយ និងអ្នកថែទាំនាំកុមារបាននាំកុមារ ទៅទទួលថ្នាំបង្ការដែលនៅប៉ុស្តិ៍ផ្តល់ថ្នាំបង្ការនៅជិតបំផុត។ តាមរយៈការគាំទ្រយុទ្ធនាការផ្តល់ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូចបន្ថែមនេះ យើងសង្ឃឹមថា យើងនឹងចូលរួមចំណែកបន្ថែមទៀតដល់ការពង្រឹងប្រព័ន្ធសុខាភិបាលនៅកម្ពុជា ដើម្បីលើកកម្ពស់និរន្តរភាពនៃសេវាផ្តល់ថ្នាំបង្ការ ប្រកបដោយគុណភាព និងប្រសិទ្ធភាពដល់កុមារទាំងអស់។ យុទ្ធនាការផ្តល់ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូចបន្ថែមនេះ នឹងប្រើប្រាស់វ៉ាក់សាំង និងសឺរ៉ាំងដែលត្រូវបានទទួលស្គាល់គុណភាព ដោយអង្គការសុខភាពពិភពលោក (WHO)។ វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចនេះ គឺមានសុវត្ថិភាព ប្រសិទ្ធភាព និងទទួលដោយឥតគិតថ្លៃ ដែលអាចការពារកុមារទូទាំងពិភពលោកអស់រយៈពេលជាង៥0ឆ្នាំមកហើយ ព្រមទាំងអាចរកបាននៅគ្រប់មណ្ឌលសុខភាពទាំងអស់។ កុមារទាំងអស់ដែលមានអាយុចាប់ពី ៩ខែ ដល់ ៥៩ខែ រួមទាំងកុមារដែលធ្លាប់កើតជំងឺកញ្ជ្រឹល ឬកុមារដែលបានទទួលវ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចពីមុនក៍ដោយ ត្រូវបានលើកទឹកចិត្តឱ្យទទួលវ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូច ចំនួនមួយដូសបន្ថែមទៀត ដើម្បីបង្កើនភាពស៊ាំក្នុងសហគមន៍ ដែលជាផ្នែកនៃកិច្ចខិតខំប្រឹងប្រែងរបស់កម្ពុជា ក្នុងការពង្រឹងសន្តិសុខដើម្បីទប់ស្កាត់ការផ្ទុះរាលដាលជំងឺ និងការឆ្ពោះទៅអនាគតដែលគ្មានជំងឺកញ្ជ្រឹល។ យុទ្ធនាការផ្តល់បន្ថែមថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូច នេះនឹងចែកចេញជាពីរដំណាក់កាល ដោយដំណាក់កាលទីមួយនឹងគ្របដណ្តប់ខេត្តចំនួន១៣ (បន្ទាយមានជ័យ បាត់ដំបង កំពង់ចាម កំពង់ស្ពឺ កំពង់ធំ កណ្តាល ក្រចេះ ឧត្តរមានជ័យ រាជធានីភ្នំពេញ ពោធិ៍សាត់ សៀមរាប ប៉ៃលិន និងខេត្តត្បូងឃ្មុំ) ចាប់ថ្ងៃទី១ ដល់ថ្ងៃទី១៣ ខែវិច្ឆិកា ឆ្នាំ២០២៤ និងដំណាក់កាលទីពីរ នឹងគ្របដណ្តប់ខេត្តចំនួន១២ (ខេត្តកំពង់ឆ្នាំង កំពត កោះកុង មណ្ឌលគិរី ព្រះវិហារ ព្រៃវែង រតនគិរី ព្រះសីហនុ ស្ទឹងត្រែង ស្វាយរៀង តាកែវ និងខេត្តកែប) ចាប់ពីថ្ងៃទី២៥ ខែវិច្ឆិកា ដល់ថ្ងៃទី៦ ខែធ្នូ ឆ្នាំ២០២៤៕",
+    "datetime": "2024-10-31T22:09:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/363521-2024-10-31-08-09-42.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.075837Z",
+  "updated_at": "2025-07-10T07:59:04.830270Z",
+  "inner_id": 426,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "នៅព្រឹកថ្ងៃទី៣១ ខែតុលា ឆ្នាំ២០២៤នេះ​ ក្រសួងសុខាភិបាលកម្ពុជា បានប្រកាសបើកយុទ្ធនាការផ្តល់ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូចបន្ថែ មនៅទូទាំងប្រទេស ដល់កុមារចំនួនជាង ១.៥លាននាក់ ដែលមានអាយុចាប់ពី ៩ខែ ដល់ ៥៩ខែ ដែលព្រឹត្ដទៅក្រោមអធិបតីភាព លោកសាស្ដ្រាចារ្យ ឈាង រ៉ា រដ្ឋមន្ដ្រីក្រសួងសុខាភិបាល។",
+      "tokens": [
+        "នៅ",
+        "ព្រឹក",
+        "ថ្ងៃទី",
+        "៣១",
+        " ",
+        "ខែតុលា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "បើក",
+        "យុទ្ធនាការ",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្រ្ជឹល",
+        " ",
+        "ស្អូច",
+        "បន្ថែ",
+        " ",
+        "ម",
+        "នៅ",
+        "ទូទាំង",
+        "ប្រទេស",
+        " ",
+        "ដល់",
+        "កុមារ",
+        "ចំនួន",
+        "ជាង",
+        " ",
+        "១.៥លាន",
+        "នាក់",
+        " ",
+        "ដែល",
+        "មាន",
+        "អាយុ",
+        "ចាប់ពី",
+        " ",
+        "៩ខែ",
+        " ",
+        "ដល់",
+        " ",
+        "៥៩",
+        "ខែ",
+        " ",
+        "ដែល",
+        "ព្រឹត្ដទៅ",
+        "ក្រោម",
+        "អធិបតីភាព",
+        " ",
+        "លោក",
+        "សាស្ដ្រាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ដ្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យុទ្ធនាការនេះបានដឹកនាំផ្ទាល់ដោយក្រសួងសុខាភិបាល និងមានការគាំទ្រផ្នែកហិរញ្ញវត្ថុ ដោយអង្គការសម្ព័ន្ឋសកលសម្រាប់វ៉ាក់សាំង និងការផ្ដល់ថ្នាំបង្ការ (Gavi) និងមានការគាំទ្រផ្នែកបច្ចេកទេស ពីអង្គការសុខភាពពិភពលោក (WHO) អង្គការមូលនិធិសម្រាប់កុមារ នៃអង្គការសហប្រជាជាតិ (UNICEF) និងអង្គការគ្លីនតុនហែល្ស អែកសេស អ៊ីនីតស៊ីអេធីវ (CHAI)។",
+      "tokens": [
+        "យុទ្ធនាការ",
+        "នេះ",
+        "បាន",
+        "ដឹកនាំ",
+        "ផ្ទាល់",
+        "ដោយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "មាន",
+        "ការគាំទ្រ",
+        "ផ្នែក",
+        "ហិរញ្ញវត្ថុ",
+        " ",
+        "ដោយ",
+        "អង្គការ",
+        "សម្ព័ន្ឋ",
+        "សកល",
+        "សម្រាប់",
+        "វ៉ាក់សាំង",
+        " ",
+        "និង",
+        "ការផ្ដល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        " ",
+        "(Gavi)",
+        " ",
+        "និង",
+        "មាន",
+        "ការគាំទ្រ",
+        "ផ្នែក",
+        "បច្ចេកទេស",
+        " ",
+        "ពី",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "(WHO)",
+        " ",
+        "អង្គការ",
+        "មូលនិធិ",
+        "សម្រាប់",
+        "កុមារ",
+        " ",
+        "នៃ",
+        "អង្គការ",
+        "សហ",
+        "ប្រជាជាតិ",
+        " ",
+        "(UNICEF)",
+        " ",
+        "និង",
+        "អង្គការ",
+        "គ្លីនតុន",
+        "ហែល្ស",
+        " ",
+        "អែក",
+        "សេស",
+        " ",
+        "អ៊ីនីត",
+        "ស៊ី",
+        "អេធីវ",
+        " ",
+        "(CHAI)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដើម្បីឆ្លើយតបទៅនឹងការផ្ទុះរាតត្បាតជំងឺកញ្ជ្រឹល នៅលើទូទាំងពិភពលោក ជាពិសេសចំពោះប្រជាជនដែលមានភាពស៊ាំការពារ ទៅនឹងជំងឺកញ្ជ្រឹលទាប ដូច្នេះយុទ្ធនាការនេះជាដំណោះស្រាយបន្ទាន់មួយ ដើម្បីការពារពីការចម្លងជំងឺកញ្ជ្រឹលនេះ។",
+      "tokens": [
+        "ដើម្បី",
+        "ឆ្លើយតប",
+        "ទៅនឹង",
+        "ការផ្ទុះ",
+        "រាតត្បាត",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "នៅលើ",
+        "ទូទាំង",
+        "ពិភពលោក",
+        " ",
+        "ជាពិសេស",
+        "ចំពោះ",
+        "ប្រជាជន",
+        "ដែល",
+        "មាន",
+        "ភាពស៊ាំ",
+        "ការពារ",
+        " ",
+        "ទៅនឹង",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "ទាប",
+        " ",
+        "ដូច្នេះ",
+        "យុទ្ធនាការ",
+        "នេះ",
+        "ជា",
+        "ដំណោះស្រាយ",
+        "បន្ទាន់",
+        "មួយ",
+        " ",
+        "ដើម្បី",
+        "ការពារ",
+        "ពី",
+        "ការចម្លង",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅលើសកលលោក ចំនួនករណីជំងឺកញ្ជ្រឹលមានការកើនឡើងទ្វេរដងពី ១៧០,០០០ករណី ក្នុងឆ្នាំ២០២២ ដល់ ៣២០,០០០ករណី ក្នុងឆ្នាំ២០២៣។",
+      "tokens": [
+        "នៅលើ",
+        "សកលលោក",
+        " ",
+        "ចំនួន",
+        "ករណី",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "មាន",
+        "ការកើនឡើង",
+        "ទ្វេរ",
+        "ដង",
+        "ពី",
+        " ",
+        "១៧០,០០០ករណី",
+        " ",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២២",
+        " ",
+        "ដល់",
+        " ",
+        "៣២០,០០០ករណី",
+        " ",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលនេះជាមូលហេតុចម្បង ដោយសារតែការរំខានដល់ការផ្តល់ថ្នាំបង្ការជាប្រចាំ ក្នុងអំឡុងពេលរីករាលដាលនៃវីរុសកូវីដ-១៩។",
+      "tokens": [
+        "ដែល",
+        "នេះ",
+        "ជា",
+        "មូលហេតុ",
+        "ចម្បង",
+        " ",
+        "ដោយសារតែ",
+        "ការរំខាន",
+        "ដល់",
+        "ការផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជាប្រចាំ",
+        " ",
+        "ក្នុង",
+        "អំឡុង",
+        "ពេល",
+        "រីករាលដាល",
+        "នៃ",
+        "វីរុស",
+        "កូវីដ",
+        "-",
+        "១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រទេសកម្ពុជា និងប្រទេសជិតខាងកំពុងប្រឈមនឹងភាពងាយរងគ្រោះនៃការឆ្លងរីករាលដាលជំងឺកញ្ជ្រឹល ស្អូចនេះ ជាពិសេសចំពោះប្រជាជនដែលងាយរងគ្រោះ ដូចជាកុមារ ជនអន្តោប្រវេសន៍ ប្រជាជនចល័ត និងសហគមន៍នៅតាមតំបន់ព្រំដែន។",
+      "tokens": [
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ប្រទេស",
+        "ជិតខាង",
+        "កំពុង",
+        "ប្រឈម",
+        "នឹង",
+        "ភាពងាយ",
+        "រងគ្រោះ",
+        "នៃ",
+        "ការឆ្លង",
+        "រីករាលដាល",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        "នេះ",
+        " ",
+        "ជាពិសេស",
+        "ចំពោះ",
+        "ប្រជាជន",
+        "ដែល",
+        "ងាយ",
+        "រងគ្រោះ",
+        " ",
+        "ដូចជា",
+        "កុមារ",
+        " ",
+        "ជន",
+        "អន្តោប្រវេសន៍",
+        " ",
+        "ប្រជាជន",
+        "ចល័ត",
+        " ",
+        "និង",
+        "សហគមន៍",
+        "នៅ",
+        "តាម",
+        "តំបន់",
+        "ព្រំដែន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យុទ្ធនាការយុទ្ធនាការផ្តល់បន្ថែមថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូច ទូទាំងប្រទេសនេះ គឺជាវិធានការសំខាន់មួយ ដើម្បីពង្រឹងសុវត្ថិភាពសុខាភិបាល ការពារពីការរីករាលដាលនៃជំងឺនានា និងគាំទ្រដល់កម្ពុជាដើម្បីក្លាយជាប្រទេសដែលមិនមានករណីជំងឺកញ្ជ្រឹល។",
+      "tokens": [
+        "យុទ្ធនាការ",
+        "យុទ្ធនាការ",
+        "ផ្តល់",
+        "បន្ថែម",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្រ្ជឹល",
+        " ",
+        "ស្អូច",
+        " ",
+        "ទូទាំង",
+        "ប្រទេស",
+        "នេះ",
+        " ",
+        "គឺជា",
+        "វិធានការសំខាន់",
+        "មួយ",
+        " ",
+        "ដើម្បី",
+        "ពង្រឹង",
+        "សុវត្ថិភាព",
+        "សុខាភិបាល",
+        " ",
+        "ការពារ",
+        "ពី",
+        "ការរីករាលដាល",
+        "នៃ",
+        "ជំងឺ",
+        "នានា",
+        " ",
+        "និង",
+        "គាំទ្រ",
+        "ដល់",
+        "កម្ពុជា",
+        "ដើម្បី",
+        "ក្លាយជា",
+        "ប្រទេស",
+        "ដែល",
+        "មិន",
+        "មាន",
+        "ករណី",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្រ្តាចារ្យ ឈាង រ៉ា រដ្ឋមន្ត្រីក្រសួងសុខាភិបាល បានលើកទឹកចិត្តដល់បុគ្គលិកសុខាភិបាល និងដៃគូអភិវឌ្ឍន៍ទាំងអស់ ប្រឹងប្រែងសហការរួមគ្នាដើម្បីធានាបានថា អត្រាការគ្របដណ្តប់វ៉ាក់សាំងខ្ពស់ ដើម្បីការពារកុមារទាំងអស់ទូរទាំងប្រទេសជៀសផុតពីជំងឺទាំងពីរនេះ។",
+      "tokens": [
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បាន",
+        "លើកទឹកចិត្ត",
+        "ដល់",
+        "បុគ្គលិក",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "ដៃគូ",
+        "អភិវឌ្ឍន៍",
+        "ទាំងអស់",
+        " ",
+        "ប្រឹងប្រែង",
+        "សហការ",
+        "រួមគ្នា",
+        "ដើម្បី",
+        "ធានា",
+        "បាន",
+        "ថា",
+        " ",
+        "អត្រា",
+        "ការគ្របដណ្តប់",
+        "វ៉ាក់សាំង",
+        "ខ្ពស់",
+        " ",
+        "ដើម្បី",
+        "ការពារ",
+        "កុមារ",
+        "ទាំងអស់",
+        "ទូរ",
+        "ទាំង",
+        "ប្រទេស",
+        "ជៀស",
+        "ផុត",
+        "ពី",
+        "ជំងឺ",
+        "ទាំង",
+        "ពីរ",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសាស្រ្តាចារ្យ បានបន្ថែមទៀតថា ។",
+      "tokens": [
+        "លោក",
+        "សាស្រ្តាចារ្យ",
+        " ",
+        "បាន",
+        "បន្ថែម",
+        "ទៀត",
+        "ថា",
+        " ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមការប៉ាន់ប្រមាណអត្រាគ្របដណ្តប់ផ្តល់ថ្នាំបង្ការជំងឺកញ្ជ្រឹល ស្អូច នៅថ្នាក់ជាតិរបស់អង្គការសុខភាពពិភពលោក និងអង្គការមូលនិធិសម្រាប់កុមារនៃអង្គការ សហប្រជាជាតិ (WUENIC) បានបង្ហាញថា នៅប្រទេសកម្ពុជា អត្រាគ្របដណ្តប់វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចដូសទីមួយ (MR1) មាន៧៩% និងអត្រាគ្របដណ្តប់វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចដូសទីពីរមានតែ ៦៤% ប៉ុណ្ណោះ នៅឆ្នាំ២០២៣។",
+      "tokens": [
+        "តាម",
+        "ការប៉ាន់ប្រមាណ",
+        "អត្រា",
+        "គ្របដណ្តប់",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        " ",
+        "នៅ",
+        "ថ្នាក់",
+        "ជាតិ",
+        "របស់",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "និង",
+        "អង្គការ",
+        "មូលនិធិ",
+        "សម្រាប់",
+        "កុមារ",
+        "នៃ",
+        "អង្គការ",
+        " ",
+        "សហ",
+        "ប្រជាជាតិ",
+        " ",
+        "(WUENIC)",
+        " ",
+        "បាន",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "នៅ",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "អត្រា",
+        "គ្របដណ្តប់",
+        "វ៉ាក់សាំង",
+        "ការពារ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        "ដូស",
+        "ទី",
+        "មួយ",
+        " ",
+        "(MR1)",
+        " ",
+        "មាន",
+        "៧៩%",
+        " ",
+        "និង",
+        "អត្រា",
+        "គ្របដណ្តប់",
+        "វ៉ាក់សាំង",
+        "ការពារ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        "ដូស",
+        "ទី",
+        "ពីរ",
+        "មាន",
+        "តែ",
+        " ",
+        "៦៤%",
+        " ",
+        "ប៉ុណ្ណោះ",
+        " ",
+        "នៅ",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលទិន្នន័យនេះបង្ហាញថា អត្រាគ្របដណ្តបវ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចគឺស្ថិតនៅកម្រិតក្រោមតម្រូវការ សម្រាប់ការបង្ការការផ្ទុះរាលដាលជំងឺកញ្ជ្រឹល ស្អូច និងការជៀសវាងការស្លាប់ ដោយសារជំងឺកញ្ជ្រឹល ស្អូច នៅឡើយ។",
+      "tokens": [
+        "ដែល",
+        "ទិន្នន័យ",
+        "នេះ",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "អត្រា",
+        "គ្របដណ្តប",
+        "វ៉ាក់សាំង",
+        "ការពារ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        "គឺ",
+        "ស្ថិត",
+        "នៅ",
+        "កម្រិត",
+        "ក្រោម",
+        "តម្រូវការ",
+        " ",
+        "សម្រាប់",
+        "ការបង្ការ",
+        "ការផ្ទុះ",
+        "រាលដាល",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        " ",
+        "និង",
+        "ការជៀសវាង",
+        "ការស្លាប់",
+        " ",
+        "ដោយសារ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        " ",
+        "នៅឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងឱកាសនោះលោកវេជ្ជបណ្ឌិត Will Parks តំណាងអង្គការយូនីសេហ្វប្រចាំកម្ពុជាបានថ្លែងថា «ការផ្តល់ថ្នាំបង្ការ គឺជាការងារនាំមុខមួយក្នុងការខិតខំប្រឹងប្រែងរបស់យើង ដើម្បីការពារកុមារដែលខ្វះខាតបំផុត។",
+      "tokens": [
+        "ក្នុង",
+        "ឱកាស",
+        "នោះ",
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "Will",
+        " ",
+        "Parks",
+        " ",
+        "តំណាង",
+        "អង្គការ",
+        "យូនី",
+        "សេហ្វ",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        "បាន",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "«",
+        "ការផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        " ",
+        "គឺជា",
+        "ការងារ",
+        "នាំមុខ",
+        "មួយ",
+        "ក្នុង",
+        "ការខិតខំ",
+        "ប្រឹងប្រែង",
+        "របស់",
+        "យើង",
+        " ",
+        "ដើម្បី",
+        "ការពារ",
+        "កុមារ",
+        "ដែល",
+        "ខ្វះខាត",
+        "បំផុត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមរយៈបទពិសោធន៍នេះ យើងបានដឹងថាការប្រាស្រ័យទាក់ទងប្រកបដោយប្រសិទ្ធភាពជាមួយសហគមន៍ និងអាជ្ញាធរមូលដ្ឋាន គឺជាគន្លឹះមួយដ៏សំខាន់ក្នុងការធ្វើឱ្យប្រាកដថា ឪពុកម្តាយ និងអ្នកថែទាំនាំកុមារបាននាំកុមារ ទៅទទួលថ្នាំបង្ការដែលនៅប៉ុស្តិ៍ផ្តល់ថ្នាំបង្ការនៅជិតបំផុត។",
+      "tokens": [
+        "តាមរយៈ",
+        "បទពិសោធន៍",
+        "នេះ",
+        " ",
+        "យើង",
+        "បាន",
+        "ដឹង",
+        "ថា",
+        "ការប្រាស្រ័យទាក់ទង",
+        "ប្រកបដោយ",
+        "ប្រសិទ្ធភាព",
+        "ជាមួយ",
+        "សហគមន៍",
+        " ",
+        "និង",
+        "អាជ្ញាធរ",
+        "មូលដ្ឋាន",
+        " ",
+        "គឺជា",
+        "គន្លឹះ",
+        "មួយ",
+        "ដ៏",
+        "សំខាន់",
+        "ក្នុង",
+        "ការធ្វើឱ្យ",
+        "ប្រាកដ",
+        "ថា",
+        " ",
+        "ឪពុក",
+        "ម្តាយ",
+        " ",
+        "និង",
+        "អ្នកថែទាំ",
+        "នាំ",
+        "កុមារ",
+        "បាន",
+        "នាំ",
+        "កុមារ",
+        " ",
+        "ទៅ",
+        "ទទួល",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ដែល",
+        "នៅ",
+        "ប៉ុស្តិ៍",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "នៅជិត",
+        "បំផុត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តាមរយៈការគាំទ្រយុទ្ធនាការផ្តល់ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូចបន្ថែមនេះ យើងសង្ឃឹមថា យើងនឹងចូលរួមចំណែកបន្ថែមទៀតដល់ការពង្រឹងប្រព័ន្ធសុខាភិបាលនៅកម្ពុជា ដើម្បីលើកកម្ពស់និរន្តរភាពនៃសេវាផ្តល់ថ្នាំបង្ការ ប្រកបដោយគុណភាព និងប្រសិទ្ធភាពដល់កុមារទាំងអស់។",
+      "tokens": [
+        "តាមរយៈ",
+        "ការគាំទ្រ",
+        "យុទ្ធនាការ",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្រ្ជឹល",
+        " ",
+        "ស្អូច",
+        "បន្ថែម",
+        "នេះ",
+        " ",
+        "យើង",
+        "សង្ឃឹម",
+        "ថា",
+        " ",
+        "យើង",
+        "នឹង",
+        "ចូលរួមចំណែក",
+        "បន្ថែម",
+        "ទៀត",
+        "ដល់",
+        "ការពង្រឹង",
+        "ប្រព័ន្ធ",
+        "សុខាភិបាល",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "ដើម្បី",
+        "លើកកម្ពស់",
+        "និរន្តរភាព",
+        "នៃ",
+        "សេវា",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        " ",
+        "ប្រកបដោយ",
+        "គុណភាព",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        "ដល់",
+        "កុមារ",
+        "ទាំងអស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យុទ្ធនាការផ្តល់ថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូចបន្ថែមនេះ នឹងប្រើប្រាស់វ៉ាក់សាំង និងសឺរ៉ាំងដែលត្រូវបានទទួលស្គាល់គុណភាព ដោយអង្គការសុខភាពពិភពលោក (WHO)។",
+      "tokens": [
+        "យុទ្ធនាការ",
+        "ផ្តល់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្រ្ជឹល",
+        " ",
+        "ស្អូច",
+        "បន្ថែម",
+        "នេះ",
+        " ",
+        "នឹង",
+        "ប្រើប្រាស់",
+        "វ៉ាក់សាំង",
+        " ",
+        "និង",
+        "សឺរ៉ាំង",
+        "ដែល",
+        "ត្រូវបាន",
+        "ទទួលស្គាល់",
+        "គុណភាព",
+        " ",
+        "ដោយ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "(WHO)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចនេះ គឺមានសុវត្ថិភាព ប្រសិទ្ធភាព និងទទួលដោយឥតគិតថ្លៃ ដែលអាចការពារកុមារទូទាំងពិភពលោកអស់រយៈពេលជាង៥0ឆ្នាំមកហើយ ព្រមទាំងអាចរកបាននៅគ្រប់មណ្ឌលសុខភាពទាំងអស់។",
+      "tokens": [
+        "វ៉ាក់សាំង",
+        "ការពារ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        "នេះ",
+        " ",
+        "គឺ",
+        "មាន",
+        "សុវត្ថិភាព",
+        " ",
+        "ប្រសិទ្ធភាព",
+        " ",
+        "និង",
+        "ទទួល",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "ដែល",
+        "អាច",
+        "ការពារ",
+        "កុមារ",
+        "ទូទាំង",
+        "ពិភពលោក",
+        "អស់",
+        "រយៈពេល",
+        "ជាង",
+        "៥0",
+        "ឆ្នាំ",
+        "មកហើយ",
+        " ",
+        "ព្រមទាំង",
+        "អាច",
+        "រក",
+        "បាន",
+        "នៅ",
+        "គ្រប់",
+        "មណ្ឌល",
+        "សុខភាព",
+        "ទាំងអស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កុមារទាំងអស់ដែលមានអាយុចាប់ពី ៩ខែ ដល់ ៥៩ខែ រួមទាំងកុមារដែលធ្លាប់កើតជំងឺកញ្ជ្រឹល ឬកុមារដែលបានទទួលវ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូចពីមុនក៍ដោយ ត្រូវបានលើកទឹកចិត្តឱ្យទទួលវ៉ាក់សាំងការពារជំងឺកញ្ជ្រឹល ស្អូច ចំនួនមួយដូសបន្ថែមទៀត ដើម្បីបង្កើនភាពស៊ាំក្នុងសហគមន៍ ដែលជាផ្នែកនៃកិច្ចខិតខំប្រឹងប្រែងរបស់កម្ពុជា ក្នុងការពង្រឹងសន្តិសុខដើម្បីទប់ស្កាត់ការផ្ទុះរាលដាលជំងឺ និងការឆ្ពោះទៅអនាគតដែលគ្មានជំងឺកញ្ជ្រឹល។",
+      "tokens": [
+        "កុមារ",
+        "ទាំងអស់",
+        "ដែល",
+        "មាន",
+        "អាយុ",
+        "ចាប់ពី",
+        " ",
+        "៩ខែ",
+        " ",
+        "ដល់",
+        " ",
+        "៥៩",
+        "ខែ",
+        " ",
+        "រួមទាំង",
+        "កុមារ",
+        "ដែល",
+        "ធ្លាប់",
+        "កើត",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ឬ",
+        "កុមារ",
+        "ដែល",
+        "បាន",
+        "ទទួល",
+        "វ៉ាក់សាំង",
+        "ការពារ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        "ពីមុនក៍",
+        "ដោយ",
+        " ",
+        "ត្រូវបាន",
+        "លើកទឹកចិត្ត",
+        "ឱ្យ",
+        "ទទួល",
+        "វ៉ាក់សាំង",
+        "ការពារ",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        " ",
+        "ស្អូច",
+        " ",
+        "ចំនួន",
+        "មួយ",
+        "ដូស",
+        "បន្ថែម",
+        "ទៀត",
+        " ",
+        "ដើម្បី",
+        "បង្កើន",
+        "ភាពស៊ាំ",
+        "ក្នុង",
+        "សហគមន៍",
+        " ",
+        "ដែល",
+        "ជា",
+        "ផ្នែក",
+        "នៃ",
+        "កិច្ច",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "របស់",
+        "កម្ពុជា",
+        " ",
+        "ក្នុង",
+        "ការពង្រឹង",
+        "សន្តិសុខ",
+        "ដើម្បី",
+        "ទប់ស្កាត់",
+        "ការផ្ទុះ",
+        "រាលដាល",
+        "ជំងឺ",
+        " ",
+        "និង",
+        "ការ",
+        "ឆ្ពោះទៅ",
+        "អនាគត",
+        "ដែល",
+        "គ្មាន",
+        "ជំងឺ",
+        "កញ្ជ្រឹល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យុទ្ធនាការផ្តល់បន្ថែមថ្នាំបង្ការជំងឺកញ្រ្ជឹល ស្អូច នេះនឹងចែកចេញជាពីរដំណាក់កាល ដោយដំណាក់កាលទីមួយនឹងគ្របដណ្តប់ខេត្តចំនួន១៣ (បន្ទាយមានជ័យ បាត់ដំបង កំពង់ចាម កំពង់ស្ពឺ កំពង់ធំ កណ្តាល ក្រចេះ ឧត្តរមានជ័យ រាជធានីភ្នំពេញ ពោធិ៍សាត់ សៀមរាប ប៉ៃលិន និងខេត្តត្បូងឃ្មុំ) ចាប់ថ្ងៃទី១ ដល់ថ្ងៃទី១៣ ខែវិច្ឆិកា ឆ្នាំ២០២៤ និងដំណាក់កាលទីពីរ នឹងគ្របដណ្តប់ខេត្តចំនួន១២ (ខេត្តកំពង់ឆ្នាំង កំពត កោះកុង មណ្ឌលគិរី ព្រះវិហារ ព្រៃវែង រតនគិរី ព្រះសីហនុ ស្ទឹងត្រែង ស្វាយរៀង តាកែវ និងខេត្តកែប) ចាប់ពីថ្ងៃទី២៥ ខែវិច្ឆិកា ដល់ថ្ងៃទី៦ ខែធ្នូ ឆ្នាំ២០២៤៕",
+      "tokens": [
+        "យុទ្ធនាការ",
+        "ផ្តល់",
+        "បន្ថែម",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "កញ្រ្ជឹល",
+        " ",
+        "ស្អូច",
+        " ",
+        "នេះ",
+        "នឹង",
+        "ចែកចេញ",
+        "ជា",
+        "ពីរ",
+        "ដំណាក់កាល",
+        " ",
+        "ដោយ",
+        "ដំណាក់កាល",
+        "ទី",
+        "មួយ",
+        "នឹង",
+        "គ្របដណ្តប់",
+        "ខេត្ត",
+        "ចំនួន",
+        "១៣",
+        " ",
+        "(",
+        "បន្ទាយមានជ័យ",
+        " ",
+        "បាត់ដំបង",
+        " ",
+        "កំពង់ចាម",
+        " ",
+        "កំពង់ស្ពឺ",
+        " ",
+        "កំពង់ធំ",
+        " ",
+        "កណ្តាល",
+        " ",
+        "ក្រចេះ",
+        " ",
+        "ឧត្តរមានជ័យ",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ពោធិ៍សាត់",
+        " ",
+        "សៀមរាប",
+        " ",
+        "ប៉ៃលិន",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "ត្បូងឃ្មុំ",
+        ")",
+        " ",
+        "ចាប់",
+        "ថ្ងៃទី១",
+        " ",
+        "ដល់",
+        "ថ្ងៃទី",
+        "១៣",
+        " ",
+        "ខែវិច្ឆិកា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "និង",
+        "ដំណាក់កាល",
+        "ទី",
+        "ពីរ",
+        " ",
+        "នឹង",
+        "គ្របដណ្តប់",
+        "ខេត្ត",
+        "ចំនួន",
+        "១២",
+        " ",
+        "(",
+        "ខេត្ត",
+        "កំពង់ឆ្នាំង",
+        " ",
+        "កំពត",
+        " ",
+        "កោះ",
+        "កុង",
+        " ",
+        "មណ្ឌលគិរី",
+        " ",
+        "ព្រះវិហារ",
+        " ",
+        "ព្រៃវែង",
+        " ",
+        "រតនគិរី",
+        " ",
+        "ព្រះសីហនុ",
+        " ",
+        "ស្ទឹងត្រែង",
+        " ",
+        "ស្វាយរៀង",
+        " ",
+        "តាកែវ",
+        " ",
+        "និង",
+        "ខេត្ត",
+        "កែប",
+        ")",
+        " ",
+        "ចាប់ពី",
+        "ថ្ងៃទី",
+        "២៥",
+        " ",
+        "ខែវិច្ឆិកា",
+        " ",
+        "ដល់",
+        "ថ្ងៃទី",
+        "៦",
+        " ",
+        "ខែធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "I-Medication"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

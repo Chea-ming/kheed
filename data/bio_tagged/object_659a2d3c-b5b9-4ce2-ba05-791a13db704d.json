@@ -1,0 +1,2193 @@
+{
+  "id": 32313,
+  "annotations": [
+    {
+      "id": 3787,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 957,
+            "end": 993,
+            "text": "មជ្ឍមណ្ឌលជាតិកំចាត់រោគរបេង និងហង់សិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "8s-WGJDJdF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 739,
+            "end": 763,
+            "text": "សហប្រតិបត្តិការអន្តរជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "rQiIUKBSCe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 274,
+            "end": 292,
+            "text": "អង្គការសហប្រជាជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "76f1efc2-7f63-464a-be94-a8c621ba422f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1495,
+            "end": 1513,
+            "text": "អង្គការសហប្រជាជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7d99ab7a-c657-4c2a-b0b3-1fc338af1b50",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 549,
+            "end": 567,
+            "text": "ក្រសួង កិច្ចការ នារី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4f568926-f0ca-4fb8-92fd-749127737796",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 533,
+            "end": 548,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4bac0420-23c1-44ae-8df6-a24f95953fdb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 823,
+            "end": 838,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1525214b-c191-4071-84eb-8d21c92a277c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 996,
+            "end": 1011,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "b07a8cea-fbc4-4ac4-822b-240b8cf182fd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 721,
+            "end": 735,
+            "text": "ក្រសួងការបរទេស",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "c27adeef-d1ce-49e2-9885-d82ab380b1ea",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 764,
+            "end": 777,
+            "text": "ក្រសួងមហាផ្ទៃ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "561da3cf-952c-462e-b7f0-f7e93de49f64",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 568,
+            "end": 581,
+            "text": "ក្រសួងព័ត៌មាន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "594bcf69-0c1b-4ebd-bdde-1a68c8ead4e7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 582,
+            "end": 604,
+            "text": "ក្រសួងធម្មការ និងសាសនា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "255863dc-4ced-4e5e-85a2-a5a0a225667c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 778,
+            "end": 790,
+            "text": "ក្រសួង ផែនការ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "29d4b28c-b871-475a-a8ed-bdd991322b9a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 356,
+            "end": 365,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "b68c5dc8-f362-4936-bd40-b7c220511da7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1535,
+            "end": 1544,
+            "text": "ឆ្នាំ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "fa0adc3c-764b-4a71-83e6-58e91870f684",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1591,
+            "end": 1600,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "ee6568e1-0533-4dff-a64e-a02952de64b7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 299,
+            "end": 307,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "08d046ce-1a72-4b1a-a168-756ec09b86e3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 348,
+            "end": 356,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7c729236-a7de-451e-957a-689514b16f42",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1343,
+            "end": 1351,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "96c829e1-7345-4561-8f0d-bcc94ee93542",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1519,
+            "end": 1527,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fd6d58b5-5940-458a-8e4d-68ab76d9b107",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1583,
+            "end": 1591,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3fe6eaf6-9970-4995-808f-953aba42365d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1676,
+            "end": 1684,
+            "text": "ជំងឺរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "33aaac64-1763-483c-b955-38d7824e15e9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1261,
+            "end": 1268,
+            "text": "រោគរបេង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "06cce7dc-8a15-491f-99bb-862fbc1c48bc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 7,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "3b8e16e5-f9ff-425d-ae0b-c8d0618e2c71",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 368,
+            "end": 393,
+            "text": "សណ្ឋាគារអេនីកផាលេសភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "953b67d5-3072-4e36-9965-0b19eb6df034",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1652,
+            "end": 1659,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ef696fd1-09f8-4ba6-b84b-73ac8ea0495e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "e918fbd8-fad6-41dc-8ebe-458dcd833b2d",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 675,
+            "end": 720,
+            "text": "ក្រសួងសង្គមកិច្ច អតីតយុទ្ធជន និងយុវនីតិសម្បទា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "DuSaWahLS0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 644,
+            "end": 674,
+            "text": "ក្រសួងវប្បធម៌ និងវិចិត្រសិល្បៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "OlOIlFt-0V",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 605,
+            "end": 643,
+            "text": "ក្រសួងការងារ និងបណ្តុះបណ្តាលវិជ្ជាជីវៈ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "qHQxn2W-pW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 521,
+            "end": 532,
+            "text": "រដ្ឋសភាជាតិ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "s5N3nD6LxI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 401,
+            "end": 431,
+            "text": "ថ្ងៃចន្ទ ទី២៧ ខែមករា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "ny7cwGmOks",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 35,
+            "end": 137,
+            "text": "គណៈកម្មការសុខាភិបាល សង្គមកិច្ច អតីតយុទ្ធជន យុវនីតិសម្បទា ការងារ បណ្តុះបណ្តាលវិជ្ជាជីវៈ និងកិច្ចការនារី",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7l6OZwZaz7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 140,
+            "end": 150,
+            "text": "ព្រឹទ្ធសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Vypv_NBpSp",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 839,
+            "end": 923,
+            "text": "គណៈកម្មាធិការសិទ្ធិមនុស្សកម្ពុជា មជ្ឍមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ សើស្បែក និងកាមរោគ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6-K7nq8d9g",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 791,
+            "end": 822,
+            "text": "ក្រសួងសេដ្ឋកិច្ច និងហិរញ្ញវត្ថុ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "hZTZMGfKTe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 924,
+            "end": 956,
+            "text": "អាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Tl9K-IXav7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1051,
+            "end": 1057,
+            "text": "៥២នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "qRjbb9-qbh",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 309,
+            "end": 317,
+            "text": "UNHLM-TB",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ocK0Ox8Aay",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.362665Z",
+      "updated_at": "2025-07-10T07:59:04.825911Z",
+      "draft_created_at": null,
+      "lead_time": 121.507,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "9d5b7391-a591-4ffb-afc8-fea23efb566a",
+      "import_id": 1691,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32313,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "659a2d3c-b5b9-4ce2-ba05-791a13db704d",
+    "title": "សិក្ខាសាលាផ្សព្វផ្សាយស្តីពីជំងឺរបេង និងអភិបាលកិច្ចជំងឺរបេងឆ្នាំ២០២៤",
+    "content": "ភ្នំពេញ ៖ លោកជំទាវ មាន សំអាន ប្រធានគណៈកម្មការសុខាភិបាល សង្គមកិច្ច អតីតយុទ្ធជន យុវនីតិសម្បទា ការងារ បណ្តុះបណ្តាលវិជ្ជាជីវៈ និងកិច្ចការនារី នៃព្រឹទ្ធសភា (គណៈកម្មការទី៨) បានអញ្ជើញជាអធិបតីក្នុងពិធីបើកសិក្ខាសាលាផ្សព្វផ្សាយស្តីពី សេចក្តីប្រកាសនយោបាយក្រោយកិច្ចប្រជុំកម្រិតខ្ពស់របស់អង្គការសហប្រជាជាតិ ស្តីពីជំងឺរបេង (UNHLM-TB) និងរបាយការណ៍ស្តីពីអភិបាលកិច្ចជំងឺរបេងឆ្នាំ២០២៤ នៅសណ្ឋាគារអេនីកផាលេសភ្នំពេញ នាព្រឹកថ្ងៃចន្ទ ទី២៧ ខែមករា ឆ្នាំ២០២៥។ អង្គសិក្ខាសាលាប្រព្រឹត្តទៅរយៈពេលមួយថ្ងៃ ដោយមានការអញ្ជើញចូលរួមពីឯកឧត្តម លោកជំទាវតំណាងមកពីរដ្ឋសភាជាតិ ក្រសួងសុខាភិបាល ក្រសួងកិច្ចការនារី ក្រសួងព័ត៌មាន ក្រសួងធម្មការ និងសាសនា ក្រសួងការងារ និងបណ្តុះបណ្តាលវិជ្ជាជីវៈ ក្រសួងវប្បធម៌ និងវិចិត្រសិល្បៈ ក្រសួងសង្គមកិច្ច អតីតយុទ្ធជន និងយុវនីតិសម្បទា ក្រសួងការបរទេស និងសហប្រតិបត្តិការអន្តរជាតិ ក្រសួងមហាផ្ទៃ ក្រសួងផែនការ ក្រសួងសេដ្ឋកិច្ច និងហិរញ្ញវត្ថុ ក្រសួងសុខាភិបាល គណៈកម្មាធិការសិទ្ធិមនុស្សកម្ពុជា មជ្ឍមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ សើស្បែក និងកាមរោគ អាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ មជ្ឍមណ្ឌលជាតិកំចាត់រោគរបេង និងហង់សិន នៃក្រសួងសុខាភិបាល អង្គការមួយចំនួន និងតាមប្រព័ន្ធអនឡាញសរុប៥២នាក់។ អង្គសិក្ខាសាលាផ្សព្វផ្សាយនេះ ផ្តោតលើគោលបំណងសំខាន់ៗចំនួន០៣គឺ៖ ១.ចែករំលែកនូវចំណុចគន្លឹះនៃសេចក្តីប្រកាសនយោបាយ ជាមួយភាគីពាក់ព័ន្ធសំខាន់ៗរួមមាន ស្ថាប័នរដ្ឋាភិបាលពាក់ព័ន្ធ អ្នករៀបចំគោលនយបាយ កម្មវិធីជាតិកំចាត់រោគរបេង ស្ថាប័នជំនួយបច្ចេកទេស អង្គការ សង្គមស៊ីវិល និងបណ្តាញសហគមន៍រងផលប៉ះពាល់ដោយសារជំងឺរបេង។ ២.ជំរុញការចូលរួមរបស់ភាគីពាក់ព័ន្ធ ដើម្បីបង្កើនការប្តេជ្ញាចិត្ត និងគោលដៅផ្សេងៗដែលមានចែងក្នុងសេចក្តី ប្រកាសនយោបាយក្រោយកិច្ចប្រជុំកម្រិតខ្ពស់របស់អង្គការសហប្រជាជាតិស្តីពីជំងឺរបេង នៅក្រោយឆ្នាំ២០២៣។ ៣.ផ្សព្វផ្សាយរបាយការណ៍អំពីអភិបាលកិច្ចជំងឺរបេងឆ្នាំ២០២៤ ដើម្បីបង្កើនការយល់ដឹងអំពីវឌ្ឍនភាព និងបញ្ហាប្រឈមរបស់កម្ពុជាក្នុងការគ្រប់គ្រងជំងឺរបេង ស្របតាមគោលការណ៍អភិបាលកិច្ចទាំង២០ចំណុច៕ រក្សាសិទ្ធដោយ៖សុទ្ធលី",
+    "datetime": "2025-01-27T13:44:56+07:00",
+    "domain": "cen.com.kh",
+    "url": "https://cen.com.kh/archives/812588.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.000014Z",
+  "updated_at": "2025-07-10T07:59:04.825911Z",
+  "inner_id": 257,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ភ្នំពេញ ៖",
+      "tokens": [
+        "ភ្នំពេញ",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកជំទាវ មាន សំអាន ប្រធានគណៈកម្មការសុខាភិបាល សង្គមកិច្ច អតីតយុទ្ធជន យុវនីតិសម្បទា ការងារ បណ្តុះបណ្តាលវិជ្ជាជីវៈ និងកិច្ចការនារី នៃព្រឹទ្ធសភា (គណៈកម្មការទី៨) បានអញ្ជើញជាអធិបតីក្នុងពិធីបើកសិក្ខាសាលាផ្សព្វផ្សាយស្តីពី សេចក្តីប្រកាសនយោបាយក្រោយកិច្ចប្រជុំកម្រិតខ្ពស់របស់អង្គការសហប្រជាជាតិ ស្តីពីជំងឺរបេង (UNHLM-TB) និងរបាយការណ៍ស្តីពីអភិបាលកិច្ចជំងឺរបេងឆ្នាំ២០២៤ នៅសណ្ឋាគារអេនីកផាលេសភ្នំពេញ នាព្រឹកថ្ងៃចន្ទ ទី២៧ ខែមករា ឆ្នាំ២០២៥។",
+      "tokens": [
+        "លោកជំទាវ",
+        " ",
+        "មាន",
+        " ",
+        "សំអាន",
+        " ",
+        "ប្រធាន",
+        "គណៈកម្មការ",
+        "សុខាភិបាល",
+        " ",
+        "សង្គមកិច្ច",
+        " ",
+        "អតីត",
+        "យុទ្ធជន",
+        " ",
+        "យុវនីតិសម្បទា",
+        " ",
+        "ការងារ",
+        " ",
+        "បណ្តុះបណ្តាល",
+        "វិជ្ជាជីវៈ",
+        " ",
+        "និង",
+        "កិច្ចការ",
+        "នារី",
+        " ",
+        "នៃ",
+        "ព្រឹទ្ធសភា",
+        " ",
+        "(",
+        "គណៈកម្មការ",
+        "ទី៨",
+        ")",
+        " ",
+        "បាន",
+        "អញ្ជើញ",
+        "ជា",
+        "អធិបតី",
+        "ក្នុង",
+        "ពិធី",
+        "បើក",
+        "សិក្ខាសាលា",
+        "ផ្សព្វផ្សាយ",
+        "ស្តីពី",
+        " ",
+        "សេចក្តីប្រកាស",
+        "នយោបាយ",
+        "ក្រោយ",
+        "កិច្ចប្រជុំ",
+        "កម្រិត",
+        "ខ្ពស់",
+        "របស់",
+        "អង្គការ",
+        "សហ",
+        "ប្រជាជាតិ",
+        " ",
+        "ស្តីពី",
+        "ជំងឺ",
+        "របេង",
+        " ",
+        "(UNHLM-TB)",
+        " ",
+        "និង",
+        "របាយការណ៍",
+        "ស្តីពី",
+        "អភិបាលកិច្ច",
+        "ជំងឺ",
+        "របេង",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "នៅ",
+        "សណ្ឋាគារ",
+        "អេនីក",
+        "ផា",
+        "លេស",
+        "ភ្នំពេញ",
+        " ",
+        "នា",
+        "ព្រឹក",
+        "ថ្ងៃចន្ទ",
+        " ",
+        "ទី២៧",
+        " ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អង្គសិក្ខាសាលាប្រព្រឹត្តទៅរយៈពេលមួយថ្ងៃ ដោយមានការអញ្ជើញចូលរួមពីឯកឧត្តម លោកជំទាវតំណាងមកពីរដ្ឋសភាជាតិ ក្រសួងសុខាភិបាល ក្រសួងកិច្ចការនារី ក្រសួងព័ត៌មាន ក្រសួងធម្មការ និងសាសនា ក្រសួងការងារ និងបណ្តុះបណ្តាលវិជ្ជាជីវៈ ក្រសួងវប្បធម៌ និងវិចិត្រសិល្បៈ ក្រសួងសង្គមកិច្ច អតីតយុទ្ធជន និងយុវនីតិសម្បទា ក្រសួងការបរទេស និងសហប្រតិបត្តិការអន្តរជាតិ ក្រសួងមហាផ្ទៃ ក្រសួងផែនការ ក្រសួងសេដ្ឋកិច្ច និងហិរញ្ញវត្ថុ ក្រសួងសុខាភិបាល គណៈកម្មាធិការសិទ្ធិមនុស្សកម្ពុជា មជ្ឍមណ្ឌលជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ សើស្បែក និងកាមរោគ អាជ្ញាធរជាតិប្រយុទ្ធនឹងជំងឺអេដស៍ មជ្ឍមណ្ឌលជាតិកំចាត់រោគរបេង និងហង់សិន នៃក្រសួងសុខាភិបាល អង្គការមួយចំនួន និងតាមប្រព័ន្ធអនឡាញសរុប៥២នាក់។",
+      "tokens": [
+        "អង្គ",
+        "សិក្ខាសាលា",
+        "ប្រព្រឹត្តទៅ",
+        "រយៈពេល",
+        "មួយ",
+        "ថ្ងៃ",
+        " ",
+        "ដោយ",
+        "មាន",
+        "ការអញ្ជើញ",
+        "ចូលរួម",
+        "ពី",
+        "ឯកឧត្តម",
+        " ",
+        "លោកជំទាវ",
+        "តំណាង",
+        "មកពី",
+        "រដ្ឋសភា",
+        "ជាតិ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ក្រសួង",
+        "កិច្ចការ",
+        "នារី",
+        " ",
+        "ក្រសួង",
+        "ព័ត៌មាន",
+        " ",
+        "ក្រសួង",
+        "ធម្មការ",
+        " ",
+        "និង",
+        "សាសនា",
+        " ",
+        "ក្រសួង",
+        "ការងារ",
+        " ",
+        "និង",
+        "បណ្តុះបណ្តាល",
+        "វិជ្ជាជីវៈ",
+        " ",
+        "ក្រសួង",
+        "វប្បធម៌",
+        " ",
+        "និង",
+        "វិចិត្រ",
+        "សិល្បៈ",
+        " ",
+        "ក្រសួង",
+        "សង្គមកិច្ច",
+        " ",
+        "អតីត",
+        "យុទ្ធជន",
+        " ",
+        "និង",
+        "យុវនីតិសម្បទា",
+        " ",
+        "ក្រសួង",
+        "ការបរទេស",
+        " ",
+        "និង",
+        "សហប្រតិបត្តិការ",
+        "អន្តរជាតិ",
+        " ",
+        "ក្រសួង",
+        "មហាផ្ទៃ",
+        " ",
+        "ក្រសួង",
+        "ផែនការ",
+        " ",
+        "ក្រសួង",
+        "សេដ្ឋកិច្ច",
+        " ",
+        "និង",
+        "ហិរញ្ញវត្ថុ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "គណៈកម្មាធិការ",
+        "សិទ្ធិ",
+        "មនុស្ស",
+        "កម្ពុជា",
+        " ",
+        "ម",
+        "ជ្ឍ",
+        "មណ្ឌល",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "សើស្បែក",
+        " ",
+        "និង",
+        "កាមរោគ",
+        " ",
+        "អាជ្ញាធរ",
+        "ជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "អេដស៍",
+        " ",
+        "ម",
+        "ជ្ឍ",
+        "មណ្ឌល",
+        "ជាតិ",
+        "កំចាត់",
+        "រោគរ",
+        "បេង",
+        " ",
+        "និង",
+        "ហង់",
+        "សិន",
+        " ",
+        "នៃ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "អង្គការ",
+        "មួយចំនួន",
+        " ",
+        "និង",
+        "តាម",
+        "ប្រព័ន្ធ",
+        "អនឡាញ",
+        "សរុប",
+        "៥២",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អង្គសិក្ខាសាលាផ្សព្វផ្សាយនេះ ផ្តោតលើគោលបំណងសំខាន់ៗ",
+      "tokens": [
+        "អង្គ",
+        "សិក្ខាសាលា",
+        "ផ្សព្វផ្សាយ",
+        "នេះ",
+        " ",
+        "ផ្តោត",
+        "លើ",
+        "គោលបំណង",
+        "សំខាន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំនួន០៣គឺ៖",
+      "tokens": [
+        "ចំនួន",
+        "០៣គឺ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "១.ចែករំលែកនូវចំណុចគន្លឹះនៃសេចក្តីប្រកាសនយោបាយ ជាមួយភាគីពាក់ព័ន្ធសំខាន់ៗ",
+      "tokens": [
+        "១.",
+        "ចែករំលែក",
+        "នូវ",
+        "ចំណុច",
+        "គន្លឹះ",
+        "នៃ",
+        "សេចក្តីប្រកាស",
+        "នយោបាយ",
+        " ",
+        "ជាមួយ",
+        "ភាគី",
+        "ពាក់ព័ន្ធ",
+        "សំខាន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រួមមាន ស្ថាប័នរដ្ឋាភិបាលពាក់ព័ន្ធ អ្នករៀបចំគោលនយបាយ កម្មវិធីជាតិកំចាត់រោគរបេង ស្ថាប័នជំនួយបច្ចេកទេស អង្គការ សង្គមស៊ីវិល និងបណ្តាញសហគមន៍រងផលប៉ះពាល់ដោយសារជំងឺរបេង។",
+      "tokens": [
+        "រួម",
+        "មាន",
+        " ",
+        "ស្ថាប័ន",
+        "រដ្ឋាភិបាល",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "អ្នករៀបចំ",
+        "គោល",
+        "នយ",
+        "បាយ",
+        " ",
+        "កម្មវិធី",
+        "ជាតិ",
+        "កំចាត់",
+        "រោគរ",
+        "បេង",
+        " ",
+        "ស្ថាប័ន",
+        "ជំនួយ",
+        "បច្ចេកទេស",
+        " ",
+        "អង្គការ",
+        " ",
+        "សង្គម",
+        "ស៊ីវិល",
+        " ",
+        "និង",
+        "បណ្តាញ",
+        "សហគមន៍",
+        "រង",
+        "ផល",
+        "ប៉ះពាល់",
+        "ដោយសារ",
+        "ជំងឺ",
+        "របេង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "២.ជំរុញការចូលរួមរបស់ភាគីពាក់ព័ន្ធ ដើម្បីបង្កើនការប្តេជ្ញាចិត្ត និងគោលដៅផ្សេងៗ",
+      "tokens": [
+        "២.",
+        "ជំរុញ",
+        "ការចូលរួម",
+        "របស់",
+        "ភាគី",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "ដើម្បី",
+        "បង្កើន",
+        "ការប្តេជ្ញាចិត្ត",
+        " ",
+        "និង",
+        "គោលដៅ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលមានចែងក្នុងសេចក្តី ប្រកាសនយោបាយក្រោយកិច្ចប្រជុំកម្រិតខ្ពស់របស់អង្គការសហប្រជាជាតិស្តីពីជំងឺរបេង នៅក្រោយឆ្នាំ២០២៣។",
+      "tokens": [
+        "ដែល",
+        "មាន",
+        "ចែង",
+        "ក្នុង",
+        "សេចក្តី",
+        " ",
+        "ប្រកាស",
+        "នយោបាយ",
+        "ក្រោយ",
+        "កិច្ចប្រជុំ",
+        "កម្រិត",
+        "ខ្ពស់",
+        "របស់",
+        "អង្គការ",
+        "សហ",
+        "ប្រជាជាតិ",
+        "ស្តីពី",
+        "ជំងឺ",
+        "របេង",
+        " ",
+        "នៅ",
+        "ក្រោយ",
+        "ឆ្នាំ",
+        "២០២៣",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "៣.ផ្សព្វផ្សាយរបាយការណ៍អំពីអភិបាលកិច្ចជំងឺរបេងឆ្នាំ២០២៤ ដើម្បីបង្កើនការយល់ដឹងអំពីវឌ្ឍនភាព និងបញ្ហាប្រឈមរបស់កម្ពុជាក្នុងការគ្រប់គ្រងជំងឺរបេង ស្របតាមគោលការណ៍អភិបាលកិច្ចទាំង២០ចំណុច៕",
+      "tokens": [
+        "៣.",
+        "ផ្សព្វផ្សាយ",
+        "របាយការណ៍",
+        "អំពី",
+        "អភិបាលកិច្ច",
+        "ជំងឺ",
+        "របេង",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ដើម្បី",
+        "បង្កើន",
+        "ការយល់ដឹង",
+        "អំពី",
+        "វឌ្ឍនភាព",
+        " ",
+        "និង",
+        "បញ្ហា",
+        "ប្រឈម",
+        "របស់",
+        "កម្ពុជា",
+        "ក្នុង",
+        "ការគ្រប់គ្រង",
+        "ជំងឺ",
+        "របេង",
+        " ",
+        "ស្រប",
+        "តាម",
+        "គោលការណ៍",
+        "អភិបាលកិច្ច",
+        "ទាំង",
+        "២០",
+        "ចំណុច",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រក្សាសិទ្ធដោយ៖",
+      "tokens": [
+        "រក្សា",
+        "សិទ្ធ",
+        "ដោយ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សុទ្ធលី",
+      "tokens": [
+        "សុទ្ធ",
+        "លី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

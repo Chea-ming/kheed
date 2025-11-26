@@ -1,0 +1,5572 @@
+{
+  "id": 32340,
+  "annotations": [
+    {
+      "id": 3814,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 1600,
+            "end": 1660,
+            "text": "មន្ទីរ​ឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និង​នវានុវត្តន៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "46e5a640-d0fb-45fc-999c-769dc14a14f4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3608,
+            "end": 3668,
+            "text": "មន្ទីរ​ឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និង​នវានុវត្តន៍",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "527c43aa-6a46-44af-8a6a-b17866b3d43b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 521,
+            "end": 552,
+            "text": "ក្រុមហ៊ុន​អានកូ វ៉តធើរ សឹបផ្លាយ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "fbSPsUK92F",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 38,
+            "end": 68,
+            "text": "ក្រុមហ៊ុន​ផ្គត់ផ្គង់​ទឹក អានកូ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ecPl9oDbIK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3547,
+            "end": 3577,
+            "text": "ក្រុមហ៊ុន អានកូ វ៉តធើ សឹបផ្លាយ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "FLBjWG7gh2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4967,
+            "end": 4990,
+            "text": "អាជ្ញាធរ ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "83f85e7a-0228-4f9a-9874-c16783cf7b40",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3032,
+            "end": 3053,
+            "text": "ក្រុមហ៊ុន អានកូ គ្រុប",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "uwk4unCBxk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 726,
+            "end": 745,
+            "text": "ថ្ងៃ​ទី១៨ ខែ​កក្កដា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "b925c030-c092-42ed-94a0-c3d5a09a48d4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1699,
+            "end": 1718,
+            "text": "ថ្ងៃ​ទី១៦ ខែ​កក្កដា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "725bd61d-06b7-4bd0-813e-4931e6b385fd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2037,
+            "end": 2056,
+            "text": "ថ្ងៃ​ទី១៦ ខែ​កក្កដា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "788b5eb2-a613-4448-ae5c-afbbde110815",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3752,
+            "end": 3771,
+            "text": "ថ្ងៃ​ទី១៨ ខែ​កក្កដា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8ddcf1bb-6b66-451f-b972-d6b960828cc2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1662,
+            "end": 1680,
+            "text": "ខេត្ត​បន្ទាយមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "165f5ed8-e94e-402d-9bb4-4df404ffc840",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3669,
+            "end": 3687,
+            "text": "ខេត្ត​បន្ទាយមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ffba2040-8da5-4e80-be80-6686e5d2ef92",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3848,
+            "end": 3866,
+            "text": "ខេត្ត​បន្ទាយមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ee475695-6e15-4ae8-b56a-9de0f8b8cb4c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4798,
+            "end": 4816,
+            "text": "ខេត្ត​បន្ទាយមានជ័យ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "29c0ccc4-7057-4a42-a9f2-868495f546dd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 554,
+            "end": 571,
+            "text": "ANCO Water Supply",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "jgRlHd0xGe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3578,
+            "end": 3595,
+            "text": "ANCO Water Supply",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "QdQqULUI6D",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4356,
+            "end": 4372,
+            "text": "ក្រុមហ៊ុន​អានកូ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "HxYtsFSztG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4764,
+            "end": 4778,
+            "text": "ខេត្ត​ស្វាយរៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "77a99c15-1ba2-4433-892f-2f3d3fec2d0a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3820,
+            "end": 3834,
+            "text": "អង្គការ លីកាដូ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "f7fcdb9b-b39d-470e-8a4b-6b8e9140150e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 15,
+            "end": 29,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "282072ba-69f3-4638-86bd-71cc77e0a264",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 438,
+            "end": 452,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "df7b979c-1262-43a1-918a-c9ea6175604c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 671,
+            "end": 685,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f141a052-672d-4064-bdda-48892d419d94",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2890,
+            "end": 2904,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2890ef6a-c614-4626-89d1-8973ad3759c6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3172,
+            "end": 3186,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "87f481f7-bbd4-4d9e-ab0c-83a410328c45",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3392,
+            "end": 3406,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6b3c380e-018e-4dcf-859d-2b924b7a4f48",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4412,
+            "end": 4426,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "719b0fea-f539-47cd-b56e-365de91e987e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4783,
+            "end": 4797,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "31e77452-b4a4-4541-aca3-0864d22be730",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 5082,
+            "end": 5096,
+            "text": "ក្រុង ប៉ោយប៉ែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1a286c2f-525e-4160-8b19-536a8be32800",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2867,
+            "end": 2881,
+            "text": "​កាស៊ីណូ​ក្រោន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "CEGPO01X36",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1281,
+            "end": 1292,
+            "text": "ស្រុក ខ្មែរ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a3c2601d-9a49-43d6-b816-18d6acca567b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4752,
+            "end": 4763,
+            "text": "ក្រុង បាវិត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8113d0de-fbac-4f8b-ade7-1898f5d8e382",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3054,
+            "end": 3064,
+            "text": "ANCO GROUP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "kFfYcr4Ko3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4373,
+            "end": 4383,
+            "text": "ANCO GROUP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "UWOU66qt2X",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2219,
+            "end": 2228,
+            "text": "ប្រទេស​ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9b0e764b-b2a1-4995-964e-c90120208098",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1019,
+            "end": 1028,
+            "text": "ឈឺ​បំពង់ក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "FzbKjoRfJr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2198,
+            "end": 2207,
+            "text": "អូរ​ខៃដន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "FqQ4ChqJ9H",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2208,
+            "end": 2217,
+            "text": "Khay Dorn",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "jY7Uc91_bl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4492,
+            "end": 4499,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ad444f1c-af9f-4e1c-96f7-5d9ae6df70c9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3836,
+            "end": 3843,
+            "text": "LICADHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "A3XrZhwktK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1008,
+            "end": 1013,
+            "text": "រមាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "2a755a7e-45a2-44d7-93af-75033730a18c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1033,
+            "end": 1038,
+            "text": "ឈឺពោះ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "05b1754e-373c-4f4c-b743-3520398b837f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2882,
+            "end": 2887,
+            "text": "Crown",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "iDIzxtQsiH",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1014,
+            "end": 1018,
+            "text": "ក្អក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "3becc3e1-4b6e-4399-b89e-ebe202f63857",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 70,
+            "end": 74,
+            "text": "ANCO",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "IsR9HL6zWx",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "f6b93182-a6c0-452e-939c-afad211eb535",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 777,
+            "end": 792,
+            "text": "ក្រុមហ៊ុន អានកូ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "FaGqKPOj10",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 777,
+            "end": 792,
+            "text": "ក្រុមហ៊ុន អានកូ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "hlv2zuJ-bk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1999,
+            "end": 2030,
+            "text": "ក្រុមហ៊ុន​អានកូ វ៉តធើរ សឹបផ្លាយ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "CB32RvE8JR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 855,
+            "end": 870,
+            "text": "ក្រុមហ៊ុន​អានកូ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "UDl0Q0dogf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 712,
+            "end": 717,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "g2WimIVShB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "01938294-9bbd-4d72-b3e2-a3def0d859e5",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1577,
+            "end": 1583,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.994421Z"
+        },
+        {
+          "id": "b5855af9-dcfb-4122-9ce8-18e23d14621f",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2418,
+            "end": 2423,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.994529Z"
+        },
+        {
+          "id": "cbb7d3cb-edd3-4afd-9d41-e6fe8c390974",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3018,
+            "end": 3023,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.994535Z"
+        },
+        {
+          "id": "275549d7-f391-430b-a075-12fc08494e37",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3521,
+            "end": 3526,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.994540Z"
+        },
+        {
+          "id": "96356620-bc73-4e85-bc48-872e1ac08d7c",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2304,
+            "end": 2319,
+            "text": "ក្រុមហ៊ុន អានកូ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.377136Z",
+      "updated_at": "2025-07-10T07:59:04.826635Z",
+      "draft_created_at": null,
+      "lead_time": 79.112,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "2d79102d-3022-4b4f-a2ca-f03c0b982e09",
+      "import_id": 1718,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32340,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "807c66c3-6499-4f9c-a6c3-f9ad3d2f2486",
+    "title": "ពលរដ្ឋ​នៅ​ក្រុង​ប៉ោយប៉ែត ទាមទារ​ក្រុមហ៊ុនអានកូ ឱ្យ​​ទទួល​ខុសត្រូវ ចំពោះផល​ប៉ះពាល់ពី​ការ​ផ្ដល់​ទឹក​មិន​ស្អាត",
+    "content": "ប្រជាពលរដ្ឋ​នៅ​ក្រុង​ប៉ោយប៉ែត ទាមទារ​​ក្រុមហ៊ុន​ផ្គត់ផ្គង់​ទឹក អានកូ (ANCO) ឱ្យ​ផ្ដល់​សំណង និង​ទទួលខុសត្រូវ​លើ​កំហុស​បច្ចេកទេស​របស់​ខ្លួន ដែល​ចែកចាយ​ទឹក​មិន​ស្អាត​នាំ​ឱ្យ​ប៉ះពាល់​ដល់​សុខភាព និង​ជីវភាព ក្រោយ​ប្រើប្រាស់​ទឹក​កខ្វក់​ជិត​បី​ខែ​មកនេះ។ មន្ត្រី​សង្គម​ស៊ីវិល ជំរុញ​ឱ្យ​អាជ្ញាធរ​ជំនាញ ត្រួតពិនិត្យ​លើ​កិច្ចការ​នេះ ដើម្បី​ធានា​ថា​ក្រុមហ៊ុន​ពន្លឿន​ការ​ដោះស្រាយ​ផ្គត់ផ្គង់​ទឹក​ស្អាត​ឱ្យ​បាន​គ្រប់គ្រាន់ និង​មានគុណ​ភាព។ ប្រជាពលរដ្ឋ​នៅ​ក្រុង​ប៉ោយប៉ែត មិន​អាច​ស៊ូទ្រាំ​នឹង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត ដែល​គ្មាន​គុណភាព របស់​ក្រុមហ៊ុន​អានកូ វ៉តធើរ សឹបផ្លាយ (ANCO Water Supply) បាន​ទៀត​នោះ​ទេ ដោយសារ​បញ្ហា​នេះ បាន​រំខាន​ដល់​កា​រស់នៅ និង​ប៉ះពាល់​សុខភាព​របស់​ពួកគាត់។ ពលរដ្ឋ​នៅ​ក្រុង​ប៉ោយប៉ែត លោក ដេន ដឿត ប្រាប់​វិទ្យុ​អាស៊ី​សេរី នៅ​ថ្ងៃ​ទី១៨ ខែ​កក្កដា ថា មកទល់​ពេលនេះ ទឹក​ស្អាត​របស់​ក្រុមហ៊ុន អានកូ ​នៅតែ​កខ្វក់ និង​មាន​ក្លិន​មិន​ល្អ​ដដែល។ លោក​ ដេន ដឿត ចង់​ឱ្យ​ក្រុមហ៊ុន​អានកូ ទទួលខុសត្រូវ​បញ្ហា​នេះ ព្រោះ​ក្រុមហ៊ុន បាន​ផ្គត់ផ្គង់​ទឹក​កខ្វក់​ជាង១ខែ​កន្លងមក​ហើយ និង​ធ្វើ​ឱ្យ​គ្រួសារ​របស់​លោក មាន​បញ្ហា​សុខភាព ដូចជា​រមាស់ ក្អក​ឈឺ​បំពង់ក និង​ឈឺពោះ ហើយ​ត្រូវ​ចំណាយ​ប្រាក់​ព្យាបាល​អស់​ជាច្រើន។ លោក ដេន ដឿត៖«មើល​ទៅ​ដូច​វា​ប៉ះពាល់​ដល់​ប្រជាជន​ច្រើន​មែនទែន ទាំង​ផលប្រយោជន៍ ទាំង​សុខភាព ប៉ះពាល់​ខ្លាំង​មែនទែន។ ចង់​ឱ្យ​អាជ្ញាធរ ប្រព័ន្ធ​ផ្លូវច្បាប់​ហ្នឹង រឹត​បន្តឹង​ចំពោះ​ក្រុមហ៊ុន​ទាំងអស់​នៅ​ក្នុងស្រុក​ខ្មែរ ជួយ​ត្រួតពិនិត្យមើល​ក្រុមហ៊ុន​ទាំង​អស់ហ្នឹង​ឱ្យ​មាន​ទំនួល​ខុសត្រូវ​ឱ្យ​ខ្ពស់ មាន​ជា​សំណង​ប៉ះប៉ូវ​ដល់​បញ្ហា​សុខភាព​ហ្នឹង​ជា​លុយ​ជា​កាក់ ព្យាបាល​អ្វី​ដែល​ខ្លួនឯង​បាន​ធ្វើ​ហ្នឹង ឱ្យ​បាន​តឹងរ៉ឹង​បន្តិច»។ ក្រោយ​មាន​ការរិះគន់​ពី​ប្រជាពលរដ្ឋ​ពលរដ្ឋ អាជ្ញាធរ និង​ក្រុមហ៊ុន បាន​បកស្រាយ​ម្យ៉ាង​ម្នាក់ ផ្សេងៗ​ពី​គ្នា។ មន្ទីរ​ឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និង​នវានុវត្តន៍ ​ខេត្ត​បន្ទាយមានជ័យ បាន​បកស្រាយ​កាលពី​ថ្ងៃ​ទី១៦ ខែ​កក្កដា ថា បញ្ហា​ទឹក​មាន​ក្លិន​ស្អុយ និង​ល្អក់​នេះ កើតមានឡើង​តិចតួច​ប៉ុណ្ណោះ ហើយ​មូលហេតុ ដែល​ធ្វើ​ឱ្យ​ទឹក​កខ្វក់​នោះ គឺ​ដោយសារ​ការ​ជី​កកាយ​កប់​ប្រព័ន្ធ​លូ​បង្ហូរទឹក តាម​ដង​ផ្លូវ​ធ្វើ​អោយ​បែក​ធ្លាយ​បំពង់​បណ្ដាញ​ទឹក​ស្អាត​ជា​ញឹកញាប់ ដែល​នាំ​ឱ្យ​ជ្រាប ភក់ ហូរ​ចូល​ក្នុង​បណ្ដាញ​ចែកចាយ។ ចំណែក​ក្រុមហ៊ុន​អានកូ វ៉តធើរ សឹបផ្លាយ កាលពី​ថ្ងៃ​ទី១៦ ខែ​កក្កដា បាន​ចេញ​សេចក្ដីជូនដំណឹង ថា បញ្ហា​ផ្គត់ផ្គង់​ទឹក​មិន​គ្រប់គ្រាន់ ដោយសារ​គ្មាន​ភ្លៀង​ធ្លាក់ ជាហេតុ​ធ្វើ​ឱ្យ​ប្រភព​រក្សា​ទឹកឆៅ ដែល​មាន​ទីតាំងនៅ​អូរ​ខៃដន (Khay Dorn) ប្រទេស​ថៃ មានការ​រីង​រាក់​ជាច្រើន​ម៉ែត្រ។ ចំពោះ​បញ្ហា​ទឹក​មាន​ក្លិន និង​កខ្វក់ តំណាង​ក្រុមហ៊ុន អានកូ បាន​អះអាង​ថា ក្រុមបច្ចេកទេស​បាន​ធ្វើ​តេស្ត​ទឹក ដែល​ចម្រោះ​រួចហើយ ដើម្បី​ស្ទង់​កម្រិត​ល្អក់ កំហាប់​អាស៊ីត (pH) និង​សារធាតុ​ក្លរីន (CL) មុន​ចែកចាយ​ទឹក​ស្អាត​ទៅតាម​ផ្ទះ។ តំណាង​ក្រុមហ៊ុន ណែនាំ​ឱ្យ​ពលរដ្ឋ​ត្រូវ​ផ្ដល់​ដំណឹង​ដល់​ក្រុមហ៊ុន ដើម្បី​ចុះ​ពិនិត្យ​ប្រសិនបើ​ទឹក​ចេញពី​ក្បាល​រ៉ូប៊ីណេ ចេញ​មក​កខ្វក់។ ទោះជា​បែបនេះ​ក្ដី ពលរដ្ឋ​ឱ្យ​ដឹង​ថា បញ្ហា​ទឹកល្អក់ មាន​ស្លែ និង​ក្លិន​ស្អុយ​នេះ កើតឡើង​ជា​ច្រើន​ឆ្នាំ​មក​ហើយ ដោយ​ពលរដ្ឋ​បាន​ថត​បង្ហោះ​នៅ​លើ​បណ្ដាញ​សង្គម និង​រាយការណ៍​ទៅ​ក្រុមហ៊ុន​ជាច្រើន​ដង​មក​ហើយ ប៉ុន្តែ​នៅតែ​គ្មាន​ដំណោះស្រាយ។ បុគ្គលិក​ធ្វើការ​នៅ​កាស៊ីណូ​ក្រោន(Crown) ​ក្រុង​ប៉ោយប៉ែត ដែល​ជា​កម្មសិទ្ធិ​របស់​ឧកញ៉ា កុក អាន សុំ​មិន​បញ្ចេញ​ឈ្មោះ និង​សំឡេង ដោយ​បារម្ភ​ពី​បញ្ហា​សុវត្ថិភាព ប្រាប់​វិទ្យុ​អាស៊ី​សេរី ថា ក្រុមហ៊ុន អានកូ គ្រុប(ANCO GROUP) ​របស់​ឧកញ៉ា កុក អាន បាន​ទទួល​សិទ្ធ​ផ្ដាច់មុខ​ពី​រដ្ឋាភិបាល​ក្នុង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត និង​អគ្គិសនី នៅ​ក្រុង​ប៉ោយប៉ែត ទើប​ធ្វើ​ឱ្យ​ការ​ផ្ដល់​សេវា​ដល់​អ្នកប្រើប្រាស់​មិនសូវ​ល្អ ដោយសារ​គ្មាន​ក្រុមហ៊ុន​ផ្សេង មក​ប្រកួតប្រជែង។ បុគ្គលិក​រូប​នេះ បន្ត​ទៀត​ថា ក្នុង​មួយឆ្នាំៗ ឧកញ៉ា កុក អាន បានផល​ចំណេញ​ពី​កា​ផ្គត់ផ្គង់ ទឹក ភ្លើង នៅ​ក្រុង​ប៉ោយប៉ែត ជាច្រើន ប៉ុន្តែ​លោក​មិនសូវ​យក​ប្រាក់ចំណេញ​ទាំងនោះ ទៅ​អភិវឌ្ឍ​គុណភាព និង​ប្រសិទ្ធ​ភាព​សេវាកម្ម​ទាំងនោះ​ឡើយ។ វិទ្យុ​អាស៊ី​សេរី មិន​អាច​ទាក់ទង​ក្រុមហ៊ុន អានកូ វ៉តធើ សឹបផ្លាយ(ANCO Water Supply) ​និង​ប្រធានមន្ទីរ​ឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និង​នវានុវត្តន៍ ខេត្ត​បន្ទាយមានជ័យ លោក ញ៉ិល ប៊ុនធឿន ដើម្បី​សុំ​ការ​បកស្រាយ​ជុំវិញ​រឿង​នេះ​បានទេ នៅ​ថ្ងៃ​ទី១៨ ខែ​កក្កដា។ ទាក់ទិន​រឿង​នេះ អ្នកគ្រប់គ្រង​ប្រចាំ​ការិយាល័យ​អង្គការ​លីកាដូ (LICADHO) នៅ​ខេត្ត​បន្ទាយមានជ័យ លោក អ៊ិន គង់ជិត ជំរុញ​ឱ្យ​អាជ្ញាធរ​ពាក់ព័ន្ធ ចុះ​ស្រាវជ្រាវ​រក​កំហុស​បច្ចេកទេស និង​ដាក់​ពិន័យ​ចំពោះ​ក្រុមហ៊ុន ដើម្បី​បង្កើន​ប្រសិទ្ធភាព​សេវាកម្ម ព្រោះ​ករណី​ផ្គត់ផ្គង់​ទឹក​កខ្វក់​នេះ ប៉ះពាល់​ដល់​ការ​រស់ និង​សុខភាព​របស់​ពលរដ្ឋ​ជាច្រើន​គ្រួសារ។លោក អ៊ិន គង់ជិត៖«ប្រជាពលរដ្ឋ​នៅតែ​មាន​សិទ្ធិ​ប្ដឹង​ទាមទារ​សំណង​ពី​ក្រុមហ៊ុន​បាន​ដដែល។ រឿង​នេះ​គឺ ក្រុមហ៊ុន​ជា​អ្នក​ទទួលខុសត្រូវ​ទាំងស្រុង ព្រោះ​ក្រុមហ៊ុន​បាន​យក​ថ្លៃ​សេវា ពី​អ្នក​ប្រើប្រាស់ ហើយ​ធានា​ក្នុង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត​ដល់​ប្រជាពលរដ្ឋ»។ ក្រុមហ៊ុន​អានកូ (ANCO GROUP) ផ្គត់ផ្គង់​ទឹក​ស្អាត​ក្នុង​ក្រុង​ប៉ោយប៉ែត គឺជា​កម្មសិទ្ធិ​របស់​ឧកញ៉ា កុក អាន ដែល​ជា​អនុ​ប្រធាន​សមាគម​ឧកញ៉ា​កម្ពុជា និង​ជា​ឧកញ៉ា​ដ៏​មាន​ឥទ្ធិពល​មួយ​រូប ដែល​តែងតែ​ផ្ដល់​លុយ​ឱ្យ​រដ្ឋាភិបាល​ម្ដងៗ រាប់​លាន​ដុល្លារ។ ក្រុមហ៊ុន​នេះ បាន​ទទួល​សិទ្ធិ​ពី​រដ្ឋាភិបាល ក្នុង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត អគ្គិសនី កាស៊ីណូ និង​រីស្សត នៅ​តាម​ក្រុង​ក្នុង​ខេត្ត​ជាប់​ព្រំដែន​មួយ​ចំនួន ដូចជា ក្រុង​បាវិត ខេត្ត​ស្វាយរៀង និង​ក្រុង​ប៉ោយប៉ែត ខេត្ត​បន្ទាយមានជ័យ។ តែ​យ៉ាង​ណា​ក្ដី ជា​ញឹក​ញាប់ ក្រុមហ៊ុន​មួយ​នេះ តែងតែ​ទទួល​រង​ការ​រិះគន់​ពី​ប្រជាពលរដ្ឋ​ថា ផ្គត់ផ្គង់​ទឹក និង​អគ្គិសនី​មិន​បាន​ល្អ​ជា​ដើម។ ពលរដ្ឋ​ស្នើ​អាជ្ញាធរ​ក្រុង​ប៉ោយប៉ែត បើកឱកាស​ឱ្យ​ក្រុមហ៊ុន​ដទៃ​ទៀត ចូល​មក​វិនិយោគ​លើ​វិស័យ​ផ្គត់ផ្គង់​ទឹក​ស្អាត និង​អគ្គិសនី នៅ​ក្រុង​ប៉ោយប៉ែត ដើម្បី​បើក​ឱ្យ​មាន​ការប្រកួតប្រជែង ជាជាង​បណ្ដោយ​ឱ្យ​ក្រុមហ៊ុន​មួយ រកស៊ី​ផ្ដាច់មុខ និង​គិតតែពី​ប្រាក់ចំណេញ ជាង​សុខភាព និង​ការរស់នៅ​របស់​ប្រជាពលរដ្ឋ៕",
+    "datetime": "2024-07-19T01:02:00+07:00",
+    "domain": "rfa.org",
+    "url": "https://www.rfa.org/khmer/news/health/anco-company-demanded-to-take-responsibility-07182024135823.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.000800Z",
+  "updated_at": "2025-07-10T07:59:04.826635Z",
+  "inner_id": 284,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ប្រជាពលរដ្ឋ​នៅ​ក្រុង​ប៉ោយប៉ែត ទាមទារ​​ក្រុមហ៊ុន​ផ្គត់ផ្គង់​ទឹក អានកូ (ANCO) ឱ្យ​ផ្ដល់​សំណង និង​ទទួលខុសត្រូវ​លើ​កំហុស​បច្ចេកទេស​របស់​ខ្លួន ដែល​ចែកចាយ​ទឹក​មិន​ស្អាត​នាំ​ឱ្យ​ប៉ះពាល់​ដល់​សុខភាព និង​ជីវភាព ក្រោយ​ប្រើប្រាស់​ទឹក​កខ្វក់​ជិត​បី​ខែ​មកនេះ។",
+      "tokens": [
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "ទាមទារ",
+        "ក្រុមហ៊ុន",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        " ",
+        "អាន",
+        "កូ",
+        " ",
+        "(ANCO)",
+        " ",
+        "ឱ្យ",
+        "ផ្ដល់",
+        "សំណង",
+        " ",
+        "និង",
+        "ទទួលខុសត្រូវ",
+        "លើ",
+        "កំហុស",
+        "បច្ចេកទេស",
+        "របស់",
+        "ខ្លួន",
+        " ",
+        "ដែល",
+        "ចែកចាយ",
+        "ទឹក",
+        "មិន",
+        "ស្អាត",
+        "នាំឱ្យ",
+        "ប៉ះពាល់",
+        "ដល់",
+        "សុខភាព",
+        " ",
+        "និង",
+        "ជីវភាព",
+        " ",
+        "ក្រោយ",
+        "ប្រើប្រាស់",
+        "ទឹក",
+        "កខ្វក់",
+        "ជិត",
+        "បី",
+        "ខែ",
+        "មក",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មន្ត្រី​សង្គម​ស៊ីវិល ជំរុញ​ឱ្យ​អាជ្ញាធរ​ជំនាញ ត្រួតពិនិត្យ​លើ​កិច្ចការ​នេះ ដើម្បី​ធានា​ថា​ក្រុមហ៊ុន​ពន្លឿន​ការ​ដោះស្រាយ​ផ្គត់ផ្គង់​ទឹក​ស្អាត​ឱ្យ​បាន​គ្រប់គ្រាន់ និង​មានគុណ​ភាព។",
+      "tokens": [
+        "មន្ត្រី",
+        "សង្គម",
+        "ស៊ីវិល",
+        " ",
+        "ជំរុញ",
+        "ឱ្យ",
+        "អាជ្ញាធរ",
+        "ជំនាញ",
+        " ",
+        "ត្រួតពិនិត្យ",
+        "លើ",
+        "កិច្ចការ",
+        "នេះ",
+        " ",
+        "ដើម្បី",
+        "ធានា",
+        "ថា",
+        "ក្រុមហ៊ុន",
+        "ពន្លឿន",
+        "ការ",
+        "ដោះស្រាយ",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        "ស្អាត",
+        "ឱ្យ",
+        "បាន",
+        "គ្រប់គ្រាន់",
+        " ",
+        "និង",
+        "មាន",
+        "គុណភាព",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រជាពលរដ្ឋ​នៅ​ក្រុង​ប៉ោយប៉ែត មិន​អាច​ស៊ូទ្រាំ​នឹង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត ដែល​គ្មាន​គុណភាព របស់​ក្រុមហ៊ុន​អានកូ វ៉តធើរ សឹបផ្លាយ (ANCO Water Supply) បាន​ទៀត​នោះ​ទេ ដោយសារ​បញ្ហា​នេះ បាន​រំខាន​ដល់​កា​រស់នៅ និង​ប៉ះពាល់​សុខភាព​របស់​ពួកគាត់។",
+      "tokens": [
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "មិន",
+        "អាច",
+        "ស៊ូទ្រាំ",
+        "នឹង",
+        "ការផ្គត់ផ្គង់",
+        "ទឹក",
+        "ស្អាត",
+        " ",
+        "ដែល",
+        "គ្មាន",
+        "គុណភាព",
+        " ",
+        "របស់",
+        "ក្រុមហ៊ុន",
+        "អាន",
+        "កូ",
+        " ",
+        "វ៉ត",
+        "ធើរ",
+        " ",
+        "សឹប",
+        "ផ្លាយ",
+        " ",
+        "(ANCO",
+        " ",
+        "Water",
+        " ",
+        "Supply)",
+        " ",
+        "បាន",
+        "ទៀត",
+        "នោះ",
+        "ទេ",
+        " ",
+        "ដោយសារ",
+        "បញ្ហា",
+        "នេះ",
+        " ",
+        "បាន",
+        "រំខាន",
+        "ដល់",
+        "ការស់",
+        "នៅ",
+        " ",
+        "និង",
+        "ប៉ះពាល់",
+        "សុខភាព",
+        "របស់",
+        "ពួកគាត់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពលរដ្ឋ​នៅ​ក្រុង​ប៉ោយប៉ែត លោក ដេន ដឿត ប្រាប់​វិទ្យុ​អាស៊ី​សេរី នៅ​ថ្ងៃ​ទី១៨ ខែ​កក្កដា ថា មកទល់​ពេលនេះ ទឹក​ស្អាត​របស់​ក្រុមហ៊ុន អានកូ ​នៅតែ​កខ្វក់ និង​មាន​ក្លិន​មិន​ល្អ​ដដែល។",
+      "tokens": [
+        "ពលរដ្ឋ",
+        "នៅ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "លោក",
+        " ",
+        "ដេន",
+        " ",
+        "ដឿត",
+        " ",
+        "ប្រាប់",
+        "វិទ្យុ",
+        "អាស៊ី",
+        "សេរី",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "១៨",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "ថា",
+        " ",
+        "មកទល់",
+        "ពេលនេះ",
+        " ",
+        "ទឹក",
+        "ស្អាត",
+        "របស់",
+        "ក្រុមហ៊ុន",
+        " ",
+        "អាន",
+        "កូ",
+        " ",
+        "នៅតែ",
+        "កខ្វក់",
+        " ",
+        "និង",
+        "មាន",
+        "ក្លិន",
+        "មិន",
+        "ល្អ",
+        "ដដែល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization",
+          "B-Organization"
+        ],
+        [
+          "I-Organization",
+          "I-Organization"
+        ],
+        [
+          "I-Organization",
+          "I-Organization"
+        ],
+        [
+          "I-Organization",
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​ ដេន ដឿត ចង់​ឱ្យ​ក្រុមហ៊ុន​អានកូ ទទួលខុសត្រូវ​បញ្ហា​នេះ ព្រោះ​ក្រុមហ៊ុន បាន​ផ្គត់ផ្គង់​ទឹក​កខ្វក់​ជាង១ខែ​កន្លងមក​ហើយ និង​ធ្វើ​ឱ្យ​គ្រួសារ​របស់​លោក មាន​បញ្ហា​សុខភាព ដូចជា​រមាស់ ក្អក​ឈឺ​បំពង់ក និង​ឈឺពោះ ហើយ​ត្រូវ​ចំណាយ​ប្រាក់​ព្យាបាល​អស់​ជាច្រើន។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ដេន",
+        " ",
+        "ដឿត",
+        " ",
+        "ចង់ឱ្យ",
+        "ក្រុមហ៊ុន",
+        "អាន",
+        "កូ",
+        " ",
+        "ទទួលខុសត្រូវ",
+        "បញ្ហា",
+        "នេះ",
+        " ",
+        "ព្រោះ",
+        "ក្រុមហ៊ុន",
+        " ",
+        "បាន",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        "កខ្វក់",
+        "ជាង",
+        "១ខែ",
+        "កន្លងមក",
+        "ហើយ",
+        " ",
+        "និង",
+        "ធ្វើឱ្យ",
+        "គ្រួសារ",
+        "របស់",
+        "លោក",
+        " ",
+        "មាន",
+        "បញ្ហា",
+        "សុខភាព",
+        " ",
+        "ដូចជា",
+        "រមាស់",
+        " ",
+        "ក្អក",
+        "ឈឺ",
+        "បំពង់",
+        "ក",
+        " ",
+        "និង",
+        "ឈឺ",
+        "ពោះ",
+        " ",
+        "ហើយ",
+        "ត្រូវ",
+        "ចំណាយ",
+        "ប្រាក់",
+        "ព្យាបាល",
+        "អស់",
+        "ជាច្រើន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ដេន ដឿត៖",
+      "tokens": [
+        "លោក",
+        " ",
+        "ដេន",
+        " ",
+        "ដឿ",
+        "ត៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«មើល​ទៅ​ដូច​វា​ប៉ះពាល់​ដល់​ប្រជាជន​ច្រើន​មែនទែន ទាំង​ផលប្រយោជន៍ ទាំង​សុខភាព ប៉ះពាល់​ខ្លាំង​មែនទែន។",
+      "tokens": [
+        "«",
+        "មើល",
+        "ទៅ",
+        "ដូច",
+        "វា",
+        "ប៉ះពាល់",
+        "ដល់",
+        "ប្រជាជន",
+        "ច្រើន",
+        "មែនទែន",
+        " ",
+        "ទាំង",
+        "ផលប្រយោជន៍",
+        " ",
+        "ទាំង",
+        "សុខភាព",
+        " ",
+        "ប៉ះពាល់",
+        "ខ្លាំង",
+        "មែនទែន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចង់​ឱ្យ​អាជ្ញាធរ ប្រព័ន្ធ​ផ្លូវច្បាប់​ហ្នឹង រឹត​បន្តឹង​ចំពោះ​ក្រុមហ៊ុន​ទាំងអស់​នៅ​ក្នុងស្រុក​ខ្មែរ ជួយ​ត្រួតពិនិត្យមើល​ក្រុមហ៊ុន​ទាំង​អស់ហ្នឹង​ឱ្យ​មាន​ទំនួល​ខុសត្រូវ​ឱ្យ​ខ្ពស់ មាន​ជា​សំណង​ប៉ះប៉ូវ​ដល់​បញ្ហា​សុខភាព​ហ្នឹង​ជា​លុយ​ជា​កាក់ ព្យាបាល​អ្វី​ដែល​ខ្លួនឯង​បាន​ធ្វើ​ហ្នឹង ឱ្យ​បាន​តឹងរ៉ឹង​បន្តិច»។",
+      "tokens": [
+        "ចង់ឱ្យ",
+        "អាជ្ញាធរ",
+        " ",
+        "ប្រព័ន្ធ",
+        "ផ្លូវ",
+        "ច្បាប់",
+        "ហ្នឹង",
+        " ",
+        "រឹតបន្តឹង",
+        "ចំពោះ",
+        "ក្រុមហ៊ុន",
+        "ទាំងអស់",
+        "នៅក្នុង",
+        "ស្រុក",
+        "ខ្មែរ",
+        " ",
+        "ជួយ",
+        "ត្រួតពិនិត្យមើល",
+        "ក្រុមហ៊ុន",
+        "ទាំងអស់",
+        "ហ្នឹង",
+        "ឱ្យ",
+        "មាន",
+        "ទំនួល",
+        "ខុសត្រូវ",
+        "ឱ្យ",
+        "ខ្ពស់",
+        " ",
+        "មាន",
+        "ជា",
+        "សំណង",
+        "ប៉ះ",
+        "ប៉ូវ",
+        "ដល់",
+        "បញ្ហា",
+        "សុខភាព",
+        "ហ្នឹង",
+        "ជា",
+        "លុយ",
+        "ជា",
+        "កាក់",
+        " ",
+        "ព្យាបាល",
+        "អ្វី",
+        "ដែល",
+        "ខ្លួន",
+        "ឯង",
+        "បាន",
+        "ធ្វើ",
+        "ហ្នឹង",
+        " ",
+        "ឱ្យ",
+        "បាន",
+        "តឹងរ៉ឹង",
+        "បន្តិច",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រោយ​មាន​ការរិះគន់​ពី​ប្រជាពលរដ្ឋ​ពលរដ្ឋ អាជ្ញាធរ និង​ក្រុមហ៊ុន បាន​បកស្រាយ​ម្យ៉ាង​ម្នាក់ ផ្សេងៗ",
+      "tokens": [
+        "ក្រោយ",
+        "មាន",
+        "ការរិះគន់",
+        "ពី",
+        "ប្រជាពលរដ្ឋ",
+        "ពលរដ្ឋ",
+        " ",
+        "អាជ្ញាធរ",
+        " ",
+        "និង",
+        "ក្រុមហ៊ុន",
+        " ",
+        "បាន",
+        "បកស្រាយ",
+        "ម្យ៉ាង",
+        "ម្នាក់",
+        " ",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ពី​គ្នា។",
+      "tokens": [
+        "ពី",
+        "គ្នា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មន្ទីរ​ឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និង​នវានុវត្តន៍ ​ខេត្ត​បន្ទាយមានជ័យ បាន​បកស្រាយ​កាលពី​ថ្ងៃ​ទី១៦ ខែ​កក្កដា ថា បញ្ហា​ទឹក​មាន​ក្លិន​ស្អុយ និង​ល្អក់​នេះ កើតមានឡើង​តិចតួច​ប៉ុណ្ណោះ ហើយ​មូលហេតុ ដែល​ធ្វើ​ឱ្យ​ទឹក​កខ្វក់​នោះ គឺ​ដោយសារ​ការ​ជី​កកាយ​កប់​ប្រព័ន្ធ​លូ​បង្ហូរទឹក តាម​ដង​ផ្លូវ​ធ្វើ​អោយ​បែក​ធ្លាយ​បំពង់​បណ្ដាញ​ទឹក​ស្អាត​ជា​ញឹកញាប់ ដែល​នាំ​ឱ្យ​ជ្រាប ភក់ ហូរ​ចូល​ក្នុង​បណ្ដាញ​ចែកចាយ។",
+      "tokens": [
+        "មន្ទីរ",
+        "ឧស្សាហកម្ម",
+        " ",
+        "វិទ្យាសាស្ត្រ",
+        " ",
+        "បច្ចេកវិទ្យា",
+        " ",
+        "និង",
+        "ន",
+        "វានុវត្តន៍",
+        " ",
+        "ខេត្ត",
+        "បន្ទាយមានជ័យ",
+        " ",
+        "បាន",
+        "បកស្រាយ",
+        "កាលពី",
+        "ថ្ងៃទី",
+        "១៦",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "ថា",
+        " ",
+        "បញ្ហា",
+        "ទឹក",
+        "មាន",
+        "ក្លិន",
+        "ស្អុយ",
+        " ",
+        "និង",
+        "ល្អក់",
+        "នេះ",
+        " ",
+        "កើត",
+        "មាន",
+        "ឡើង",
+        "តិចតួច",
+        "ប៉ុណ្ណោះ",
+        " ",
+        "ហើយ",
+        "មូលហេតុ",
+        " ",
+        "ដែល",
+        "ធ្វើឱ្យ",
+        "ទឹក",
+        "កខ្វក់",
+        "នោះ",
+        " ",
+        "គឺ",
+        "ដោយសារ",
+        "ការ",
+        "ជីក",
+        "កាយ",
+        "កប់",
+        "ប្រព័ន្ធ",
+        "លូ",
+        "បង្ហូរ",
+        "ទឹក",
+        " ",
+        "តាម",
+        "ដងផ្លូវ",
+        "ធ្វើអោយ",
+        "បែក",
+        "ធ្លាយ",
+        "បំពង់",
+        "បណ្ដាញ",
+        "ទឹក",
+        "ស្អាត",
+        "ជាញឹកញាប់",
+        " ",
+        "ដែល",
+        "នាំឱ្យ",
+        "ជ្រាប",
+        " ",
+        "ភក់",
+        " ",
+        "ហូរ",
+        "ចូលក្នុង",
+        "បណ្ដាញ",
+        "ចែកចាយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែក​ក្រុមហ៊ុន​អានកូ វ៉តធើរ សឹបផ្លាយ កាលពី​ថ្ងៃ​ទី១៦ ខែ​កក្កដា បាន​ចេញ​សេចក្ដីជូនដំណឹង ថា បញ្ហា​ផ្គត់ផ្គង់​ទឹក​មិន​គ្រប់គ្រាន់ ដោយសារ​គ្មាន​ភ្លៀង​ធ្លាក់ ជាហេតុ​ធ្វើ​ឱ្យ​ប្រភព​រក្សា​ទឹកឆៅ ដែល​មាន​ទីតាំងនៅ​អូរ​ខៃដន (Khay Dorn) ប្រទេស​ថៃ មានការ​រីង​រាក់​ជាច្រើន​ម៉ែត្រ។",
+      "tokens": [
+        "ចំណែក",
+        "ក្រុមហ៊ុន",
+        "អាន",
+        "កូ",
+        " ",
+        "វ៉ត",
+        "ធើរ",
+        " ",
+        "សឹប",
+        "ផ្លាយ",
+        " ",
+        "កាលពី",
+        "ថ្ងៃទី",
+        "១៦",
+        " ",
+        "ខែកក្កដា",
+        " ",
+        "បាន",
+        "ចេញ",
+        "សេចក្ដីជូនដំណឹង",
+        " ",
+        "ថា",
+        " ",
+        "បញ្ហា",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        "មិន",
+        "គ្រប់គ្រាន់",
+        " ",
+        "ដោយសារ",
+        "គ្មាន",
+        "ភ្លៀង",
+        "ធ្លាក់",
+        " ",
+        "ជា",
+        "ហេតុ",
+        "ធ្វើឱ្យ",
+        "ប្រភព",
+        "រក្សា",
+        "ទឹក",
+        "ឆៅ",
+        " ",
+        "ដែល",
+        "មាន",
+        "ទីតាំង",
+        "នៅ",
+        "អូរ",
+        "ខៃ",
+        "ដន",
+        " ",
+        "(Khay",
+        " ",
+        "Dorn)",
+        " ",
+        "ប្រទេស",
+        "ថៃ",
+        " ",
+        "មាន",
+        "ការរីងរាក់",
+        "ជាច្រើន",
+        "ម៉ែត្រ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំពោះ​បញ្ហា​ទឹក​មាន​ក្លិន និង​កខ្វក់ តំណាង​ក្រុមហ៊ុន អានកូ បាន​អះអាង​ថា ក្រុមបច្ចេកទេស​បាន​ធ្វើ​តេស្ត​ទឹក ដែល​ចម្រោះ​រួចហើយ ដើម្បី​ស្ទង់​កម្រិត​ល្អក់ កំហាប់​អាស៊ីត (pH) និង​សារធាតុ​ក្លរីន (CL) មុន​ចែកចាយ​ទឹក​ស្អាត​ទៅតាម​ផ្ទះ។",
+      "tokens": [
+        "ចំពោះ",
+        "បញ្ហា",
+        "ទឹក",
+        "មាន",
+        "ក្លិន",
+        " ",
+        "និង",
+        "កខ្វក់",
+        " ",
+        "តំណាង",
+        "ក្រុមហ៊ុន",
+        " ",
+        "អាន",
+        "កូ",
+        " ",
+        "បាន",
+        "អះអាង",
+        "ថា",
+        " ",
+        "ក្រុម",
+        "បច្ចេកទេស",
+        "បាន",
+        "ធ្វើតេស្ត",
+        "ទឹក",
+        " ",
+        "ដែល",
+        "ចម្រោះ",
+        "រួចហើយ",
+        " ",
+        "ដើម្បី",
+        "ស្ទង់",
+        "កម្រិត",
+        "ល្អក់",
+        " ",
+        "កំហាប់",
+        "អាស៊ីត",
+        " ",
+        "(pH)",
+        " ",
+        "និង",
+        "សារធាតុ",
+        "ក្លរីន",
+        " ",
+        "(CL)",
+        " ",
+        "មុន",
+        "ចែកចាយ",
+        "ទឹក",
+        "ស្អាត",
+        "ទៅ",
+        "តាម",
+        "ផ្ទះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តំណាង​ក្រុមហ៊ុន ណែនាំ​ឱ្យ​ពលរដ្ឋ​ត្រូវ​ផ្ដល់​ដំណឹង​ដល់​ក្រុមហ៊ុន ដើម្បី​ចុះ​ពិនិត្យ​ប្រសិនបើ​ទឹក​ចេញពី​ក្បាល​រ៉ូប៊ីណេ ចេញ​មក​កខ្វក់។",
+      "tokens": [
+        "តំណាង",
+        "ក្រុមហ៊ុន",
+        " ",
+        "ណែនាំ",
+        "ឱ្យ",
+        "ពលរដ្ឋ",
+        "ត្រូវ",
+        "ផ្ដល់",
+        "ដំណឹង",
+        "ដល់",
+        "ក្រុមហ៊ុន",
+        " ",
+        "ដើម្បី",
+        "ចុះ",
+        "ពិនិត្យ",
+        "ប្រសិនបើ",
+        "ទឹក",
+        "ចេញ",
+        "ពី",
+        "ក្បាល",
+        "រ៉ូប៊ីណេ",
+        " ",
+        "ចេញមក",
+        "កខ្វក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទោះជា​បែបនេះ​ក្ដី ពលរដ្ឋ​ឱ្យ​ដឹង​ថា បញ្ហា​ទឹកល្អក់ មាន​ស្លែ និង​ក្លិន​ស្អុយ​នេះ កើតឡើង​ជា​ច្រើន​ឆ្នាំ​មក​ហើយ ដោយ​ពលរដ្ឋ​បាន​ថត​បង្ហោះ​នៅ​លើ​បណ្ដាញ​សង្គម និង​រាយការណ៍​ទៅ​ក្រុមហ៊ុន​ជាច្រើន​ដង​មក​ហើយ ប៉ុន្តែ​នៅតែ​គ្មាន​ដំណោះស្រាយ។",
+      "tokens": [
+        "ទោះជា",
+        "បែប",
+        "នេះ",
+        "ក្ដី",
+        " ",
+        "ពលរដ្ឋ",
+        "ឱ្យដឹង",
+        "ថា",
+        " ",
+        "បញ្ហា",
+        "ទឹក",
+        "ល្អក់",
+        " ",
+        "មាន",
+        "ស្លែ",
+        " ",
+        "និង",
+        "ក្លិន",
+        "ស្អុយ",
+        "នេះ",
+        " ",
+        "កើតឡើង",
+        "ជាច្រើន",
+        "ឆ្នាំ",
+        "មកហើយ",
+        " ",
+        "ដោយ",
+        "ពលរដ្ឋ",
+        "បាន",
+        "ថត",
+        "បង្ហោះ",
+        "នៅលើ",
+        "បណ្ដាញ",
+        "សង្គម",
+        " ",
+        "និង",
+        "រាយការណ៍",
+        "ទៅ",
+        "ក្រុមហ៊ុន",
+        "ជាច្រើន",
+        "ដង",
+        "មក",
+        "ហើយ",
+        " ",
+        "ប៉ុន្តែ",
+        "នៅតែ",
+        "គ្មាន",
+        "ដំណោះស្រាយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បុគ្គលិក​ធ្វើការ​នៅ​កាស៊ីណូ​ក្រោន(Crown) ​ក្រុង​ប៉ោយប៉ែត ដែល​ជា​កម្មសិទ្ធិ​របស់​ឧកញ៉ា កុក អាន សុំ​មិន​បញ្ចេញ​ឈ្មោះ និង​សំឡេង ដោយ​បារម្ភ​ពី​បញ្ហា​សុវត្ថិភាព ប្រាប់​វិទ្យុ​អាស៊ី​សេរី ថា ក្រុមហ៊ុន អានកូ គ្រុប(ANCO GROUP) ​របស់​ឧកញ៉ា កុក អាន បាន​ទទួល​សិទ្ធ​ផ្ដាច់មុខ​ពី​រដ្ឋាភិបាល​ក្នុង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត និង​អគ្គិសនី នៅ​ក្រុង​ប៉ោយប៉ែត ទើប​ធ្វើ​ឱ្យ​ការ​ផ្ដល់​សេវា​ដល់​អ្នកប្រើប្រាស់​មិនសូវ​ល្អ ដោយសារ​គ្មាន​ក្រុមហ៊ុន​ផ្សេង មក​ប្រកួតប្រជែង។",
+      "tokens": [
+        "បុគ្គលិក",
+        "ធ្វើការ",
+        "នៅ",
+        "កាស៊ីណូ",
+        "ក្រោន",
+        "(Crown)",
+        " ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "ដែល",
+        "ជា",
+        "កម្មសិទ្ធិ",
+        "របស់",
+        "ឧកញ៉ា",
+        " ",
+        "កុក",
+        " ",
+        "អាន",
+        " ",
+        "សុំ",
+        "មិន",
+        "បញ្ចេញ",
+        "ឈ្មោះ",
+        " ",
+        "និង",
+        "សំឡេង",
+        " ",
+        "ដោយ",
+        "បារម្ភ",
+        "ពី",
+        "បញ្ហា",
+        "សុវត្ថិភាព",
+        " ",
+        "ប្រាប់",
+        "វិទ្យុ",
+        "អាស៊ី",
+        "សេរី",
+        " ",
+        "ថា",
+        " ",
+        "ក្រុមហ៊ុន",
+        " ",
+        "អាន",
+        "កូ",
+        " ",
+        "គ្រុប",
+        "(ANCO",
+        " ",
+        "GROUP)",
+        " ",
+        "របស់",
+        "ឧកញ៉ា",
+        " ",
+        "កុក",
+        " ",
+        "អាន",
+        " ",
+        "បាន",
+        "ទទួល",
+        "សិទ្ធ",
+        "ផ្ដាច់",
+        "មុខ",
+        "ពី",
+        "រដ្ឋាភិបាល",
+        "ក្នុង",
+        "ការផ្គត់ផ្គង់",
+        "ទឹក",
+        "ស្អាត",
+        " ",
+        "និង",
+        "អគ្គិសនី",
+        " ",
+        "នៅ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "ទើប",
+        "ធ្វើឱ្យ",
+        "ការផ្ដល់",
+        "សេវា",
+        "ដល់",
+        "អ្នកប្រើប្រាស់",
+        "មិន",
+        "សូវ",
+        "ល្អ",
+        " ",
+        "ដោយសារ",
+        "គ្មាន",
+        "ក្រុមហ៊ុន",
+        "ផ្សេង",
+        " ",
+        "មក",
+        "ប្រកួតប្រជែង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បុគ្គលិក​រូប​នេះ បន្ត​ទៀត​ថា ក្នុង​មួយឆ្នាំៗ",
+      "tokens": [
+        "បុគ្គលិក",
+        "រូប",
+        "នេះ",
+        " ",
+        "បន្ត",
+        "ទៀត",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "មួយ",
+        "ឆ្នាំ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឧកញ៉ា កុក អាន បានផល​ចំណេញ​ពី​កា​ផ្គត់ផ្គង់ ទឹក ភ្លើង នៅ​ក្រុង​ប៉ោយប៉ែត ជាច្រើន ប៉ុន្តែ​លោក​មិនសូវ​យក​ប្រាក់ចំណេញ​ទាំងនោះ ទៅ​អភិវឌ្ឍ​គុណភាព និង​ប្រសិទ្ធ​ភាព​សេវាកម្ម​ទាំងនោះ​ឡើយ។",
+      "tokens": [
+        "ឧកញ៉ា",
+        " ",
+        "កុក",
+        " ",
+        "អាន",
+        " ",
+        "បាន",
+        "ផលចំណេញ",
+        "ពី",
+        "កាផ្គត់ផ្គង់",
+        " ",
+        "ទឹក",
+        " ",
+        "ភ្លើង",
+        " ",
+        "នៅ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "ជាច្រើន",
+        " ",
+        "ប៉ុន្តែ",
+        "លោក",
+        "មិន",
+        "សូវ",
+        "យក",
+        "ប្រាក់",
+        "ចំណេញ",
+        "ទាំងនោះ",
+        " ",
+        "ទៅ",
+        "អភិវឌ្ឍ",
+        "គុណភាព",
+        " ",
+        "និង",
+        "ប្រសិទ្ធភាព",
+        "សេវាកម្ម",
+        "ទាំងនោះ",
+        "ឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វិទ្យុ​អាស៊ី​សេរី មិន​អាច​ទាក់ទង​ក្រុមហ៊ុន អានកូ វ៉តធើ សឹបផ្លាយ(ANCO Water Supply) ​និង​ប្រធានមន្ទីរ​ឧស្សាហកម្ម វិទ្យាសាស្ត្រ បច្ចេកវិទ្យា និង​នវានុវត្តន៍ ខេត្ត​បន្ទាយមានជ័យ លោក ញ៉ិល ប៊ុនធឿន ដើម្បី​សុំ​ការ​បកស្រាយ​ជុំវិញ​រឿង​នេះ​បានទេ នៅ​ថ្ងៃ​ទី១៨ ខែ​កក្កដា។",
+      "tokens": [
+        "វិទ្យុ",
+        "អាស៊ី",
+        "សេរី",
+        " ",
+        "មិន",
+        "អាច",
+        "ទាក់ទង",
+        "ក្រុមហ៊ុន",
+        " ",
+        "អាន",
+        "កូ",
+        " ",
+        "វ៉ត",
+        "ធើ",
+        " ",
+        "សឹប",
+        "ផ្លាយ",
+        "(ANCO",
+        " ",
+        "Water",
+        " ",
+        "Supply)",
+        " ",
+        "និង",
+        "ប្រធាន",
+        "មន្ទីរ",
+        "ឧស្សាហកម្ម",
+        " ",
+        "វិទ្យាសាស្ត្រ",
+        " ",
+        "បច្ចេកវិទ្យា",
+        " ",
+        "និង",
+        "ន",
+        "វានុវត្តន៍",
+        " ",
+        "ខេត្ត",
+        "បន្ទាយមានជ័យ",
+        " ",
+        "លោក",
+        " ",
+        "ញ៉ិល",
+        " ",
+        "ប៊ុន",
+        "ធឿន",
+        " ",
+        "ដើម្បី",
+        "សុំ",
+        "ការបកស្រាយ",
+        "ជុំវិញ",
+        "រឿង",
+        "នេះ",
+        "បាន",
+        "ទេ",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី",
+        "១៨",
+        " ",
+        "ខែកក្កដា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទាក់ទិន​រឿង​នេះ អ្នកគ្រប់គ្រង​ប្រចាំ​ការិយាល័យ​អង្គការ​លីកាដូ (LICADHO) នៅ​ខេត្ត​បន្ទាយមានជ័យ លោក អ៊ិន គង់ជិត ជំរុញ​ឱ្យ​អាជ្ញាធរ​ពាក់ព័ន្ធ ចុះ​ស្រាវជ្រាវ​រក​កំហុស​បច្ចេកទេស និង​ដាក់​ពិន័យ​ចំពោះ​ក្រុមហ៊ុន ដើម្បី​បង្កើន​ប្រសិទ្ធភាព​សេវាកម្ម ព្រោះ​ករណី​ផ្គត់ផ្គង់​ទឹក​កខ្វក់​នេះ ប៉ះពាល់​ដល់​ការ​រស់ និង​សុខភាព​របស់​ពលរដ្ឋ​ជាច្រើន​គ្រួសារ។",
+      "tokens": [
+        "ទាក់ទិន",
+        "រឿង",
+        "នេះ",
+        " ",
+        "អ្នកគ្រប់គ្រង",
+        "ប្រចាំ",
+        "ការិយាល័យ",
+        "អង្គការ",
+        "លីកាដូ",
+        " ",
+        "(LICADHO)",
+        " ",
+        "នៅ",
+        "ខេត្ត",
+        "បន្ទាយមានជ័យ",
+        " ",
+        "លោក",
+        " ",
+        "អ៊ិន",
+        " ",
+        "គង់",
+        "ជិត",
+        " ",
+        "ជំរុញ",
+        "ឱ្យ",
+        "អាជ្ញាធរ",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "ចុះ",
+        "ស្រាវជ្រាវ",
+        "រក",
+        "កំហុស",
+        "បច្ចេកទេស",
+        " ",
+        "និង",
+        "ដាក់",
+        "ពិន័យ",
+        "ចំពោះ",
+        "ក្រុមហ៊ុន",
+        " ",
+        "ដើម្បី",
+        "បង្កើន",
+        "ប្រសិទ្ធភាព",
+        "សេវាកម្ម",
+        " ",
+        "ព្រោះ",
+        "ករណី",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        "កខ្វក់",
+        "នេះ",
+        " ",
+        "ប៉ះពាល់",
+        "ដល់",
+        "ការរស់",
+        " ",
+        "និង",
+        "សុខភាព",
+        "របស់",
+        "ពលរដ្ឋ",
+        "ជាច្រើន",
+        "គ្រួសារ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក អ៊ិន គង់ជិត៖",
+      "tokens": [
+        "លោក",
+        " ",
+        "អ៊ិន",
+        " ",
+        "គង់",
+        "ជិត៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«ប្រជាពលរដ្ឋ​នៅតែ​មាន​សិទ្ធិ​ប្ដឹង​ទាមទារ​សំណង​ពី​ក្រុមហ៊ុន​បាន​ដដែល។",
+      "tokens": [
+        "«",
+        "ប្រជាពលរដ្ឋ",
+        "នៅតែ",
+        "មាន",
+        "សិទ្ធិ",
+        "ប្ដឹង",
+        "ទាមទារ",
+        "សំណង",
+        "ពី",
+        "ក្រុមហ៊ុន",
+        "បាន",
+        "ដដែល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រឿង​នេះ​គឺ ក្រុមហ៊ុន​ជា​អ្នក​ទទួលខុសត្រូវ​ទាំងស្រុង ព្រោះ​ក្រុមហ៊ុន​បាន​យក​ថ្លៃ​សេវា ពី​អ្នក​ប្រើប្រាស់ ហើយ​ធានា​ក្នុង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត​ដល់​ប្រជាពលរដ្ឋ»។",
+      "tokens": [
+        "រឿង",
+        "នេះ",
+        "គឺ",
+        " ",
+        "ក្រុមហ៊ុន",
+        "ជា",
+        "អ្នកទទួលខុសត្រូវ",
+        "ទាំងស្រុង",
+        " ",
+        "ព្រោះ",
+        "ក្រុមហ៊ុន",
+        "បាន",
+        "យក",
+        "ថ្លៃ",
+        "សេវា",
+        " ",
+        "ពី",
+        "អ្នកប្រើប្រាស់",
+        " ",
+        "ហើយ",
+        "ធានា",
+        "ក្នុង",
+        "ការផ្គត់ផ្គង់",
+        "ទឹក",
+        "ស្អាត",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រុមហ៊ុន​អានកូ (ANCO GROUP) ផ្គត់ផ្គង់​ទឹក​ស្អាត​ក្នុង​ក្រុង​ប៉ោយប៉ែត គឺជា​កម្មសិទ្ធិ​របស់​ឧកញ៉ា កុក អាន ដែល​ជា​អនុ​ប្រធាន​សមាគម​ឧកញ៉ា​កម្ពុជា និង​ជា​ឧកញ៉ា​ដ៏​មាន​ឥទ្ធិពល​មួយ​រូប ដែល​តែងតែ​ផ្ដល់​លុយ​ឱ្យ​រដ្ឋាភិបាល​ម្ដងៗ",
+      "tokens": [
+        "ក្រុមហ៊ុន",
+        "អាន",
+        "កូ",
+        " ",
+        "(ANCO",
+        " ",
+        "GROUP)",
+        " ",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        "ស្អាត",
+        "ក្នុង",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "គឺជា",
+        "កម្មសិទ្ធិ",
+        "របស់",
+        "ឧកញ៉ា",
+        " ",
+        "កុក",
+        " ",
+        "អាន",
+        " ",
+        "ដែល",
+        "ជា",
+        "អនុប្រធាន",
+        "សមាគម",
+        "ឧកញ៉ា",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "ជា",
+        "ឧកញ៉ា",
+        "ដ៏",
+        "មាន",
+        "ឥទ្ធិពល",
+        "មួយ",
+        "រូប",
+        " ",
+        "ដែល",
+        "តែងតែ",
+        "ផ្ដល់",
+        "លុយ",
+        "ឱ្យ",
+        "រដ្ឋាភិបាល",
+        "ម្ដង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រាប់​លាន​ដុល្លារ។",
+      "tokens": [
+        "រាប់",
+        "លាន",
+        "ដុល្លារ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រុមហ៊ុន​នេះ បាន​ទទួល​សិទ្ធិ​ពី​រដ្ឋាភិបាល ក្នុង​ការ​ផ្គត់ផ្គង់​ទឹក​ស្អាត អគ្គិសនី កាស៊ីណូ និង​រីស្សត នៅ​តាម​ក្រុង​ក្នុង​ខេត្ត​ជាប់​ព្រំដែន​មួយ​ចំនួន ដូចជា ក្រុង​បាវិត ខេត្ត​ស្វាយរៀង និង​ក្រុង​ប៉ោយប៉ែត ខេត្ត​បន្ទាយមានជ័យ។",
+      "tokens": [
+        "ក្រុមហ៊ុន",
+        "នេះ",
+        " ",
+        "បាន",
+        "ទទួល",
+        "សិទ្ធិ",
+        "ពី",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ក្នុង",
+        "ការផ្គត់ផ្គង់",
+        "ទឹក",
+        "ស្អាត",
+        " ",
+        "អគ្គិសនី",
+        " ",
+        "កាស៊ីណូ",
+        " ",
+        "និង",
+        "រី",
+        "ស្សត",
+        " ",
+        "នៅ",
+        "តាម",
+        "ក្រុង",
+        "ក្នុង",
+        "ខេត្ត",
+        "ជាប់",
+        "ព្រំដែន",
+        "មួយចំនួន",
+        " ",
+        "ដូចជា",
+        " ",
+        "ក្រុង",
+        "បាវិត",
+        " ",
+        "ខេត្ត",
+        "ស្វាយរៀង",
+        " ",
+        "និង",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "ខេត្ត",
+        "បន្ទាយមានជ័យ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តែ​យ៉ាង​ណា​ក្ដី ជា​ញឹក​ញាប់ ក្រុមហ៊ុន​មួយ​នេះ តែងតែ​ទទួល​រង​ការ​រិះគន់​ពី​ប្រជាពលរដ្ឋ​ថា ផ្គត់ផ្គង់​ទឹក និង​អគ្គិសនី​មិន​បាន​ល្អ​ជា​ដើម។",
+      "tokens": [
+        "តែ",
+        "យ៉ាងណា",
+        "ក្ដី",
+        " ",
+        "ជាញឹកញាប់",
+        " ",
+        "ក្រុមហ៊ុន",
+        "មួយ",
+        "នេះ",
+        " ",
+        "តែងតែ",
+        "ទទួលរង",
+        "ការរិះគន់",
+        "ពី",
+        "ប្រជាពលរដ្ឋ",
+        "ថា",
+        " ",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        " ",
+        "និង",
+        "អគ្គិសនី",
+        "មិន",
+        "បាន",
+        "ល្អ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពលរដ្ឋ​ស្នើ​អាជ្ញាធរ​ក្រុង​ប៉ោយប៉ែត បើកឱកាស​ឱ្យ​ក្រុមហ៊ុន​ដទៃ​ទៀត ចូល​មក​វិនិយោគ​លើ​វិស័យ​ផ្គត់ផ្គង់​ទឹក​ស្អាត និង​អគ្គិសនី នៅ​ក្រុង​ប៉ោយប៉ែត ដើម្បី​បើក​ឱ្យ​មាន​ការប្រកួតប្រជែង ជាជាង​បណ្ដោយ​ឱ្យ​ក្រុមហ៊ុន​មួយ រកស៊ី​ផ្ដាច់មុខ និង​គិតតែពី​ប្រាក់ចំណេញ ជាង​សុខភាព និង​ការរស់នៅ​របស់​ប្រជាពលរដ្ឋ៕",
+      "tokens": [
+        "ពលរដ្ឋ",
+        "ស្នើ",
+        "អាជ្ញាធរ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "បើក",
+        "ឱកាស",
+        "ឱ្យ",
+        "ក្រុមហ៊ុន",
+        "ដទៃ",
+        "ទៀត",
+        " ",
+        "ចូលមក",
+        "វិនិយោគ",
+        "លើ",
+        "វិស័យ",
+        "ផ្គត់ផ្គង់",
+        "ទឹក",
+        "ស្អាត",
+        " ",
+        "និង",
+        "អគ្គិសនី",
+        " ",
+        "នៅ",
+        "ក្រុង",
+        "ប៉ោយប៉ែត",
+        " ",
+        "ដើម្បី",
+        "បើក",
+        "ឱ្យ",
+        "មាន",
+        "ការប្រកួតប្រជែង",
+        " ",
+        "ជាជាង",
+        "បណ្ដោយ",
+        "ឱ្យ",
+        "ក្រុមហ៊ុន",
+        "មួយ",
+        " ",
+        "រកស៊ី",
+        "ផ្ដាច់",
+        "មុខ",
+        " ",
+        "និង",
+        "គិត",
+        "តែ",
+        "ពី",
+        "ប្រាក់",
+        "ចំណេញ",
+        " ",
+        "ជាង",
+        "សុខភាព",
+        " ",
+        "និង",
+        "ការរស់នៅ",
+        "របស់",
+        "ប្រជាពលរដ្ឋ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

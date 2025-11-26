@@ -1,0 +1,635 @@
+{
+  "id": 32438,
+  "annotations": [
+    {
+      "id": 3912,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 442,
+            "end": 455,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "93f9b6c6-805b-49f3-b3a8-7738dfa52516",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 86,
+            "end": 93,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5ec3eb37-0c60-488a-9a6b-7a67cc40190a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 147,
+            "end": 154,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fcfa3361-0642-4f41-9615-1c7a5ccd52c7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 188,
+            "end": 195,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1fff21c5-6ca8-430b-b89b-df85e4f5c797",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 218,
+            "end": 225,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "de2cfa2d-d8b2-48a4-b84d-e90979d9a7ac",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 322,
+            "end": 329,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "6f357be8-f820-49d4-92e1-5ddd194abea0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 106,
+            "end": 115,
+            "text": "ប្រទេសចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e1dc9a50-8e8d-475d-b555-7c296a2894f1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 201,
+            "end": 210,
+            "text": "ប្រទេសចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "95a7d3e5-a5a3-4b3f-adc7-ef5f542cd9f9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 356,
+            "end": 365,
+            "text": "ប្រទេសចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "134a2081-8f68-42fe-9bc3-4e015eb22487",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "d00006ea-f300-4938-85a1-a4db1f4b2d86",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.430782Z",
+      "updated_at": "2025-07-10T07:47:12.430786Z",
+      "draft_created_at": null,
+      "lead_time": 28.033,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "20e69ec5-c2bf-4fab-8042-a9cc95fab64a",
+      "import_id": 1808,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32438,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "2844ecb8-fc15-4be4-84f6-1aa760b23205",
+    "title": "មន្ដ្រីជំនាញកម្ពុជា ចុះយកសំណាកក្រពើ ដើម្បីវិភាគជំងឺ មុននឹងនាំចេញក្រពើរស់ ទៅកាន់ប្រទេសចិន",
+    "content": "ការចុះយកសំណាកដើម្បីវិភាគរកមេរោគនេះ ធ្វើឡើងក្នុងគោលបំណងសម្រួលដល់ការនាំចេញក្រពើចិញ្ចឹមពីកម្ពុជាទៅកាន់ទីផ្សារប្រទេសចិន។ សូមជម្រាបថា នេះជាលើកទី១ហើយ ដែលកម្ពុជាទទួលបានការអនុញ្ញាតនាំក្រពើរស់ចេញពីកម្ពុជាទៅកាន់ប្រទេសចិន ប៉ុន្តែកម្ពុជាត្រូវបំពេញបែបបទឲ្យស្របតាមស្តង់ដារនិងអនុសញ្ញាសាយតេសជាមុនសិន។ នៅពេលដែលនាំចេញលើកទី១ទទួលបានជោគជ័យ នោះកម្ពុជានឹងមានទីផ្សារសត្វក្រពើរស់នៅប្រទេសចិន ដែលមានវិសាលភាពធំ និងអាចផ្តល់ផលប្រយោជន៍សេដ្ឋកិច្ចដល់អ្នកចិញ្ចឹមសត្វក្រពើក្នុងប្រទេសកម្ពុជា៕",
+    "datetime": "2025-01-13T00:22:00+07:00",
+    "domain": "dap-news.com",
+    "url": "https://dap-news.com/national/2025/01/12/479890/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.055995Z",
+  "updated_at": "2025-07-10T07:47:12.055998Z",
+  "inner_id": 382,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ការចុះយកសំណាកដើម្បីវិភាគរកមេរោគនេះ ធ្វើឡើងក្នុងគោលបំណងសម្រួលដល់ការនាំចេញក្រពើចិញ្ចឹមពីកម្ពុជាទៅកាន់ទីផ្សារប្រទេសចិន។",
+      "tokens": [
+        "ការចុះ",
+        "យក",
+        "សំណាក",
+        "ដើម្បី",
+        "វិភាគរក",
+        "មេរោគ",
+        "នេះ",
+        " ",
+        "ធ្វើឡើង",
+        "ក្នុង",
+        "គោលបំណង",
+        "សម្រួល",
+        "ដល់",
+        "ការនាំចេញ",
+        "ក្រពើ",
+        "ចិញ្ចឹម",
+        "ពី",
+        "កម្ពុជា",
+        "ទៅកាន់",
+        "ទីផ្សារ",
+        "ប្រទេស",
+        "ចិន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សូមជម្រាបថា នេះជាលើកទី១ហើយ ដែលកម្ពុជាទទួលបានការអនុញ្ញាតនាំក្រពើរស់ចេញពីកម្ពុជាទៅកាន់ប្រទេសចិន ប៉ុន្តែកម្ពុជាត្រូវបំពេញបែបបទឲ្យស្របតាមស្តង់ដារនិងអនុសញ្ញាសាយតេសជាមុនសិន។",
+      "tokens": [
+        "សូម",
+        "ជម្រាប",
+        "ថា",
+        " ",
+        "នេះ",
+        "ជា",
+        "លើក",
+        "ទី១",
+        "ហើយ",
+        " ",
+        "ដែល",
+        "កម្ពុជា",
+        "ទទួលបាន",
+        "ការអនុញ្ញាត",
+        "នាំ",
+        "ក្រពើ",
+        "រស់",
+        "ចេញ",
+        "ពី",
+        "កម្ពុជា",
+        "ទៅកាន់",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "ប៉ុន្តែ",
+        "កម្ពុជា",
+        "ត្រូវ",
+        "បំពេញ",
+        "បែបបទ",
+        "ឲ្យ",
+        "ស្រប",
+        "តាម",
+        "ស្តង់ដារ",
+        "និង",
+        "អនុសញ្ញា",
+        "សាយ",
+        "តេស",
+        "ជាមុន",
+        "សិន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅពេលដែលនាំចេញលើកទី១ទទួលបានជោគជ័យ នោះកម្ពុជានឹងមានទីផ្សារសត្វក្រពើរស់នៅប្រទេសចិន ដែលមានវិសាលភាពធំ និងអាចផ្តល់ផលប្រយោជន៍សេដ្ឋកិច្ចដល់អ្នកចិញ្ចឹមសត្វក្រពើក្នុងប្រទេសកម្ពុជា៕",
+      "tokens": [
+        "នៅ",
+        "ពេល",
+        "ដែល",
+        "នាំចេញ",
+        "លើក",
+        "ទី១",
+        "ទទួលបាន",
+        "ជោគជ័យ",
+        " ",
+        "នោះ",
+        "កម្ពុជា",
+        "នឹង",
+        "មាន",
+        "ទីផ្សារ",
+        "សត្វ",
+        "ក្រពើ",
+        "រស់",
+        "នៅ",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "ដែល",
+        "មាន",
+        "វិសាលភាព",
+        "ធំ",
+        " ",
+        "និង",
+        "អាច",
+        "ផ្តល់",
+        "ផលប្រយោជន៍",
+        "សេដ្ឋកិច្ច",
+        "ដល់",
+        "អ្នក",
+        "ចិញ្ចឹម",
+        "សត្វ",
+        "ក្រពើ",
+        "ក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

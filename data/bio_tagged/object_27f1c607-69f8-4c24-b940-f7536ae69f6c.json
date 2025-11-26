@@ -1,0 +1,1409 @@
+{
+  "id": 32545,
+  "annotations": [
+    {
+      "id": 4019,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 343,
+            "end": 350,
+            "text": "៥៣ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "a2883ead-ac04-48f3-b497-5bc7e35bd8b0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 173,
+            "end": 179,
+            "text": "៩៩នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "7eb88da4-2a30-436c-88bb-3b96297ace11",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 306,
+            "end": 312,
+            "text": "៤៦នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "10aa09e7-222e-4e46-b372-5646d79d4f4b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 82,
+            "end": 92,
+            "text": "ឆ្នាំ ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "45a5b246-9d4b-4724-959c-baf7e6649226",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 101,
+            "end": 111,
+            "text": "ឆ្នាំ ២០២៣",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "c2b1cfc8-43f6-4163-b4c1-59fd7426dda0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 426,
+            "end": 436,
+            "text": "ឆ្នាំ ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "b41c2e3d-8b1c-4e9e-8de3-82605b20bf3d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 62,
+            "end": 71,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "40b9a97d-ff44-41d1-82c4-bf7d99cb4a05",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 181,
+            "end": 190,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "2870b65a-7d8e-495c-9460-938a0b5324e8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 785,
+            "end": 794,
+            "text": "ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "52b38bac-0585-4f4a-b7e2-9f0717f74c79",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 45,
+            "end": 57,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "faaa9e88-a49b-412a-ae24-ba1b03e352d1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 383,
+            "end": 395,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "035d7fa0-4094-45b9-a62b-acbbfca910a6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 467,
+            "end": 479,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9bd65970-3075-4f43-9c6f-28b14afbbeea",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 7,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9bebc059-f9c1-4a3a-ab73-187bcb4f9bec",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 268,
+            "end": 278,
+            "text": "១៦ ៤០៣នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "6de963e0-6c5b-42b4-a4e3-df83ecbd3e2f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "c5a2c6df-54a5-4b07-84d8-d428bfd6cf5a",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 137,
+            "end": 148,
+            "text": "៣៥ ៣៩០ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "jrV5YsKpGC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 491,
+            "end": 502,
+            "text": "៧៥ ០០០ ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "zk4WptDfAl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 226,
+            "end": 237,
+            "text": "១៨ ៩៨៧ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "aqPV6d2zbz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 558,
+            "end": 569,
+            "text": "៥៦ ០០០ នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "4DAP--jj7s",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 116,
+            "end": 128,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "acTOlyHECS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 677,
+            "end": 690,
+            "text": "ជំងឺគ្រុនឈាម ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ysDY7oYtcM",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "3601a612-a5cf-447e-a879-6f11286653fd",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 195,
+            "end": 207,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "705f2a96-4f54-4cab-b0ad-bb4a08d7e575",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 768,
+            "end": 780,
+            "text": "ជំងឺគ្រុនឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.471151Z",
+      "updated_at": "2025-07-10T07:59:04.831999Z",
+      "draft_created_at": null,
+      "lead_time": 58.191,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "44f1232a-b8e0-4bd0-9440-6651b1439c0b",
+      "import_id": 1913,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32545,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "27f1c607-69f8-4c24-b940-f7536ae69f6c",
+    "title": "កម្ពុជា ទទួលបានលទ្ធផលល្អប្រសើរ គួរឱ្យកត់សម្គាល់ក្នុងការទប់ស្កាត់ជំងឺគ្រុនឈាម ក្នុងឆ្នាំ២០២៤",
+    "content": "ភ្នំពេញ ៖ របាយការណ៍លទ្ធផលស្តីអំពីការទប់ស្កាត់ជំងឺគ្រុនឈាមក្នុងឆ្នាំ២០២៤​ (បើធៀបនឹងឆ្នាំ ២០២៣) ៖ ក្នុងឆ្នាំ ២០២៣ ករណីជំងឺគ្រុនឈាមមានចំនួន ៣៥ ៣៩០ នាក់ និងចំនួនអ្នកស្លាប់ចំនួន ៩៩នាក់។ ឆ្នាំ២០២៤ ករណីជំងឺគ្រុនឈាម មានចំនួនសរុបត្រឹម ១៨ ៩៨៧ នាក់ គឺមានការថយចុះជាងឆ្នាំមុនចំនួន ១៦ ៤០៣នាក់ ឬ ថយ ៤៦% និងករណីស្លាប់ចំនួន៤៦នាក់ គឺមានការថយចុះជាងឆ្នាំមុនចំនួន ៥៣ នាក់ ឬ ថយ ៥៤%។ បើប្រៀបធៀបនឹងចំនួនករណីជំងឺគ្រុនឈាមដែលបានព្យាករណ៍ដោយកម្មវិធីជាតិថាឆ្នាំ ២០២៤ នេះជាឆ្នាំដែលអាចមានការរាតត្បាតជំងឺគ្រុនឈាមចំនួនប្រមាណ ៧៥ ០០០ ករណីឈឺ មានន័យថា ឆ្នាំនេះយើងបានកាត់បន្ថយ ករណីឈឺរហូតដល់ប្រមាណ ៥៦ ០០០ នាក់ ស្មើនឹងថយចុះប្រមាណជិត ៤ដងធៀបនឹងចំនួនព្យាករណ៍រាតត្បាត។ ការធ្វើបុរេសកម្មក្នុងការទប់ស្កាត់ការរីករាលដាលការចម្លងជំងឺគ្រុនឈាម ជាបទពិសោធន៍ចម្បងដែលចូលរួមចំណែកធ្វើឱ្យទទួលបានជោគជ័យដ៏ធំ ក្នុងការកាត់បន្ថយបន្ទុកជំងឺគ្រុនឈាមក្នុងឆ្នាំ២០២៤ នេះ ក្រោមការដឹកនាំរបស់ សម្តេចធិបតីនាយករដ្ឋមន្រ្តី នាដើមអាណត្តិទី៧នេះ៕ រក្សាសិទ្ធដោយ៖សុទ្ធលី",
+    "datetime": "2025-01-12T20:18:17+07:00",
+    "domain": "cen.com.kh",
+    "url": "https://cen.com.kh/archives/808704.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.104548Z",
+  "updated_at": "2025-07-10T07:59:04.831999Z",
+  "inner_id": 489,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ភ្នំពេញ ៖",
+      "tokens": [
+        "ភ្នំពេញ",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "របាយការណ៍លទ្ធផលស្តីអំពីការទប់ស្កាត់ជំងឺគ្រុនឈាមក្នុងឆ្នាំ២០២៤​ (បើធៀបនឹងឆ្នាំ ២០២៣) ៖",
+      "tokens": [
+        "របាយការណ៍",
+        "លទ្ធផល",
+        "ស្តី",
+        "អំពី",
+        "ការទប់ស្កាត់",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "(",
+        "បើ",
+        "ធៀប",
+        "នឹង",
+        "ឆ្នាំ",
+        " ",
+        "២០២៣",
+        ")",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងឆ្នាំ ២០២៣ ករណីជំងឺគ្រុនឈាមមានចំនួន ៣៥ ៣៩០ នាក់ និងចំនួនអ្នកស្លាប់ចំនួន ៩៩នាក់។",
+      "tokens": [
+        "ក្នុង",
+        "ឆ្នាំ",
+        " ",
+        "២០២៣",
+        " ",
+        "ករណី",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "មាន",
+        "ចំនួន",
+        " ",
+        "៣៥",
+        " ",
+        "៣៩០",
+        " ",
+        "នាក់",
+        " ",
+        "និង",
+        "ចំនួន",
+        "អ្នកស្លាប់",
+        "ចំនួន",
+        " ",
+        "៩៩",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ឆ្នាំ២០២៤ ករណីជំងឺគ្រុនឈាម មានចំនួនសរុបត្រឹម ១៨ ៩៨៧ នាក់ គឺមានការថយចុះជាងឆ្នាំមុនចំនួន ១៦ ៤០៣នាក់ ឬ ថយ ៤៦% និងករណីស្លាប់ចំនួន៤៦នាក់ គឺមានការថយចុះជាងឆ្នាំមុនចំនួន ៥៣ នាក់ ឬ ថយ ៥៤%។",
+      "tokens": [
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ករណី",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "មាន",
+        "ចំនួន",
+        "សរុប",
+        "ត្រឹម",
+        " ",
+        "១៨",
+        " ",
+        "៩៨៧",
+        " ",
+        "នាក់",
+        " ",
+        "គឺ",
+        "មាន",
+        "ការថយចុះ",
+        "ជាង",
+        "ឆ្នាំ",
+        "មុន",
+        "ចំនួន",
+        " ",
+        "១៦",
+        " ",
+        "៤០៣",
+        "នាក់",
+        " ",
+        "ឬ",
+        " ",
+        "ថយ",
+        " ",
+        "៤៦%",
+        " ",
+        "និង",
+        "ករណី",
+        "ស្លាប់",
+        "ចំនួន",
+        "៤៦",
+        "នាក់",
+        " ",
+        "គឺ",
+        "មាន",
+        "ការថយចុះ",
+        "ជាង",
+        "ឆ្នាំ",
+        "មុន",
+        "ចំនួន",
+        " ",
+        "៥៣",
+        " ",
+        "នាក់",
+        " ",
+        "ឬ",
+        " ",
+        "ថយ",
+        " ",
+        "៥៤%",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បើប្រៀបធៀបនឹងចំនួនករណីជំងឺគ្រុនឈាមដែលបានព្យាករណ៍ដោយកម្មវិធីជាតិថាឆ្នាំ ២០២៤ នេះជាឆ្នាំដែលអាចមានការរាតត្បាតជំងឺគ្រុនឈាមចំនួនប្រមាណ ៧៥ ០០០ ករណីឈឺ មានន័យថា ឆ្នាំនេះយើងបានកាត់បន្ថយ ករណីឈឺរហូតដល់ប្រមាណ ៥៦ ០០០ នាក់ ស្មើនឹងថយចុះប្រមាណជិត ៤ដងធៀបនឹងចំនួនព្យាករណ៍រាតត្បាត។",
+      "tokens": [
+        "បើ",
+        "ប្រៀបធៀប",
+        "នឹង",
+        "ចំនួន",
+        "ករណី",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "ដែល",
+        "បាន",
+        "ព្យាករណ៍",
+        "ដោយ",
+        "កម្មវិធី",
+        "ជាតិ",
+        "ថា",
+        "ឆ្នាំ",
+        " ",
+        "២០២៤",
+        " ",
+        "នេះ",
+        "ជា",
+        "ឆ្នាំ",
+        "ដែល",
+        "អាច",
+        "មាន",
+        "ការរាត",
+        "ត្បាត",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "ចំនួន",
+        "ប្រមាណ",
+        " ",
+        "៧៥",
+        " ",
+        "០០០",
+        " ",
+        "ករណី",
+        "ឈឺ",
+        " ",
+        "មាន",
+        "ន័យ",
+        "ថា",
+        " ",
+        "ឆ្នាំ",
+        "នេះ",
+        "យើង",
+        "បាន",
+        "កាត់បន្ថយ",
+        " ",
+        "ករណី",
+        "ឈឺ",
+        "រហូតដល់",
+        "ប្រមាណ",
+        " ",
+        "៥៦",
+        " ",
+        "០០០",
+        " ",
+        "នាក់",
+        " ",
+        "ស្មើនឹង",
+        "ថយចុះ",
+        "ប្រមាណ",
+        "ជិត",
+        " ",
+        "៤ដង",
+        "ធៀប",
+        "នឹង",
+        "ចំនួន",
+        "ព្យាករណ៍",
+        "រាតត្បាត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការធ្វើបុរេសកម្មក្នុងការទប់ស្កាត់ការរីករាលដាលការចម្លងជំងឺគ្រុនឈាម ជាបទពិសោធន៍ចម្បងដែលចូលរួមចំណែកធ្វើឱ្យទទួលបានជោគជ័យដ៏ធំ ក្នុងការកាត់បន្ថយបន្ទុកជំងឺគ្រុនឈាមក្នុងឆ្នាំ២០២៤ នេះ ក្រោមការដឹកនាំរបស់ សម្តេចធិបតីនាយករដ្ឋមន្រ្តី នាដើមអាណត្តិទី៧នេះ៕",
+      "tokens": [
+        "ការធ្វើ",
+        "បុរេសកម្ម",
+        "ក្នុង",
+        "ការទប់ស្កាត់",
+        "ការរីករាលដាល",
+        "ការចម្លង",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        " ",
+        "ជា",
+        "បទពិសោធន៍",
+        "ចម្បង",
+        "ដែល",
+        "ចូលរួមចំណែក",
+        "ធ្វើឱ្យ",
+        "ទទួលបាន",
+        "ជោគជ័យ",
+        "ដ៏",
+        "ធំ",
+        " ",
+        "ក្នុង",
+        "ការកាត់បន្ថយ",
+        "បន្ទុក",
+        "ជំងឺ",
+        "គ្រុន",
+        "ឈាម",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "នេះ",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        "របស់",
+        " ",
+        "សម្តេច",
+        "ធិបតី",
+        "នាយក",
+        "រដ្ឋមន្រ្តី",
+        " ",
+        "នា",
+        "ដើម",
+        "អាណត្តិ",
+        "ទី៧នេះ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រក្សាសិទ្ធដោយ៖",
+      "tokens": [
+        "រក្សា",
+        "សិទ្ធ",
+        "ដោយ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សុទ្ធលី",
+      "tokens": [
+        "សុទ្ធ",
+        "លី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

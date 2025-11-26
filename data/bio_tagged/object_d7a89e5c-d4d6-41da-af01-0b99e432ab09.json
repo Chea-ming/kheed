@@ -1,0 +1,1450 @@
+{
+  "id": 32416,
+  "annotations": [
+    {
+      "id": 3890,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 98,
+            "end": 119,
+            "text": "human metapneumovirus",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "OWsn5LNZrK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 313,
+            "end": 334,
+            "text": "យូមិនមេតាភ្ញីម៉ូវីរុស",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "ZzpPGlvrMy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 436,
+            "end": 457,
+            "text": "យូមិនមេតាភ្នំម៉ូវីរុស",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "2kAwhbfekB",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 825,
+            "end": 846,
+            "text": "យូមិនមេតាភ្លឺម៉ូវីរុស",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "daSMbfpVSb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 675,
+            "end": 691,
+            "text": "ជំងឺគ្រុនផ្តាសាយ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "62acf69c-ed01-4f9a-8968-b2ca4825d193",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 138,
+            "end": 153,
+            "text": "ជំងឺផ្លូវដង្ហើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "69905ea8-7e03-450b-b208-fcf2c4f5f792",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 204,
+            "end": 219,
+            "text": "ជំងឺផ្លូវដង្ហើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ee17507e-9503-45e9-8856-e556a6c1d66d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 788,
+            "end": 803,
+            "text": "ជំងឺផ្លូវដង្ហើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "92d6aee9-5963-469e-9552-3d02d316492c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 155,
+            "end": 170,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "7936bd4a-a1ed-47a8-885b-1019dda397cd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 584,
+            "end": 599,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "dad522ff-bb16-44a5-9a64-79b3e4e1db39",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 508,
+            "end": 521,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "619b625b-acb3-4811-acae-69e9e27093dc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 266,
+            "end": 278,
+            "text": "គ្រុនផ្តាសាយ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "d5p5XrvuMw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 493,
+            "end": 504,
+            "text": "ប្រទេស ហូឡង់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "321f4da4-0094-4e2c-91dd-6b251902e2b2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 288,
+            "end": 298,
+            "text": "រលាកបំពង់ក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "4x946SqoEv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 481,
+            "end": 490,
+            "text": "ឆ្នាំ២០០១",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "1eb05100-fcba-4673-858d-5413dfa9fb2f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 560,
+            "end": 569,
+            "text": "ឆ្នាំ២០០៧",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "6465b010-aadf-42a0-9391-ec603b105576",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 573,
+            "end": 582,
+            "text": "ឆ្នាំ២០០៩",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "b3e26683-b9e1-42cb-bb2a-c0f45046eb5a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 279,
+            "end": 288,
+            "text": "ហូរសំបោរ",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "fitGEMboqf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 609,
+            "end": 616,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cf007e8e-7dbb-41cf-8206-733c0749469d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 304,
+            "end": 311,
+            "text": "កណ្តាស់",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "5mvQs4GEJl",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 930,
+            "end": 937,
+            "text": "រលាកសួត",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "-iDDzILxFL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 299,
+            "end": 303,
+            "text": "ក្អក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "491137ab-34c1-403c-b0e4-f5fc68f7b736",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 121,
+            "end": 125,
+            "text": "HMPV",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "O-XtkoRspd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "444506a5-ab76-4274-bb7f-06a00363d1c8",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 246,
+            "end": 259,
+            "text": "ជំងឺផ្តាសាយធំ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "WovtNeBt5L",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "0a11cd3a-d818-41d5-8ea7-489c04dae9cc",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 75,
+            "end": 96,
+            "text": "យូមិនមេតាភ្លឺម៉ូវីរុស",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.402968Z",
+      "updated_at": "2025-07-10T07:47:12.402971Z",
+      "draft_created_at": null,
+      "lead_time": 14.187,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "832515ad-7b0d-41d9-90da-b801af29c1e6",
+      "import_id": 1786,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32416,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "d7a89e5c-d4d6-41da-af01-0b99e432ab09",
+    "title": "ក្រសួងសុខាភិបាល ណែនាំឱ្យប្រុងប្រយ័ត្នការពារសុខភាពពីជំងឺផ្លូវដង្ហើមគ្រប់ប្រភេទ ក្នុងអំឡុងពេលអាកាសធាតុចុះត្រជាក់",
+    "content": "ថ្មីៗនេះបណ្តាញផ្សព្វផ្សាយព័ត៌មានមួយចំនួន បានផ្សាយព័ត៌មានស្តីពីការផ្ទុះឡើងនៃយូមិនមេតាភ្លឺម៉ូវីរុស «human metapneumovirus (HMPV)» បង្កឱ្យមានជំងឺផ្លូវដង្ហើម។ ក្រសួងសុខាភិបាល បានបានជ្រាបថា វីរុសនេះ បង្កឱ្យមានជំងឺផ្លូវដង្ហើម ដែលមានរោគសញ្ញាស្រដៀង ទៅនឹងជំងឺផ្តាសាយធំ ដូចជា គ្រុនផ្តាសាយ ហូរសំបោរ រលាកបំពង់ក ក្អក កណ្តាស់។ យូមិនមេតាភ្ញីម៉ូវីរុស អាច បណ្តាលជាជំងឺធ្ងន់ធ្ងរលើទារក កុមារ មនុស្សវ័យចំណាស់លើសពី៦៥ឆ្នាំ ឬអ្នកមានប្រព័ន្ធការពាររាងកាយខ្សោយ។ យូមិនមេតាភ្នំម៉ូវីរុស ត្រូវបានរកឃើញដំបូងក្នុងឆ្នាំ២០០១ នៅប្រទេសហូឡង់ ហើយប្រទេសកម្ពុជាក៏ធ្លាប់រកឃើញ ជំងឺនេះលើកុមារ ក្នុងអំឡុងឆ្នាំ២០០៧ ដល់ឆ្នាំ២០០៩។ ក្រសួងសុខាភិបាល បន្ដថា នៅកម្ពុជា ដោយសារអាកាសធាតុមិនត្រជាក់ខ្លាំង ជំងឺ នេះមិនសូវធ្ងន់ធ្ងរដូចជំងឺគ្រុនផ្តាសាយធំទេ ហើយកុមារភាគច្រើនបានជាសះស្បើយឡើងវិញ។ អ្នកវិទ្យាសាស្ត្រ បានប៉ាន់ស្មានថាប្រហែល ១០ ទៅ ១២ភាគរយ នៃជំងឺផ្លូវដង្ហើមចំពោះកុមារគឺបណ្តាលមកពីយូមិនមេតាភ្លឺម៉ូវីរុស។ ករណីភាគច្រើនគឺស្រាល ប៉ុន្តែប្រហែលពី ៦ ទៅ ១៦ភាគរយនៃកុមារនឹងវិវត្តទៅជាជំងឺរលាកទងសួត រលាកសួត។",
+    "datetime": "2024-12-31T02:36:00+07:00",
+    "domain": "dap-news.com",
+    "url": "https://dap-news.com/national/2024/12/30/477298/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.055388Z",
+  "updated_at": "2025-07-10T07:47:12.055391Z",
+  "inner_id": 360,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ថ្មីៗ",
+      "tokens": [
+        "ថ្មី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះបណ្តាញផ្សព្វផ្សាយព័ត៌មានមួយចំនួន បានផ្សាយព័ត៌មានស្តីពីការផ្ទុះឡើងនៃយូមិនមេតាភ្លឺម៉ូវីរុស «human metapneumovirus (HMPV)» បង្កឱ្យមានជំងឺផ្លូវដង្ហើម។",
+      "tokens": [
+        "នេះ",
+        "បណ្តាញ",
+        "ផ្សព្វផ្សាយ",
+        "ព័ត៌មាន",
+        "មួយចំនួន",
+        " ",
+        "បាន",
+        "ផ្សាយ",
+        "ព័ត៌មាន",
+        "ស្តីពី",
+        "ការផ្ទុះឡើង",
+        "នៃ",
+        "យូ",
+        "មិន",
+        "មេតា",
+        "ភ្លឺ",
+        "ម៉ូវីរុស",
+        " ",
+        "«human",
+        " ",
+        "metapneumovirus",
+        " ",
+        "(HMPV)»",
+        " ",
+        "បង្កឱ្យ",
+        "មាន",
+        "ជំងឺ",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រសួងសុខាភិបាល បានបានជ្រាបថា វីរុសនេះ បង្កឱ្យមានជំងឺផ្លូវដង្ហើម ដែលមានរោគសញ្ញាស្រដៀង ទៅនឹងជំងឺផ្តាសាយធំ ដូចជា គ្រុនផ្តាសាយ ហូរសំបោរ រលាកបំពង់ក ក្អក កណ្តាស់។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បាន",
+        "បាន",
+        "ជ្រាប",
+        "ថា",
+        " ",
+        "វីរុស",
+        "នេះ",
+        " ",
+        "បង្កឱ្យ",
+        "មាន",
+        "ជំងឺ",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        " ",
+        "ដែល",
+        "មាន",
+        "រោគសញ្ញា",
+        "ស្រដៀង",
+        " ",
+        "ទៅនឹង",
+        "ជំងឺ",
+        "ផ្តាសាយ",
+        "ធំ",
+        " ",
+        "ដូចជា",
+        " ",
+        "គ្រុន",
+        "ផ្តាសាយ",
+        " ",
+        "ហូរ",
+        "សំបោរ",
+        " ",
+        "រលាក",
+        "បំពង់",
+        "ក",
+        " ",
+        "ក្អក",
+        " ",
+        "កណ្តាស់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "I-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យូមិនមេតាភ្ញីម៉ូវីរុស អាច បណ្តាលជាជំងឺធ្ងន់ធ្ងរលើទារក កុមារ មនុស្សវ័យចំណាស់លើសពី៦៥ឆ្នាំ ឬអ្នកមានប្រព័ន្ធការពាររាងកាយខ្សោយ។",
+      "tokens": [
+        "យូ",
+        "មិន",
+        "មេតា",
+        "ភ្ញី",
+        "ម៉ូវីរុស",
+        " ",
+        "អាច",
+        " ",
+        "បណ្តាល",
+        "ជា",
+        "ជំងឺ",
+        "ធ្ងន់ធ្ងរ",
+        "លើ",
+        "ទារក",
+        " ",
+        "កុមារ",
+        " ",
+        "មនុស្ស",
+        "វ័យ",
+        "ចំណាស់",
+        "លើស",
+        "ពី",
+        "៦៥",
+        "ឆ្នាំ",
+        " ",
+        "ឬ",
+        "អ្នក",
+        "មាន",
+        "ប្រព័ន្ធ",
+        "ការពារ",
+        "រាងកាយ",
+        "ខ្សោយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យូមិនមេតាភ្នំម៉ូវីរុស ត្រូវបានរកឃើញដំបូងក្នុងឆ្នាំ២០០១ នៅប្រទេសហូឡង់ ហើយប្រទេសកម្ពុជាក៏ធ្លាប់រកឃើញ ជំងឺនេះលើកុមារ ក្នុងអំឡុងឆ្នាំ២០០៧ ដល់ឆ្នាំ២០០៩។",
+      "tokens": [
+        "យូ",
+        "មិន",
+        "មេតា",
+        "ភ្នំ",
+        "ម៉ូវីរុស",
+        " ",
+        "ត្រូវបាន",
+        "រកឃើញ",
+        "ដំបូង",
+        "ក្នុង",
+        "ឆ្នាំ",
+        "២០០១",
+        " ",
+        "នៅ",
+        "ប្រទេស",
+        "ហូឡង់",
+        " ",
+        "ហើយ",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "ក៏",
+        "ធ្លាប់",
+        "រកឃើញ",
+        " ",
+        "ជំងឺ",
+        "នេះ",
+        "លើ",
+        "កុមារ",
+        " ",
+        "ក្នុង",
+        "អំឡុង",
+        "ឆ្នាំ",
+        "២០០៧",
+        " ",
+        "ដល់",
+        "ឆ្នាំ",
+        "២០០៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រសួងសុខាភិបាល បន្ដថា នៅកម្ពុជា ដោយសារអាកាសធាតុមិនត្រជាក់ខ្លាំង ជំងឺ នេះមិនសូវធ្ងន់ធ្ងរដូចជំងឺគ្រុនផ្តាសាយធំទេ ហើយកុមារភាគច្រើនបានជាសះស្បើយឡើងវិញ។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "បន្ដ",
+        "ថា",
+        " ",
+        "នៅ",
+        "កម្ពុជា",
+        " ",
+        "ដោយសារ",
+        "អាកាសធាតុ",
+        "មិន",
+        "ត្រជាក់",
+        "ខ្លាំង",
+        " ",
+        "ជំងឺ",
+        " ",
+        "នេះ",
+        "មិន",
+        "សូវ",
+        "ធ្ងន់ធ្ងរ",
+        "ដូច",
+        "ជំងឺ",
+        "គ្រុន",
+        "ផ្តាសាយ",
+        "ធំ",
+        "ទេ",
+        " ",
+        "ហើយ",
+        "កុមារ",
+        "ភាគ",
+        "ច្រើន",
+        "បាន",
+        "ជាសះស្បើយ",
+        "ឡើងវិញ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "អ្នកវិទ្យាសាស្ត្រ បានប៉ាន់ស្មានថាប្រហែល ១០ ទៅ ១២ភាគរយ នៃជំងឺផ្លូវដង្ហើមចំពោះកុមារគឺបណ្តាលមកពីយូមិនមេតាភ្លឺម៉ូវីរុស។",
+      "tokens": [
+        "អ្នកវិទ្យាសាស្ត្រ",
+        " ",
+        "បាន",
+        "ប៉ាន់ស្មាន",
+        "ថា",
+        "ប្រហែល",
+        " ",
+        "១០",
+        " ",
+        "ទៅ",
+        " ",
+        "១២ភាគរយ",
+        " ",
+        "នៃ",
+        "ជំងឺ",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        "ចំពោះ",
+        "កុមារ",
+        "គឺ",
+        "បណ្តាល",
+        "មកពី",
+        "យូ",
+        "មិន",
+        "មេតា",
+        "ភ្លឺ",
+        "ម៉ូវីរុស",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ករណីភាគច្រើនគឺស្រាល ប៉ុន្តែប្រហែលពី ៦ ទៅ ១៦ភាគរយនៃកុមារនឹងវិវត្តទៅជាជំងឺរលាកទងសួត រលាកសួត។",
+      "tokens": [
+        "ករណី",
+        "ភាគ",
+        "ច្រើន",
+        "គឺ",
+        "ស្រាល",
+        " ",
+        "ប៉ុន្តែ",
+        "ប្រហែល",
+        "ពី",
+        " ",
+        "៦",
+        " ",
+        "ទៅ",
+        " ",
+        "១៦ភាគរយ",
+        "នៃ",
+        "កុមារ",
+        "នឹង",
+        "វិវត្ត",
+        "ទៅជា",
+        "ជំងឺ",
+        "រលាក",
+        "ទង",
+        "សួត",
+        " ",
+        "រលាក",
+        "សួត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

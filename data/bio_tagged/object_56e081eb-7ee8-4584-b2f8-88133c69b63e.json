@@ -1,0 +1,3465 @@
+{
+  "id": 32262,
+  "annotations": [
+    {
+      "id": 3736,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 174,
+            "end": 204,
+            "text": "សាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "vHq5Hcz0zv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 20,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ca3d2546-208a-4239-87ca-e04794a37d35",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1425,
+            "end": 1441,
+            "text": "ខែមករា ឆ្នាំ២០២០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "6ee07eed-fe09-4bdf-b94d-b53c3a5b464f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1492,
+            "end": 1508,
+            "text": "ខែមីនា ឆ្នាំ២០២០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "3f66d63d-c9db-47bc-bdd6-4c877a53da41",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1777,
+            "end": 1792,
+            "text": "ជិត ១០០ ០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "cd8b2d89-0587-4e1e-9ac9-36e1254d2be6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 30,
+            "end": 45,
+            "text": "ថ្ងៃទី១៤ ខែសីហា",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "f7df7e4f-d792-4ecf-a0c5-f1bfc0169af1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1257,
+            "end": 1269,
+            "text": "វីរុស កូរ៉ូណា",
+            "labels": [
+              "Pathogen"
+            ]
+          },
+          "id": "29861a23-21c8-4855-86db-afdb7f3df5c4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1585,
+            "end": 1596,
+            "text": "១២៦ ០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "842c7607-1736-407c-8053-7e5ac19a611e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1754,
+            "end": 1765,
+            "text": "​ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "gw74FJu8VC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 62,
+            "end": 72,
+            "text": "ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "177d030e-0ba6-4403-87af-4c2d2d03568c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1322,
+            "end": 1331,
+            "text": "ប្រទេសចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "78c03d92-5e41-44d8-8b18-4c85b4278f32",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1734,
+            "end": 1743,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "f3b3fc75-2213-480e-94b7-e8d63022616a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2382,
+            "end": 2391,
+            "text": "ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "d105aa77-f8ad-4f87-91cc-d177de7674ca",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 308,
+            "end": 317,
+            "text": "ហ្វីលីពីន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "fCpTKcQGgm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 362,
+            "end": 371,
+            "text": "ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "OQ0CAkyYcz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 420,
+            "end": 429,
+            "text": "ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "SAaz-8Pfqb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 519,
+            "end": 528,
+            "text": "ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "XTePVKBQz6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1875,
+            "end": 1884,
+            "text": "ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "UbrcGGpCxG",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2442,
+            "end": 2451,
+            "text": "ជំងឺ Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "18npWTql7H",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 453,
+            "end": 461,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d3e401e4-cc82-4dbb-9ba8-cd632b2bba3e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 560,
+            "end": 568,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ba7ade96-1a44-4987-9cd8-4d4edc28cd56",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 593,
+            "end": 601,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2032b4b8-4816-4512-b281-bd4980ea784b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 669,
+            "end": 677,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fe8f6d12-6dab-451d-9ed8-8ca50363ed2f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 761,
+            "end": 769,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7b0458d8-d3f8-41af-aad5-b8dc4b8a8c66",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1545,
+            "end": 1553,
+            "text": "ជំងឺឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "760ef709-9121-4769-8b93-3321272b2520",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 686,
+            "end": 694,
+            "text": "ដកដង្ហើម",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "5b8b42c0-a696-46de-8d89-6671767d3041",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1623,
+            "end": 1631,
+            "text": "៤៦០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "f7f2683c-a057-415b-a2d1-3e5cd4f35512",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 74,
+            "end": 82,
+            "text": "អុតស្វា",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "53zWaRtFf6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1366,
+            "end": 1374,
+            "text": "១០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "rj-4xOWRzm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 651,
+            "end": 658,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a6ddd021-7dfb-466e-96e7-452267ee424a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1281,
+            "end": 1288,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7994432d-527e-4782-a4e9-6fa2abc49d3c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1301,
+            "end": 1308,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fa402016-db49-492a-8e9e-d3a16936f76b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1535,
+            "end": 1542,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "54efc3f2-a6ea-480e-9bc2-4a356fcb49f9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1603,
+            "end": 1610,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "98220fea-5c03-4058-8d1b-2523597f72ff",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1669,
+            "end": 1676,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e08c8a73-3d94-4c76-b9a5-332fe4a0c04c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1716,
+            "end": 1723,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5ba44a3f-564c-4dd8-b01b-a5c23fefba2e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1911,
+            "end": 1918,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9f918278-9540-435b-ba06-177d4bb8cbbb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1820,
+            "end": 1827,
+            "text": "២០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "1c376752-5930-425a-89f3-35440efe7a31",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 276,
+            "end": 283,
+            "text": "ស៊ុយអែត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0aCFvabo1B",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 432,
+            "end": 439,
+            "text": "អុតស្វា",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1dzv_NR6j2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 531,
+            "end": 538,
+            "text": "អុតស្វា",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "aRat_MmLGm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1766,
+            "end": 1773,
+            "text": "អុតស្វា",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "08_ivznizw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 265,
+            "end": 271,
+            "text": "អឺរ៉ុប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "LJrz4FXJsd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 742,
+            "end": 746,
+            "text": "Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "JvExcr9RC1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 890,
+            "end": 894,
+            "text": "Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4tiypnl8aT",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2003,
+            "end": 2007,
+            "text": "Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "X-w-9KZHWn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 21,
+            "end": 24,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "23TQHqNSJj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1518,
+            "end": 1521,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Hf3k9iq07g",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 321,
+            "end": 323,
+            "text": "ថៃ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "93dae928-f183-4cdd-9dde-8403a3d9bb38",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "97bd045f-caa7-4fda-8328-b5ce87915d26",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2183,
+            "end": 2188,
+            "text": "កូវីដ",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "E10hfcAdzL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2077,
+            "end": 2106,
+            "text": "សាកលវិទ្យាល័យ Duke University",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "QZJL_WunTX",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "b8af15bc-350f-4eac-97be-701e16f3ae71",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 298,
+            "end": 303,
+            "text": "អាស៊ី",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.985253Z"
+        },
+        {
+          "id": "24450197-3a16-4ba9-abbb-8303b61f5271",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1219,
+            "end": 1223,
+            "text": "Mpox",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.340719Z",
+      "updated_at": "2025-07-10T07:59:04.824595Z",
+      "draft_created_at": null,
+      "lead_time": 69.25399999999999,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "f8218ff7-11d9-4329-83c6-9f0b0945e4e9",
+      "import_id": 1658,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32262,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "56e081eb-7ee8-4584-b2f8-88133c69b63e",
+    "title": "តើជំងឺ Mpox ​ឬអុតស្វា អាចក្លាយជា «ជំងឺឆ្លងរាតត្បាតសកល» ដែរឬទេ?",
+    "content": "អង្គការសុខភាពពិភពលោក WHO កាលពីថ្ងៃទី១៤ ខែសីហា បានប្រកាសចាត់ទុកជំងឺ Mpox ​ឬអុតស្វា ជាភាពអាសន្នសុខាភិបាលសាធារណៈសកលជាលើកទី២ ក្នុងរយៈពេល ២ឆ្នាំ បន្ទាប់ពីជំងឺនេះបានផ្ទុះឡើងនៅក្នុងសាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ និងបានរាលដាលទៅកាន់ប្រទេសជិតខាង។ បច្ចុប្បន្ន ប្រទេសមួយចំនួននៅអឺរ៉ុបដូចជាស៊ុយអែត និងមួយចំនួន នៅអាស៊ីដូចជាហ្វីលីពីន និងថៃជាដើមសុទ្ធតែបានប្រកាសពីការរកឃើញករណីឆ្លងជំងឺ Mpox។ ជាមួយការប្រកាសជាភាពអាសន្នសុខាភិបាលសាធារណៈសកល តើជំងឺ Mpox ​ឬអុតស្វា អាចនឹងក្លាយជាជំងឺឆ្លងរាតត្បាតសកលមួយថ្មីទៀតដែរឬទេ? បើតាមក្រុមអ្នកជំនាញសុខាភិបាល ជំងឺ Mpox ​ឬអុតស្វា ទំនងជានឹងមិនក្លាយទៅជាជំងឺឆ្លងរាតត្បាតសកលនោះទេ។ ជាទូទៅ ជំងឺឆ្លងរាតត្បាតសកល ក្នុងនោះថ្មីបំផុតដូចជាផ្ដាសាយបក្សី និងកូវីដ១៩ គឺជាប្រភេទជំងឺឆ្លងតាម ខ្យល់ដកដង្ហើម ជាពិសេសឆ្លងពីមនុស្សដែលមិនបញ្ចេញរោគសញ្ញា។ ចំណែក Mpox វិញ គឺជាប្រភេទជំងឺឆ្លងតាមរយៈការប៉ះពាល់ស្បែក និងស្បែក ជាមួយអ្នកមានផ្ទុកជំងឺ ឬក៏ការស្លៀក សម្លៀកបំពាក់ ឬគេងលើពូករបស់អ្នកដែលកើតជំងឺ។ លើសពីនេះទៅទៀត Mpox មានរោគសញ្ញាចេញពងបែកនៅលើស្បែក ដែលនេះអាចឱ្យអ្នកដទៃមើលឃើញ និងមានការប្រុងប្រយ័ត្ន ដោយមិនហ៊ានប៉ះពាល់អ្នកដទៃដោយផ្ទាល់ឡើយ។ ដើម្បីសុវត្ថិភាព ក្រុមអ្នកជំនាញបានផ្ដល់យោបល់ចៀសវាងការប៉ះពាល់ដោយផ្ទាល់ជាមួយអ្នកជំងឺ ឬមានរោគសញ្ញានៃ mpox និងកុំស្លៀកសម្លៀកបំពាក់ ឬគេងលើពូករបស់អ្នកជំងឺជាដើម ហើយត្រូវប្រកាន់ខ្ជាប់អានាម័យលាងដៃឱ្យបានស្អាតជាប្រចាំ។ Mpox មានសមត្ថភាពចម្លងជំងឺខ្សោយជាងអំបូរវីរុសកូរ៉ូណា តួយ៉ាងដូចជាកូវីដ១៩។ ភ្លាមៗក្រោយកូវីដ១៩ ផ្ទុះឡើងក្នុងប្រទេសចិន ចំនួនអ្​នកឆ្លងបានកើនឡើងយ៉ាងគំហុកពី១០០នាក់ ឡើង ដល់រាប់ពាន់នាក់ ត្រឹមពេលមួយសប្ដាហ៍ប៉ុណ្ណោះកាលពីខែមករា ឆ្នាំ២០២០។ ក្រោយមក ករណីឆ្លងបន្តកើនឡើងច្រើនជាង១០ដងឯណោះ។ កាលពីខែមីនា ឆ្នាំ២០២០ នៅពេលដែល WHO ប្រកាសចាត់ទុកកូវីដ១៩ ជាជំងឺឆ្លងរាតត្បាតសកល គឺមានមនុស្សច្រើនជាង ១២៦ ០០០នាក់បានឆ្លងកូវីដ១៩ ក្នុងនោះមាន ៤៦០០នាក់បានស្លាប់។ ពោលគឺតែជាង៣ខែប៉ុណ្ណោះ ក្រោយកូវីដ១៩ ត្រូវបានបញ្ជាក់អត្តសញ្ញាណដំបូង។ ផ្ទុយពីកូវីដ១៩ ចាប់តាំងពីឆ្នាំ២០២២មក ករណីឆ្លង​ជំងឺ Mpox ឬអុតស្វា មានជិត ១០០ ០០០នាក់នៅទូទាំងពិភពលោក ក្នុងនោះមាន ២០០នាក់បានស្លាប់។ ម្យ៉ាងវិញទៀត វ៉ាក់សាំង និងវិធីព្យាបាលជំងឺ Mpox គឺមានរួចជាស្រេចទៅហើយ ខុសពីកូវីដ១៩ ដែលត្រូវគេត្រូវការពេលដើម្បីផលិតវ៉ាក់សាំង។ «យើងមានអ្វីៗដែលយើងត្រូវការដើម្បីទប់ស្កាត់ Mpox»។ នេះជា ការលើកឡើងរបស់លោក Chris Beyrer ជានាយកវិទ្យាស្ថានសុខាភិបាលសកលនៃសាកលវិទ្យាល័យ Duke University។ លោកបន្ថែមថា «វាមិនមែនជាស្ថានការណ៍ដែលយើងបានប្រឈម ដូចអំឡុងការឆ្លងរាតត្បាតរបស់កូវីដនោះទេ ដែលជាពេលគ្មានវ៉ាក់សាំង និងថ្នាំប្រឆាំងវីរុស»។ តែទោះជាយ៉ាងណាក៏ដោយ ក្រុមអ្នកជំនាញនៅតែអំពាវនាវឱ្យបណ្ដាប្រទេសទាំងអស់មានការប្រុងប្រយ័ត្ន និងត្រៀមលក្ខណៈចាត់វិធានការទប់ស្កាត់ឱ្យទាន់ពេលវេលា។ កាលពីឆ្នាំ២០២២ មានប្រទេសច្រើនជាង ៧០ បានរាយការណ៍ពីការរកឃើញករណីឆ្លងជំងឺ Mpox៕",
+    "datetime": "2024-08-27T06:56:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/internationalnews/354899-2024-08-26-16-56-43.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.976447Z",
+  "updated_at": "2025-07-10T07:59:04.824595Z",
+  "inner_id": 206,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "អង្គការសុខភាពពិភពលោក WHO កាលពីថ្ងៃទី១៤ ខែសីហា បានប្រកាសចាត់ទុកជំងឺ Mpox ​ឬអុតស្វា ជាភាពអាសន្នសុខាភិបាលសាធារណៈសកលជាលើកទី២ ក្នុងរយៈពេល ២ឆ្នាំ បន្ទាប់ពីជំងឺនេះបានផ្ទុះឡើងនៅក្នុងសាធារណរដ្ឋប្រជាធិបតេយ្យកុងហ្គោ និងបានរាលដាលទៅកាន់ប្រទេសជិតខាង។",
+      "tokens": [
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "WHO",
+        " ",
+        "កាលពី",
+        "ថ្ងៃទី",
+        "១៤",
+        " ",
+        "ខែសីហា",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "ចាត់ទុក",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        " ",
+        "ឬ",
+        "អុត",
+        "ស្វា",
+        " ",
+        "ជា",
+        "ភាពអាសន្ន",
+        "សុខាភិបាល",
+        "សាធារណៈ",
+        "សកល",
+        "ជា",
+        "លើក",
+        "ទី២",
+        " ",
+        "ក្នុង",
+        "រយៈពេល",
+        " ",
+        "២",
+        "ឆ្នាំ",
+        " ",
+        "បន្ទាប់ពី",
+        "ជំងឺ",
+        "នេះ",
+        "បាន",
+        "ផ្ទុះឡើង",
+        "នៅក្នុង",
+        "សាធារណរដ្ឋ",
+        "ប្រជាធិបតេយ្យ",
+        "កុងហ្គោ",
+        " ",
+        "និង",
+        "បាន",
+        "រាលដាល",
+        "ទៅកាន់",
+        "ប្រទេស",
+        "ជិតខាង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បច្ចុប្បន្ន ប្រទេសមួយចំនួននៅអឺរ៉ុបដូចជាស៊ុយអែត និងមួយចំនួន នៅអាស៊ីដូចជាហ្វីលីពីន និងថៃជាដើមសុទ្ធតែបានប្រកាសពីការរកឃើញករណីឆ្លងជំងឺ Mpox។",
+      "tokens": [
+        "បច្ចុប្បន្ន",
+        " ",
+        "ប្រទេស",
+        "មួយចំនួន",
+        "នៅ",
+        "អឺរ៉ុប",
+        "ដូចជា",
+        "ស៊ុយអែត",
+        " ",
+        "និង",
+        "មួយចំនួន",
+        " ",
+        "នៅ",
+        "អាស៊ី",
+        "ដូចជា",
+        "ហ្វីលីពីន",
+        " ",
+        "និង",
+        "ថៃ",
+        "ជាដើម",
+        "សុទ្ធតែ",
+        "បាន",
+        "ប្រកាស",
+        "ពី",
+        "ការរកឃើញ",
+        "ករណី",
+        "ឆ្លង",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយការប្រកាសជាភាពអាសន្នសុខាភិបាលសាធារណៈសកល តើជំងឺ Mpox ​ឬអុតស្វា អាចនឹងក្លាយជាជំងឺឆ្លងរាតត្បាតសកលមួយថ្មីទៀតដែរឬទេ?",
+      "tokens": [
+        "ជាមួយ",
+        "ការប្រកាស",
+        "ជា",
+        "ភាពអាសន្ន",
+        "សុខាភិបាល",
+        "សាធារណៈ",
+        "សកល",
+        " ",
+        "តើ",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        " ",
+        "ឬ",
+        "អុត",
+        "ស្វា",
+        " ",
+        "អាចនឹង",
+        "ក្លាយជា",
+        "ជំងឺ",
+        "ឆ្លង",
+        "រាតត្បាត",
+        "សកល",
+        "មួយ",
+        "ថ្មី",
+        "ទៀត",
+        "ដែរ",
+        "ឬ",
+        "ទេ",
+        "?"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បើតាមក្រុមអ្នកជំនាញសុខាភិបាល ជំងឺ Mpox ​ឬអុតស្វា ទំនងជានឹងមិនក្លាយទៅជាជំងឺឆ្លងរាតត្បាតសកលនោះទេ។",
+      "tokens": [
+        "បើ",
+        "តាម",
+        "ក្រុម",
+        "អ្នកជំនាញ",
+        "សុខាភិបាល",
+        " ",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        " ",
+        "ឬ",
+        "អុត",
+        "ស្វា",
+        " ",
+        "ទំនងជា",
+        "នឹង",
+        "មិន",
+        "ក្លាយទៅជា",
+        "ជំងឺ",
+        "ឆ្លង",
+        "រាតត្បាត",
+        "សកល",
+        "នោះ",
+        "ទេ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាទូទៅ ជំងឺឆ្លងរាតត្បាតសកល ក្នុងនោះថ្មីបំផុតដូចជាផ្ដាសាយបក្សី និងកូវីដ១៩ គឺជាប្រភេទជំងឺឆ្លងតាម ខ្យល់ដកដង្ហើម ជាពិសេសឆ្លងពីមនុស្សដែលមិនបញ្ចេញរោគសញ្ញា។",
+      "tokens": [
+        "ជាទូទៅ",
+        " ",
+        "ជំងឺ",
+        "ឆ្លង",
+        "រាតត្បាត",
+        "សកល",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ថ្មី",
+        "បំផុត",
+        "ដូចជា",
+        "ផ្ដាសាយ",
+        "បក្សី",
+        " ",
+        "និង",
+        "កូវីដ១៩",
+        " ",
+        "គឺជា",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "ឆ្លង",
+        "តាម",
+        " ",
+        "ខ្យល់",
+        "ដកដង្ហើម",
+        " ",
+        "ជាពិសេស",
+        "ឆ្លង",
+        "ពី",
+        "មនុស្ស",
+        "ដែល",
+        "មិន",
+        "បញ្ចេញ",
+        "រោគសញ្ញា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែក Mpox វិញ គឺជាប្រភេទជំងឺឆ្លងតាមរយៈការប៉ះពាល់ស្បែក និងស្បែក ជាមួយអ្នកមានផ្ទុកជំងឺ ឬក៏ការស្លៀក សម្លៀកបំពាក់ ឬគេងលើពូករបស់អ្នកដែលកើតជំងឺ។",
+      "tokens": [
+        "ចំណែក",
+        " ",
+        "Mpox",
+        " ",
+        "វិញ",
+        " ",
+        "គឺជា",
+        "ប្រភេទ",
+        "ជំងឺ",
+        "ឆ្លង",
+        "តាមរយៈ",
+        "ការប៉ះពាល់",
+        "ស្បែក",
+        " ",
+        "និង",
+        "ស្បែក",
+        " ",
+        "ជាមួយ",
+        "អ្នក",
+        "មាន",
+        "ផ្ទុក",
+        "ជំងឺ",
+        " ",
+        "ឬ",
+        "ក៏",
+        "ការស្លៀក",
+        " ",
+        "សម្លៀកបំពាក់",
+        " ",
+        "ឬ",
+        "គេង",
+        "លើ",
+        "ពូក",
+        "របស់",
+        "អ្នក",
+        "ដែល",
+        "កើត",
+        "ជំងឺ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លើសពីនេះទៅទៀត Mpox មានរោគសញ្ញាចេញពងបែកនៅលើស្បែក ដែលនេះអាចឱ្យអ្នកដទៃមើលឃើញ និងមានការប្រុងប្រយ័ត្ន ដោយមិនហ៊ានប៉ះពាល់អ្នកដទៃដោយផ្ទាល់ឡើយ។",
+      "tokens": [
+        "លើស",
+        "ពី",
+        "នេះ",
+        "ទៅ",
+        "ទៀត",
+        " ",
+        "Mpox",
+        " ",
+        "មាន",
+        "រោគសញ្ញា",
+        "ចេញ",
+        "ពង",
+        "បែក",
+        "នៅលើ",
+        "ស្បែក",
+        " ",
+        "ដែល",
+        "នេះ",
+        "អាច",
+        "ឱ្យ",
+        "អ្នកដទៃ",
+        "មើលឃើញ",
+        " ",
+        "និង",
+        "មាន",
+        "ការប្រុងប្រយ័ត្ន",
+        " ",
+        "ដោយ",
+        "មិន",
+        "ហ៊ាន",
+        "ប៉ះពាល់",
+        "អ្នកដទៃ",
+        "ដោយ",
+        "ផ្ទាល់",
+        "ឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដើម្បីសុវត្ថិភាព ក្រុមអ្នកជំនាញបានផ្ដល់យោបល់ចៀសវាងការប៉ះពាល់ដោយផ្ទាល់ជាមួយអ្នកជំងឺ ឬមានរោគសញ្ញានៃ mpox និងកុំស្លៀកសម្លៀកបំពាក់ ឬគេងលើពូករបស់អ្នកជំងឺជាដើម ហើយត្រូវប្រកាន់ខ្ជាប់អានាម័យលាងដៃឱ្យបានស្អាតជាប្រចាំ។",
+      "tokens": [
+        "ដើម្បី",
+        "សុវត្ថិភាព",
+        " ",
+        "ក្រុម",
+        "អ្នកជំនាញ",
+        "បាន",
+        "ផ្ដល់",
+        "យោបល់",
+        "ចៀសវាង",
+        "ការប៉ះពាល់",
+        "ដោយ",
+        "ផ្ទាល់",
+        "ជាមួយ",
+        "អ្នកជំងឺ",
+        " ",
+        "ឬ",
+        "មាន",
+        "រោគសញ្ញា",
+        "នៃ",
+        " ",
+        "mpox",
+        " ",
+        "និង",
+        "កុំ",
+        "ស្លៀក",
+        "សម្លៀកបំពាក់",
+        " ",
+        "ឬ",
+        "គេង",
+        "លើ",
+        "ពូក",
+        "របស់",
+        "អ្នកជំងឺ",
+        "ជាដើម",
+        " ",
+        "ហើយ",
+        "ត្រូវ",
+        "ប្រកាន់ខ្ជាប់",
+        "អានាម័យ",
+        "លាង",
+        "ដៃ",
+        "ឱ្យ",
+        "បាន",
+        "ស្អាត",
+        "ជាប្រចាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "Mpox មានសមត្ថភាពចម្លងជំងឺខ្សោយជាងអំបូរវីរុសកូរ៉ូណា តួយ៉ាងដូចជាកូវីដ១៩។",
+      "tokens": [
+        "Mpox",
+        " ",
+        "មាន",
+        "សមត្ថភាព",
+        "ចម្លង",
+        "ជំងឺ",
+        "ខ្សោយ",
+        "ជាង",
+        "អំបូរ",
+        "វីរុស",
+        "កូរ៉ូណា",
+        " ",
+        "តួយ៉ាង",
+        "ដូចជា",
+        "កូវីដ១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Pathogen"
+        ],
+        [
+          "I-Pathogen"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ភ្លាមៗ",
+      "tokens": [
+        "ភ្លាម",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រោយកូវីដ១៩ ផ្ទុះឡើងក្នុងប្រទេសចិន ចំនួនអ្​នកឆ្លងបានកើនឡើងយ៉ាងគំហុកពី១០០នាក់ ឡើង ដល់រាប់ពាន់នាក់ ត្រឹមពេលមួយសប្ដាហ៍ប៉ុណ្ណោះកាលពីខែមករា ឆ្នាំ២០២០។",
+      "tokens": [
+        "ក្រោយ",
+        "កូវីដ១៩",
+        " ",
+        "ផ្ទុះឡើង",
+        "ក្នុង",
+        "ប្រទេស",
+        "ចិន",
+        " ",
+        "ចំនួន",
+        "អ្ន",
+        "ក",
+        "ឆ្លង",
+        "បាន",
+        "កើនឡើង",
+        "យ៉ាង",
+        "គំហុក",
+        "ពី",
+        "១០០",
+        "នាក់",
+        " ",
+        "ឡើង",
+        " ",
+        "ដល់",
+        "រាប់",
+        "ពាន់",
+        "នាក់",
+        " ",
+        "ត្រឹម",
+        "ពេល",
+        "មួយ",
+        "សប្ដាហ៍",
+        "ប៉ុណ្ណោះ",
+        "កាលពី",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "២០២០",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រោយមក ករណីឆ្លងបន្តកើនឡើងច្រើនជាង១០ដងឯណោះ។",
+      "tokens": [
+        "ក្រោយមក",
+        " ",
+        "ករណី",
+        "ឆ្លង",
+        "បន្ត",
+        "កើនឡើង",
+        "ច្រើន",
+        "ជាង",
+        "១០ដង",
+        "ឯណោះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កាលពីខែមីនា ឆ្នាំ២០២០ នៅពេលដែល WHO ប្រកាសចាត់ទុកកូវីដ១៩ ជាជំងឺឆ្លងរាតត្បាតសកល គឺមានមនុស្សច្រើនជាង ១២៦ ០០០នាក់បានឆ្លងកូវីដ១៩ ក្នុងនោះមាន ៤៦០០នាក់បានស្លាប់។",
+      "tokens": [
+        "កាលពី",
+        "ខែមីនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២០",
+        " ",
+        "នៅ",
+        "ពេល",
+        "ដែល",
+        " ",
+        "WHO",
+        " ",
+        "ប្រកាស",
+        "ចាត់ទុក",
+        "កូវីដ១៩",
+        " ",
+        "ជា",
+        "ជំងឺ",
+        "ឆ្លង",
+        "រាតត្បាត",
+        "សកល",
+        " ",
+        "គឺ",
+        "មាន",
+        "មនុស្ស",
+        "ច្រើន",
+        "ជាង",
+        " ",
+        "១២៦",
+        " ",
+        "០០០",
+        "នាក់",
+        "បាន",
+        "ឆ្លង",
+        "កូវីដ១៩",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "មាន",
+        " ",
+        "៤៦០០",
+        "នាក់",
+        "បាន",
+        "ស្លាប់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ពោលគឺតែជាង៣ខែប៉ុណ្ណោះ ក្រោយកូវីដ១៩ ត្រូវបានបញ្ជាក់អត្តសញ្ញាណដំបូង។",
+      "tokens": [
+        "ពោលគឺ",
+        "តែ",
+        "ជាង",
+        "៣ខែ",
+        "ប៉ុណ្ណោះ",
+        " ",
+        "ក្រោយ",
+        "កូវីដ១៩",
+        " ",
+        "ត្រូវបាន",
+        "បញ្ជាក់",
+        "អត្តសញ្ញាណ",
+        "ដំបូង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ផ្ទុយពីកូវីដ១៩ ចាប់តាំងពីឆ្នាំ២០២២មក ករណីឆ្លង​ជំងឺ Mpox ឬអុតស្វា មានជិត ១០០ ០០០នាក់នៅទូទាំងពិភពលោក ក្នុងនោះមាន ២០០នាក់បានស្លាប់។",
+      "tokens": [
+        "ផ្ទុយ",
+        "ពី",
+        "កូវីដ១៩",
+        " ",
+        "ចាប់តាំងពី",
+        "ឆ្នាំ",
+        "២០២២មក",
+        " ",
+        "ករណី",
+        "ឆ្លង",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        " ",
+        "ឬ",
+        "អុត",
+        "ស្វា",
+        " ",
+        "មាន",
+        "ជិត",
+        " ",
+        "១០០",
+        " ",
+        "០០០",
+        "នាក់",
+        "នៅ",
+        "ទូទាំង",
+        "ពិភពលោក",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "មាន",
+        " ",
+        "២០០",
+        "នាក់",
+        "បាន",
+        "ស្លាប់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ម្យ៉ាងវិញទៀត វ៉ាក់សាំង និងវិធីព្យាបាលជំងឺ Mpox គឺមានរួចជាស្រេចទៅហើយ ខុសពីកូវីដ១៩ ដែលត្រូវគេត្រូវការពេលដើម្បីផលិតវ៉ាក់សាំង។",
+      "tokens": [
+        "ម្យ៉ាង",
+        "វិញ",
+        "ទៀត",
+        " ",
+        "វ៉ាក់សាំង",
+        " ",
+        "និង",
+        "វិធី",
+        "ព្យាបាល",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        " ",
+        "គឺ",
+        "មាន",
+        "រួច",
+        "ជាស្រេច",
+        "ទៅ",
+        "ហើយ",
+        " ",
+        "ខុសពី",
+        "កូវីដ១៩",
+        " ",
+        "ដែល",
+        "ត្រូវ",
+        "គេ",
+        "ត្រូវការពេល",
+        "ដើម្បី",
+        "ផលិត",
+        "វ៉ាក់សាំង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«យើងមានអ្វីៗ",
+      "tokens": [
+        "«",
+        "យើង",
+        "មាន",
+        "អ្វី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដែលយើងត្រូវការដើម្បីទប់ស្កាត់ Mpox»។",
+      "tokens": [
+        "ដែល",
+        "យើង",
+        "ត្រូវការ",
+        "ដើម្បី",
+        "ទប់ស្កាត់",
+        " ",
+        "Mpox»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះជា ការលើកឡើងរបស់លោក Chris Beyrer ជានាយកវិទ្យាស្ថានសុខាភិបាលសកលនៃសាកលវិទ្យាល័យ Duke University។",
+      "tokens": [
+        "នេះ",
+        "ជា",
+        " ",
+        "ការលើកឡើង",
+        "របស់",
+        "លោក",
+        " ",
+        "Chris",
+        " ",
+        "Beyrer",
+        " ",
+        "ជា",
+        "នាយក",
+        "វិទ្យាស្ថាន",
+        "សុខាភិបាល",
+        "សកល",
+        "នៃ",
+        "សាកលវិទ្យាល័យ",
+        " ",
+        "Duke",
+        " ",
+        "University",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ថែមថា «វាមិនមែនជាស្ថានការណ៍ដែលយើងបានប្រឈម ដូចអំឡុងការឆ្លងរាតត្បាតរបស់កូវីដនោះទេ ដែលជាពេលគ្មានវ៉ាក់សាំង និងថ្នាំប្រឆាំងវីរុស»។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "«",
+        "វា",
+        "មិន",
+        "មែន",
+        "ជា",
+        "ស្ថានការណ៍",
+        "ដែល",
+        "យើង",
+        "បាន",
+        "ប្រឈម",
+        " ",
+        "ដូច",
+        "អំឡុង",
+        "ការឆ្លង",
+        "រាតត្បាត",
+        "របស់",
+        "កូវីដ",
+        "នោះ",
+        "ទេ",
+        " ",
+        "ដែល",
+        "ជា",
+        "ពេល",
+        "គ្មាន",
+        "វ៉ាក់សាំង",
+        " ",
+        "និង",
+        "ថ្នាំ",
+        "ប្រឆាំង",
+        "វីរុស",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តែទោះជាយ៉ាងណាក៏ដោយ ក្រុមអ្នកជំនាញនៅតែអំពាវនាវឱ្យបណ្ដាប្រទេសទាំងអស់មានការប្រុងប្រយ័ត្ន និងត្រៀមលក្ខណៈចាត់វិធានការទប់ស្កាត់ឱ្យទាន់ពេលវេលា។",
+      "tokens": [
+        "តែ",
+        "ទោះជា",
+        "យ៉ាងណា",
+        "ក៏ដោយ",
+        " ",
+        "ក្រុម",
+        "អ្នកជំនាញ",
+        "នៅតែ",
+        "អំពាវនាវ",
+        "ឱ្យ",
+        "បណ្ដា",
+        "ប្រទេស",
+        "ទាំងអស់",
+        "មាន",
+        "ការប្រុងប្រយ័ត្ន",
+        " ",
+        "និង",
+        "ត្រៀមលក្ខណៈ",
+        "ចាត់",
+        "វិធានការ",
+        "ទប់ស្កាត់",
+        "ឱ្យ",
+        "ទាន់",
+        "ពេល",
+        "វេលា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កាលពីឆ្នាំ២០២២ មានប្រទេសច្រើនជាង ៧០ បានរាយការណ៍ពីការរកឃើញករណីឆ្លងជំងឺ Mpox៕",
+      "tokens": [
+        "កាលពី",
+        "ឆ្នាំ",
+        "២០២២",
+        " ",
+        "មាន",
+        "ប្រទេស",
+        "ច្រើន",
+        "ជាង",
+        " ",
+        "៧០",
+        " ",
+        "បាន",
+        "រាយការណ៍",
+        "ពី",
+        "ការរកឃើញ",
+        "ករណី",
+        "ឆ្លង",
+        "ជំងឺ",
+        " ",
+        "Mpox",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

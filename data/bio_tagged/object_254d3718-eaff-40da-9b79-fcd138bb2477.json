@@ -1,0 +1,267 @@
+{
+  "id": 32440,
+  "annotations": [
+    {
+      "id": 3914,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 18,
+            "end": 43,
+            "text": "ថ្ងៃទី៣០ ខែធ្នូ ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "2faeb7ed-a578-408d-b8a0-87065dff9e49",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 120,
+            "end": 135,
+            "text": "ជំងឺផ្លូវដង្ហើម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "20351f08-563f-408c-bbc5-f73077f43dc3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 15,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "137f84ac-db85-40e7-88e9-2511b2f09394",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "5816a8b4-7ccf-4404-988d-48d9e8d85ff6",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.430842Z",
+      "updated_at": "2025-07-10T07:47:12.430845Z",
+      "draft_created_at": null,
+      "lead_time": 3.227,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "a75db98b-7435-4224-8c90-31fddeec456b",
+      "import_id": 1810,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32440,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "254d3718-eaff-40da-9b79-fcd138bb2477",
+    "title": "ក្រសួងសុខាភិបាល អំពាវនាវឱ្យមានការប្រុងប្រយ័ត្ន ដោយការពារសុខភាពពីជំងឺផ្លូវដង្ហើមគ្រប់ប្រភេទ ក្នុងអំឡុងពេលអាកាសធាតុចុះត្រជាក់",
+    "content": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី៣០ ខែធ្នូ ឆ្នាំ២០២៤នេះបានចេញសេចក្តីប្រកាសព័ត៌មាន ដោយអំពាវនាវឱ្យមានការប្រុងប្រយ័ត្នការពារសុខភាពពីជំងឺផ្លូវដង្ហើមគ្រប់ប្រភេទ ក្នុងអំឡុងពេលអាកាសធាតុចុះត្រជាក់។",
+    "datetime": "2024-12-31T01:16:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/370769-2024-12-30-11-16-48.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.056039Z",
+  "updated_at": "2025-07-10T07:47:12.056042Z",
+  "inner_id": 384,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្រសួងសុខាភិបាល នៅថ្ងៃទី៣០ ខែធ្នូ ឆ្នាំ២០២៤នេះបានចេញសេចក្តីប្រកាសព័ត៌មាន ដោយអំពាវនាវឱ្យមានការប្រុងប្រយ័ត្នការពារសុខភាពពីជំងឺផ្លូវដង្ហើមគ្រប់ប្រភេទ ក្នុងអំឡុងពេលអាកាសធាតុចុះត្រជាក់។",
+      "tokens": [
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "នៅ",
+        "ថ្ងៃទី៣០",
+        " ",
+        "ខែធ្នូ",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        "នេះ",
+        "បាន",
+        "ចេញ",
+        "សេចក្តីប្រកាស",
+        "ព័ត៌មាន",
+        " ",
+        "ដោយ",
+        "អំពាវនាវ",
+        "ឱ្យ",
+        "មាន",
+        "ការប្រុងប្រយ័ត្ន",
+        "ការពារ",
+        "សុខភាព",
+        "ពី",
+        "ជំងឺ",
+        "ផ្លូវ",
+        "ដង្ហើម",
+        "គ្រប់",
+        "ប្រភេទ",
+        " ",
+        "ក្នុង",
+        "អំឡុង",
+        "ពេល",
+        "អាកាសធាតុ",
+        "ចុះ",
+        "ត្រជាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

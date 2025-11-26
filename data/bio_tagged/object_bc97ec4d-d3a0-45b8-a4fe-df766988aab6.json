@@ -1,0 +1,5434 @@
+{
+  "id": 32201,
+  "annotations": [
+    {
+      "id": 3675,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 3833,
+            "end": 3855,
+            "text": "មន្ទីរពេទ្យបង្អែកខេត្ត",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "DkIlKZRtl6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2125,
+            "end": 2144,
+            "text": "ជំងឺមហារីកមាត់ស្បូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c23eab02-8cea-4ec0-a8b4-fdbdc5e3dd05",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1415,
+            "end": 1434,
+            "text": "មន្ទីរពេទ្យហ្លួងម៉ែ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "JlrHs0Gc8m",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1712,
+            "end": 1729,
+            "text": "ក្រសួង ពាណិជ្ជកម្ម",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6f2f5054-8f7d-4b16-9b1d-7931b841794f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3813,
+            "end": 3830,
+            "text": "មណ្ឌលសុខភាពស្រុក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "OeCvDQ9h5U",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3695,
+            "end": 3710,
+            "text": "ជំងឺ មហារីក សុដន់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7b0d5a3f-f30b-4286-868d-2d1a19864ef3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 994,
+            "end": 1009,
+            "text": "ក្រសួង សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3b7c1882-7e5f-4455-8914-3538c4ba59c8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1730,
+            "end": 1745,
+            "text": "ក្រសួង សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1d1b9370-c31c-4d7a-a794-591931a69336",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1856,
+            "end": 1871,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "de9861f5-be3c-450f-8db7-18f9f4fe14fe",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2041,
+            "end": 2056,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "721be209-76e3-4f19-b5db-5d967b7b3c2b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2486,
+            "end": 2501,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a250796e-d834-4374-b182-8bbd0a847030",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3552,
+            "end": 3567,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "02d0cd15-7ed2-4727-9107-040afa9e2d9f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4327,
+            "end": 4342,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "5593a29e-e2a3-478b-8fb3-9658710f0aac",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3034,
+            "end": 3049,
+            "text": "ខេត្ត ស្ទឹងត្រែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4f9300f6-52f1-4b09-8c4a-f2f4355da42f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1874,
+            "end": 1889,
+            "text": "មន្ទីរសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ShDiBKDhE6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3713,
+            "end": 3728,
+            "text": "មហារីកមាត់ស្បូន",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "jMnScUgV9T",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2575,
+            "end": 2589,
+            "text": "ជំងឺ មហារីក ថ្មី",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4765dd59-dbf2-400f-9899-876fbf78e79f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3789,
+            "end": 3803,
+            "text": "ជំងឺ មហារីក មាត់",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "29571028-42c1-4476-8bc2-8efeb5cc9b22",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 82,
+            "end": 96,
+            "text": "ឆ្នាំ២០២៥២០៣០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "JZTBHHuo7f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 433,
+            "end": 447,
+            "text": "ឆ្នាំ២០២៥២០៣០",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "fIJl6jcbbt",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1198,
+            "end": 1212,
+            "text": "ប្រជាជនកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "r_8j-WyDY5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2912,
+            "end": 2925,
+            "text": "ជំងឺ មហារីក នឹង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c3fb821f-aed6-4f61-aab6-cc79c038ed7c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1746,
+            "end": 1759,
+            "text": "ក្រសួង កសិកម្ម",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3683a1ec-4be4-44b0-a21b-c7fecf05249f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 104,
+            "end": 117,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "BZn1E6gFvw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 195,
+            "end": 208,
+            "text": "ជាង១៤០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "69rZ44EH69",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2552,
+            "end": 2565,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "lR_SEfgVwF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2985,
+            "end": 2998,
+            "text": "១៥ឆ្នាំខាងមុខ",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "3CmfyCtacn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3062,
+            "end": 3073,
+            "text": "ខេត្តប៉ៃលិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4832df2b-52ad-416d-890f-4ccbb742bd26",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3104,
+            "end": 3115,
+            "text": "ក្រុងសៀមរាប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a905cf9f-d1ab-42fd-b823-2a563a642a73",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 145,
+            "end": 156,
+            "text": "ពីរម៉ឺននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "EAP8aVzN72",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1599,
+            "end": 1610,
+            "text": "ពីរពាន់នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "nTww09uEOq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1899,
+            "end": 1910,
+            "text": "ក្រសួងអប់រំ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "gLQtoOdCgV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 129,
+            "end": 139,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "0e96da13-468c-4fae-9bf2-d9221473efc4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 225,
+            "end": 235,
+            "text": "ជំងឺ មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "16bc4535-2c2c-4721-bdaa-800cf290757e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 350,
+            "end": 360,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "68cf26f4-9eb7-4f90-84d5-4323705216ca",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 423,
+            "end": 433,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9fac8473-4d56-4820-810a-010d4950ae91",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 531,
+            "end": 541,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "f9c35b46-2334-412c-a09d-109ce48f7340",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 619,
+            "end": 629,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2a1e2add-f734-4088-869a-7247cb339a11",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 688,
+            "end": 698,
+            "text": "ជំងឺ មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "88fcfd6c-28d7-428e-a5b9-f76651d3adb3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 827,
+            "end": 837,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2ee32149-25fa-49ad-a6a3-cf3c1adb04d5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 949,
+            "end": 959,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "37372a47-d294-43c7-a8bd-36e8e52d5add",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1142,
+            "end": 1152,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1a89d311-2aa7-4494-9e0f-c87f7c073cb7",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1950,
+            "end": 1960,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "cc6c0c03-8f38-486b-8909-cc5c9fcac74f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2085,
+            "end": 2095,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "75dbf24b-a5b6-40a7-b25c-75d049d7da36",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2451,
+            "end": 2461,
+            "text": "ជំងឺ មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "129a58e2-534f-4690-83f6-1605528bbc4c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2663,
+            "end": 2673,
+            "text": "ជំងឺ មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "9fd44069-294f-4616-8708-0b8ec6c58feb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2730,
+            "end": 2740,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "53ff77e6-3c63-4a5f-a15d-e97eea021e9e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3538,
+            "end": 3548,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "e0c54689-f074-4f3b-8899-4122c3747b23",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4373,
+            "end": 4383,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "64b106d0-75e3-4816-8037-b6b1b8e63691",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4406,
+            "end": 4416,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5cd09cfc-162b-457d-b869-190af99975b6",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2630,
+            "end": 2640,
+            "text": "១៤០០០នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "YBl_Hz9KGR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2595,
+            "end": 2605,
+            "text": "២០០០០ករណី",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "q50OmcGtvo",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1462,
+            "end": 1472,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "MS3k5HDDa3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1651,
+            "end": 1661,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "TFr818sFWi",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2947,
+            "end": 2957,
+            "text": "២១ម៉ឺននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "6AwKU0j6W_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1216,
+            "end": 1225,
+            "text": "១៧លាននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "dlFneckesF",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3051,
+            "end": 3059,
+            "text": "ខេត្តកែប",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "08c4ef15-0371-49d3-a105-616efe40ba2d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 449,
+            "end": 456,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2d944cff-e8b1-4910-a852-401ffc19924e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 776,
+            "end": 783,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "l4l0HwUAPA",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3990,
+            "end": 3996,
+            "text": "មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4UtON26Q27",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1584,
+            "end": 1590,
+            "text": "មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "T3altz_3oM",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2765,
+            "end": 2771,
+            "text": "៣៨នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "C0NRhMEHme",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2799,
+            "end": 2804,
+            "text": "លំបាក",
+            "labels": [
+              "Symptom"
+            ]
+          },
+          "id": "86107b10-6da2-4c8e-a795-b408a2606d16",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "36d9b675-175e-4763-961c-d04e64dfbafc",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 250,
+            "end": 256,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "pfY7YoXjvy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4439,
+            "end": 4452,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9942LF92wz",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1264,
+            "end": 1277,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "xi_wyQXEtv",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 905,
+            "end": 918,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1UO5SzMTdq",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2718,
+            "end": 2724,
+            "text": "ម្នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "TzLEVR0c5G",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "4ecf425f-b4ed-4ae2-b099-af4d81f81dc1",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 675,
+            "end": 682,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.980201Z"
+        },
+        {
+          "id": "c7a1335d-1d24-4488-b7c4-e1bbe22bde20",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1088,
+            "end": 1099,
+            "text": "ពីរម៉ឺននាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "4fd8d996-2cc7-4a66-ade7-6b1c0643ab84",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 72,
+            "end": 82,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "0a225f03-cacb-47ac-adf0-b22b2f1b3d94",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1076,
+            "end": 1082,
+            "text": "មហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.323193Z",
+      "updated_at": "2025-07-10T07:59:04.822191Z",
+      "draft_created_at": null,
+      "lead_time": 155.40699999999998,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "045d869d-b6c8-4708-a7b5-61721735a0a2",
+      "import_id": 1597,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32201,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "bc97ec4d-d3a0-45b8-a4fe-df766988aab6",
+    "title": "កម្ពុជាដាក់ចេញផែនការប្រយុទ្ធប្រឆាំងជំងឺមហារីក បន្ទាប់ពីអ្នកកើតមហារីកកើនពីរម៉ឺននាក់ក្នុងមួយឆ្នាំ",
+    "content": "លោកនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ាណែត បានប្រកាសដាក់អនុវត្តផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីកឆ្នាំ២០២៥-២០៣០ បន្ទាប់ប្រទេសកម្ពុជារកឃើញអ្នកកើតជំងឺមហារីកកើនដល់ពីរម៉ឺននាក់ក្នុងមួយឆ្នាំ ហើយក្នុងមួយឆ្នាំមានមនុស្សជាង១៤.០០០នាក់បានស្លាប់ដោយសារតែជំងឺមហារីក ដែលក្នុងមនុស្សម្នាក់ស្លាប់រៀងរាល់៤០នាទីម្ដង។ តួលេខទាំងនេះបានឆ្លុះបញ្ចាំងពីហានិភ័យដែលទាមទារការចាត់វិធានការទប់ស្កាត់ជំងឺមហារីកជាបន្ទាន់។ ថ្លែងក្នុងពិធីប្រកាសដាក់អនុវត្តផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីកឆ្នាំ២០២៥-២០៣០នៅភ្នំពេញពីម្សិលមិញ លោកនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ាណែត បានលើកឡើងថា ផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីកនេះ ជាក្របខណ្ឌយុទ្ធសាស្ត្រគ្រប់ជ្រុងជ្រោយ ដើម្បីខិតខំប្រឹងប្រែងកាត់បន្ថយបន្ទុកជំងឺមហារីកនិងការធ្វើពិសិដ្ឋកម្មគុណភាពជីវិតសម្រាប់ប្រជាជនកម្ពុជាដែលមានជំងឺមហារីក ដោយការប្រើប្រាស់ធនធានសមស្របតាមបរិការណ៍សង្គម-សេដ្ឋកិច្ច និងប្រព័ន្ធសុខាភិបាលនៅកម្ពុជា។ លោកនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ាណែត បានថ្លែងថា ជំងឺមហារីកបានក្លាយជាការគំរាមកំហែងសុខភាពសាធារណៈនិងប៉ះពាល់ដល់សង្គម-សេដ្ឋកិច្ចដែលរាជរដ្ឋាភិបាលបានចាត់ទុកការប្រយុទ្ធប្រឆាំងនឹងជំងឺមហារីកជាអាទិភាពចម្បងក្នុងចំណោមអាទិភាពរបស់ក្រសួងសុខាភិបាល។ លោកបន្ថែមថា លោកមានចំណាប់អារម្មណ៍ជាខ្លាំងចំពោះការរកឃើញចំនួនអ្នកកើតមហារីកកើនដល់ពីរម៉ឺននាក់ក្នុងមួយឆ្នាំ។ វាជាចំនួនតិចតួចធៀបនឹងអ្នកកើតជំងឺមហារីកនៅប្រទេសដទៃ ប៉ុន្តែវាជាចំនួនដ៏ច្រើនបំផុតធៀបនឹងប្រជាជនកម្ពុជាសរុប១៧លាននាក់។ យ៉ាងណាលោក ហ៊ុន ម៉ាណែត បានបញ្ជាក់ថា៖ «រាជរដ្ឋាភិបាលបានខិតខំប្រែងប្រែងពង្រឹងសមត្ថភាពព្យាបាលអ្នកជំងឺ ជាពិសេសការពង្រឹងសមត្ថភាពនៅតាមមន្ទីរពេទ្យរដ្ឋជាច្រើននៅថ្នាក់ជាតិ ហើយថ្មីៗនេះលោកបានប្រែក្លាយមន្ទីរពេទ្យហ្លួងម៉ែជាមន្ទីរពេទ្យឯកទេសខាងព្យាបាលជំងឺមហារីក»។ លោកបន្ថែមថា៖ «ការព្យាបាលជាការណ៍មួយដ៏សំខាន់ ប៉ុន្តែអ្វីរឹងរឹតតែសំខាន់ទៀតនោះ គឺការបង្ការនិងការបន្ថយកាត់អ្នកជំងឺមហារីកមកនៅត្រឹមពីរពាន់នាក់ឬមកនៅកម្រិតសូន្យ»។ ដើម្បីកាត់បន្ថយហានិភ័យជំងឺមហារីកដែលបណ្ដាលមកពីអាហារូបត្ថម្ភ លោក ហ៊ុន ម៉ាណែត បានណែនាំក្រសួងពាណិជ្ជកម្ម ក្រសួងសុខាភិបាល ក្រសួងកសិកម្ម និងស្ថាប័នពាក់ព័ន្ធផ្សេងទៀតរឹតបន្តឹងការនាំចូលបន្លែ សាច់ រួមទាំងសារធាតុគីមីផ្សេងៗទៀត។ លោកបានជំរុញក្រសួងសុខាភិបាលនិងមន្ទីរសុខាភិបាលសហការជាមួយក្រសួងអប់រំបង្កើនការផ្សព្វផ្សាយពីវិធានបង្ការហានិភ័យជំងឺមហារីកបណ្ដាលមកពីការទទួលទានអាហារមិនត្រឹមត្រូវនៅតាមគ្រឹះស្ថានសិក្សាសាធារណៈ។ ជាមួយគ្នានោះ ក្រសួងសុខាភិបាលត្រូវបង្កើនការចាក់ថ្នាំបង្ការជំងឺមហារីកផ្សេងៗ ដូចជាការចាក់ថ្នាំបង្ការជំងឺមហារីកមាត់ស្បូនដល់ស្ត្រីនិងក្មេងស្រីជាដើម។ កត្តាបង្ការដ៏សំខាន់មួយទៀត គឺការទាមទារប្រជាពលរដ្ឋចូលរួមធ្វើលំហាត់ប្រាណនិងការលេងកីឡាជាដើម។ លោកក៏បានណែនាំដល់ស្ថានប័នពាក់ព័ន្ធនិងអាជ្ញាធររួមគ្នាទប់ស្កាត់ការជក់បារីនៅតាមមូលដ្ឋាន ជាពិសេសបារីអេឡិចត្រូនិកដែលពេញនិយមប្រើប្រាស់ក្នុងចំណោមសិស្សសាលាជាច្រើន ដែលបារីទាំងអស់នេះហើយជាដើមចមមួយនាំកើតជំងឺមហារីក។ លោក ឈាង រ៉ា រដ្ឋមន្រ្តីក្រសួងសុខាភិបាលអានរបាយការណ៍ក្នុងពិធីនោះ ដោយបង្ហាញថា ជារៀងរាល់ឆ្នាំប្រទេសកម្ពុជាមានអ្នកកើតជំងឺមហារីកថ្មីប្រមាណ២០.០០០ករណី។ ក្នុងនោះមានពលរដ្ឋប្រមាណ១៤.០០០នាក់បានបាត់បង់ជីវិតដោយសារតែជំងឺមហារីក។ លោកបានបញ្ជាក់ថា តួលេខនេះបង្ហាញថាក្នុងមនុស្សម្នាក់ដោយសារជំងឺមហារីករៀងរាល់៤០នាទីម្តង ឬប្រមាណ៣៨នាក់ក្នុងមួយថ្ងៃ ហើយវាបានបង្កការលំបាកនិងបន្សស់ទុកកូនកំព្រា បុរសពោះមាយ ឬស្ត្រីមេម៉ាយក្នុងគ្រួសារជាច្រើន។ លោកបាននិយាយថា៖ «ប្រសិនបើស្ថានភាពនៅតែដដែល ជំងឺមហារីកនឹងឆក់យកជីវិតមនុស្សប្រមាណ២១ម៉ឺននាក់ទាំងក្មេងទាំងចាស់ក្នុងរយៈពេល១៥ឆ្នាំខាងមុខ។ ចំនួននេះស្ទើរតែស្មើនឹងចំនួនប្រជាជនខេត្តស្ទឹងត្រែង ឬខេត្តកែបនិងខេត្តប៉ៃលិនរួមបញ្ចូលគ្នា ឬស្នើនឹងប្រជាជននៅក្រុងសៀមរាប»។ លោកបន្ថែមថា៖ «យើងមិនអាចទ្រាំទ្រនឹងទម្ងន់នៃការឈឺចាប់នេះយូរតទៅទៀតទេ ហើយយើងក៏មិនអាចបន្តចំណាយពេលច្រើនតែលើផលវិបាកនៃតួអង្គជំងឺនេះទៀតដែរ។ ដូច្នេះយើងត្រូវខិតខំប្រណាំងនឹងពេលវេលា ដើម្បីជម្នះនឹងបញ្ហានេះ។ ប្រសិនបើយើងជួយសង្គ្រោះជីវិតមនុស្សបានប៉ុន្មានបន្ថែមក្នុងមួយថ្ងៃ ហើយប្រសិនបើយើងជួយសង្គ្រោះជីវិតកុមារបានប៉ុន្មាននាក់ក្នុងមួយថ្ងៃ មានន័យថា១០ឬ១៥ឆ្នាំទៀត គ្រួសារកាន់តែច្រើនបានកើនឡើង»។ លោកបានបញ្ជាក់ថា បច្ចុប្បន្ននេះ ប្រយុទ្ធប្រឆាំងនឹងជំងឺមហារីករបស់ក្រសួងសុខាភិបាលនៅមានកម្រិតនៅឡើយ។ នៅជិតជាមួយប្រជាជនតាមមូលដ្ឋាន មណ្ឌលសុខភាពដែលមានធនធាននៅមានកម្រិត កំពុងចូលរួមបង្ការបឋមនិងការរកឃើញឆាប់រហ័ស ជាពិសេសជំងឺមហារីកសុដន់និងមហារីកមាត់ស្បូន។ មណ្ឌលសុខភាពជាច្រើនបានពន្យល់ ប្រឹក្សា និងចាក់វ៉ាក់សាំងបង្ការជំងឺមហារីកមាត់ដល់ពលរដ្ឋ។ មណ្ឌលសុខភាពស្រុកនិងមន្ទីរពេទ្យបង្អែកខេត្តបានចូលរួមធ្វើរោគវិនិច្ឆ័យ ស្រាវជ្រាវកម្រិតមូលដ្ឋាន និងព្យាបាលសំខាន់ៗ រួមមានការវះកាត់ជាអាទិ៍។ ចំណែកមន្ទីរពេទ្យថ្នាក់ជាតិមួយចំនួនមានផ្នែកមហារីកដែលមានមធ្យោបាយទំនើបអាចធ្វើរោគវិនិច្ឆ័យនិងព្យាបាលក្នុងលក្ខណៈជឿនលឿនកាន់តែសមស្រប។ លោកបន្ថែមថា ស្ថានភាពនេះជាហេតុនាំដល់ការរៀបចំជាយុទ្ធសាស្ត្រប្រយុទ្ធនឹងបញ្ហាប្រឈមនានា ដែលផ្ដោតលើគោលនយោបាយរួមនិងអភិបាលកិច្ច មធ្យោបាយធ្វើរោគវិនិច្ឆ័យនិងព្យាបាលទូទៅប្រទេសទាំងទីក្រុងនិងជនបទ។ ផែនការដែលបានបង្ហាញនេះរួមចំណែកដល់ការសម្រេចផែនការគោលដៅយុទ្ធសាស្ត្ររបស់ក្រសួងសុខាភិបាលតាមរយៈការលើកកម្ពស់ការបង្កការបឋមជំងឺមហារីកនិងការពិនិត្យស្រាវជ្រាវជំងឺមហារីកនៅដំណាក់ការដំបូងជាដើម។ រាជរដ្ឋាភិបាលបានចាត់ទុកការអភិវឌ្ឍមូលធនមនុស្សប្រកបដោយគុណភាពខ្ពស់ ពោលគឺមានសុខភាពល្អបរិបូណ៌ ចំណេះដឹងនិងជំនាញពិប្រាកដ ដែលជាមូលដ្ឋានគ្រឹះសម្រាប់ការអភិវឌ្ឍសង្គម-សេដ្ឋកិច្ចប្រកបដោយចីរភាពនិងបរិយាបន្ន។ ដូច្នេះការលើកកម្ពស់សុខភាពនិងសុខុមាលភាពរបស់ប្រជាជនកាន់តែប្រសើរឡើងជាលំដាប់ដែលផ្ដោតការកាត់បន្ថយការឈឺនិងស្លាប់ដោយសារជំងឺ៕",
+    "datetime": "2025-05-06T07:00:00+07:00",
+    "domain": "khmertimeskh.com",
+    "url": "https://www.khmertimeskh.com/1679813/%e1%9e%80%e1%9e%98%e1%9f%92%e1%9e%96%e1%9e%bb%e1%9e%87%e1%9e%b6%e1%9e%8a%e1%9e%b6%e1%9e%80%e1%9f%8b%e1%9e%85%e1%9f%81%e1%9e%89%e1%9e%95%e1%9f%82%e1%9e%93%e1%9e%80%e1%9e%b6%e1%9e%9a%e1%9e%94%e1%9f%92/"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.943802Z",
+  "updated_at": "2025-07-10T07:59:04.822191Z",
+  "inner_id": 145,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "លោកនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ាណែត បានប្រកាសដាក់អនុវត្តផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីកឆ្នាំ២០២៥-២០៣០ បន្ទាប់ប្រទេសកម្ពុជារកឃើញអ្នកកើតជំងឺមហារីកកើនដល់ពីរម៉ឺននាក់ក្នុងមួយឆ្នាំ ហើយក្នុងមួយឆ្នាំមានមនុស្សជាង១៤.០០០នាក់បានស្លាប់ដោយសារតែជំងឺមហារីក ដែលក្នុងមនុស្សម្នាក់ស្លាប់រៀងរាល់៤០នាទីម្ដង។",
+      "tokens": [
+        "លោក",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "បាន",
+        "ប្រកាស",
+        "ដាក់",
+        "អនុវត្ត",
+        "ផែនការជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "មហារីក",
+        "ឆ្នាំ",
+        "២០២៥",
+        "-",
+        "២០៣០",
+        " ",
+        "បន្ទាប់",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "រកឃើញ",
+        "អ្នក",
+        "កើត",
+        "ជំងឺ",
+        "មហារីក",
+        "កើន",
+        "ដល់",
+        "ពីរ",
+        "ម៉ឺន",
+        "នាក់",
+        "ក្នុង",
+        "មួយ",
+        "ឆ្នាំ",
+        " ",
+        "ហើយ",
+        "ក្នុង",
+        "មួយ",
+        "ឆ្នាំ",
+        "មាន",
+        "មនុស្ស",
+        "ជាង",
+        "១៤.០០០",
+        "នាក់",
+        "បាន",
+        "ស្លាប់",
+        "ដោយសារតែ",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "ដែល",
+        "ក្នុង",
+        "មនុស្ស",
+        "ម្នាក់",
+        "ស្លាប់",
+        "រៀងរាល់",
+        "៤០",
+        "នាទី",
+        "ម្ដង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តួលេខទាំងនេះបានឆ្លុះបញ្ចាំងពីហានិភ័យដែលទាមទារការចាត់វិធានការទប់ស្កាត់ជំងឺមហារីកជាបន្ទាន់។",
+      "tokens": [
+        "តួលេខ",
+        "ទាំងនេះ",
+        "បាន",
+        "ឆ្លុះបញ្ចាំង",
+        "ពី",
+        "ហានិភ័យ",
+        "ដែល",
+        "ទាមទារ",
+        "ការចាត់",
+        "វិធានការ",
+        "ទប់ស្កាត់",
+        "ជំងឺ",
+        "មហារីក",
+        "ជាបន្ទាន់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ថ្លែងក្នុងពិធីប្រកាសដាក់អនុវត្តផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីកឆ្នាំ២០២៥-២០៣០នៅភ្នំពេញពីម្សិលមិញ លោកនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ាណែត បានលើកឡើងថា ផែនការជាតិប្រយុទ្ធនឹងជំងឺមហារីកនេះ ជាក្របខណ្ឌយុទ្ធសាស្ត្រគ្រប់ជ្រុងជ្រោយ ដើម្បីខិតខំប្រឹងប្រែងកាត់បន្ថយបន្ទុកជំងឺមហារីកនិងការធ្វើពិសិដ្ឋកម្មគុណភាពជីវិតសម្រាប់ប្រជាជនកម្ពុជាដែលមានជំងឺមហារីក ដោយការប្រើប្រាស់ធនធានសមស្របតាមបរិការណ៍សង្គម-សេដ្ឋកិច្ច និងប្រព័ន្ធសុខាភិបាលនៅកម្ពុជា។",
+      "tokens": [
+        "ថ្លែង",
+        "ក្នុង",
+        "ពិធី",
+        "ប្រកាស",
+        "ដាក់",
+        "អនុវត្ត",
+        "ផែនការជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "មហារីក",
+        "ឆ្នាំ",
+        "២០២៥",
+        "-",
+        "២០៣០",
+        "នៅ",
+        "ភ្នំពេញ",
+        "ពី",
+        "ម្សិលមិញ",
+        " ",
+        "លោក",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "បាន",
+        "លើកឡើង",
+        "ថា",
+        " ",
+        "ផែនការជាតិ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "ជំងឺ",
+        "មហារីក",
+        "នេះ",
+        " ",
+        "ជា",
+        "ក្របខណ្ឌ",
+        "យុទ្ធសាស្ត្រ",
+        "គ្រប់",
+        "ជ្រុងជ្រោយ",
+        " ",
+        "ដើម្បី",
+        "ខិតខំ",
+        "ប្រឹងប្រែង",
+        "កាត់បន្ថយ",
+        "បន្ទុក",
+        "ជំងឺ",
+        "មហារីក",
+        "និង",
+        "ការធ្វើ",
+        "ពិសិដ្ឋកម្ម",
+        "គុណភាព",
+        "ជីវិត",
+        "សម្រាប់",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        "ដែល",
+        "មាន",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "ដោយ",
+        "ការប្រើប្រាស់",
+        "ធនធាន",
+        "សមស្រប",
+        "តាម",
+        "បរិការណ៍",
+        "សង្គម",
+        "-",
+        "សេដ្ឋកិច្ច",
+        " ",
+        "និង",
+        "ប្រព័ន្ធ",
+        "សុខាភិបាល",
+        "នៅ",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកនាយករដ្ឋមន្ត្រី ហ៊ុន ម៉ាណែត បានថ្លែងថា ជំងឺមហារីកបានក្លាយជាការគំរាមកំហែងសុខភាពសាធារណៈនិងប៉ះពាល់ដល់សង្គម-សេដ្ឋកិច្ចដែលរាជរដ្ឋាភិបាលបានចាត់ទុកការប្រយុទ្ធប្រឆាំងនឹងជំងឺមហារីកជាអាទិភាពចម្បងក្នុងចំណោមអាទិភាពរបស់ក្រសួងសុខាភិបាល។",
+      "tokens": [
+        "លោក",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "ជំងឺ",
+        "មហារីក",
+        "បាន",
+        "ក្លាយជា",
+        "ការគំរាមកំហែង",
+        "សុខភាព",
+        "សាធារណៈ",
+        "និង",
+        "ប៉ះពាល់",
+        "ដល់",
+        "សង្គម",
+        "-",
+        "សេដ្ឋកិច្ច",
+        "ដែល",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "បាន",
+        "ចាត់ទុក",
+        "ការប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ជំងឺ",
+        "មហារីក",
+        "ជា",
+        "អាទិភាព",
+        "ចម្បង",
+        "ក្នុង",
+        "ចំណោម",
+        "អាទិភាព",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ថែមថា លោកមានចំណាប់អារម្មណ៍ជាខ្លាំងចំពោះការរកឃើញចំនួនអ្នកកើតមហារីកកើនដល់ពីរម៉ឺននាក់ក្នុងមួយឆ្នាំ។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "លោក",
+        "មាន",
+        "ចំណាប់អារម្មណ៍",
+        "ជាខ្លាំង",
+        "ចំពោះ",
+        "ការរកឃើញ",
+        "ចំនួន",
+        "អ្នក",
+        "កើត",
+        "មហារីក",
+        "កើន",
+        "ដល់",
+        "ពីរ",
+        "ម៉ឺន",
+        "នាក់",
+        "ក្នុង",
+        "មួយ",
+        "ឆ្នាំ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "វាជាចំនួនតិចតួចធៀបនឹងអ្នកកើតជំងឺមហារីកនៅប្រទេសដទៃ ប៉ុន្តែវាជាចំនួនដ៏ច្រើនបំផុតធៀបនឹងប្រជាជនកម្ពុជាសរុប១៧លាននាក់។",
+      "tokens": [
+        "វា",
+        "ជា",
+        "ចំនួន",
+        "តិចតួច",
+        "ធៀប",
+        "នឹង",
+        "អ្នក",
+        "កើត",
+        "ជំងឺ",
+        "មហារីក",
+        "នៅ",
+        "ប្រទេស",
+        "ដទៃ",
+        " ",
+        "ប៉ុន្តែ",
+        "វា",
+        "ជា",
+        "ចំនួន",
+        "ដ៏",
+        "ច្រើន",
+        "បំផុត",
+        "ធៀប",
+        "នឹង",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        "សរុប",
+        "១៧លាន",
+        "នាក់",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យ៉ាងណាលោក ហ៊ុន ម៉ាណែត បានបញ្ជាក់ថា៖",
+      "tokens": [
+        "យ៉ាងណា",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«រាជរដ្ឋាភិបាលបានខិតខំប្រែងប្រែងពង្រឹងសមត្ថភាពព្យាបាលអ្នកជំងឺ ជាពិសេសការពង្រឹងសមត្ថភាពនៅតាមមន្ទីរពេទ្យរដ្ឋជាច្រើននៅថ្នាក់ជាតិ ហើយថ្មីៗ",
+      "tokens": [
+        "«",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "បាន",
+        "ខិតខំ",
+        "ប្រែង",
+        "ប្រែង",
+        "ពង្រឹង",
+        "សមត្ថភាព",
+        "ព្យាបាល",
+        "អ្នកជំងឺ",
+        " ",
+        "ជាពិសេស",
+        "ការពង្រឹង",
+        "សមត្ថភាព",
+        "នៅ",
+        "តាម",
+        "មន្ទីរពេទ្យ",
+        "រដ្ឋ",
+        "ជាច្រើន",
+        "នៅ",
+        "ថ្នាក់",
+        "ជាតិ",
+        " ",
+        "ហើយ",
+        "ថ្មី",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះលោកបានប្រែក្លាយមន្ទីរពេទ្យហ្លួងម៉ែជាមន្ទីរពេទ្យឯកទេសខាងព្យាបាលជំងឺមហារីក»។",
+      "tokens": [
+        "នេះ",
+        "លោក",
+        "បាន",
+        "ប្រែក្លាយ",
+        "មន្ទីរពេទ្យ",
+        "ហ្លួង",
+        "ម៉ែ",
+        "ជា",
+        "មន្ទីរពេទ្យ",
+        "ឯកទេស",
+        "ខាង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "មហារីក",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ថែមថា៖",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«ការព្យាបាលជាការណ៍មួយដ៏សំខាន់ ប៉ុន្តែអ្វីរឹងរឹតតែសំខាន់ទៀតនោះ គឺការបង្ការនិងការបន្ថយកាត់អ្នកជំងឺមហារីកមកនៅត្រឹមពីរពាន់នាក់ឬមកនៅកម្រិតសូន្យ»។",
+      "tokens": [
+        "«",
+        "ការព្យាបាល",
+        "ជា",
+        "ការណ៍",
+        "មួយ",
+        "ដ៏",
+        "សំខាន់",
+        " ",
+        "ប៉ុន្តែ",
+        "អ្វី",
+        "រឹង",
+        "រឹតតែ",
+        "សំខាន់",
+        "ទៀត",
+        "នោះ",
+        " ",
+        "គឺ",
+        "ការបង្ការ",
+        "និង",
+        "ការបន្ថយ",
+        "កាត់",
+        "អ្នកជំងឺ",
+        "មហារីក",
+        "មក",
+        "នៅ",
+        "ត្រឹម",
+        "ពីរ",
+        "ពាន់",
+        "នាក់",
+        "ឬ",
+        "មក",
+        "នៅ",
+        "កម្រិត",
+        "សូន្យ",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដើម្បីកាត់បន្ថយហានិភ័យជំងឺមហារីកដែលបណ្ដាលមកពីអាហារូបត្ថម្ភ លោក ហ៊ុន ម៉ាណែត បានណែនាំក្រសួងពាណិជ្ជកម្ម ក្រសួងសុខាភិបាល ក្រសួងកសិកម្ម និងស្ថាប័នពាក់ព័ន្ធផ្សេងទៀតរឹតបន្តឹងការនាំចូលបន្លែ សាច់ រួមទាំងសារធាតុគីមីផ្សេងៗ",
+      "tokens": [
+        "ដើម្បី",
+        "កាត់បន្ថយ",
+        "ហានិភ័យ",
+        "ជំងឺ",
+        "មហារីក",
+        "ដែល",
+        "បណ្ដាល",
+        "មកពី",
+        "អាហារូបត្ថម្ភ",
+        " ",
+        "លោក",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "បាន",
+        "ណែនាំ",
+        "ក្រសួង",
+        "ពាណិជ្ជកម្ម",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ក្រសួង",
+        "កសិកម្ម",
+        " ",
+        "និង",
+        "ស្ថាប័ន",
+        "ពាក់ព័ន្ធ",
+        "ផ្សេង",
+        "ទៀត",
+        "រឹតបន្តឹង",
+        "ការនាំចូល",
+        "បន្លែ",
+        " ",
+        "សាច់",
+        " ",
+        "រួមទាំង",
+        "សារធាតុ",
+        "គីមី",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទៀត។",
+      "tokens": [
+        "ទៀត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានជំរុញក្រសួងសុខាភិបាលនិងមន្ទីរសុខាភិបាលសហការជាមួយក្រសួងអប់រំបង្កើនការផ្សព្វផ្សាយពីវិធានបង្ការហានិភ័យជំងឺមហារីកបណ្ដាលមកពីការទទួលទានអាហារមិនត្រឹមត្រូវនៅតាមគ្រឹះស្ថានសិក្សាសាធារណៈ។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "ជំរុញ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "និង",
+        "មន្ទីរ",
+        "សុខាភិបាល",
+        "សហការ",
+        "ជាមួយ",
+        "ក្រសួង",
+        "អប់រំ",
+        "បង្កើន",
+        "ការផ្សព្វផ្សាយ",
+        "ពី",
+        "វិធាន",
+        "បង្ការ",
+        "ហានិភ័យ",
+        "ជំងឺ",
+        "មហារីក",
+        "បណ្ដាល",
+        "មកពី",
+        "ការទទួលទាន",
+        "អាហារ",
+        "មិន",
+        "ត្រឹមត្រូវ",
+        "នៅ",
+        "តាម",
+        "គ្រឹះស្ថាន",
+        "សិក្សា",
+        "សាធារណៈ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានោះ ក្រសួងសុខាភិបាលត្រូវបង្កើនការចាក់ថ្នាំបង្ការជំងឺមហារីកផ្សេងៗ",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នោះ",
+        " ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ត្រូវ",
+        "បង្កើន",
+        "ការចាក់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "មហារីក",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូចជាការចាក់ថ្នាំបង្ការជំងឺមហារីកមាត់ស្បូនដល់ស្ត្រីនិងក្មេងស្រីជាដើម។",
+      "tokens": [
+        "ដូចជា",
+        "ការចាក់",
+        "ថ្នាំ",
+        "បង្ការ",
+        "ជំងឺ",
+        "មហារីក",
+        "មាត់",
+        "ស្បូន",
+        "ដល់",
+        "ស្ត្រី",
+        "និង",
+        "ក្មេងស្រី",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "កត្តាបង្ការដ៏សំខាន់មួយទៀត គឺការទាមទារប្រជាពលរដ្ឋចូលរួមធ្វើលំហាត់ប្រាណនិងការលេងកីឡាជាដើម។",
+      "tokens": [
+        "កត្តា",
+        "បង្ការ",
+        "ដ៏",
+        "សំខាន់",
+        "មួយ",
+        "ទៀត",
+        " ",
+        "គឺ",
+        "ការទាមទារ",
+        "ប្រជាពលរដ្ឋ",
+        "ចូលរួម",
+        "ធ្វើ",
+        "លំហាត់ប្រាណ",
+        "និង",
+        "ការលេង",
+        "កីឡា",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកក៏បានណែនាំដល់ស្ថានប័នពាក់ព័ន្ធនិងអាជ្ញាធររួមគ្នាទប់ស្កាត់ការជក់បារីនៅតាមមូលដ្ឋាន ជាពិសេសបារីអេឡិចត្រូនិកដែលពេញនិយមប្រើប្រាស់ក្នុងចំណោមសិស្សសាលាជាច្រើន ដែលបារីទាំងអស់នេះហើយជាដើមចមមួយនាំកើតជំងឺមហារីក។",
+      "tokens": [
+        "លោក",
+        "ក៏",
+        "បាន",
+        "ណែនាំ",
+        "ដល់",
+        "ស្ថាន",
+        "ប័ន",
+        "ពាក់ព័ន្ធ",
+        "និង",
+        "អាជ្ញាធរ",
+        "រួមគ្នា",
+        "ទប់ស្កាត់",
+        "ការជក់",
+        "បារី",
+        "នៅ",
+        "តាម",
+        "មូលដ្ឋាន",
+        " ",
+        "ជាពិសេស",
+        "បារី",
+        "អេឡិចត្រូនិក",
+        "ដែល",
+        "ពេញនិយម",
+        "ប្រើប្រាស់",
+        "ក្នុង",
+        "ចំណោម",
+        "សិស្សសាលា",
+        "ជាច្រើន",
+        " ",
+        "ដែល",
+        "បារី",
+        "ទាំងអស់",
+        "នេះ",
+        "ហើយ",
+        "ជាដើម",
+        "ចម",
+        "មួយ",
+        "នាំ",
+        "កើត",
+        "ជំងឺ",
+        "មហារីក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក ឈាង រ៉ា រដ្ឋមន្រ្តីក្រសួងសុខាភិបាលអានរបាយការណ៍ក្នុងពិធីនោះ ដោយបង្ហាញថា ជារៀងរាល់ឆ្នាំប្រទេសកម្ពុជាមានអ្នកកើតជំងឺមហារីកថ្មីប្រមាណ២០.០០០ករណី។",
+      "tokens": [
+        "លោក",
+        " ",
+        "ឈាង",
+        " ",
+        "រ៉ា",
+        " ",
+        "រដ្ឋមន្រ្តី",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "អាន",
+        "របាយការណ៍",
+        "ក្នុង",
+        "ពិធី",
+        "នោះ",
+        " ",
+        "ដោយ",
+        "បង្ហាញ",
+        "ថា",
+        " ",
+        "ជារៀងរាល់",
+        "ឆ្នាំ",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "មាន",
+        "អ្នក",
+        "កើត",
+        "ជំងឺ",
+        "មហារីក",
+        "ថ្មី",
+        "ប្រមាណ",
+        "២០.០០០",
+        "ករណី",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្នុងនោះមានពលរដ្ឋប្រមាណ១៤.០០០នាក់បានបាត់បង់ជីវិតដោយសារតែជំងឺមហារីក។",
+      "tokens": [
+        "ក្នុង",
+        "នោះ",
+        "មាន",
+        "ពលរដ្ឋ",
+        "ប្រមាណ",
+        "១៤.០០០",
+        "នាក់",
+        "បាន",
+        "បាត់បង់ជីវិត",
+        "ដោយសារតែ",
+        "ជំងឺ",
+        "មហារីក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានបញ្ជាក់ថា តួលេខនេះបង្ហាញថាក្នុងមនុស្សម្នាក់ដោយសារជំងឺមហារីករៀងរាល់៤០នាទីម្តង ឬប្រមាណ៣៨នាក់ក្នុងមួយថ្ងៃ ហើយវាបានបង្កការលំបាកនិងបន្សស់ទុកកូនកំព្រា បុរសពោះមាយ ឬស្ត្រីមេម៉ាយក្នុងគ្រួសារជាច្រើន។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "តួលេខ",
+        "នេះ",
+        "បង្ហាញ",
+        "ថា",
+        "ក្នុង",
+        "មនុស្ស",
+        "ម្នាក់",
+        "ដោយសារ",
+        "ជំងឺ",
+        "មហារីក",
+        "រៀងរាល់",
+        "៤០",
+        "នាទី",
+        "ម្តង",
+        " ",
+        "ឬ",
+        "ប្រមាណ",
+        "៣៨",
+        "នាក់",
+        "ក្នុង",
+        "មួយ",
+        "ថ្ងៃ",
+        " ",
+        "ហើយ",
+        "វា",
+        "បាន",
+        "បង្ក",
+        "ការលំបាក",
+        "និង",
+        "បន្សស់",
+        "ទុក",
+        "កូន",
+        "កំព្រា",
+        " ",
+        "បុរស",
+        "ពោះ",
+        "មាយ",
+        " ",
+        "ឬ",
+        "ស្ត្រី",
+        "មេម៉ាយ",
+        "ក្នុង",
+        "គ្រួសារ",
+        "ជា",
+        "ច្រើន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Symptom"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបាននិយាយថា៖",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "និយាយ",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«ប្រសិនបើស្ថានភាពនៅតែដដែល ជំងឺមហារីកនឹងឆក់យកជីវិតមនុស្សប្រមាណ២១ម៉ឺននាក់ទាំងក្មេងទាំងចាស់ក្នុងរយៈពេល១៥ឆ្នាំខាងមុខ។",
+      "tokens": [
+        "«",
+        "ប្រសិនបើ",
+        "ស្ថានភាព",
+        "នៅតែ",
+        "ដដែល",
+        " ",
+        "ជំងឺ",
+        "មហារីក",
+        "នឹង",
+        "ឆក់",
+        "យក",
+        "ជីវិត",
+        "មនុស្ស",
+        "ប្រមាណ",
+        "២១ម៉ឺន",
+        "នាក់",
+        "ទាំង",
+        "ក្មេង",
+        "ទាំង",
+        "ចាស់",
+        "ក្នុង",
+        "រយៈពេល",
+        "១៥",
+        "ឆ្នាំ",
+        "ខាងមុខ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំនួននេះស្ទើរតែស្មើនឹងចំនួនប្រជាជនខេត្តស្ទឹងត្រែង ឬខេត្តកែបនិងខេត្តប៉ៃលិនរួមបញ្ចូលគ្នា ឬស្នើនឹងប្រជាជននៅក្រុងសៀមរាប»។",
+      "tokens": [
+        "ចំនួន",
+        "នេះ",
+        "ស្ទើរតែ",
+        "ស្មើនឹង",
+        "ចំនួន",
+        "ប្រជាជន",
+        "ខេត្ត",
+        "ស្ទឹងត្រែង",
+        " ",
+        "ឬ",
+        "ខេត្ត",
+        "កែប",
+        "និង",
+        "ខេត្ត",
+        "ប៉ៃលិន",
+        "រួមបញ្ចូល",
+        "គ្នា",
+        " ",
+        "ឬ",
+        "ស្នើ",
+        "នឹង",
+        "ប្រជាជន",
+        "នៅ",
+        "ក្រុង",
+        "សៀមរាប",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ថែមថា៖",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«យើងមិនអាចទ្រាំទ្រនឹងទម្ងន់នៃការឈឺចាប់នេះយូរតទៅទៀតទេ ហើយយើងក៏មិនអាចបន្តចំណាយពេលច្រើនតែលើផលវិបាកនៃតួអង្គជំងឺនេះទៀតដែរ។",
+      "tokens": [
+        "«",
+        "យើង",
+        "មិន",
+        "អាច",
+        "ទ្រាំទ្រ",
+        "នឹង",
+        "ទម្ងន់",
+        "នៃ",
+        "ការឈឺចាប់",
+        "នេះ",
+        "យូរ",
+        "តទៅទៀត",
+        "ទេ",
+        " ",
+        "ហើយ",
+        "យើង",
+        "ក៏",
+        "មិន",
+        "អាច",
+        "បន្ត",
+        "ចំណាយ",
+        "ពេល",
+        "ច្រើន",
+        "តែ",
+        "លើ",
+        "ផលវិបាក",
+        "នៃ",
+        "តួអង្គ",
+        "ជំងឺ",
+        "នេះ",
+        "ទៀត",
+        "ដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះយើងត្រូវខិតខំប្រណាំងនឹងពេលវេលា ដើម្បីជម្នះនឹងបញ្ហានេះ។",
+      "tokens": [
+        "ដូច្នេះ",
+        "យើង",
+        "ត្រូវ",
+        "ខិតខំ",
+        "ប្រណាំង",
+        "នឹង",
+        "ពេលវេលា",
+        " ",
+        "ដើម្បី",
+        "ជម្នះ",
+        "នឹង",
+        "បញ្ហា",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រសិនបើយើងជួយសង្គ្រោះជីវិតមនុស្សបានប៉ុន្មានបន្ថែមក្នុងមួយថ្ងៃ ហើយប្រសិនបើយើងជួយសង្គ្រោះជីវិតកុមារបានប៉ុន្មាននាក់ក្នុងមួយថ្ងៃ មានន័យថា១០ឬ១៥ឆ្នាំទៀត គ្រួសារកាន់តែច្រើនបានកើនឡើង»។",
+      "tokens": [
+        "ប្រសិនបើ",
+        "យើង",
+        "ជួយសង្គ្រោះ",
+        "ជីវិត",
+        "មនុស្ស",
+        "បាន",
+        "ប៉ុន្មាន",
+        "បន្ថែម",
+        "ក្នុង",
+        "មួយ",
+        "ថ្ងៃ",
+        " ",
+        "ហើយ",
+        "ប្រសិនបើ",
+        "យើង",
+        "ជួយសង្គ្រោះ",
+        "ជីវិត",
+        "កុមារ",
+        "បាន",
+        "ប៉ុន្មាន",
+        "នាក់",
+        "ក្នុង",
+        "មួយ",
+        "ថ្ងៃ",
+        " ",
+        "មាន",
+        "ន័យ",
+        "ថា",
+        "១០",
+        "ឬ",
+        "១៥",
+        "ឆ្នាំ",
+        "ទៀត",
+        " ",
+        "គ្រួសារ",
+        "កាន់តែ",
+        "ច្រើន",
+        "បាន",
+        "កើនឡើង",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបានបញ្ជាក់ថា បច្ចុប្បន្ននេះ ប្រយុទ្ធប្រឆាំងនឹងជំងឺមហារីករបស់ក្រសួងសុខាភិបាលនៅមានកម្រិតនៅឡើយ។",
+      "tokens": [
+        "លោក",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "បច្ចុប្បន្ន",
+        "នេះ",
+        " ",
+        "ប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ជំងឺ",
+        "មហារីក",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "នៅ",
+        "មាន",
+        "កម្រិត",
+        "នៅឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នៅជិតជាមួយប្រជាជនតាមមូលដ្ឋាន មណ្ឌលសុខភាពដែលមានធនធាននៅមានកម្រិត កំពុងចូលរួមបង្ការបឋមនិងការរកឃើញឆាប់រហ័ស ជាពិសេសជំងឺមហារីកសុដន់និងមហារីកមាត់ស្បូន។",
+      "tokens": [
+        "នៅជិត",
+        "ជាមួយ",
+        "ប្រជាជន",
+        "តាម",
+        "មូលដ្ឋាន",
+        " ",
+        "មណ្ឌល",
+        "សុខភាព",
+        "ដែល",
+        "មាន",
+        "ធនធាន",
+        "នៅ",
+        "មាន",
+        "កម្រិត",
+        " ",
+        "កំពុង",
+        "ចូលរួម",
+        "បង្ការ",
+        "បឋម",
+        "និង",
+        "ការរកឃើញ",
+        "ឆាប់រហ័ស",
+        " ",
+        "ជាពិសេស",
+        "ជំងឺ",
+        "មហារីក",
+        "សុដន់",
+        "និង",
+        "មហារីក",
+        "មាត់",
+        "ស្បូន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មណ្ឌលសុខភាពជាច្រើនបានពន្យល់ ប្រឹក្សា និងចាក់វ៉ាក់សាំងបង្ការជំងឺមហារីកមាត់ដល់ពលរដ្ឋ។",
+      "tokens": [
+        "មណ្ឌល",
+        "សុខភាព",
+        "ជាច្រើន",
+        "បាន",
+        "ពន្យល់",
+        " ",
+        "ប្រឹក្សា",
+        " ",
+        "និង",
+        "ចាក់",
+        "វ៉ាក់សាំង",
+        "បង្ការ",
+        "ជំងឺ",
+        "មហារីក",
+        "មាត់",
+        "ដល់",
+        "ពលរដ្ឋ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មណ្ឌលសុខភាពស្រុកនិងមន្ទីរពេទ្យបង្អែកខេត្តបានចូលរួមធ្វើរោគវិនិច្ឆ័យ ស្រាវជ្រាវកម្រិតមូលដ្ឋាន និងព្យាបាលសំខាន់ៗ",
+      "tokens": [
+        "មណ្ឌល",
+        "សុខភាព",
+        "ស្រុក",
+        "និង",
+        "មន្ទីរពេទ្យ",
+        "បង្អែក",
+        "ខេត្ត",
+        "បាន",
+        "ចូលរួម",
+        "ធ្វើ",
+        "រោគវិនិច្ឆ័យ",
+        " ",
+        "ស្រាវជ្រាវ",
+        "កម្រិត",
+        "មូលដ្ឋាន",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "សំខាន់",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រួមមានការវះកាត់ជាអាទិ៍។",
+      "tokens": [
+        "រួម",
+        "មាន",
+        "ការវះកាត់",
+        "ជា",
+        "អាទិ៍",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ចំណែកមន្ទីរពេទ្យថ្នាក់ជាតិមួយចំនួនមានផ្នែកមហារីកដែលមានមធ្យោបាយទំនើបអាចធ្វើរោគវិនិច្ឆ័យនិងព្យាបាលក្នុងលក្ខណៈជឿនលឿនកាន់តែសមស្រប។",
+      "tokens": [
+        "ចំណែក",
+        "មន្ទីរពេទ្យ",
+        "ថ្នាក់",
+        "ជាតិ",
+        "មួយចំនួន",
+        "មាន",
+        "ផ្នែក",
+        "មហារីក",
+        "ដែល",
+        "មាន",
+        "មធ្យោបាយ",
+        "ទំនើប",
+        "អាច",
+        "ធ្វើ",
+        "រោគវិនិច្ឆ័យ",
+        "និង",
+        "ព្យាបាល",
+        "ក្នុង",
+        "លក្ខណៈ",
+        "ជឿនលឿន",
+        "កាន់តែ",
+        "សមស្រប",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកបន្ថែមថា ស្ថានភាពនេះជាហេតុនាំដល់ការរៀបចំជាយុទ្ធសាស្ត្រប្រយុទ្ធនឹងបញ្ហាប្រឈមនានា ដែលផ្ដោតលើគោលនយោបាយរួមនិងអភិបាលកិច្ច មធ្យោបាយធ្វើរោគវិនិច្ឆ័យនិងព្យាបាលទូទៅប្រទេសទាំងទីក្រុងនិងជនបទ។",
+      "tokens": [
+        "លោក",
+        "បន្ថែម",
+        "ថា",
+        " ",
+        "ស្ថានភាព",
+        "នេះ",
+        "ជា",
+        "ហេតុ",
+        "នាំ",
+        "ដល់",
+        "ការរៀបចំ",
+        "ជា",
+        "យុទ្ធសាស្ត្រ",
+        "ប្រយុទ្ធ",
+        "នឹង",
+        "បញ្ហា",
+        "ប្រឈម",
+        "នានា",
+        " ",
+        "ដែល",
+        "ផ្ដោត",
+        "លើ",
+        "គោល",
+        "នយោបាយ",
+        "រួម",
+        "និង",
+        "អភិបាលកិច្ច",
+        " ",
+        "មធ្យោបាយ",
+        "ធ្វើ",
+        "រោគវិនិច្ឆ័យ",
+        "និង",
+        "ព្យាបាល",
+        "ទូទៅ",
+        "ប្រទេស",
+        "ទាំង",
+        "ទីក្រុង",
+        "និង",
+        "ជនបទ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ផែនការដែលបានបង្ហាញនេះរួមចំណែកដល់ការសម្រេចផែនការគោលដៅយុទ្ធសាស្ត្ររបស់ក្រសួងសុខាភិបាលតាមរយៈការលើកកម្ពស់ការបង្កការបឋមជំងឺមហារីកនិងការពិនិត្យស្រាវជ្រាវជំងឺមហារីកនៅដំណាក់ការដំបូងជាដើម។",
+      "tokens": [
+        "ផែនការ",
+        "ដែល",
+        "បាន",
+        "បង្ហាញ",
+        "នេះ",
+        "រួមចំណែក",
+        "ដល់",
+        "ការសម្រេច",
+        "ផែនការ",
+        "គោលដៅ",
+        "យុទ្ធសាស្ត្រ",
+        "របស់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "តាមរយៈ",
+        "ការលើកកម្ពស់",
+        "ការបង្ក",
+        "ការបឋម",
+        "ជំងឺ",
+        "មហារីក",
+        "និង",
+        "ការពិនិត្យ",
+        "ស្រាវជ្រាវ",
+        "ជំងឺ",
+        "មហារីក",
+        "នៅ",
+        "ដំណាក់ការ",
+        "ដំបូង",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រាជរដ្ឋាភិបាលបានចាត់ទុកការអភិវឌ្ឍមូលធនមនុស្សប្រកបដោយគុណភាពខ្ពស់ ពោលគឺមានសុខភាពល្អបរិបូណ៌ ចំណេះដឹងនិងជំនាញពិប្រាកដ ដែលជាមូលដ្ឋានគ្រឹះសម្រាប់ការអភិវឌ្ឍសង្គម-សេដ្ឋកិច្ចប្រកបដោយចីរភាពនិងបរិយាបន្ន។",
+      "tokens": [
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "បាន",
+        "ចាត់ទុក",
+        "ការអភិវឌ្ឍ",
+        "មូលធន",
+        "មនុស្ស",
+        "ប្រកបដោយ",
+        "គុណភាព",
+        "ខ្ពស់",
+        " ",
+        "ពោល",
+        "គឺ",
+        "មាន",
+        "សុខភាព",
+        "ល្អ",
+        "បរិបូណ៌",
+        " ",
+        "ចំណេះដឹង",
+        "និង",
+        "ជំនាញ",
+        "ពិប្រាកដ",
+        " ",
+        "ដែល",
+        "ជា",
+        "មូលដ្ឋានគ្រឹះ",
+        "សម្រាប់",
+        "ការអភិវឌ្ឍ",
+        "សង្គម",
+        "-",
+        "សេដ្ឋកិច្ច",
+        "ប្រកបដោយ",
+        "ចីរភាព",
+        "និង",
+        "បរិយា",
+        "បន្ន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះការលើកកម្ពស់សុខភាពនិងសុខុមាលភាពរបស់ប្រជាជនកាន់តែប្រសើរឡើងជាលំដាប់ដែលផ្ដោតការកាត់បន្ថយការឈឺនិងស្លាប់ដោយសារជំងឺ៕",
+      "tokens": [
+        "ដូច្នេះ",
+        "ការលើកកម្ពស់",
+        "សុខភាព",
+        "និង",
+        "សុខុមាលភាព",
+        "របស់",
+        "ប្រជាជន",
+        "កាន់តែ",
+        "ប្រសើរឡើង",
+        "ជាលំដាប់",
+        "ដែល",
+        "ផ្ដោត",
+        "ការកាត់បន្ថយ",
+        "ការឈឺ",
+        "និង",
+        "ស្លាប់",
+        "ដោយសារ",
+        "ជំងឺ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "id": 32103,
+  "annotations": [
+    {
+      "id": 3577,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 226,
+            "end": 267,
+            "text": "សមាគមគ្រូពេទ្យស្ម័គ្រចិត្តយុវជនសម្តេចតេជោ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "v_keojHqFC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 439,
+            "end": 464,
+            "text": "ថ្ងៃទី១៩ ខែមករា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "2f8a3852-6bab-4a68-af1e-61f509098923",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 383,
+            "end": 396,
+            "text": "ភូមិ ព្រពាំងចក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "06a65acd-f259-4ac9-9263-ec406f7a409d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 125,
+            "end": 131,
+            "text": "៤៥នាក់",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "08ecc937-f177-44b1-8cef-6f91d0054667",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 412,
+            "end": 421,
+            "text": "ខណ្ឌដង្កោ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "o5u5XBHDgy",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 373,
+            "end": 380,
+            "text": "ព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "5965b22d-d9d4-42c0-b4c6-6c242321118f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "e9c8cf7c-9a5a-4cfe-840d-2c920a08a45e",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 105,
+            "end": 119,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "McHViT5T65",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 269,
+            "end": 273,
+            "text": "TYDA",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Re8sIf03o1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 334,
+            "end": 372,
+            "text": "បឋមសិក្សា-អនុវិទ្យាល័យ សម្តេច ហ៊ុន សែន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "4dzdkuPUo_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 397,
+            "end": 411,
+            "text": "សង្កាត់ព្រៃវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "RSeSy7krs0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 422,
+            "end": 436,
+            "text": "រាជធានីភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "eTuGRuRVkm",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.147296Z",
+      "updated_at": "2025-07-10T07:59:04.819194Z",
+      "draft_created_at": null,
+      "lead_time": 55.413,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "1ddeefe4-2472-4e37-a2a0-db9428f3d23a",
+      "import_id": 1499,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32103,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "9b35360c-53ee-4834-b26a-046cc4c4399a",
+    "title": "ក្រុមការងារ និងនិស្សិតអាហារូបករណ៍ អ.ម.ត ជួយសម្របសម្រួលការចុះពិនិត្យ និងព្យាបាលជំងឺជូនពលរដ្ឋរបស់គ្រូពេទ្យ TYDA",
+    "content": "ក្រុមការងារ និងនិស្សិតអាហារូបករណ៍ សម្តេចអគ្គមហាសេនាបតីតេជោ ហ៊ុន សែន និងសម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត (អ.ម.ត) រាជធានីភ្នំពេញ ចំនួន៤៥នាក់ បានចូលរួមសហការសម្របសម្រួលក្នុងកម្មវិធីចុះពិនិត្យ និងព្យាបាលជំងឺជូនប្រជាពលរដ្ឋដោយឥតគិតថ្លៃ របស់សមាគមគ្រូពេទ្យស្ម័គ្រចិត្តយុវជនសម្តេចតេជោ (TYDA)។ ការចុះពិនិត្យ និងព្យាបាលជំងឺនេះ បានប្រព្រឹត្តទៅក្នុងបរិវេណបឋមសិក្សា-អនុវិទ្យាល័យ សម្តេច ហ៊ុន សែន ព្រៃវែង នៅភូមិព្រពាំងចក សង្កាត់ព្រៃវែង ខណ្ឌដង្កោ រាជធានីភ្នំពេញ នាថ្ងៃទី១៩ ខែមករា ឆ្នាំ២០២៥នេះ៕",
+    "datetime": "2025-01-20T00:24:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/373698-2025-01-19-10-24-23.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.875111Z",
+  "updated_at": "2025-07-10T07:59:04.819194Z",
+  "inner_id": 47,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ក្រុមការងារ និងនិស្សិតអាហារូបករណ៍ សម្តេចអគ្គមហាសេនាបតីតេជោ ហ៊ុន សែន និងសម្តេចកិត្តិព្រឹទ្ធបណ្ឌិត (អ.ម.ត) រាជធានីភ្នំពេញ ចំនួន៤៥នាក់ បានចូលរួមសហការសម្របសម្រួលក្នុងកម្មវិធីចុះពិនិត្យ និងព្យាបាលជំងឺជូនប្រជាពលរដ្ឋដោយឥតគិតថ្លៃ របស់សមាគមគ្រូពេទ្យស្ម័គ្រចិត្តយុវជនសម្តេចតេជោ (TYDA)។",
+      "tokens": [
+        "ក្រុមការងារ",
+        " ",
+        "និង",
+        "និស្សិត",
+        "អាហារូបករណ៍",
+        " ",
+        "សម្តេច",
+        "អគ្គ",
+        "មហា",
+        "សេនា",
+        "បតី",
+        "តេជោ",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "សែន",
+        " ",
+        "និង",
+        "សម្តេច",
+        "កិត្តិព្រឹទ្ធបណ្ឌិត",
+        " ",
+        "(",
+        "អ.",
+        "ម.ត",
+        ")",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "ចំនួន",
+        "៤៥",
+        "នាក់",
+        " ",
+        "បាន",
+        "ចូលរួម",
+        "សហការ",
+        "សម្របសម្រួល",
+        "ក្នុង",
+        "កម្មវិធី",
+        "ចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "ដោយ",
+        "ឥត",
+        "គិត",
+        "ថ្លៃ",
+        " ",
+        "របស់",
+        "សមាគម",
+        "គ្រូពេទ្យ",
+        "ស្ម័គ្រចិត្ត",
+        "យុវជន",
+        "សម្តេច",
+        "តេជោ",
+        " ",
+        "(TYDA)",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការចុះពិនិត្យ និងព្យាបាលជំងឺនេះ បានប្រព្រឹត្តទៅក្នុងបរិវេណបឋមសិក្សា-អនុវិទ្យាល័យ សម្តេច ហ៊ុន សែន ព្រៃវែង នៅភូមិព្រពាំងចក សង្កាត់ព្រៃវែង ខណ្ឌដង្កោ រាជធានីភ្នំពេញ នាថ្ងៃទី១៩ ខែមករា ឆ្នាំ២០២៥នេះ៕",
+      "tokens": [
+        "ការចុះ",
+        "ពិនិត្យ",
+        " ",
+        "និង",
+        "ព្យាបាល",
+        "ជំងឺ",
+        "នេះ",
+        " ",
+        "បាន",
+        "ប្រព្រឹត្តទៅ",
+        "ក្នុង",
+        "បរិវេណ",
+        "បឋមសិក្សា",
+        "-",
+        "អនុវិទ្យាល័យ",
+        " ",
+        "សម្តេច",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "សែន",
+        " ",
+        "ព្រៃវែង",
+        " ",
+        "នៅ",
+        "ភូមិ",
+        "ព្រពាំងចក",
+        " ",
+        "សង្កាត់",
+        "ព្រៃវែង",
+        " ",
+        "ខណ្ឌ",
+        "ដង្កោ",
+        " ",
+        "រាជធានី",
+        "ភ្នំពេញ",
+        " ",
+        "នា",
+        "ថ្ងៃទី",
+        "១៩",
+        " ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        "នេះ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

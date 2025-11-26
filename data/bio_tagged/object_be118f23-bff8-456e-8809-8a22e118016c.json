@@ -1,0 +1,4266 @@
+{
+  "id": 32318,
+  "annotations": [
+    {
+      "id": 3792,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 2537,
+            "end": 2561,
+            "text": "អង្គការ​សុខាភាព​ពិភព​លោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "36cfcf19-4c16-4877-8e00-570002bb787e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 23,
+            "text": "អង្គការ​សុខភាព​ពិភព​លោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "e341ca5a-a9d4-4734-b0d2-44d6e519fef8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1118,
+            "end": 1134,
+            "text": "ក្រសួង​សុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "93363b3b-f0c2-481e-af24-972793d475be",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 642,
+            "end": 664,
+            "text": "អង្គការ សុខភាព ពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9fd957b5-ad2a-45ed-84ce-fef2069b6a6c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 4026,
+            "end": 4048,
+            "text": "អង្គការ សុខភាព ពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "83d76760-f91b-4410-9fb7-2c292118eb0e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1942,
+            "end": 1952,
+            "text": "ជំងឺ​ឆ្លង​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3fb68452-a13a-40cb-b216-ee8ce2b4513f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 3798,
+            "end": 3808,
+            "text": "ឆ្នាំ ១៩៤៨",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "59b96255-90b0-45fb-b3e6-bf2ef61085a1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 960,
+            "end": 967,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e0de1fea-5582-4cd1-8124-8baeee67939f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1375,
+            "end": 1382,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7c723587-55d7-4bea-a476-5b41a352a6bd",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2239,
+            "end": 2257,
+            "text": "រដ្ឋាភិបាល​កម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "42ba05e8-389d-4b31-9c54-1f24d9c016c5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 389,
+            "end": 403,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "20daadf1-e18c-4b61-a996-5054d77ba62e",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 470,
+            "end": 477,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2766b560-7f41-4bd5-8c37-cb6eaa8c968d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 553,
+            "end": 560,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2b8cb1fb-6358-4402-b73c-539e7304370a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 756,
+            "end": 763,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b969d94c-e848-4270-9edf-a287d9171db5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1022,
+            "end": 1029,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "e124418f-710b-45c7-8714-0c7c0d554133",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1226,
+            "end": 1233,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "603a1f3d-e4a6-449e-ae67-150112425dca",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1478,
+            "end": 1492,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "50202333-3b69-48e4-8ba1-7db6a6282021",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1501,
+            "end": 1508,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "eda2cb62-d329-478f-a16a-15962aab5710",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1604,
+            "end": 1618,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "7443d342-ffe6-4c7d-ae79-06263e30fb75",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 1718,
+            "end": 1725,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "cb7ed725-69db-44db-9ea3-31a97591eba5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1780,
+            "end": 1787,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "acbad91b-f9fd-43f4-9356-323acbe2d8a1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1988,
+            "end": 1995,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "f72c38dc-b558-4cde-941e-8114c228aeb5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2492,
+            "end": 2506,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "82a47a71-68ab-4887-966c-a7fb858e2adc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 3484,
+            "end": 3491,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0c190c81-1734-4178-8e09-b8423109fe92",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3750,
+            "end": 3757,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "bd366b6e-0b65-4800-b82c-a02f8af589d8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2050,
+            "end": 2056,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "ccef540e-5535-44be-9798-1fa297a92d0c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2074,
+            "end": 2080,
+            "text": "បារាំង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "d18693b6-e67b-49d6-b82a-373518c81846",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2141,
+            "end": 2144,
+            "text": "ចិន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b9a4019c-6cad-429f-bda1-67568c66483f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "21707c9e-ebb4-4d75-9c54-b805f5e2f638",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 25,
+            "end": 28,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "BNoUOW9Jk5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 345,
+            "end": 348,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "d7pSsnhC9L",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 666,
+            "end": 669,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "1tYOyRvUfS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1268,
+            "end": 1280,
+            "text": "អង្គការ​ WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "AXNoWe_gWj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2736,
+            "end": 2739,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "oPycKbnaBV",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3354,
+            "end": 3376,
+            "text": "អង្គការ​សុខភាព​ពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4pNOaLg0pY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3378,
+            "end": 3381,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "VH7Cbkr4MY",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3870,
+            "end": 3873,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "XkhfFATZKj",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3786,
+            "end": 3789,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "VbW9BMuyvk",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 4050,
+            "end": 4053,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "JVYzCt5WTn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3908,
+            "end": 3913,
+            "text": "១៩៣​ ",
+            "labels": [
+              "HumanCount"
+            ]
+          },
+          "id": "7VubzDKxaJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 320,
+            "end": 343,
+            "text": "អង្គការ​សុខភាព​ពិភព​លោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "X13UUr16ZK",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1236,
+            "end": 1247,
+            "text": "អង្គការ WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0tyNATugau",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 3069,
+            "end": 3072,
+            "text": "WHO",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "UNgBWrXfBs",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 361,
+            "end": 383,
+            "text": "អង្គការ​សុខភាព​ពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "MO3tlVl9V3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1398,
+            "end": 1428,
+            "text": "សមាគម​គ្រូពេទ្យ​គុណធម៌​កម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "zft16bsSSW",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1666,
+            "end": 1689,
+            "text": "អង្គការ​សុខភាព​ពិភព​លោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ykTjjSBwR8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1818,
+            "end": 1841,
+            "text": "អង្គការ​សុខភាព​ពិភព​លោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "c5-jizRoLC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2169,
+            "end": 2192,
+            "text": "​សមាគម​គ្រូពេទ្យ​គុណធម៌",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "Hw5rANk74V",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2028,
+            "end": 2034,
+            "text": "កូវីដ​",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "3npJ1iIYX_",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "8af32880-847a-4e48-9a5b-a7b991bf1152",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3160,
+            "end": 3167,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.990644Z"
+        },
+        {
+          "id": "573ef422-7f17-473e-81ab-4698a0d3ca91",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3229,
+            "end": 3236,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.990649Z"
+        },
+        {
+          "id": "c6555dbe-1e2a-4320-b5a0-767b2fbfaaca",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 905,
+            "end": 928,
+            "text": "អង្គការ​សុខភាព​ពិភព​លោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "c0571ab2-68b7-43f3-8a8d-aee0977fa122",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1517,
+            "end": 1540,
+            "text": "អង្គការ​សុខភាព​ពិភព​លោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "80a27591-be88-4622-8dc2-48e45ed23bf0",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 97,
+            "end": 111,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "bb8fb36d-b5ef-418c-9677-450f963c7482",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 229,
+            "end": 243,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "6c4aceba-374f-4a35-9504-1bf5ec002da9",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2587,
+            "end": 2601,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "2ba3c9b8-a20e-43d0-b284-bc093398a303",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3242,
+            "end": 3256,
+            "text": "សហរដ្ឋ​អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "e16b3aef-405f-4f95-bd9f-b358cd7fadbf",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2715,
+            "end": 2722,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "27451092-f602-4aeb-b37e-82b45665ecf5",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2748,
+            "end": 2755,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "8de3d06c-8f81-450d-90ed-ddd0894a589a",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2802,
+            "end": 2809,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "6339f96b-5f91-481e-a276-8d4b87655efe",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 2977,
+            "end": 2984,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "a796078b-8ec3-4c5b-93c0-f9df3b25c27a",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3330,
+            "end": 3337,
+            "text": "អាមេរិក",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.362972Z",
+      "updated_at": "2025-07-10T07:59:04.826055Z",
+      "draft_created_at": null,
+      "lead_time": 197.303,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "eed5d7a3-c1d9-40c2-b3d4-caeadfd90cf4",
+      "import_id": 1696,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32318,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "be118f23-bff8-456e-8809-8a22e118016c",
+    "title": "អង្គការ​សុខភាព​ពិភព​លោក​ WHO សម្តែង​ការ​សោក​ស្តាយ បន្ទាប់​ពី​អាមេរិក​ដក​ខ្លួន​ពី​អង្គការ​មួយ​នេះ",
+    "content": "អង្គការ​សុខភាព​ពិភព​លោក​ WHO បាន​ចេញ​ មួយ​បង្ហាញ​ការ​ «សោក​ស្តាយ​»ភ្លាមៗ​ ចំពោះ​ការ​ដក​ខ្លួនរបស់​សហរដ្ឋ​អាមេរិក​ចេញពី​អង្គការអន្តរជាតិមួយ​នេះ​ តាម​រយៈបទ​បញ្ជា​របស់​លោក Donald Trump ដែលបាន​ចូល​កាន់​តំណែង​ជាប្រធានាធិបតីទី ៤៧​ របស់​សហរដ្ឋ​អាមេរិក​កាល​ពី​ថ្ងៃ​ចន្ទ។ យោងតាម​សេចក្តី​ថ្លែងការណ៍ដែល​ចេញ​ផ្សាយ​កាល​ពី​ថ្ងៃ​អង្គារ អង្គការ​សុខភាព​ពិភព​លោក​ WHO លើកឡើង​ថា​ ​អង្គការ​សុខភាព​ពិភពលោក​ និង​សហរដ្ឋ​អាមេរិក​បាន​ជួយ​សង្គ្រោះ​ជីវិត​មនុស្ស​រាប់​មិនអស់​ និង​បាន​ការពារ​ប្រជាជន​អាមេរិក​ និង​ប្រជាជន​ទាំងអស់​ពី​ការ​គំរាមកំហែង​ផ្នែក​សុខភាព​ជាង​ ៧ទសវត្សរ៍ ដូច្នេះ​អាមេរិក​អាចនឹងពិចារណា​ឡើងវិញ​លើការវិវឌ្ឍចុងក្រោយនេះ។ សេចក្តី​ថ្លែងការណ៍​ដដែល​បញ្ជាក់​ថា ​អង្គការ​សុខភាព​ពិភពលោក​ WHO នៅតែសង្ឃឹម​ ហើយនៅ​តែ​ទន្ទឹង​រង់ចាំ​ការ​ចូលរួម​កិច្ចសន្ទនា​ក្នុង​ន័យ​ស្ថាបនារបស់​សហរដ្ឋអាមេរិក​ ដើម្បី​រក្សា​ភាព​ជា​ដៃ​គូ​ និង​ដើម្បី​ជា​ប្រយោជន៍​ដល់​សុខភាព​ និង​សុខុមាលភាព​របស់​មនុស្ស​រាប់​លាន​នាក់​ជុំវិញ​ពិភពលោក​។ ការ​ដក​ខ្លួន​ចេញ​ពី​អង្គការ​សុខភាព​ពិភព​លោក​នេះ​ ត្រូវ​បាន​អ្នក​តាម​ដាន​នៅ​កម្ពុជា​សម្តែង​ការ​ភ្ញាក់ផ្អើល​ និង​សោកស្តាយ​ពី​អវត្តមាន​របស់​អាមេរិក​ដែល​ជា​ប្រទេស​មហាអំណាច​ដ៏ធំ​មួយ​លើ​ពិភព​លោក។ លោក​វេជ្ជបណ្ឌិត​ កុយ វ៉ាន់នី អ្នកនាំ​ពាក្យ​ក្រសួង​សុខាភិបាល​ប្រាប់​វីអូអេ​តាម​បណ្តាញសង្គម WhatsApp ជា​សារ​អក្សរ​ថា លោក​សោកស្តាយចំពោះ​ការ​ដក​ខ្លួន​របស់​អាមេរិក​ពីអង្គការ WHO។ ប៉ុន្តែលោកជឿជាក់ថា អង្គការ​ WHO នៅតែ​ជាកន្លែង​រឹងមាំ​ក្នុង​ការ​ផ្តល់​ជំនួយ​គ្រប់​ផ្នែក​ដល់​បណ្តាប្រទេស​ទាំងអស់​ ដូច​ជា​ប្រទេស​កម្ពុជា​ផង​ដែរ។ ប្រធាន​សមាគម​គ្រូពេទ្យ​គុណធម៌​កម្ពុជា​ លោក ​អ៊ូច វុទ្ធី ​លើក​ឡើង​ថា ​ការ​ដក​ខ្លួន​របស់​សហរដ្ឋ​អាមេរិក​ទំនង​ជា​អាមេរិក​យល់​ថា ​អង្គការ​សុខភាព​ពិភព​លោក​កំពុងមាន​បញ្ហាផ្ទៃក្នុង​ ខណៈ​លោក​ថា​ពី​មួយ​ឆ្នាំ​ទៅ​មួយ​ឆ្នាំ ​សហរដ្ឋ​អាមេរិក​ចំណាយ​ថវិកា​ច្រើន​ទៅលើអង្គការ​មួយ​នេះ​។ លោក​ថា អង្គការ​សុខភាព​ពិភព​លោក​នឹងជួប​«ហានិភ័យ»​នៅ​ពេល​ដែល​អាមេរិក​ដក​ខ្លួន​ចេញ​។ លោក​ថ្លែងថា៖ «ជា​យោបល់​ខ្ញុំ​ បើសិន​ជា​អាមេរិក​ដក​ខ្លួន​យ៉ាង​នេះ​ បាន​ន័យ​ថា​អង្គការ​សុខភាព​ពិភព​លោក​អាច​និង​មាន​ផល​វិបត្តិច្រើន​ ទី១។ ទី២​អាច​នឹង​មាន​ហានិភ័យ​ទៅ​ដល់​សុខភាព​ពិភពលោក​ បើសិន​ជា​មាន​ផ្ទុះ​ជំងឺ​ឆ្លង​ផ្សេងៗ​។ យើង​ដឹង​ស្រាប់​ហើយ ​មាន​តែ​អាមេរិក​ទេ​ដែល​រក​ឃើញ​វ៉ាក់សាំង​មុន​គេ ​កូវីដ​ហ្នឹង​ រហូត​ដល់​បារាំង​គាត់​អត់​ធ្វើ​ទេ បារាំង​ឲ្យ​ភ្នាក់ងារ​អ្នក​ប្រាជ្ញ​វេជ្ជសាស្រ្ត​ទៅ​ស៊ីឈ្នួល​ឲ្យ​ខាង​ចិន​វិញ»។ ទោះយ៉ាង​ណា​ ប្រធាន​សមាគម​គ្រូពេទ្យ​គុណធម៌​រូប​នេះ​មានសុទិដ្ឋិនិយម​ថា ក្នុង​ស្ថានភាព​នេះ​រដ្ឋាភិបាល​កម្ពុជា​នឹង​បន្ត​ជំរុញ​ការ​បង្កើន​ការ​គិត​គូ​របន្ថែម ​លើ​កិច្ចការងារ​សុខាភិបាល​ ដើម្បី​ការ​ពារ​សុខភាព​របស់ប្រជាពលរដ្ឋ​។​ ប្រធាន​មជ្ឈមណ្ឌល​ប្រជា​ពលរដ្ឋ​ដើម្បី​អភិវឌ្ឍន៍​និង​សន្តិភាព​ លោក​ យង់ គិមអេង ភ្ញាក់ផ្អើល​ចំពោះ​ដំណឹង​នៃការ​ដក​ខ្លួន​របស់​សហរដ្ឋ​អាមេរិក​ដែល​ជា​ប្រទេស​មហា​អំណាចមួយ​ពី​អង្គការ​សុខាភាព​ពិភព​លោក​ និងថា​ ការ​ដក​ខ្លួន​នេះ​សហរដ្ឋ​អាមេរិក​ក៏​មិន​ទាន់​បញ្ជាក់​ពី​ជំហរ​ថា ខ្លួន​នឹងផ្តាច់​ទំនាក់ទំនង​ផ្តល់​ជំនួយដល់ប្រទេស​ណា​មួយ​ឡើយ។ លោក​ថ្លែងថា៖«ទោះបី​ជា​អាមេរិក​ដក​ខ្លួន​ពី​ WHO ប៉ុន្តែ​អាមេរិក​ក៏​ហាក់​មិន​ទាន់​ឃើញ​មាន​ការ​ប្រកាស​ណា​មួយ​ថា អាមេរិក​ផ្តាច់​ទំនាក់ទំនង​ជាមួយ​បណ្តា​ប្រទេស​ដទៃ​ ក្នុង​ការ​ផ្តល់​ជំនួយ​បច្ចេកទេស​ផ្សេងៗ​ក៏​ដូច​ជា​ ហិរញ្ញវត្ថុ​ពាក់ព័ន្ធ​ជា​មួយ​នឹង​បញ្ហា​សុខភាព​នេះ​ដែរ​បាទ។ ខ្ញុំ​សង្ឃឹម​ថា អាមេរិក​នៅ​តែ​មាន​ទំនាក់ទំនង​រវាង​ប្រទេសនិង​ប្រទេស​ ជាង​ការ​ផ្សារ​ភ្ជាប់​ទំនាក់ទំនង​ជា​មួយ ​WHO អ៊ីចឹង​ក៏​មិន​ដឹង​ ឬ​អាច​ងាក​មក​រក​ដៃ​គូជាក់លាក់​រវាង​ប្រទេស​និង​ប្រទេស»។ លោកសង្ឃឹម​ថា កម្ពុជា​នឹង​ព្យាយាម​ធ្វើ​យ៉ាង​ណា​ ដើម្បី​ឲ្យ​ទំនាក់ទំនងទ្វេភាគី​រវាង​កម្ពុជា​ និង​សហរដ្ឋ​អាមេរិក ល្អ​ប្រសើរ​ដើម្បី​ទទួល​បាន​ការ​គាំទ្រ និង​ជំនួយ​បច្ចេកទេស​ផ្សេងៗ​ពី​ភាគី​អាមេរិក​។ គួរបញ្ជាក់​ថា អង្គការ​សុខភាព​ពិភពលោក​ WHO ដើរ​តួនាទី​យ៉ាង​សំខាន់​ក្នុង​ការ​ការពារ​សុខភាព​ និង​សន្តិសុខ​របស់​ប្រជាជន​លើ​ពិភព​លោក​ រួមទាំង​ជនជាតិ​អាមេរិក​ ដោយ​ការ​រកវិធីព្យាបាល និងរក​ឫស​គល់​នៃ​ជំងឺ​ ការ​កសាង​ប្រព័ន្ធ​សុខភាព​ឲ្យ​កាន់តែ​រឹងមាំ​ និង​ការ​រក​ឃើញ​នូវ​ការពារ​និង​ឆ្លើយតប​ទៅ​នឹង​ភាព​អាសន្ន​ផ្នែក​សុខភាព​ រួម​ទាំង​ការ​ផ្ទុះ​ឡើង​នៃ​ជំងឺ​ដែល​ជា​រឿយៗ​ នៅ​កន្លែង​គ្រោះថ្នាក់ដែល​អ្នកដទៃ​មិនអាចទៅ​បាន​។ សហរដ្ឋ​អាមេរិក​គឺ​ជា​សមាជិក​ស្ថាបនិក​របស់​ WHO តាំង​ពី​ឆ្នាំ ១៩៤៨ ហើយ​បាន​ចូល​រួម​ក្នុង​ការ​បង្កើត​ និង​គ្រប់គ្រង​ការងារ​របស់​ WHO រួម​ជា​មួយ​នឹង​រដ្ឋ​សមាជិក​ចំនួន​ ១៩៣​ ផ្សេង​ទៀត​ និង​ការ​ចូលរួម​យ៉ាង​សកម្ម​នៅ​ក្នុង​សន្និបាត​សុខភាព​ពិភពលោក​ និង​ក្រុម​ប្រឹក្សា​ប្រតិបត្តិ​។ នេះ​បើតាម អង្គការ​សុខភាព​ពិភពលោក​ WHO៕",
+    "datetime": "2025-01-22T07:00:00+07:00",
+    "domain": "khmer.voanews.com",
+    "url": "https://khmer.voanews.com/a/who-expressed-regret-after-us-withdrawal/7945975.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:12.000162Z",
+  "updated_at": "2025-07-10T07:59:04.826055Z",
+  "inner_id": 262,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "អង្គការ​សុខភាព​ពិភព​លោក​ WHO បាន​ចេញ​ មួយ​បង្ហាញ​ការ​ «សោក​ស្តាយ​»ភ្លាមៗ",
+      "tokens": [
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "WHO",
+        " ",
+        "បាន",
+        "ចេញ",
+        " ",
+        "មួយ",
+        "បង្ហាញ",
+        "ការ",
+        " ",
+        "«",
+        "សោកស្តាយ",
+        "»",
+        "ភ្លាម",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ចំពោះ​ការ​ដក​ខ្លួនរបស់​សហរដ្ឋ​អាមេរិក​ចេញពី​អង្គការអន្តរជាតិមួយ​នេះ​ តាម​រយៈបទ​បញ្ជា​របស់​លោក Donald Trump ដែលបាន​ចូល​កាន់​តំណែង​ជាប្រធានាធិបតីទី ៤៧​ របស់​សហរដ្ឋ​អាមេរិក​កាល​ពី​ថ្ងៃ​ចន្ទ។",
+      "tokens": [
+        "ចំពោះ",
+        "ការដក",
+        "ខ្លួន",
+        "របស់",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "ចេញ",
+        "ពី",
+        "អង្គការ",
+        "អន្តរជាតិ",
+        "មួយ",
+        "នេះ",
+        " ",
+        "តាមរយៈ",
+        "បទបញ្ជា",
+        "របស់",
+        "លោក",
+        " ",
+        "Donald",
+        " ",
+        "Trump",
+        " ",
+        "ដែល",
+        "បាន",
+        "ចូលកាន់",
+        "តំណែង",
+        "ជា",
+        "ប្រធានាធិបតី",
+        "ទី",
+        " ",
+        "៤៧",
+        " ",
+        "របស់",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "កាលពី",
+        "ថ្ងៃចន្ទ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យោងតាម​សេចក្តី​ថ្លែងការណ៍ដែល​ចេញ​ផ្សាយ​កាល​ពី​ថ្ងៃ​អង្គារ អង្គការ​សុខភាព​ពិភព​លោក​ WHO លើកឡើង​ថា​ ​អង្គការ​សុខភាព​ពិភពលោក​ និង​សហរដ្ឋ​អាមេរិក​បាន​ជួយ​សង្គ្រោះ​ជីវិត​មនុស្ស​រាប់​មិនអស់​ និង​បាន​ការពារ​ប្រជាជន​អាមេរិក​ និង​ប្រជាជន​ទាំងអស់​ពី​ការ​គំរាមកំហែង​ផ្នែក​សុខភាព​ជាង​ ៧ទសវត្សរ៍ ដូច្នេះ​អាមេរិក​អាចនឹងពិចារណា​ឡើងវិញ​លើការវិវឌ្ឍចុងក្រោយនេះ។",
+      "tokens": [
+        "យោង",
+        "តាម",
+        "សេចក្តីថ្លែងការណ៍",
+        "ដែល",
+        "ចេញផ្សាយ",
+        "កាលពី",
+        "ថ្ងៃអង្គារ",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "WHO",
+        " ",
+        "លើកឡើង",
+        "ថា",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "និង",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "បាន",
+        "ជួយសង្គ្រោះ",
+        "ជីវិត",
+        "មនុស្ស",
+        "រាប់",
+        "មិន",
+        "អស់",
+        " ",
+        "និង",
+        "បាន",
+        "ការពារ",
+        "ប្រជាជន",
+        "អាមេរិក",
+        " ",
+        "និង",
+        "ប្រជាជន",
+        "ទាំងអស់",
+        "ពី",
+        "ការគំរាមកំហែង",
+        "ផ្នែក",
+        "សុខភាព",
+        "ជាង",
+        " ",
+        "៧ទសវត្សរ៍",
+        " ",
+        "ដូច្នេះ",
+        "អាមេរិក",
+        "អាចនឹង",
+        "ពិចារណា",
+        "ឡើងវិញ",
+        "លើ",
+        "ការវិវឌ្ឍ",
+        "ចុងក្រោយ",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សេចក្តី​ថ្លែងការណ៍​ដដែល​បញ្ជាក់​ថា ​អង្គការ​សុខភាព​ពិភពលោក​ WHO នៅតែសង្ឃឹម​ ហើយនៅ​តែ​ទន្ទឹង​រង់ចាំ​ការ​ចូលរួម​កិច្ចសន្ទនា​ក្នុង​ន័យ​ស្ថាបនារបស់​សហរដ្ឋអាមេរិក​ ដើម្បី​រក្សា​ភាព​ជា​ដៃ​គូ​ និង​ដើម្បី​ជា​ប្រយោជន៍​ដល់​សុខភាព​ និង​សុខុមាលភាព​របស់​មនុស្ស​រាប់​លាន​នាក់​ជុំវិញ​ពិភពលោក​។",
+      "tokens": [
+        "សេចក្តីថ្លែងការណ៍",
+        "ដដែល",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "WHO",
+        " ",
+        "នៅតែ",
+        "សង្ឃឹម",
+        " ",
+        "ហើយ",
+        "នៅតែ",
+        "ទន្ទឹងរង់ចាំ",
+        "ការចូលរួម",
+        "កិច្ចសន្ទនា",
+        "ក្នុង",
+        "ន័យ",
+        "ស្ថាបនា",
+        "របស់",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        " ",
+        "ដើម្បី",
+        "រក្សា",
+        "ភាព",
+        "ជាដៃគូ",
+        " ",
+        "និង",
+        "ដើម្បី",
+        "ជា",
+        "ប្រយោជន៍",
+        "ដល់",
+        "សុខភាព",
+        " ",
+        "និង",
+        "សុខុមាលភាព",
+        "របស់",
+        "មនុស្ស",
+        "រាប់",
+        "លាន",
+        "នាក់",
+        "ជុំវិញ",
+        "ពិភពលោក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ការ​ដក​ខ្លួន​ចេញ​ពី​អង្គការ​សុខភាព​ពិភព​លោក​នេះ​ ត្រូវ​បាន​អ្នក​តាម​ដាន​នៅ​កម្ពុជា​សម្តែង​ការ​ភ្ញាក់ផ្អើល​ និង​សោកស្តាយ​ពី​អវត្តមាន​របស់​អាមេរិក​ដែល​ជា​ប្រទេស​មហាអំណាច​ដ៏ធំ​មួយ​លើ​ពិភព​លោក។",
+      "tokens": [
+        "ការដក",
+        "ខ្លួន",
+        "ចេញ",
+        "ពី",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "នេះ",
+        " ",
+        "ត្រូវបាន",
+        "អ្នកតាមដាន",
+        "នៅ",
+        "កម្ពុជា",
+        "សម្តែង",
+        "ការភ្ញាក់ផ្អើល",
+        " ",
+        "និង",
+        "សោកស្តាយ",
+        "ពី",
+        "អវត្តមាន",
+        "របស់",
+        "អាមេរិក",
+        "ដែល",
+        "ជា",
+        "ប្រទេស",
+        "មហា",
+        "អំណាច",
+        "ដ៏",
+        "ធំ",
+        "មួយ",
+        "លើ",
+        "ពិភពលោក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​វេជ្ជបណ្ឌិត​ កុយ វ៉ាន់នី អ្នកនាំ​ពាក្យ​ក្រសួង​សុខាភិបាល​ប្រាប់​វីអូអេ​តាម​បណ្តាញសង្គម WhatsApp ជា​សារ​អក្សរ​ថា លោក​សោកស្តាយចំពោះ​ការ​ដក​ខ្លួន​របស់​អាមេរិក​ពីអង្គការ WHO។",
+      "tokens": [
+        "លោក",
+        "វេជ្ជបណ្ឌិត",
+        " ",
+        "កុយ",
+        " ",
+        "វ៉ាន់",
+        "នី",
+        " ",
+        "អ្នកនាំពាក្យ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ប្រាប់",
+        "វីអូអេ",
+        "តាម",
+        "បណ្តាញ",
+        "សង្គម",
+        " ",
+        "WhatsApp",
+        " ",
+        "ជាសារ",
+        "អក្សរ",
+        "ថា",
+        " ",
+        "លោក",
+        "សោកស្តាយ",
+        "ចំពោះ",
+        "ការដក",
+        "ខ្លួន",
+        "របស់",
+        "អាមេរិក",
+        "ពី",
+        "អង្គការ",
+        " ",
+        "WHO",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប៉ុន្តែលោកជឿជាក់ថា អង្គការ​ WHO នៅតែ​ជាកន្លែង​រឹងមាំ​ក្នុង​ការ​ផ្តល់​ជំនួយ​គ្រប់​ផ្នែក​ដល់​បណ្តាប្រទេស​ទាំងអស់​ ដូច​ជា​ប្រទេស​កម្ពុជា​ផង​ដែរ។",
+      "tokens": [
+        "ប៉ុន្តែ",
+        "លោក",
+        "ជឿជាក់",
+        "ថា",
+        " ",
+        "អង្គការ",
+        " ",
+        "WHO",
+        " ",
+        "នៅតែ",
+        "ជា",
+        "កន្លែង",
+        "រឹងមាំ",
+        "ក្នុង",
+        "ការផ្តល់",
+        "ជំនួយ",
+        "គ្រប់",
+        "ផ្នែក",
+        "ដល់",
+        "បណ្តា",
+        "ប្រទេស",
+        "ទាំងអស់",
+        " ",
+        "ដូចជា",
+        "ប្រទេស",
+        "កម្ពុជា",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រធាន​សមាគម​គ្រូពេទ្យ​គុណធម៌​កម្ពុជា​ លោក ​អ៊ូច វុទ្ធី ​លើក​ឡើង​ថា ​ការ​ដក​ខ្លួន​របស់​សហរដ្ឋ​អាមេរិក​ទំនង​ជា​អាមេរិក​យល់​ថា ​អង្គការ​សុខភាព​ពិភព​លោក​កំពុងមាន​បញ្ហាផ្ទៃក្នុង​ ខណៈ​លោក​ថា​ពី​មួយ​ឆ្នាំ​ទៅ​មួយ​ឆ្នាំ ​សហរដ្ឋ​អាមេរិក​ចំណាយ​ថវិកា​ច្រើន​ទៅលើអង្គការ​មួយ​នេះ​។",
+      "tokens": [
+        "ប្រធាន",
+        "សមាគម",
+        "គ្រូពេទ្យ",
+        "គុណធម៌",
+        "កម្ពុជា",
+        " ",
+        "លោក",
+        " ",
+        "អ៊ូច",
+        " ",
+        "វុទ្ធី",
+        " ",
+        "លើកឡើង",
+        "ថា",
+        " ",
+        "ការដក",
+        "ខ្លួន",
+        "របស់",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "ទំនងជា",
+        "អាមេរិក",
+        "យល់",
+        "ថា",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "កំពុង",
+        "មាន",
+        "បញ្ហា",
+        "ផ្ទៃក្នុង",
+        " ",
+        "ខណៈ",
+        "លោក",
+        "ថា",
+        "ពី",
+        "មួយ",
+        "ឆ្នាំ",
+        "ទៅ",
+        "មួយ",
+        "ឆ្នាំ",
+        " ",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "ចំណាយ",
+        "ថវិកា",
+        "ច្រើន",
+        "ទៅ",
+        "លើ",
+        "អង្គការ",
+        "មួយ",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​ថា អង្គការ​សុខភាព​ពិភព​លោក​នឹងជួប​«ហានិភ័យ»​នៅ​ពេល​ដែល​អាមេរិក​ដក​ខ្លួន​ចេញ​។",
+      "tokens": [
+        "លោក",
+        "ថា",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "នឹង",
+        "ជួប",
+        "«",
+        "ហានិភ័យ",
+        "»",
+        "នៅ",
+        "ពេល",
+        "ដែល",
+        "អាមេរិក",
+        "ដក",
+        "ខ្លួន",
+        "ចេញ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​ថ្លែងថា៖",
+      "tokens": [
+        "លោក",
+        "ថ្លែង",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«ជា​យោបល់​ខ្ញុំ​ បើសិន​ជា​អាមេរិក​ដក​ខ្លួន​យ៉ាង​នេះ​ បាន​ន័យ​ថា​អង្គការ​សុខភាព​ពិភព​លោក​អាច​និង​មាន​ផល​វិបត្តិច្រើន​ ទី១។",
+      "tokens": [
+        "«",
+        "ជា",
+        "យោបល់",
+        "ខ្ញុំ",
+        " ",
+        "បើសិនជា",
+        "អាមេរិក",
+        "ដក",
+        "ខ្លួន",
+        "យ៉ាង",
+        "នេះ",
+        " ",
+        "បាន",
+        "ន័យ",
+        "ថា",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "អាច",
+        "និង",
+        "មាន",
+        "ផល",
+        "វិបត្តិ",
+        "ច្រើន",
+        " ",
+        "ទី១",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី២​អាច​នឹង​មាន​ហានិភ័យ​ទៅ​ដល់​សុខភាព​ពិភពលោក​ បើសិន​ជា​មាន​ផ្ទុះ​ជំងឺ​ឆ្លង​ផ្សេងៗ",
+      "tokens": [
+        "ទី២",
+        "អាចនឹង",
+        "មាន",
+        "ហានិភ័យ",
+        "ទៅដល់",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "បើសិនជា",
+        "មាន",
+        "ផ្ទុះ",
+        "ជំងឺ",
+        "ឆ្លង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​។",
+      "tokens": [
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "យើង​ដឹង​ស្រាប់​ហើយ ​មាន​តែ​អាមេរិក​ទេ​ដែល​រក​ឃើញ​វ៉ាក់សាំង​មុន​គេ ​កូវីដ​ហ្នឹង​ រហូត​ដល់​បារាំង​គាត់​អត់​ធ្វើ​ទេ បារាំង​ឲ្យ​ភ្នាក់ងារ​អ្នក​ប្រាជ្ញ​វេជ្ជសាស្រ្ត​ទៅ​ស៊ីឈ្នួល​ឲ្យ​ខាង​ចិន​វិញ»។",
+      "tokens": [
+        "យើង",
+        "ដឹង",
+        "ស្រាប់",
+        "ហើយ",
+        " ",
+        "មាន",
+        "តែ",
+        "អាមេរិក",
+        "ទេ",
+        "ដែល",
+        "រកឃើញ",
+        "វ៉ាក់សាំង",
+        "មុន",
+        "គេ",
+        " ",
+        "កូវីដ",
+        "ហ្នឹង",
+        " ",
+        "រហូតដល់",
+        "បារាំង",
+        "គាត់",
+        "អត់",
+        "ធ្វើ",
+        "ទេ",
+        " ",
+        "បារាំង",
+        "ឲ្យ",
+        "ភ្នាក់ងារ",
+        "អ្នកប្រាជ្ញ",
+        "វេជ្ជសាស្រ្ត",
+        "ទៅ",
+        "ស៊ីឈ្នួល",
+        "ឲ្យ",
+        "ខាង",
+        "ចិន",
+        "វិញ",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទោះយ៉ាង​ណា​ ប្រធាន​សមាគម​គ្រូពេទ្យ​គុណធម៌​រូប​នេះ​មានសុទិដ្ឋិនិយម​ថា ក្នុង​ស្ថានភាព​នេះ​រដ្ឋាភិបាល​កម្ពុជា​នឹង​បន្ត​ជំរុញ​ការ​បង្កើន​ការ​គិត​គូ​របន្ថែម ​លើ​កិច្ចការងារ​សុខាភិបាល​ ដើម្បី​ការ​ពារ​សុខភាព​របស់ប្រជាពលរដ្ឋ​។",
+      "tokens": [
+        "ទោះ",
+        "យ៉ាងណា",
+        " ",
+        "ប្រធាន",
+        "សមាគម",
+        "គ្រូពេទ្យ",
+        "គុណធម៌",
+        "រូប",
+        "នេះ",
+        "មាន",
+        "សុទិដ្ឋិនិយម",
+        "ថា",
+        " ",
+        "ក្នុង",
+        "ស្ថានភាព",
+        "នេះ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        "នឹង",
+        "បន្ត",
+        "ជំរុញ",
+        "ការបង្កើន",
+        "ការគិតគូរ",
+        "បន្ថែម",
+        " ",
+        "លើ",
+        "កិច្ចការងារ",
+        "សុខាភិបាល",
+        " ",
+        "ដើម្បី",
+        "ការពារ",
+        "សុខភាព",
+        "របស់",
+        "ប្រជាពលរដ្ឋ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ ប្រធាន​មជ្ឈមណ្ឌល​ប្រជា​ពលរដ្ឋ​ដើម្បី​អភិវឌ្ឍន៍​និង​សន្តិភាព​ លោក​ យង់ គិមអេង ភ្ញាក់ផ្អើល​ចំពោះ​ដំណឹង​នៃការ​ដក​ខ្លួន​របស់​សហរដ្ឋ​អាមេរិក​ដែល​ជា​ប្រទេស​មហា​អំណាចមួយ​ពី​អង្គការ​សុខាភាព​ពិភព​លោក​ និងថា​ ការ​ដក​ខ្លួន​នេះ​សហរដ្ឋ​អាមេរិក​ក៏​មិន​ទាន់​បញ្ជាក់​ពី​ជំហរ​ថា ខ្លួន​នឹងផ្តាច់​ទំនាក់ទំនង​ផ្តល់​ជំនួយដល់ប្រទេស​ណា​មួយ​ឡើយ។",
+      "tokens": [
+        "ប្រធាន",
+        "មជ្ឈមណ្ឌល",
+        "ប្រជាពលរដ្ឋ",
+        "ដើម្បី",
+        "អភិវឌ្ឍន៍",
+        "និង",
+        "សន្តិភាព",
+        " ",
+        "លោក",
+        " ",
+        "យង់",
+        " ",
+        "គិម",
+        "អេង",
+        " ",
+        "ភ្ញាក់ផ្អើល",
+        "ចំពោះ",
+        "ដំណឹង",
+        "នៃ",
+        "ការដក",
+        "ខ្លួន",
+        "របស់",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "ដែល",
+        "ជា",
+        "ប្រទេស",
+        "មហា",
+        "អំណាច",
+        "មួយ",
+        "ពី",
+        "អង្គការ",
+        "សុខាភាព",
+        "ពិភពលោក",
+        " ",
+        "និង",
+        "ថា",
+        " ",
+        "ការដក",
+        "ខ្លួន",
+        "នេះ",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "ក៏",
+        "មិន",
+        "ទាន់",
+        "បញ្ជាក់",
+        "ពី",
+        "ជំហរ",
+        "ថា",
+        " ",
+        "ខ្លួន",
+        "នឹង",
+        "ផ្តាច់",
+        "ទំនាក់ទំនង",
+        "ផ្តល់",
+        "ជំនួយ",
+        "ដល់",
+        "ប្រទេស",
+        "ណាមួយ",
+        "ឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក​ថ្លែងថា៖",
+      "tokens": [
+        "លោក",
+        "ថ្លែង",
+        "ថា៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "«ទោះបី​ជា​អាមេរិក​ដក​ខ្លួន​ពី​ WHO ប៉ុន្តែ​អាមេរិក​ក៏​ហាក់​មិន​ទាន់​ឃើញ​មាន​ការ​ប្រកាស​ណា​មួយ​ថា អាមេរិក​ផ្តាច់​ទំនាក់ទំនង​ជាមួយ​បណ្តា​ប្រទេស​ដទៃ​ ក្នុង​ការ​ផ្តល់​ជំនួយ​បច្ចេកទេស​ផ្សេងៗ",
+      "tokens": [
+        "«",
+        "ទោះបីជា",
+        "អាមេរិក",
+        "ដក",
+        "ខ្លួន",
+        "ពី",
+        " ",
+        "WHO",
+        " ",
+        "ប៉ុន្តែ",
+        "អាមេរិក",
+        "ក៏",
+        "ហាក់",
+        "មិន",
+        "ទាន់",
+        "ឃើញ",
+        "មាន",
+        "ការប្រកាស",
+        "ណា",
+        "មួយ",
+        "ថា",
+        " ",
+        "អាមេរិក",
+        "ផ្តាច់",
+        "ទំនាក់ទំនង",
+        "ជាមួយ",
+        "បណ្តា",
+        "ប្រទេស",
+        "ដទៃ",
+        " ",
+        "ក្នុង",
+        "ការផ្តល់",
+        "ជំនួយ",
+        "បច្ចេកទេស",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ក៏​ដូច​ជា​ ហិរញ្ញវត្ថុ​ពាក់ព័ន្ធ​ជា​មួយ​នឹង​បញ្ហា​សុខភាព​នេះ​ដែរ​បាទ។",
+      "tokens": [
+        "ក៏",
+        "ដូចជា",
+        " ",
+        "ហិរញ្ញវត្ថុ",
+        "ពាក់ព័ន្ធ",
+        "ជាមួយនឹង",
+        "បញ្ហា",
+        "សុខភាព",
+        "នេះ",
+        "ដែរ",
+        "បាទ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ខ្ញុំ​សង្ឃឹម​ថា អាមេរិក​នៅ​តែ​មាន​ទំនាក់ទំនង​រវាង​ប្រទេសនិង​ប្រទេស​ ជាង​ការ​ផ្សារ​ភ្ជាប់​ទំនាក់ទំនង​ជា​មួយ ​WHO អ៊ីចឹង​ក៏​មិន​ដឹង​ ឬ​អាច​ងាក​មក​រក​ដៃ​គូជាក់លាក់​រវាង​ប្រទេស​និង​ប្រទេស»។",
+      "tokens": [
+        "ខ្ញុំ",
+        "សង្ឃឹម",
+        "ថា",
+        " ",
+        "អាមេរិក",
+        "នៅតែ",
+        "មាន",
+        "ទំនាក់ទំនង",
+        "រវាង",
+        "ប្រទេស",
+        "និង",
+        "ប្រទេស",
+        " ",
+        "ជាង",
+        "ការផ្សារ",
+        "ភ្ជាប់",
+        "ទំនាក់ទំនង",
+        "ជាមួយ",
+        " ",
+        "WHO",
+        " ",
+        "អ៊ីចឹង",
+        "ក៏",
+        "មិន",
+        "ដឹង",
+        " ",
+        "ឬ",
+        "អាច",
+        "ងាក",
+        "មក",
+        "រក",
+        "ដៃគូ",
+        "ជាក់លាក់",
+        "រវាង",
+        "ប្រទេស",
+        "និង",
+        "ប្រទេស",
+        "»",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកសង្ឃឹម​ថា កម្ពុជា​នឹង​ព្យាយាម​ធ្វើ​យ៉ាង​ណា​ ដើម្បី​ឲ្យ​ទំនាក់ទំនងទ្វេភាគី​រវាង​កម្ពុជា​ និង​សហរដ្ឋ​អាមេរិក ល្អ​ប្រសើរ​ដើម្បី​ទទួល​បាន​ការ​គាំទ្រ និង​ជំនួយ​បច្ចេកទេស​ផ្សេងៗ",
+      "tokens": [
+        "លោក",
+        "សង្ឃឹម",
+        "ថា",
+        " ",
+        "កម្ពុជា",
+        "នឹង",
+        "ព្យាយាម",
+        "ធ្វើ",
+        "យ៉ាងណា",
+        " ",
+        "ដើម្បីឲ្យ",
+        "ទំនាក់ទំនង",
+        "ទ្វេ",
+        "ភាគី",
+        "រវាង",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        " ",
+        "ល្អ",
+        "ប្រសើរ",
+        "ដើម្បី",
+        "ទទួលបាន",
+        "ការគាំទ្រ",
+        " ",
+        "និង",
+        "ជំនួយ",
+        "បច្ចេកទេស",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ពី​ភាគី​អាមេរិក​។",
+      "tokens": [
+        "ពី",
+        "ភាគី",
+        "អាមេរិក",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គួរបញ្ជាក់​ថា អង្គការ​សុខភាព​ពិភពលោក​ WHO ដើរ​តួនាទី​យ៉ាង​សំខាន់​ក្នុង​ការ​ការពារ​សុខភាព​ និង​សន្តិសុខ​របស់​ប្រជាជន​លើ​ពិភព​លោក​ រួមទាំង​ជនជាតិ​អាមេរិក​ ដោយ​ការ​រកវិធីព្យាបាល និងរក​ឫស​គល់​នៃ​ជំងឺ​ ការ​កសាង​ប្រព័ន្ធ​សុខភាព​ឲ្យ​កាន់តែ​រឹងមាំ​ និង​ការ​រក​ឃើញ​នូវ​ការពារ​និង​ឆ្លើយតប​ទៅ​នឹង​ភាព​អាសន្ន​ផ្នែក​សុខភាព​ រួម​ទាំង​ការ​ផ្ទុះ​ឡើង​នៃ​ជំងឺ​ដែល​ជា​រឿយៗ",
+      "tokens": [
+        "គួរ",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "WHO",
+        " ",
+        "ដើរ",
+        "តួនាទី",
+        "យ៉ាង",
+        "សំខាន់",
+        "ក្នុង",
+        "ការការពារ",
+        "សុខភាព",
+        " ",
+        "និង",
+        "សន្តិសុខ",
+        "របស់",
+        "ប្រជាជន",
+        "លើ",
+        "ពិភពលោក",
+        " ",
+        "រួមទាំង",
+        "ជនជាតិ",
+        "អាមេរិក",
+        " ",
+        "ដោយ",
+        "ការរក",
+        "វិធី",
+        "ព្យាបាល",
+        " ",
+        "និង",
+        "រក",
+        "ឫសគល់",
+        "នៃ",
+        "ជំងឺ",
+        " ",
+        "ការកសាង",
+        "ប្រព័ន្ធ",
+        "សុខភាព",
+        "ឲ្យ",
+        "កាន់តែ",
+        "រឹងមាំ",
+        " ",
+        "និង",
+        "ការរកឃើញ",
+        "នូវ",
+        "ការពារ",
+        "និង",
+        "ឆ្លើយតប",
+        "ទៅនឹង",
+        "ភាពអាសន្ន",
+        "ផ្នែក",
+        "សុខភាព",
+        " ",
+        "រួមទាំង",
+        "ការផ្ទុះឡើង",
+        "នៃ",
+        "ជំងឺ",
+        "ដែល",
+        "ជារឿយ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "​ នៅ​កន្លែង​គ្រោះថ្នាក់ដែល​អ្នកដទៃ​មិនអាចទៅ​បាន​។",
+      "tokens": [
+        "នៅ",
+        "កន្លែង",
+        "គ្រោះថ្នាក់",
+        "ដែល",
+        "អ្នកដទៃ",
+        "មិន",
+        "អាច",
+        "ទៅ",
+        "បាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សហរដ្ឋ​អាមេរិក​គឺ​ជា​សមាជិក​ស្ថាបនិក​របស់​ WHO តាំង​ពី​ឆ្នាំ ១៩៤៨ ហើយ​បាន​ចូល​រួម​ក្នុង​ការ​បង្កើត​ និង​គ្រប់គ្រង​ការងារ​របស់​ WHO រួម​ជា​មួយ​នឹង​រដ្ឋ​សមាជិក​ចំនួន​ ១៩៣​ ផ្សេង​ទៀត​ និង​ការ​ចូលរួម​យ៉ាង​សកម្ម​នៅ​ក្នុង​សន្និបាត​សុខភាព​ពិភពលោក​ និង​ក្រុម​ប្រឹក្សា​ប្រតិបត្តិ​។",
+      "tokens": [
+        "សហរដ្ឋ",
+        "អាមេរិក",
+        "គឺជា",
+        "សមាជិក",
+        "ស្ថាបនិក",
+        "របស់",
+        " ",
+        "WHO",
+        " ",
+        "តាំងពី",
+        "ឆ្នាំ",
+        " ",
+        "១៩៤៨",
+        " ",
+        "ហើយ",
+        "បាន",
+        "ចូលរួម",
+        "ក្នុង",
+        "ការបង្កើត",
+        " ",
+        "និង",
+        "គ្រប់គ្រង",
+        "ការងារ",
+        "របស់",
+        " ",
+        "WHO",
+        " ",
+        "រួម",
+        "ជាមួយនឹង",
+        "រដ្ឋ",
+        "សមាជិក",
+        "ចំនួន",
+        " ",
+        "១៩៣",
+        " ",
+        "ផ្សេង",
+        "ទៀត",
+        " ",
+        "និង",
+        "ការចូលរួម",
+        "យ៉ាង",
+        "សកម្ម",
+        "នៅក្នុង",
+        "សន្និបាត",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "និង",
+        "ក្រុមប្រឹក្សា",
+        "ប្រតិបត្តិ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-HumanCount"
+        ],
+        [
+          "I-HumanCount"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នេះ​បើតាម អង្គការ​សុខភាព​ពិភពលោក​ WHO៕",
+      "tokens": [
+        "នេះ",
+        "បើ",
+        "តាម",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "WHO",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

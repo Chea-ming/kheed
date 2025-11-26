@@ -1,0 +1,4612 @@
+{
+  "id": 32171,
+  "annotations": [
+    {
+      "id": 3645,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 3627,
+            "end": 3664,
+            "text": "យក្រុមហ៊ុន SPHP Cambodia Co Ltd",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "kog6Fjz5vR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 529,
+            "end": 556,
+            "text": "ថ្ងៃទី៣០ ខែមិថុនា ឆ្នាំ២០២៤",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "1c70996a-f174-47aa-b782-6f691782c52d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3676,
+            "end": 3701,
+            "text": "ថ្ងៃទី០៥ ខែមេសា ឆ្នាំ២០១៩",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "e85f9d77-e65c-44ab-87ce-1c9397cffe51",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3593,
+            "end": 3613,
+            "text": "រាជរដ្ឋាភិបាលកម្ពុជា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6eb2b41f-7db7-4fb8-8e24-794ea5bbf611",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 24,
+            "end": 42,
+            "text": "ក្រសួងរ៉ែ និងថាមពល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "2d0cd61d-0932-4765-8747-2cb9dd56a9e1",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 898,
+            "end": 916,
+            "text": "ក្រសួងរ៉ែ និងថាមពល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6cd2f8e7-5371-450a-8123-40c6a9fa637b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3742,
+            "end": 3760,
+            "text": "ខែកុម្ភៈ ឆ្នាំ២០២២",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "1c0320bc-a902-424d-a228-8c044d238607",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 90,
+            "end": 104,
+            "text": "ខេត្តពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "45aab90e-a719-49f0-9a7d-87648b76ea5f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 370,
+            "end": 384,
+            "text": "ខេត្តពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "c5529535-7678-4fd9-9376-c39db081c466",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 684,
+            "end": 698,
+            "text": "ខេត្តពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "70a4fe4b-56b7-4273-8477-47c4b06b6a8b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 964,
+            "end": 978,
+            "text": "ខេត្តពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8f949ca2-941e-413f-ba01-ad0c493b0ca3",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1851,
+            "end": 1865,
+            "text": "ខេត្តពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0326cb7d-f7bd-49fd-a00f-b8c23f8a3300",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2722,
+            "end": 2736,
+            "text": "ខេត្តពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9e763e82-61c2-48fe-8d65-c6cc9a7a193b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2065,
+            "end": 2079,
+            "text": "ក្រុង ពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "afaee16a-1a5a-43fd-a056-203fd6a76742",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3342,
+            "end": 3356,
+            "text": "ក្រុមហ៊ុនជប៉ុន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "fLs0KHng-8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3304,
+            "end": 3318,
+            "text": "ក្រុមហ៊ុនកូរ៉េ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "uMeKrabLcQ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 774,
+            "end": 788,
+            "text": "ក្រុមហ៊ុន SPHP",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "sMtVqlMFHb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1730,
+            "end": 1743,
+            "text": "ប្រទេសកម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a19b2387-d598-41c1-bde0-c8e6b30e4774",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3578,
+            "end": 3591,
+            "text": "ខេត្ត ពោធិ៍សាត",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "8e015a23-334e-419d-b383-f881840b68e5",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3326,
+            "end": 3338,
+            "text": "ក្រុមហ៊ុនចិន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "CuluiWwKta",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 269,
+            "end": 280,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b8deeb1a-e278-41b1-a4e8-459124fa7dcb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1309,
+            "end": 1320,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "2ee4ac72-2d32-4771-b20f-d8ca2db39609",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2053,
+            "end": 2064,
+            "text": "ស្រុក ក្រវាញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "9683574c-358a-4c51-b418-1e7de0d71eb2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2083,
+            "end": 2094,
+            "text": "ស្រុក កណ្ដៀង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "64f33014-94b3-4ece-aafb-65fd5b2684f4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3566,
+            "end": 3577,
+            "text": "ស្រុក វាលវែង",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "82aad0c6-29cd-4c3b-a418-55d38774d277",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2496,
+            "end": 2506,
+            "text": "ស្រុក បាកាន",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "75929052-55f9-44f8-8401-ce98168d4e00",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3555,
+            "end": 3565,
+            "text": "ឃុំ ប្រម៉ោយ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b5f446b9-173c-48c8-9da8-fa804786b479",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 395,
+            "end": 404,
+            "text": "ឆ្នាំ២០២៦",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "b31626ec-9278-48e7-8800-b670a6ad19fb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1605,
+            "end": 1614,
+            "text": "ឆ្នាំ២០២៦",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "dcd461e5-cca5-4972-9afd-ef2958127dc2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2747,
+            "end": 2756,
+            "text": "ឆ្នាំ២០២៦",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "83c81446-6a41-4e39-9317-81fa7b53133b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3055,
+            "end": 3064,
+            "text": "ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "701ddc02-45bf-4cc3-b615-6600143f3062",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1163,
+            "end": 1170,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "75810a74-18ec-4edb-9c56-235a7092366a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1351,
+            "end": 1358,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1e9e7673-b4ac-43bb-9a29-c73e85c4055d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1495,
+            "end": 1502,
+            "text": "កូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "92ceda65-2944-48fe-837b-dab6670ced18",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2612,
+            "end": 2623,
+            "text": "ជំងឺកូវីដ១៩",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "a29bca23-4015-4940-b9e0-3c314cceed58",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction-changed"
+        },
+        {
+          "value": {
+            "start": 337,
+            "end": 344,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "2ace26fc-e8f5-4e5a-88f2-5f53cd41ea45",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 738,
+            "end": 745,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "367f57b8-f130-4749-a66b-65b3a2b413a2",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1143,
+            "end": 1150,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b4aa5522-3c81-4cb1-b2a5-23769352213c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2689,
+            "end": 2696,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "b58c8e08-6e17-49f5-af23-6cfbd486b9cb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2959,
+            "end": 2966,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "1e2c6e37-4f24-4d0a-81a7-4ba1968a83c8",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3040,
+            "end": 3047,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "0d6a878f-257b-4a0b-9964-e4a1ba7de073",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3416,
+            "end": 3423,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "77bc6e01-af0f-430c-bd32-488c687ff695",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 820,
+            "end": 825,
+            "text": "កូរ៉េ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "59f0ef40-2a1c-426f-9ff5-6523609a8a81",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 3068,
+            "end": 3072,
+            "text": "២០២៦",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "4bee45f4-b55b-4c9a-bbb8-c9fc2f301caf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "fa75e0eb-c3a6-406b-b3b9-bfc4e4ce21cc",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 65,
+            "end": 79,
+            "text": "រាជរដ្ឋាភិបាល ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "EPQL4kKqQa",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 134,
+            "end": 148,
+            "text": "ស្ទឹងពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "PjY_VMwc0b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 790,
+            "end": 815,
+            "text": "Steung Pursat Hydro Power",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "v6dv2SEDPI",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 939,
+            "end": 952,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "WysvklSv7Y",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "id": "ed19e468-59bc-4051-8cdb-a5f0ef301b29",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 1070,
+            "end": 1083,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "origin": "auto-generated",
+          "created_at": "2025-07-10T07:42:11.977640Z"
+        },
+        {
+          "id": "94226c30-78ba-48bd-9d80-688a086bbe37",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 618,
+            "end": 632,
+            "text": "ស្ទឹងពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "084c72ad-92ee-4be2-924c-d5e847b05268",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3465,
+            "end": 3479,
+            "text": "ស្ទឹងពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        },
+        {
+          "id": "e892c359-8c89-4309-b99c-24aa674b85b0",
+          "from_name": "label",
+          "to_name": "text",
+          "type": "labels",
+          "value": {
+            "start": 3535,
+            "end": 3549,
+            "text": "ស្ទឹងពោធិ៍សាត់",
+            "labels": [
+              "Location"
+            ]
+          },
+          "origin": "auto-generated"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.294123Z",
+      "updated_at": "2025-07-10T07:47:12.294127Z",
+      "draft_created_at": null,
+      "lead_time": 89.745,
+      "prediction": {},
+      "result_count": 0,
+      "unique_id": "aad02311-0d57-4f8d-b94f-c0f4411a0136",
+      "import_id": 1567,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32171,
+      "project": 39,
+      "updated_by": null,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "3ea27002-abc9-4758-8bc7-453f7264c17f",
+    "title": "លោក កែវ រតនៈ៖ «គម្រោងវារីអគ្គិសនីស្ទឹងពោធិ៍សាត់មួយ ស្ថាបនាបានចន្លោះ ពី៣០ ទៅ៣៥% បើប្រៀបធៀបជាមួយផែនការដើម គឺមានការយឺតយ៉ាវ នេះដោយសារបញ្ហាធំ គឺដោយសារការរីករាលដាលជំងឺកូវីដ១៩» (Video inside)",
+    "content": "លោក កែវ រតនៈ រដ្ឋមន្ត្រីក្រសួងរ៉ែ និងថាមពល និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានខេត្តពោធិ៍សាត់ បានថ្លែងថា គម្រោងវារីអគ្គិសនីស្ទឹងពោធិ៍សាត់មួយ បច្ចុប្បន្នស្ថាបនាបានចន្លោះ ពី៣០ ទៅ៣៥% បើប្រៀបធៀបជាមួយផែនការដើម គឺមានការយឺតយ៉ាវ នេះដោយសារបញ្ហាធំ គឺដោយសារការរីករាលដាលជំងឺកូវីដ១៩។ តែទោះជាយ៉ាងនេះក្តី គម្រោងនេះនឹងផ្តល់ក្តីសង្ឃឹមជាថ្មីដល់កម្ពុជា ក៏ដូចជាផ្តល់ក្តីសង្ឃឹមដល់ខេត្តពោធិ៍សាត់យើង នៅក្នុងឆ្នាំ២០២៦ខាងមុខ ដោយសារស្ថានភាពទឹកជំនន់ ត្រូវបានកាត់បន្ថយនៅខែវស្សា និងបង្កើនទឹកឱ្យបានល្អ ក្នុងខែប្រាំង។ លោករដ្ឋមន្ត្រីបានថ្លែងបែបនេះ នាថ្ងៃទី៣០ ខែមិថុនា ឆ្នាំ២០២៤ ក្នុងឱកាសចុះពិនិត្យវឌ្ឍនភាព នៃការដ្ឋានសាងសង់ទំនប់វារីអគ្គិសនីស្ទឹងពោធិ៍សាត់មួយ ដោយបានការចូលរួមពី លោក ខូយ រីដា អភិបាលនៃគណៈអភិបាលខេត្តពោធិ៍សាត់, លោកបណ្ឌិត ប្រាំង ជលសា អគ្គនាយកអគ្គិសនីកម្ពុជា និងលោក KIM MYUNG IL អគ្គនាយកក្រុមហ៊ុន SPHP (Steung Pursat Hydro Power)របស់កូរ៉េ ព្រមទាំងប្រតិភូ និងអាជ្ញាធរពាក់ព័ន្ធជាច្រើនទៀត។ លោក កែវ រតនៈ រដ្ឋមន្ត្រីក្រសួងរ៉ែ និងថាមពល និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានខេត្តពោធិ៍សាត់ បានជម្រាបជូនថា គម្រោងនេះគឺជាគម្រោងវារីអគ្គិសនីថាមពលស្អាត ដែលអនុភាព៨០មេហ្កាវ៉ាត់ ដែលត្រូវបានរាជរដ្ឋាភិបាល ក្រោមការដឹកនាំរបស់សម្ដេចតេជោ ហ៊ុន សែន អតីតនាយករដ្ឋមន្ត្រីនៃកម្ពុជា បានអនុម័តមុនកូវីដ១៩។ បច្ចុប្បន្នគម្រោងនេះ ស្ថាបនាបានចន្លោះ ពី៣០ ទៅ៣៥%តែប៉ុណ្ណោះ បើប្រៀបធៀបជាមួយផែនការដើម គឺមានការយឺតយ៉ាវ នេះដោយសារបញ្ហាធំ គឺដោយសារការរីករាលដាលជំងឺកូវីដ១៩។ លោករដ្ឋមន្ត្រីបានបន្តថា បញ្ហាកូវីដ១៩ បានធ្វើឱ្យមានការស្ទះ ដល់ដំណើរការហិរញ្ញប្បទានផង និងរាំងស្ទះដល់ការសាងសង់ផង។ ដូច្នេះហើយនៅពេលដែលគម្រោងនេះ ចាប់ផ្ដើមសាងសង់ឡើងវិញ ក្រោយវិបត្តិកូវីដ១៩ ពួកយើងក៏បានខិតខំផ្តល់ការគាំទ្រជាចាំបាច់ ដើម្បីឱ្យគម្រោងនេះអាចចាប់ផ្ដើមសាងសង់ ឱ្យបានទាន់ពេលវេលា នៅក្នុងឆ្នាំ២០២៦ ត្រូវតែចេញដំណើរការឱ្យបាន។ ទី១-ចង់បានអគ្គិសនីស្អាត ដើម្បីយកមកជួយដល់បណ្តាញជាតិ ក្នុងការរក្សាតម្លៃរបស់អគ្គិសនី នៅក្នុងប្រទេសកម្ពុជា បង្កើនថាមពលបៃតងឱ្យប្រទេសយើង ដើម្បីយកទៅប្រកួតប្រជែង និងការទាក់ទាញឧស្សាហកម្ម មកពីក្រៅប្រទេស។ ទី២-សម្រាប់ទឹកដីខេត្តពោធិ៍សាត់ គឺជាការទប់ទឹក ដើម្បីកុំឱ្យបំផ្លិចបំផ្លាញ ដល់ហេដ្ឋារចនាសម្ព័ន្ធនានា រួមទាំងស្រូវរបស់ប្រជាកសិករនៅរដូវវស្សាផង។ លោក កែវ រតនៈ បានបញ្ជាក់ថា ជារៀងរាល់ឆ្នាំ អ្នកពោធិ៍សាត់ដឹងហើយ ពិសេសប្រជាពលរដ្ឋនៅស្រុកក្រវាញ ក្រុងពោធិ៍សាត់ និងស្រុកកណ្ដៀង កាលណាមានភ្លៀងធំមក គឺតែងតែជន់លិចដល់ផ្នែកខាងក្រោម នឹងធ្វើឱ្យខូចខាតដល់ហេដ្ឋានរចនាសម្ព័ន្ធ រួមមានស្ពាន ផ្លូវជាច្រើន និងស្រែស្រូវប្រជាកសិករផងដែរ។ ប្រសិនបើយើងមានទំនប់នេះ នៅខែវស្សាទំនប់នេះនឹងធ្វើជាអាង ដើម្បីស្តុកទឹក កាត់បន្ថយហានិភ័យ នៃការបំផ្លាញដោយសារទឹកជំនន់ ទៅផ្នែកខាងក្រោម។ ទន្ទឹមហ្នឹងនោះ នៅខែប្រាំង ប្រភពទឹកនៃទំនប់នេះ នឹងផ្ដល់ប្រភពទឹកច្រើនលានម៉ែត្រគូប ដើម្បីយកទៅស្រោចស្រពកសិកម្ម នៅប៉ែកខាងក្រោម រហូតដល់ខាងស្រុកបាកាន នៅប៉ែកខាងលិច។ លោករដ្ឋមន្ត្រីបន្ថែមទៀតថា ថ្វីត្បិតតែគម្រោងនេះ មានការយឺតយ៉ាវក្នុងការចាប់ផ្ដើម ដោយសារតែបញ្ហាជំងឺកូវីដ១៩ ក៏ប៉ុន្តែឥឡូវយើងបានចាប់ផ្ដើមសាងសង់ ដែលបានផ្តល់ក្តីសង្ឃឹមជាថ្មីដល់កម្ពុជា ក៏ដូចជាផ្តល់ក្តីសង្ឃឹមដល់ខេត្តពោធិ៍សាត់យើង នៅក្នុងឆ្នាំ២០២៦ខាងមុខ ស្ថានភាពទឹកជំនន់នឹងត្រូវបានកាត់បន្ថយនៅខែវស្សា និងបង្កើនទឹកឱ្យបានល្អក្នុងខែប្រាំង។ លោក កែវ រតនៈ បានគូសបញ្ជាក់ថា ការមកចុះមកនាថ្ងៃនេះ ក៏សម្តែងពីការកង្វល់ របស់សម្ដេចធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា ដែលការយឺតយ៉ារបស់បណ្ដាគម្រោងផ្សេងៗ គឺបានដាក់សម្ពាធដល់ការផ្គត់ផ្គង់អគ្គិសនីកម្ពុជា សម្រាប់ឆ្នាំ២០២៥ និង២០២៦ខាងមុខ។ ដូច្នេះនេះគឺជាចំណែកមួយ នៃការប្រឹងប្រែងរបស់សម្តេច ដែលចង់ឃើញថាការយឺតយ៉ាវទាំងឡាយណាពីមុនមក យើងត្រូវជួយរួមគ្នាធ្វើយ៉ាងម៉េចឱ្យមានការសាងសង់ទាន់ពេលវេលា ដែលយើងចង់បាន។ ជាមួយគ្នានោះ លោកបានសង្គត់ធ្ងន់ថា នេះគឺជាការវិនិយោគរួម ៣ប្រទេស របស់ក្រុមហ៊ុនកូរ៉េ រួមទាំងក្រុមហ៊ុនចិន និងក្រុមហ៊ុនជប៉ុន ដែលជាអ្នកដាក់ទុនវិនិយោគ ហើយម្ចាស់ដើមរបស់គម្រោងនេះ គឺប្រជាជនកម្ពុជាទាំងមូល។ គួរជម្រាបជូនថា គម្រោងវារីអគ្គិសនីស្ទឹងពោធិ៍សាត់មួយ មានអានុភាពប្រមាណ ៨០មេហ្កាវ៉ាត់ មានទីតាំងស្ថិតនៅតាមដងស្ទឹងពោធិ៍សាត់ ក្នុងឃុំប្រម៉ោយ ស្រុកវាលវែង ខេត្តពោធិ៍សាត។ រាជរដ្ឋាភិបាលកម្ពុជា បានអនុញ្ញាតឱ្យក្រុមហ៊ុន SPHP (Cambodia) Co., Ltd. សាងសង់ កាលពីថ្ងៃទី០៥ ខែមេសា ឆ្នាំ២០១៩។ គម្រោងនេះ បានចាប់ផ្តើមដំណើរការសាងសង់ នៅខែកុម្ភៈ ឆ្នាំ២០២២ រហូតមកដល់ពេលនេះ ស្ថាបនាបានចន្លោះ ពី៣០ ទៅ៣៥%ហើយ៕",
+    "datetime": "2024-07-01T02:28:00+07:00",
+    "domain": "freshnewsasia.com",
+    "url": "https://m.freshnewsasia.com/index.php/en/localnews/346813-2024-06-30-12-28-00.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.923311Z",
+  "updated_at": "2025-07-10T07:47:11.923314Z",
+  "inner_id": 115,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": null,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "លោក កែវ រតនៈ រដ្ឋមន្ត្រីក្រសួងរ៉ែ និងថាមពល និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានខេត្តពោធិ៍សាត់ បានថ្លែងថា គម្រោងវារីអគ្គិសនីស្ទឹងពោធិ៍សាត់មួយ បច្ចុប្បន្នស្ថាបនាបានចន្លោះ ពី៣០ ទៅ៣៥% បើប្រៀបធៀបជាមួយផែនការដើម គឺមានការយឺតយ៉ាវ នេះដោយសារបញ្ហាធំ គឺដោយសារការរីករាលដាលជំងឺកូវីដ១៩។",
+      "tokens": [
+        "លោក",
+        " ",
+        "កែវ",
+        " ",
+        "រតនៈ",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "រ៉ែ",
+        " ",
+        "និង",
+        "ថាមពល",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ខេត្ត",
+        "ពោធិ៍សាត់",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ថា",
+        " ",
+        "គម្រោង",
+        "វារី",
+        "អគ្គិសនី",
+        "ស្ទឹង",
+        "ពោធិ៍សាត់",
+        "មួយ",
+        " ",
+        "បច្ចុប្បន្ន",
+        "ស្ថាបនា",
+        "បាន",
+        "ចន្លោះ",
+        " ",
+        "ពី៣០",
+        " ",
+        "ទៅ",
+        "៣៥",
+        "%",
+        " ",
+        "បើ",
+        "ប្រៀបធៀប",
+        "ជាមួយ",
+        "ផែនការដើម",
+        " ",
+        "គឺ",
+        "មាន",
+        "ការយឺតយ៉ាវ",
+        " ",
+        "នេះ",
+        "ដោយសារ",
+        "បញ្ហា",
+        "ធំ",
+        " ",
+        "គឺ",
+        "ដោយសារ",
+        "ការរីករាលដាល",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "តែទោះជាយ៉ាងនេះក្តី គម្រោងនេះនឹងផ្តល់ក្តីសង្ឃឹមជាថ្មីដល់កម្ពុជា ក៏ដូចជាផ្តល់ក្តីសង្ឃឹមដល់ខេត្តពោធិ៍សាត់យើង នៅក្នុងឆ្នាំ២០២៦ខាងមុខ ដោយសារស្ថានភាពទឹកជំនន់ ត្រូវបានកាត់បន្ថយនៅខែវស្សា និងបង្កើនទឹកឱ្យបានល្អ ក្នុងខែប្រាំង។",
+      "tokens": [
+        "តែ",
+        "ទោះជា",
+        "យ៉ាង",
+        "នេះ",
+        "ក្តី",
+        " ",
+        "គម្រោង",
+        "នេះ",
+        "នឹង",
+        "ផ្តល់",
+        "ក្តីសង្ឃឹម",
+        "ជាថ្មី",
+        "ដល់",
+        "កម្ពុជា",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "ផ្តល់",
+        "ក្តីសង្ឃឹម",
+        "ដល់",
+        "ខេត្ត",
+        "ពោធិ៍សាត់",
+        "យើង",
+        " ",
+        "នៅក្នុង",
+        "ឆ្នាំ",
+        "២០២៦",
+        "ខាងមុខ",
+        " ",
+        "ដោយសារ",
+        "ស្ថានភាព",
+        "ទឹក",
+        "ជំនន់",
+        " ",
+        "ត្រូវបាន",
+        "កាត់បន្ថយ",
+        "នៅ",
+        "ខែ",
+        "វស្សា",
+        " ",
+        "និង",
+        "បង្កើន",
+        "ទឹក",
+        "ឱ្យ",
+        "បាន",
+        "ល្អ",
+        " ",
+        "ក្នុង",
+        "ខែ",
+        "ប្រាំង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោករដ្ឋមន្ត្រីបានថ្លែងបែបនេះ នាថ្ងៃទី៣០ ខែមិថុនា ឆ្នាំ២០២៤ ក្នុងឱកាសចុះពិនិត្យវឌ្ឍនភាព នៃការដ្ឋានសាងសង់ទំនប់វារីអគ្គិសនីស្ទឹងពោធិ៍សាត់មួយ ដោយបានការចូលរួមពី លោក ខូយ រីដា អភិបាលនៃគណៈអភិបាលខេត្តពោធិ៍សាត់, លោកបណ្ឌិត ប្រាំង ជលសា អគ្គនាយកអគ្គិសនីកម្ពុជា និងលោក KIM MYUNG IL អគ្គនាយកក្រុមហ៊ុន SPHP (Steung Pursat Hydro Power)របស់កូរ៉េ ព្រមទាំងប្រតិភូ និងអាជ្ញាធរពាក់ព័ន្ធជាច្រើនទៀត។",
+      "tokens": [
+        "លោក",
+        "រដ្ឋមន្ត្រី",
+        "បាន",
+        "ថ្លែង",
+        "បែប",
+        "នេះ",
+        " ",
+        "នា",
+        "ថ្ងៃទី",
+        "៣០",
+        " ",
+        "ខែមិថុនា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៤",
+        " ",
+        "ក្នុង",
+        "ឱកាស",
+        "ចុះ",
+        "ពិនិត្យ",
+        "វឌ្ឍនភាព",
+        " ",
+        "នៃ",
+        "ការដ្ឋាន",
+        "សាងសង់",
+        "ទំនប់",
+        "វារី",
+        "អគ្គិសនី",
+        "ស្ទឹង",
+        "ពោធិ៍សាត់",
+        "មួយ",
+        " ",
+        "ដោយ",
+        "បាន",
+        "ការចូលរួម",
+        "ពី",
+        " ",
+        "លោក",
+        " ",
+        "ខូយ",
+        " ",
+        "រីដា",
+        " ",
+        "អភិបាល",
+        "នៃ",
+        "គណៈអភិបាល",
+        "ខេត្ត",
+        "ពោធិ៍សាត់",
+        ",",
+        " ",
+        "លោក",
+        "បណ្ឌិត",
+        " ",
+        "ប្រាំង",
+        " ",
+        "ជល",
+        "សា",
+        " ",
+        "អគ្គ",
+        "នាយក",
+        "អគ្គិសនី",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "លោក",
+        " ",
+        "KIM",
+        " ",
+        "MYUNG",
+        " ",
+        "IL",
+        " ",
+        "អគ្គ",
+        "នាយក",
+        "ក្រុមហ៊ុន",
+        " ",
+        "SPHP",
+        " ",
+        "(Steung",
+        " ",
+        "Pursat",
+        " ",
+        "Hydro",
+        " ",
+        "Power)",
+        "របស់",
+        "កូរ៉េ",
+        " ",
+        "ព្រមទាំង",
+        "ប្រតិភូ",
+        " ",
+        "និង",
+        "អាជ្ញាធរ",
+        "ពាក់ព័ន្ធ",
+        "ជាច្រើន",
+        "ទៀត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក កែវ រតនៈ រដ្ឋមន្ត្រីក្រសួងរ៉ែ និងថាមពល និងជាប្រធានក្រុមការងាររាជរដ្ឋាភិបាល ចុះមូលដ្ឋានខេត្តពោធិ៍សាត់ បានជម្រាបជូនថា គម្រោងនេះគឺជាគម្រោងវារីអគ្គិសនីថាមពលស្អាត ដែលអនុភាព៨០មេហ្កាវ៉ាត់ ដែលត្រូវបានរាជរដ្ឋាភិបាល ក្រោមការដឹកនាំរបស់សម្ដេចតេជោ ហ៊ុន សែន អតីតនាយករដ្ឋមន្ត្រីនៃកម្ពុជា បានអនុម័តមុនកូវីដ១៩។",
+      "tokens": [
+        "លោក",
+        " ",
+        "កែវ",
+        " ",
+        "រតនៈ",
+        " ",
+        "រដ្ឋមន្ត្រី",
+        "ក្រសួង",
+        "រ៉ែ",
+        " ",
+        "និង",
+        "ថាមពល",
+        " ",
+        "និង",
+        "ជា",
+        "ប្រធាន",
+        "ក្រុមការងារ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "ខេត្ត",
+        "ពោធិ៍សាត់",
+        " ",
+        "បាន",
+        "ជម្រាប",
+        "ជូន",
+        "ថា",
+        " ",
+        "គម្រោង",
+        "នេះ",
+        "គឺជា",
+        "គម្រោង",
+        "វារី",
+        "អគ្គិសនី",
+        "ថាមពល",
+        "ស្អាត",
+        " ",
+        "ដែល",
+        "អនុភាព",
+        "៨០មេ",
+        "ហ្កាវ៉ាត់",
+        " ",
+        "ដែល",
+        "ត្រូវបាន",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        " ",
+        "ក្រោម",
+        "ការដឹកនាំ",
+        "របស់",
+        "សម្ដេច",
+        "តេជោ",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "សែន",
+        " ",
+        "អតីត",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "នៃ",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "អនុម័ត",
+        "មុន",
+        "កូវីដ១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "បច្ចុប្បន្នគម្រោងនេះ ស្ថាបនាបានចន្លោះ ពី៣០ ទៅ៣៥%តែប៉ុណ្ណោះ បើប្រៀបធៀបជាមួយផែនការដើម គឺមានការយឺតយ៉ាវ នេះដោយសារបញ្ហាធំ គឺដោយសារការរីករាលដាលជំងឺកូវីដ១៩។",
+      "tokens": [
+        "បច្ចុប្បន្ន",
+        "គម្រោង",
+        "នេះ",
+        " ",
+        "ស្ថាបនា",
+        "បាន",
+        "ចន្លោះ",
+        " ",
+        "ពី៣០",
+        " ",
+        "ទៅ",
+        "៣៥",
+        "%",
+        "តែ",
+        "ប៉ុណ្ណោះ",
+        " ",
+        "បើ",
+        "ប្រៀបធៀប",
+        "ជាមួយ",
+        "ផែនការដើម",
+        " ",
+        "គឺ",
+        "មាន",
+        "ការយឺតយ៉ាវ",
+        " ",
+        "នេះ",
+        "ដោយសារ",
+        "បញ្ហា",
+        "ធំ",
+        " ",
+        "គឺ",
+        "ដោយសារ",
+        "ការរីករាលដាល",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោករដ្ឋមន្ត្រីបានបន្តថា បញ្ហាកូវីដ១៩ បានធ្វើឱ្យមានការស្ទះ ដល់ដំណើរការហិរញ្ញប្បទានផង និងរាំងស្ទះដល់ការសាងសង់ផង។",
+      "tokens": [
+        "លោក",
+        "រដ្ឋមន្ត្រី",
+        "បាន",
+        "បន្ត",
+        "ថា",
+        " ",
+        "បញ្ហា",
+        "កូវីដ១៩",
+        " ",
+        "បាន",
+        "ធ្វើឱ្យ",
+        "មាន",
+        "ការស្ទះ",
+        " ",
+        "ដល់",
+        "ដំណើរការ",
+        "ហិរញ្ញប្បទាន",
+        "ផង",
+        " ",
+        "និង",
+        "រាំងស្ទះ",
+        "ដល់",
+        "ការសាងសង់",
+        "ផង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះហើយនៅពេលដែលគម្រោងនេះ ចាប់ផ្ដើមសាងសង់ឡើងវិញ ក្រោយវិបត្តិកូវីដ១៩ ពួកយើងក៏បានខិតខំផ្តល់ការគាំទ្រជាចាំបាច់ ដើម្បីឱ្យគម្រោងនេះអាចចាប់ផ្ដើមសាងសង់ ឱ្យបានទាន់ពេលវេលា នៅក្នុងឆ្នាំ២០២៦ ត្រូវតែចេញដំណើរការឱ្យបាន។",
+      "tokens": [
+        "ដូច្នេះហើយ",
+        "នៅ",
+        "ពេល",
+        "ដែល",
+        "គម្រោង",
+        "នេះ",
+        " ",
+        "ចាប់ផ្ដើម",
+        "សាងសង់",
+        "ឡើងវិញ",
+        " ",
+        "ក្រោយ",
+        "វិបត្តិ",
+        "កូវីដ១៩",
+        " ",
+        "ពួកយើង",
+        "ក៏",
+        "បាន",
+        "ខិតខំ",
+        "ផ្តល់",
+        "ការគាំទ្រ",
+        "ជា",
+        "ចាំបាច់",
+        " ",
+        "ដើម្បីឱ្យ",
+        "គម្រោង",
+        "នេះ",
+        "អាច",
+        "ចាប់ផ្ដើម",
+        "សាងសង់",
+        " ",
+        "ឱ្យ",
+        "បាន",
+        "ទាន់",
+        "ពេលវេលា",
+        " ",
+        "នៅក្នុង",
+        "ឆ្នាំ",
+        "២០២៦",
+        " ",
+        "ត្រូវតែ",
+        "ចេញដំណើរការ",
+        "ឱ្យ",
+        "បាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី១-ចង់បានអគ្គិសនីស្អាត ដើម្បីយកមកជួយដល់បណ្តាញជាតិ ក្នុងការរក្សាតម្លៃរបស់អគ្គិសនី នៅក្នុងប្រទេសកម្ពុជា បង្កើនថាមពលបៃតងឱ្យប្រទេសយើង ដើម្បីយកទៅប្រកួតប្រជែង និងការទាក់ទាញឧស្សាហកម្ម មកពីក្រៅប្រទេស។",
+      "tokens": [
+        "ទី១",
+        "-",
+        "ចង់បាន",
+        "អគ្គិសនី",
+        "ស្អាត",
+        " ",
+        "ដើម្បី",
+        "យកមក",
+        "ជួយ",
+        "ដល់",
+        "បណ្តាញ",
+        "ជាតិ",
+        " ",
+        "ក្នុង",
+        "ការរក្សា",
+        "តម្លៃ",
+        "របស់",
+        "អគ្គិសនី",
+        " ",
+        "នៅក្នុង",
+        "ប្រទេស",
+        "កម្ពុជា",
+        " ",
+        "បង្កើន",
+        "ថាមពល",
+        "បៃតង",
+        "ឱ្យ",
+        "ប្រទេស",
+        "យើង",
+        " ",
+        "ដើម្បី",
+        "យក",
+        "ទៅ",
+        "ប្រកួតប្រជែង",
+        " ",
+        "និង",
+        "ការទាក់ទាញ",
+        "ឧស្សាហកម្ម",
+        " ",
+        "មកពី",
+        "ក្រៅ",
+        "ប្រទេស",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទី២-សម្រាប់ទឹកដីខេត្តពោធិ៍សាត់ គឺជាការទប់ទឹក ដើម្បីកុំឱ្យបំផ្លិចបំផ្លាញ ដល់ហេដ្ឋារចនាសម្ព័ន្ធនានា រួមទាំងស្រូវរបស់ប្រជាកសិករនៅរដូវវស្សាផង។",
+      "tokens": [
+        "ទី២",
+        "-",
+        "សម្រាប់",
+        "ទឹកដី",
+        "ខេត្ត",
+        "ពោធិ៍សាត់",
+        " ",
+        "គឺជា",
+        "ការទប់ទឹក",
+        " ",
+        "ដើម្បី",
+        "កុំ",
+        "ឱ្យ",
+        "បំផ្លិចបំផ្លាញ",
+        " ",
+        "ដល់",
+        "ហេដ្ឋារចនាសម្ព័ន្ធ",
+        "នានា",
+        " ",
+        "រួមទាំង",
+        "ស្រូវ",
+        "របស់",
+        "ប្រជាកសិករ",
+        "នៅ",
+        "រដូវ",
+        "វស្សា",
+        "ផង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក កែវ រតនៈ បានបញ្ជាក់ថា ជារៀងរាល់ឆ្នាំ អ្នកពោធិ៍សាត់ដឹងហើយ ពិសេសប្រជាពលរដ្ឋនៅស្រុកក្រវាញ ក្រុងពោធិ៍សាត់ និងស្រុកកណ្ដៀង កាលណាមានភ្លៀងធំមក គឺតែងតែជន់លិចដល់ផ្នែកខាងក្រោម នឹងធ្វើឱ្យខូចខាតដល់ហេដ្ឋានរចនាសម្ព័ន្ធ រួមមានស្ពាន ផ្លូវជាច្រើន និងស្រែស្រូវប្រជាកសិករផងដែរ។",
+      "tokens": [
+        "លោក",
+        " ",
+        "កែវ",
+        " ",
+        "រតនៈ",
+        " ",
+        "បាន",
+        "បញ្ជាក់",
+        "ថា",
+        " ",
+        "ជារៀងរាល់",
+        "ឆ្នាំ",
+        " ",
+        "អ្នក",
+        "ពោធិ៍សាត់",
+        "ដឹង",
+        "ហើយ",
+        " ",
+        "ពិសេស",
+        "ប្រជាពលរដ្ឋ",
+        "នៅ",
+        "ស្រុក",
+        "ក្រវាញ",
+        " ",
+        "ក្រុង",
+        "ពោធិ៍សាត់",
+        " ",
+        "និង",
+        "ស្រុក",
+        "កណ្ដៀង",
+        " ",
+        "កាលណា",
+        "មាន",
+        "ភ្លៀង",
+        "ធំ",
+        "មក",
+        " ",
+        "គឺ",
+        "តែងតែ",
+        "ជន់",
+        "លិច",
+        "ដល់",
+        "ផ្នែក",
+        "ខាងក្រោម",
+        " ",
+        "នឹង",
+        "ធ្វើឱ្យ",
+        "ខូចខាត",
+        "ដល់",
+        "ហេដ្ឋាន",
+        "រចនាសម្ព័ន្ធ",
+        " ",
+        "រួម",
+        "មាន",
+        "ស្ពាន",
+        " ",
+        "ផ្លូវ",
+        "ជាច្រើន",
+        " ",
+        "និង",
+        "ស្រែ",
+        "ស្រូវ",
+        "ប្រជាកសិករ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ប្រសិនបើយើងមានទំនប់នេះ នៅខែវស្សាទំនប់នេះនឹងធ្វើជាអាង ដើម្បីស្តុកទឹក កាត់បន្ថយហានិភ័យ នៃការបំផ្លាញដោយសារទឹកជំនន់ ទៅផ្នែកខាងក្រោម។",
+      "tokens": [
+        "ប្រសិនបើ",
+        "យើង",
+        "មាន",
+        "ទំនប់",
+        "នេះ",
+        " ",
+        "នៅ",
+        "ខែ",
+        "វស្សា",
+        "ទំនប់",
+        "នេះ",
+        "នឹង",
+        "ធ្វើជា",
+        "អាង",
+        " ",
+        "ដើម្បី",
+        "ស្តុក",
+        "ទឹក",
+        " ",
+        "កាត់បន្ថយ",
+        "ហានិភ័យ",
+        " ",
+        "នៃ",
+        "ការបំផ្លាញ",
+        "ដោយសារ",
+        "ទឹក",
+        "ជំនន់",
+        " ",
+        "ទៅ",
+        "ផ្នែក",
+        "ខាងក្រោម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ទន្ទឹមហ្នឹងនោះ នៅខែប្រាំង ប្រភពទឹកនៃទំនប់នេះ នឹងផ្ដល់ប្រភពទឹកច្រើនលានម៉ែត្រគូប ដើម្បីយកទៅស្រោចស្រពកសិកម្ម នៅប៉ែកខាងក្រោម រហូតដល់ខាងស្រុកបាកាន នៅប៉ែកខាងលិច។",
+      "tokens": [
+        "ទន្ទឹម",
+        "ហ្នឹង",
+        "នោះ",
+        " ",
+        "នៅ",
+        "ខែ",
+        "ប្រាំង",
+        " ",
+        "ប្រភព",
+        "ទឹក",
+        "នៃ",
+        "ទំនប់",
+        "នេះ",
+        " ",
+        "នឹង",
+        "ផ្ដល់",
+        "ប្រភព",
+        "ទឹក",
+        "ច្រើន",
+        "លាន",
+        "ម៉ែត្រ",
+        "គូប",
+        " ",
+        "ដើម្បី",
+        "យក",
+        "ទៅ",
+        "ស្រោចស្រព",
+        "កសិកម្ម",
+        " ",
+        "នៅ",
+        "ប៉ែក",
+        "ខាងក្រោម",
+        " ",
+        "រហូតដល់",
+        "ខាង",
+        "ស្រុក",
+        "បាកាន",
+        " ",
+        "នៅ",
+        "ប៉ែក",
+        "ខាងលិច",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោករដ្ឋមន្ត្រីបន្ថែមទៀតថា ថ្វីត្បិតតែគម្រោងនេះ មានការយឺតយ៉ាវក្នុងការចាប់ផ្ដើម ដោយសារតែបញ្ហាជំងឺកូវីដ១៩ ក៏ប៉ុន្តែឥឡូវយើងបានចាប់ផ្ដើមសាងសង់ ដែលបានផ្តល់ក្តីសង្ឃឹមជាថ្មីដល់កម្ពុជា ក៏ដូចជាផ្តល់ក្តីសង្ឃឹមដល់ខេត្តពោធិ៍សាត់យើង នៅក្នុងឆ្នាំ២០២៦ខាងមុខ ស្ថានភាពទឹកជំនន់នឹងត្រូវបានកាត់បន្ថយនៅខែវស្សា និងបង្កើនទឹកឱ្យបានល្អក្នុងខែប្រាំង។",
+      "tokens": [
+        "លោក",
+        "រដ្ឋមន្ត្រី",
+        "បន្ថែម",
+        "ទៀត",
+        "ថា",
+        " ",
+        "ថ្វីត្បិតតែ",
+        "គម្រោង",
+        "នេះ",
+        " ",
+        "មាន",
+        "ការយឺតយ៉ាវ",
+        "ក្នុង",
+        "ការចាប់ផ្ដើម",
+        " ",
+        "ដោយសារតែ",
+        "បញ្ហា",
+        "ជំងឺ",
+        "កូវីដ១៩",
+        " ",
+        "ក៏ប៉ុន្តែ",
+        "ឥឡូវ",
+        "យើង",
+        "បាន",
+        "ចាប់ផ្ដើម",
+        "សាងសង់",
+        " ",
+        "ដែល",
+        "បាន",
+        "ផ្តល់",
+        "ក្តីសង្ឃឹម",
+        "ជាថ្មី",
+        "ដល់",
+        "កម្ពុជា",
+        " ",
+        "ក៏",
+        "ដូចជា",
+        "ផ្តល់",
+        "ក្តីសង្ឃឹម",
+        "ដល់",
+        "ខេត្ត",
+        "ពោធិ៍សាត់",
+        "យើង",
+        " ",
+        "នៅក្នុង",
+        "ឆ្នាំ",
+        "២០២៦",
+        "ខាងមុខ",
+        " ",
+        "ស្ថានភាព",
+        "ទឹក",
+        "ជំនន់",
+        "នឹង",
+        "ត្រូវបាន",
+        "កាត់បន្ថយ",
+        "នៅ",
+        "ខែ",
+        "វស្សា",
+        " ",
+        "និង",
+        "បង្កើន",
+        "ទឹក",
+        "ឱ្យ",
+        "បាន",
+        "ល្អ",
+        "ក្នុង",
+        "ខែ",
+        "ប្រាំង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោក កែវ រតនៈ បានគូសបញ្ជាក់ថា ការមកចុះមកនាថ្ងៃនេះ ក៏សម្តែងពីការកង្វល់ របស់សម្ដេចធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រីនៃកម្ពុជា ដែលការយឺតយ៉ារបស់បណ្ដាគម្រោងផ្សេងៗ",
+      "tokens": [
+        "លោក",
+        " ",
+        "កែវ",
+        " ",
+        "រតនៈ",
+        " ",
+        "បាន",
+        "គូសបញ្ជាក់",
+        "ថា",
+        " ",
+        "ការមក",
+        "ចុះ",
+        "មក",
+        "នា",
+        "ថ្ងៃ",
+        "នេះ",
+        " ",
+        "ក៏",
+        "សម្តែង",
+        "ពី",
+        "ការកង្វល់",
+        " ",
+        "របស់",
+        "សម្ដេច",
+        "ធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "នាយក",
+        "រដ្ឋមន្ត្រី",
+        "នៃ",
+        "កម្ពុជា",
+        " ",
+        "ដែល",
+        "ការយឺតយ៉ា",
+        "របស់",
+        "បណ្ដា",
+        "គម្រោង",
+        "ផ្សេង",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គឺបានដាក់សម្ពាធដល់ការផ្គត់ផ្គង់អគ្គិសនីកម្ពុជា សម្រាប់ឆ្នាំ២០២៥ និង២០២៦ខាងមុខ។",
+      "tokens": [
+        "គឺ",
+        "បាន",
+        "ដាក់",
+        "សម្ពាធ",
+        "ដល់",
+        "ការផ្គត់ផ្គង់",
+        "អគ្គិសនី",
+        "កម្ពុជា",
+        " ",
+        "សម្រាប់",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "និង",
+        "២០២៦",
+        "ខាងមុខ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ដូច្នេះនេះគឺជាចំណែកមួយ នៃការប្រឹងប្រែងរបស់សម្តេច ដែលចង់ឃើញថាការយឺតយ៉ាវទាំងឡាយណាពីមុនមក យើងត្រូវជួយរួមគ្នាធ្វើយ៉ាងម៉េចឱ្យមានការសាងសង់ទាន់ពេលវេលា ដែលយើងចង់បាន។",
+      "tokens": [
+        "ដូច្នេះ",
+        "នេះ",
+        "គឺជា",
+        "ចំណែក",
+        "មួយ",
+        " ",
+        "នៃ",
+        "ការប្រឹងប្រែង",
+        "របស់",
+        "សម្តេច",
+        " ",
+        "ដែល",
+        "ចង់",
+        "ឃើញ",
+        "ថា",
+        "ការយឺតយ៉ាវ",
+        "ទាំងឡាយ",
+        "ណា",
+        "ពីមុន",
+        "មក",
+        " ",
+        "យើង",
+        "ត្រូវ",
+        "ជួយ",
+        "រួមគ្នា",
+        "ធ្វើ",
+        "យ៉ាងម៉េច",
+        "ឱ្យ",
+        "មាន",
+        "ការសាងសង់",
+        "ទាន់",
+        "ពេលវេលា",
+        " ",
+        "ដែល",
+        "យើង",
+        "ចង់បាន",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានោះ លោកបានសង្គត់ធ្ងន់ថា នេះគឺជាការវិនិយោគរួម ៣ប្រទេស របស់ក្រុមហ៊ុនកូរ៉េ រួមទាំងក្រុមហ៊ុនចិន និងក្រុមហ៊ុនជប៉ុន ដែលជាអ្នកដាក់ទុនវិនិយោគ ហើយម្ចាស់ដើមរបស់គម្រោងនេះ គឺប្រជាជនកម្ពុជាទាំងមូល។",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នោះ",
+        " ",
+        "លោក",
+        "បាន",
+        "សង្គត់",
+        "ធ្ងន់",
+        "ថា",
+        " ",
+        "នេះ",
+        "គឺជា",
+        "ការវិនិយោគ",
+        "រួម",
+        " ",
+        "៣ប្រទេស",
+        " ",
+        "របស់",
+        "ក្រុមហ៊ុន",
+        "កូរ៉េ",
+        " ",
+        "រួមទាំង",
+        "ក្រុមហ៊ុន",
+        "ចិន",
+        " ",
+        "និង",
+        "ក្រុមហ៊ុន",
+        "ជប៉ុន",
+        " ",
+        "ដែល",
+        "ជា",
+        "អ្នក",
+        "ដាក់",
+        "ទុន",
+        "វិនិយោគ",
+        " ",
+        "ហើយ",
+        "ម្ចាស់",
+        "ដើម",
+        "របស់",
+        "គម្រោង",
+        "នេះ",
+        " ",
+        "គឺ",
+        "ប្រជាជន",
+        "កម្ពុជា",
+        "ទាំងមូល",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គួរជម្រាបជូនថា គម្រោងវារីអគ្គិសនីស្ទឹងពោធិ៍សាត់មួយ មានអានុភាពប្រមាណ ៨០មេហ្កាវ៉ាត់ មានទីតាំងស្ថិតនៅតាមដងស្ទឹងពោធិ៍សាត់ ក្នុងឃុំប្រម៉ោយ ស្រុកវាលវែង ខេត្តពោធិ៍សាត។",
+      "tokens": [
+        "គួរ",
+        "ជម្រាប",
+        "ជូន",
+        "ថា",
+        " ",
+        "គម្រោង",
+        "វារី",
+        "អគ្គិសនី",
+        "ស្ទឹង",
+        "ពោធិ៍សាត់",
+        "មួយ",
+        " ",
+        "មាន",
+        "អានុភាព",
+        "ប្រមាណ",
+        " ",
+        "៨០",
+        "មេហ្កាវ៉ាត់",
+        " ",
+        "មាន",
+        "ទីតាំង",
+        "ស្ថិត",
+        "នៅ",
+        "តាម",
+        "ដងស្ទឹង",
+        "ពោធិ៍សាត់",
+        " ",
+        "ក្នុង",
+        "ឃុំ",
+        "ប្រម៉ោយ",
+        " ",
+        "ស្រុក",
+        "វាលវែង",
+        " ",
+        "ខេត្ត",
+        "ពោធិ៍សាត",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រាជរដ្ឋាភិបាលកម្ពុជា បានអនុញ្ញាតឱ្យក្រុមហ៊ុន SPHP (Cambodia) Co., Ltd. សាងសង់ កាលពីថ្ងៃទី០៥ ខែមេសា ឆ្នាំ២០១៩។",
+      "tokens": [
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "កម្ពុជា",
+        " ",
+        "បាន",
+        "អនុញ្ញាតឱ្យ",
+        "ក្រុមហ៊ុន",
+        " ",
+        "SPHP",
+        " ",
+        "(Cambodia)",
+        " ",
+        "Co.",
+        ",",
+        " ",
+        "Ltd.",
+        " ",
+        "សាងសង់",
+        " ",
+        "កាលពី",
+        "ថ្ងៃទី",
+        "០៥",
+        " ",
+        "ខែមេសា",
+        " ",
+        "ឆ្នាំ",
+        "២០១៩",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "គម្រោងនេះ បានចាប់ផ្តើមដំណើរការសាងសង់ នៅខែកុម្ភៈ ឆ្នាំ២០២២ រហូតមកដល់ពេលនេះ ស្ថាបនាបានចន្លោះ ពី៣០ ទៅ៣៥%ហើយ៕",
+      "tokens": [
+        "គម្រោង",
+        "នេះ",
+        " ",
+        "បាន",
+        "ចាប់ផ្តើម",
+        "ដំណើរការ",
+        "សាងសង់",
+        " ",
+        "នៅ",
+        "ខែកុម្ភៈ",
+        " ",
+        "ឆ្នាំ",
+        "២០២២",
+        " ",
+        "រហូតមកដល់",
+        "ពេលនេះ",
+        " ",
+        "ស្ថាបនា",
+        "បាន",
+        "ចន្លោះ",
+        " ",
+        "ពី៣០",
+        " ",
+        "ទៅ",
+        "៣៥",
+        "%",
+        "ហើយ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}

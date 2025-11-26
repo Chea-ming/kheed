@@ -1,0 +1,3086 @@
+{
+  "id": 32238,
+  "annotations": [
+    {
+      "id": 3712,
+      "completed_by": 1,
+      "result": [
+        {
+          "value": {
+            "start": 1020,
+            "end": 1040,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a561ac16-7600-45fb-bdc8-03d67711554b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1214,
+            "end": 1234,
+            "text": "អង្គការសុខភាពពិភពលោក",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "3bd8c7a0-905b-4dc0-9c2a-1819410acb50",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1057,
+            "end": 1073,
+            "text": "អង្គការ PC Asia",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "iYyQAP-DCc",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 511,
+            "end": 527,
+            "text": "អង្គការ PC Asia",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "8D1kk1eBde",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 752,
+            "end": 767,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "1faa43fc-4e3e-4538-b45b-9de862a25b6c",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1305,
+            "end": 1320,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4aa1b8f5-b4c2-4f56-b266-cfb96cbff560",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2509,
+            "end": 2524,
+            "text": "ជំងឺទឹកនោមផ្អែម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "69781284-3841-47dc-99f9-96409b257663",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 465,
+            "end": 480,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "55d3dd20-7c35-469c-8386-d5fe267d3662",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 909,
+            "end": 924,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6b2d5e5c-7101-4794-b0ba-3bede36e4725",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 977,
+            "end": 992,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "715763cc-e4fd-46d6-9f16-10455e897c16",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1541,
+            "end": 1556,
+            "text": "ក្រសួងសុខាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "a6078375-276e-4148-867f-69d65d8eadba",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 620,
+            "end": 635,
+            "text": "ក្រសួង ពាក់ព័ន្ធ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0a28434e-7afe-421c-98bf-139d8f262538",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1623,
+            "end": 1638,
+            "text": "អង្គការ PC Asia",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "9JsZASdQNu",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 494,
+            "end": 507,
+            "text": "ក្រសួងព័ត៌មាន",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "f8ff2e2c-e4ec-49a1-9e50-8227d4d8576a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 481,
+            "end": 493,
+            "text": "ក្រសួង ការងារ",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "953571c7-ec97-45ff-91b4-b549408d073d",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 341,
+            "end": 352,
+            "text": "ជំងឺ មិន ឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "5e598711-45ee-416f-885c-8c7ae2078180",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 797,
+            "end": 808,
+            "text": "ជំងឺ មិន ឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "b404fcca-e835-442d-8f08-1fd43824c09a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1181,
+            "end": 1192,
+            "text": "ជំងឺ មិន ឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "34780886-d6f1-48c4-9886-20ad8cef55a4",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1277,
+            "end": 1288,
+            "text": "ជំងឺ មិន ឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "6c51e103-5158-4eb6-b0fc-47f5dbb78fcf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1830,
+            "end": 1841,
+            "text": "ជំងឺ មិន ឆ្លង",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "ef5f337c-8317-457c-88b5-79da47eb9e44",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 741,
+            "end": 751,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "7a62e01b-f9d5-4f77-9f4f-0a1bafdf6977",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1294,
+            "end": 1304,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "22e2d3ad-ae68-4f9b-bb96-f531deda2e7f",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2498,
+            "end": 2508,
+            "text": "ជំងឺលើសឈាម",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "d69b4cc0-d815-464f-b63b-ab68ee07bc8b",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 771,
+            "end": 781,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "fe0f9fa9-d04b-42ad-be1b-56d0454a8ba9",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1324,
+            "end": 1334,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "4b1c6218-6d55-4be3-a3a3-8d39e5c2ddd0",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2528,
+            "end": 2538,
+            "text": "ជំងឺមហារីក",
+            "labels": [
+              "Disease"
+            ]
+          },
+          "id": "c985a7be-f750-4049-ad04-9fdbf5794dff",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 0,
+            "end": 7,
+            "text": "ភ្នំពេញ",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a9f016dc-4491-4f60-9e85-e45e44b98c5a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1046,
+            "end": 1053,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "a77525f2-c0d9-44a8-b61a-f88b53dd2a91",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 2101,
+            "end": 2108,
+            "text": "កម្ពុជា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "dc3c2f18-b4d1-402a-b267-faf977ad018a",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "choices": [
+              "Health"
+            ]
+          },
+          "id": "a5972e68-4fc2-4d39-b66f-8e945f55ed9e",
+          "from_name": "health_classification",
+          "to_name": "text",
+          "type": "choices",
+          "origin": "prediction"
+        },
+        {
+          "value": {
+            "start": 1080,
+            "end": 1105,
+            "text": "ថ្ងៃ ទី៣ ខែមករា ឆ្នាំ២០២៥",
+            "labels": [
+              "Date"
+            ]
+          },
+          "id": "8y6BZUNJHO",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1238,
+            "end": 1259,
+            "text": "អង្គការ world in data",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "S52DkC3UUR",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1934,
+            "end": 1947,
+            "text": "រាជរដ្ឋាភិបាល",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "4749ZHvdRL",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1959,
+            "end": 1966,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "0UW-fFhqWU",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 242,
+            "end": 249,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ZkXPng3LKw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 111,
+            "end": 118,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "z0twLZFKjb",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 148,
+            "end": 155,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "ueqMbIMeNJ",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 436,
+            "end": 443,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "98o_fCy4uC",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 46,
+            "end": 53,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "eXcjyMTTRw",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1672,
+            "end": 1679,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "VIITcvvmuS",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 2110,
+            "end": 2117,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "6A1qUCiTVr",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 183,
+            "end": 190,
+            "text": "រដ្ឋសភា",
+            "labels": [
+              "Organization"
+            ]
+          },
+          "id": "mGzUYW0TPn",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        },
+        {
+          "value": {
+            "start": 1108,
+            "end": 1120,
+            "text": "វិមានរដ្ឋសភា",
+            "labels": [
+              "Location"
+            ]
+          },
+          "id": "PJ1mT-AsBf",
+          "from_name": "label_content",
+          "to_name": "content",
+          "type": "labels",
+          "origin": "manual"
+        }
+      ],
+      "was_cancelled": false,
+      "ground_truth": false,
+      "created_at": "2025-07-10T07:47:12.325053Z",
+      "updated_at": "2025-07-10T07:47:58.397779Z",
+      "draft_created_at": null,
+      "lead_time": 100.562,
+      "prediction": {},
+      "result_count": 43,
+      "unique_id": "6a6ac63b-d906-4361-9d37-3e737bde0c95",
+      "import_id": 1634,
+      "last_action": null,
+      "bulk_created": false,
+      "task": 32238,
+      "project": 39,
+      "updated_by": 1,
+      "parent_prediction": null,
+      "parent_annotation": null,
+      "last_created_by": null
+    }
+  ],
+  "file_upload": "23bf2f0a-clean_final.json",
+  "drafts": [],
+  "predictions": [],
+  "data": {
+    "id": "69b198f0-0b1b-4a41-87ca-b9a0dad0430b",
+    "title": "រដ្ឋសភានឹងបង្កើនការផ្សព្វផ្សាយ សារអប់រំ បង្ការជំងឺលើសឈាម ទឹកនោមផ្អែម និងជំងឺមហារីក ដល់ប្រជា ពលរដ្ឋ",
+    "content": "ភ្នំពេញ ៖ ក្រោមការយកចិត្តទុកដាក់របស់ សម្តេចមហារដ្ឋសភាធិការធិបតី ឃួន សុដារី លោកជំទាវ ឡោក ខេង ប្រធានគណៈកម្មការទី៨រដ្ឋសភា ដែលទទួលបន្ទុកវិស័យសុខាភិបាលនៃរដ្ឋសភា គូសបញ្ជាក់ថា គណៈកម្មារជំនាញរដ្ឋសភា នឹងស្នើសុំឱ្យតំណាងរាស្ត្រទាំងអស់ តាមរយៈសម្តេចប្រធានរដ្ឋសភា នៅពេលចុះមូលដ្ឋានបន្តចូលរួមផ្សព្វផ្សាយដល់ប្រជាពលរដ្ឋឱ្យបានយល់ដឹងកាន់តែទូលំទូលាយ ពីហានិភ័យ នៃជំងឺមិនឆ្លង ក្នុងនោះត្រូវប្រុងប្រយ័ត្ន ទទួលទានភេសជ្ជៈផ្អែម ពិសេសគ្រឿងកំប៉ុង។ លោកជំទាវបានបន្តថា រដ្ឋសភានឹងធ្វើកិច្ចសហការជាមួយក្រសួងសុខាភិបាល ក្រសួងការងារ ក្រសួងព័ត៌មាន និងអង្គការ PC Asia ដើម្បីផលិតស្ប៉តវីដេអូ ផ្សព្វផ្សាយឱ្យទូលំទូលាយលើបញ្ហានេះផងដែរ។ ជាមួយគ្នានេះ លោកជំទាវនឹងស្នើដល់ក្រសួងពាក់ព័ន្ធ កែសម្រួល សារសំឡេងអប់រំ តាមទូរស័ព្ទនៅពេលទូរស័ព្ទចូល ដែលកំពុងអនុវត្តនៅពេលបច្ចុប្បន្ននេះ លើកឡើងឱ្យបានចំៗ នូវជំងឺលើសឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមហារីក ជាដើម។ សារត្រឹមជំងឺមិនឆ្លងពលរដ្ឋ មិនយល់ច្បាស់នោះឡើយ។ លោកជំទាវ ឡោក ខេង បានលើកឡើងដូច្នេះ នៅក្នុងកិច្ចប្រជុំជាមួយភាគីពាក់ព័ន្ធ មានក្រសួងសុខាភិបាលដឹកនាំដោយឯកឧត្តមសាស្ត្រាចារ្យ កុយ វណ្ណី រដ្ឋលេខាធិការក្រសួងសុខាភិបាល និងអង្គការដៃគូអន្តរជាតិ មានអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជា និងអង្គការ PC Asia នៅព្រឹកថ្ងៃ ទី៣ ខែមករា ឆ្នាំ២០២៥ នៅវិមានរដ្ឋសភា ដើម្បីរិះរក និងដាក់ចេញវិធានការរួម ក្នុងការប្រយុទ្ធប្រឆាំងនឹងជំងឺមិនឆ្លងនេះ។ ផ្នែកលើរបាយការណ៍ អង្គការសុខភាពពិភពលោក និងអង្គការ world in data ភាគច្រើននៃអ្នកកើតជំងឺមិនឆ្លងរួមមានជំងឺលើសឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមហារីក បណ្ដាលមកពីការទទួលទានភេសជ្ជៈកំប៉ុងផ្អែម ភេសជ្ជៈប៉ូវកម្លាំង ទទួលទានស្រា ជក់បារី ទទួលទានអាហារសម្បូរជាតិខ្លាញ់ ផ្អែម និងប្រៃ រួមផ្សំនិងកង្វះការធ្វើលំហាត់ប្រាណរាងកាយជាដើម។ លោកជំទាវ ឡោក ខេង បានថ្លែងការកោតសរសើរដល់ក្រសួងសុខាភិបាលនិងអង្គការដៃគូទាំងអស់ ក្នុងនោះក៏រួមមានទាំងអង្គការសុខភាព ពិភពលោក និងអង្គការ PC Asia កន្លងមកបានសហការធ្វើការងារល្អជាមួយរដ្ឋសភា នៅក្នុងការរួមចំណែកក្នុងយុទ្ធនាការផ្សព្វផ្សាយសារអប់រំ និងវិធានការនានាដើម្បីទប់ស្កាត់ជំងឺកាចសាហាវនិងស្ងាត់ស្ងៀមទាំងនោះ។ លោកជំទាវបានសង្កត់ធ្ងន់ថា ផលវិបាកជំងឺមិនឆ្លង មិនត្រឹមតែប៉ះពាល់ដល់សេដ្ឋកិច្ចគ្រួសារអ្នកជំងឺប៉ុណ្ណោះទេ ថែមទាំងខាតបង់ថវិកាជាតិជាច្រើនផងដែរ។ រាជរដ្ឋាភិបាលនីតិកាលទី៧នៃរដ្ឋសភា ដែលដឹកនាំដោយសម្ដេចធិបតី ហ៊ុន ម៉ាណែត បានទម្លាក់កញ្ចប់ថវិកាប្រមាណ១០០លានដុល្លារ វិនិយោគក្នុងការធ្វើឱ្យសម្រេចបានការគ្របដណ្ដប់សុខភាពជាសកលនៅកម្ពុជា។ រដ្ឋសភា ដែលមានគណៈកម្មការទី៨ ទទួលបន្ទុកវិស័យសុខាភិបាលនោះ ក៏នឹងរួមចំណែក ចូលរួមក្នុងកិច្ចសហការជាមួយរាជរដ្ឋាភិបាលក្នុងការលើកកម្ពស់សុខភាពសាធារណៈជូនប្រជាពលរដ្ឋផងដែរ។ មុនបញ្ចប់កិច្ចប្រជុំភាគីពាក់ព័ន្ធបានកំណត់យក យន្តការរួម ក្នុងការបន្តធ្វើការជិតស្និទ្ធជាមួយគ្នាក្នុងសំឡេងតែមួយដើម្បីប្រជាពលរដ្ឋនិងសង្គមជាតិទាំងមូល ដោយគ្រោងរៀបចំសិក្ខាសាលា និងយុទ្ធនាការថ្នាក់ជាតិរៀងរាល់ឆ្នាំដើម្បីប្រយុទ្ធប្រឆាំងនឹងជំងឺលើសឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមហារីកជាដើម នៅក្នុងក្របខណ្ឌទូទាំងប្រទេសនាពេលខាងមុខ៕ រក្សាសិទ្ធដោយ៖សុទ្ធលី",
+    "datetime": "2025-01-04T08:49:56+07:00",
+    "domain": "cen.com.kh",
+    "url": "https://cen.com.kh/archives/806761.html"
+  },
+  "meta": {},
+  "created_at": "2025-07-10T07:47:11.975847Z",
+  "updated_at": "2025-07-10T07:47:58.426937Z",
+  "inner_id": 182,
+  "total_annotations": 1,
+  "cancelled_annotations": 0,
+  "total_predictions": 0,
+  "comment_count": 0,
+  "unresolved_comment_count": 0,
+  "last_comment_updated_at": null,
+  "project": 39,
+  "updated_by": 1,
+  "comment_authors": [],
+  "processed_content": [
+    {
+      "sentence": "ភ្នំពេញ ៖",
+      "tokens": [
+        "ភ្នំពេញ",
+        " ",
+        "៖"
+      ],
+      "bio_tags": [
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ក្រោមការយកចិត្តទុកដាក់របស់ សម្តេចមហារដ្ឋសភាធិការធិបតី ឃួន សុដារី លោកជំទាវ ឡោក ខេង ប្រធានគណៈកម្មការទី៨រដ្ឋសភា ដែលទទួលបន្ទុកវិស័យសុខាភិបាលនៃរដ្ឋសភា គូសបញ្ជាក់ថា គណៈកម្មារជំនាញរដ្ឋសភា នឹងស្នើសុំឱ្យតំណាងរាស្ត្រទាំងអស់ តាមរយៈសម្តេចប្រធានរដ្ឋសភា នៅពេលចុះមូលដ្ឋានបន្តចូលរួមផ្សព្វផ្សាយដល់ប្រជាពលរដ្ឋឱ្យបានយល់ដឹងកាន់តែទូលំទូលាយ ពីហានិភ័យ នៃជំងឺមិនឆ្លង ក្នុងនោះត្រូវប្រុងប្រយ័ត្ន ទទួលទានភេសជ្ជៈផ្អែម ពិសេសគ្រឿងកំប៉ុង។",
+      "tokens": [
+        "ក្រោម",
+        "ការយកចិត្តទុកដាក់",
+        "របស់",
+        " ",
+        "សម្តេច",
+        "មហា",
+        "រដ្ឋសភាធិការ",
+        "ធិបតី",
+        " ",
+        "ឃួន",
+        " ",
+        "សុដារី",
+        " ",
+        "លោកជំទាវ",
+        " ",
+        "ឡោក",
+        " ",
+        "ខេង",
+        " ",
+        "ប្រធាន",
+        "គណៈកម្មការ",
+        "ទី៨",
+        "រដ្ឋសភា",
+        " ",
+        "ដែល",
+        "ទទួលបន្ទុក",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "នៃ",
+        "រដ្ឋសភា",
+        " ",
+        "គូសបញ្ជាក់",
+        "ថា",
+        " ",
+        "គណៈកម្មារ",
+        "ជំនាញ",
+        "រដ្ឋសភា",
+        " ",
+        "នឹង",
+        "ស្នើសុំ",
+        "ឱ្យ",
+        "តំណាងរាស្ត្រ",
+        "ទាំងអស់",
+        " ",
+        "តាមរយៈ",
+        "សម្តេច",
+        "ប្រធាន",
+        "រដ្ឋសភា",
+        " ",
+        "នៅពេល",
+        "ចុះ",
+        "មូលដ្ឋាន",
+        "បន្ត",
+        "ចូលរួម",
+        "ផ្សព្វផ្សាយ",
+        "ដល់",
+        "ប្រជាពលរដ្ឋ",
+        "ឱ្យ",
+        "បាន",
+        "យល់ដឹង",
+        "កាន់តែ",
+        "ទូលំទូលាយ",
+        " ",
+        "ពី",
+        "ហានិភ័យ",
+        " ",
+        "នៃ",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ត្រូវ",
+        "ប្រុងប្រយ័ត្ន",
+        " ",
+        "ទទួលទាន",
+        "ភេសជ្ជៈ",
+        "ផ្អែម",
+        " ",
+        "ពិសេស",
+        "គ្រឿង",
+        "កំប៉ុង",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកជំទាវបានបន្តថា រដ្ឋសភានឹងធ្វើកិច្ចសហការជាមួយក្រសួងសុខាភិបាល ក្រសួងការងារ ក្រសួងព័ត៌មាន និងអង្គការ PC Asia ដើម្បីផលិតស្ប៉តវីដេអូ ផ្សព្វផ្សាយឱ្យទូលំទូលាយលើបញ្ហានេះផងដែរ។",
+      "tokens": [
+        "លោកជំទាវ",
+        "បាន",
+        "បន្ត",
+        "ថា",
+        " ",
+        "រដ្ឋសភា",
+        "នឹង",
+        "ធ្វើ",
+        "កិច្ចសហការ",
+        "ជាមួយ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "ក្រសួង",
+        "ការងារ",
+        " ",
+        "ក្រសួង",
+        "ព័ត៌មាន",
+        " ",
+        "និង",
+        "អង្គការ",
+        " ",
+        "PC",
+        " ",
+        "Asia",
+        " ",
+        "ដើម្បី",
+        "ផលិត",
+        "ស្ប៉ត",
+        "វីដេអូ",
+        " ",
+        "ផ្សព្វផ្សាយ",
+        "ឱ្យ",
+        "ទូលំទូលាយ",
+        "លើ",
+        "បញ្ហា",
+        "នេះ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ជាមួយគ្នានេះ លោកជំទាវនឹងស្នើដល់ក្រសួងពាក់ព័ន្ធ កែសម្រួល សារសំឡេងអប់រំ តាមទូរស័ព្ទនៅពេលទូរស័ព្ទចូល ដែលកំពុងអនុវត្តនៅពេលបច្ចុប្បន្ននេះ លើកឡើងឱ្យបានចំៗ",
+      "tokens": [
+        "ជាមួយគ្នា",
+        "នេះ",
+        " ",
+        "លោកជំទាវ",
+        "នឹង",
+        "ស្នើ",
+        "ដល់",
+        "ក្រសួង",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "កែសម្រួល",
+        " ",
+        "សារ",
+        "សំឡេង",
+        "អប់រំ",
+        " ",
+        "តាម",
+        "ទូរស័ព្ទ",
+        "នៅពេល",
+        "ទូរស័ព្ទ",
+        "ចូល",
+        " ",
+        "ដែល",
+        "កំពុង",
+        "អនុវត្ត",
+        "នៅពេល",
+        "បច្ចុប្បន្ន",
+        "នេះ",
+        " ",
+        "លើកឡើង",
+        "ឱ្យ",
+        "បាន",
+        "ចំ",
+        "ៗ"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "នូវជំងឺលើសឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមហារីក ជាដើម។",
+      "tokens": [
+        "នូវ",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សារត្រឹមជំងឺមិនឆ្លងពលរដ្ឋ មិនយល់ច្បាស់នោះឡើយ។",
+      "tokens": [
+        "សារ",
+        "ត្រឹម",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "ពលរដ្ឋ",
+        " ",
+        "មិន",
+        "យល់",
+        "ច្បាស់",
+        "នោះ",
+        "ឡើយ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកជំទាវ ឡោក ខេង បានលើកឡើងដូច្នេះ នៅក្នុងកិច្ចប្រជុំជាមួយភាគីពាក់ព័ន្ធ មានក្រសួងសុខាភិបាលដឹកនាំដោយឯកឧត្តមសាស្ត្រាចារ្យ កុយ វណ្ណី រដ្ឋលេខាធិការក្រសួងសុខាភិបាល និងអង្គការដៃគូអន្តរជាតិ មានអង្គការសុខភាពពិភពលោកប្រចាំកម្ពុជា និងអង្គការ PC Asia នៅព្រឹកថ្ងៃ ទី៣ ខែមករា ឆ្នាំ២០២៥ នៅវិមានរដ្ឋសភា ដើម្បីរិះរក និងដាក់ចេញវិធានការរួម ក្នុងការប្រយុទ្ធប្រឆាំងនឹងជំងឺមិនឆ្លងនេះ។",
+      "tokens": [
+        "លោកជំទាវ",
+        " ",
+        "ឡោក",
+        " ",
+        "ខេង",
+        " ",
+        "បាន",
+        "លើកឡើង",
+        "ដូច្នេះ",
+        " ",
+        "នៅក្នុង",
+        "កិច្ចប្រជុំ",
+        "ជាមួយ",
+        "ភាគី",
+        "ពាក់ព័ន្ធ",
+        " ",
+        "មាន",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "ដឹកនាំ",
+        "ដោយ",
+        "ឯកឧត្តម",
+        "សាស្ត្រាចារ្យ",
+        " ",
+        "កុយ",
+        " ",
+        "វណ្ណី",
+        " ",
+        "រដ្ឋលេខាធិការ",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        " ",
+        "និង",
+        "អង្គការ",
+        "ដៃគូ",
+        "អន្តរជាតិ",
+        " ",
+        "មាន",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        "ប្រចាំ",
+        "កម្ពុជា",
+        " ",
+        "និង",
+        "អង្គការ",
+        " ",
+        "PC",
+        " ",
+        "Asia",
+        " ",
+        "នៅ",
+        "ព្រឹក",
+        "ថ្ងៃ",
+        " ",
+        "ទី៣",
+        " ",
+        "ខែមករា",
+        " ",
+        "ឆ្នាំ",
+        "២០២៥",
+        " ",
+        "នៅ",
+        "វិមាន",
+        "រដ្ឋសភា",
+        " ",
+        "ដើម្បី",
+        "រិះរក",
+        " ",
+        "និង",
+        "ដាក់",
+        "ចេញ",
+        "វិធានការរួម",
+        " ",
+        "ក្នុង",
+        "ការប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "នេះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "I-Date"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "I-Location"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "ផ្នែកលើរបាយការណ៍ អង្គការសុខភាពពិភពលោក និងអង្គការ world in data ភាគច្រើននៃអ្នកកើតជំងឺមិនឆ្លងរួមមានជំងឺលើសឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមហារីក បណ្ដាលមកពីការទទួលទានភេសជ្ជៈកំប៉ុងផ្អែម ភេសជ្ជៈប៉ូវកម្លាំង ទទួលទានស្រា ជក់បារី ទទួលទានអាហារសម្បូរជាតិខ្លាញ់ ផ្អែម និងប្រៃ រួមផ្សំនិងកង្វះការធ្វើលំហាត់ប្រាណរាងកាយជាដើម។",
+      "tokens": [
+        "ផ្នែក",
+        "លើ",
+        "របាយការណ៍",
+        " ",
+        "អង្គការ",
+        "សុខភាព",
+        "ពិភពលោក",
+        " ",
+        "និង",
+        "អង្គការ",
+        " ",
+        "world",
+        " ",
+        "in",
+        " ",
+        "data",
+        " ",
+        "ភាគ",
+        "ច្រើន",
+        "នៃ",
+        "អ្នក",
+        "កើត",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        "រួម",
+        "មាន",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "មហារីក",
+        " ",
+        "បណ្ដាល",
+        "មកពី",
+        "ការទទួលទាន",
+        "ភេសជ្ជៈ",
+        "កំប៉ុង",
+        "ផ្អែម",
+        " ",
+        "ភេសជ្ជៈ",
+        "ប៉ូវ",
+        "កម្លាំង",
+        " ",
+        "ទទួលទាន",
+        "ស្រា",
+        " ",
+        "ជក់",
+        "បារី",
+        " ",
+        "ទទួលទាន",
+        "អាហារ",
+        "សម្បូរ",
+        "ជាតិ",
+        "ខ្លាញ់",
+        " ",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ប្រៃ",
+        " ",
+        "រួមផ្សំ",
+        "និង",
+        "កង្វះ",
+        "ការធ្វើ",
+        "លំហាត់ប្រាណ",
+        "រាងកាយ",
+        "ជាដើម",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកជំទាវ ឡោក ខេង បានថ្លែងការកោតសរសើរដល់ក្រសួងសុខាភិបាលនិងអង្គការដៃគូទាំងអស់ ក្នុងនោះក៏រួមមានទាំងអង្គការសុខភាព ពិភពលោក និងអង្គការ PC Asia កន្លងមកបានសហការធ្វើការងារល្អជាមួយរដ្ឋសភា នៅក្នុងការរួមចំណែកក្នុងយុទ្ធនាការផ្សព្វផ្សាយសារអប់រំ និងវិធានការនានាដើម្បីទប់ស្កាត់ជំងឺកាចសាហាវនិងស្ងាត់ស្ងៀមទាំងនោះ។",
+      "tokens": [
+        "លោកជំទាវ",
+        " ",
+        "ឡោក",
+        " ",
+        "ខេង",
+        " ",
+        "បាន",
+        "ថ្លែង",
+        "ការកោតសរសើរ",
+        "ដល់",
+        "ក្រសួង",
+        "សុខាភិបាល",
+        "និង",
+        "អង្គការ",
+        "ដៃគូ",
+        "ទាំងអស់",
+        " ",
+        "ក្នុង",
+        "នោះ",
+        "ក៏",
+        "រួម",
+        "មាន",
+        "ទាំង",
+        "អង្គការ",
+        "សុខភាព",
+        " ",
+        "ពិភពលោក",
+        " ",
+        "និង",
+        "អង្គការ",
+        " ",
+        "PC",
+        " ",
+        "Asia",
+        " ",
+        "កន្លងមក",
+        "បាន",
+        "សហការធ្វើ",
+        "ការងារ",
+        "ល្អ",
+        "ជាមួយ",
+        "រដ្ឋសភា",
+        " ",
+        "នៅក្នុង",
+        "ការរួមចំណែក",
+        "ក្នុង",
+        "យុទ្ធនាការ",
+        "ផ្សព្វផ្សាយ",
+        "សារ",
+        "អប់រំ",
+        " ",
+        "និង",
+        "វិធានការ",
+        "នានា",
+        "ដើម្បី",
+        "ទប់ស្កាត់",
+        "ជំងឺ",
+        "កាច",
+        "សាហាវ",
+        "និង",
+        "ស្ងាត់",
+        "ស្ងៀម",
+        "ទាំងនោះ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "លោកជំទាវបានសង្កត់ធ្ងន់ថា ផលវិបាកជំងឺមិនឆ្លង មិនត្រឹមតែប៉ះពាល់ដល់សេដ្ឋកិច្ចគ្រួសារអ្នកជំងឺប៉ុណ្ណោះទេ ថែមទាំងខាតបង់ថវិកាជាតិជាច្រើនផងដែរ។",
+      "tokens": [
+        "លោកជំទាវ",
+        "បាន",
+        "សង្កត់ធ្ងន់",
+        "ថា",
+        " ",
+        "ផលវិបាក",
+        "ជំងឺ",
+        "មិន",
+        "ឆ្លង",
+        " ",
+        "មិន",
+        "ត្រឹមតែ",
+        "ប៉ះពាល់",
+        "ដល់",
+        "សេដ្ឋកិច្ច",
+        "គ្រួសារ",
+        "អ្នកជំងឺ",
+        "ប៉ុណ្ណោះ",
+        "ទេ",
+        " ",
+        "ថែមទាំង",
+        "ខាតបង់",
+        "ថវិកា",
+        "ជាតិ",
+        "ជាច្រើន",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រាជរដ្ឋាភិបាលនីតិកាលទី៧នៃរដ្ឋសភា ដែលដឹកនាំដោយសម្ដេចធិបតី ហ៊ុន ម៉ាណែត បានទម្លាក់កញ្ចប់ថវិកាប្រមាណ១០០លានដុល្លារ វិនិយោគក្នុងការធ្វើឱ្យសម្រេចបានការគ្របដណ្ដប់សុខភាពជាសកលនៅកម្ពុជា។",
+      "tokens": [
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "នីតិកាល",
+        "ទី៧",
+        "នៃ",
+        "រដ្ឋសភា",
+        " ",
+        "ដែល",
+        "ដឹកនាំ",
+        "ដោយ",
+        "សម្ដេច",
+        "ធិបតី",
+        " ",
+        "ហ៊ុន",
+        " ",
+        "ម៉ាណែត",
+        " ",
+        "បាន",
+        "ទម្លាក់",
+        "កញ្ចប់",
+        "ថវិកា",
+        "ប្រមាណ",
+        "១០០",
+        "លាន",
+        "ដុល្លារ",
+        " ",
+        "វិនិយោគ",
+        "ក្នុង",
+        "ការធ្វើឱ្យ",
+        "សម្រេចបាន",
+        "ការគ្របដណ្ដប់",
+        "សុខភាព",
+        "ជា",
+        "សកល",
+        "នៅ",
+        "កម្ពុជា",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "I-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Location"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រដ្ឋសភា ដែលមានគណៈកម្មការទី៨ ទទួលបន្ទុកវិស័យសុខាភិបាលនោះ ក៏នឹងរួមចំណែក ចូលរួមក្នុងកិច្ចសហការជាមួយរាជរដ្ឋាភិបាលក្នុងការលើកកម្ពស់សុខភាពសាធារណៈជូនប្រជាពលរដ្ឋផងដែរ។",
+      "tokens": [
+        "រដ្ឋសភា",
+        " ",
+        "ដែល",
+        "មាន",
+        "គណៈកម្មការ",
+        "ទី៨",
+        " ",
+        "ទទួលបន្ទុក",
+        "វិស័យ",
+        "សុខាភិបាល",
+        "នោះ",
+        " ",
+        "ក៏",
+        "នឹង",
+        "រួមចំណែក",
+        " ",
+        "ចូលរួម",
+        "ក្នុង",
+        "កិច្ចសហការ",
+        "ជាមួយ",
+        "រាជ",
+        "រដ្ឋាភិបាល",
+        "ក្នុង",
+        "ការលើកកម្ពស់",
+        "សុខភាព",
+        "សាធារណៈ",
+        "ជូន",
+        "ប្រជាពលរដ្ឋ",
+        "ផងដែរ",
+        "។"
+      ],
+      "bio_tags": [
+        [
+          "B-Organization"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "មុនបញ្ចប់កិច្ចប្រជុំភាគីពាក់ព័ន្ធបានកំណត់យក យន្តការរួម ក្នុងការបន្តធ្វើការជិតស្និទ្ធជាមួយគ្នាក្នុងសំឡេងតែមួយដើម្បីប្រជាពលរដ្ឋនិងសង្គមជាតិទាំងមូល ដោយគ្រោងរៀបចំសិក្ខាសាលា និងយុទ្ធនាការថ្នាក់ជាតិរៀងរាល់ឆ្នាំដើម្បីប្រយុទ្ធប្រឆាំងនឹងជំងឺលើសឈាម ជំងឺទឹកនោមផ្អែម និងជំងឺមហារីកជាដើម នៅក្នុងក្របខណ្ឌទូទាំងប្រទេសនាពេលខាងមុខ៕",
+      "tokens": [
+        "មុន",
+        "បញ្ចប់",
+        "កិច្ចប្រជុំ",
+        "ភាគី",
+        "ពាក់ព័ន្ធ",
+        "បាន",
+        "កំណត់",
+        "យក",
+        " ",
+        "យន្តការរួម",
+        " ",
+        "ក្នុង",
+        "ការបន្ត",
+        "ធ្វើ",
+        "ការជិតស្និទ្ធ",
+        "ជាមួយគ្នា",
+        "ក្នុង",
+        "សំឡេង",
+        "តែ",
+        "មួយ",
+        "ដើម្បី",
+        "ប្រជាពលរដ្ឋ",
+        "និង",
+        "សង្គមជាតិ",
+        "ទាំងមូល",
+        " ",
+        "ដោយ",
+        "គ្រោង",
+        "រៀបចំ",
+        "សិក្ខាសាលា",
+        " ",
+        "និង",
+        "យុទ្ធនាការ",
+        "ថ្នាក់",
+        "ជាតិ",
+        "រៀងរាល់",
+        "ឆ្នាំ",
+        "ដើម្បី",
+        "ប្រយុទ្ធ",
+        "ប្រឆាំង",
+        "នឹង",
+        "ជំងឺ",
+        "លើស",
+        "ឈាម",
+        " ",
+        "ជំងឺ",
+        "ទឹកនោម",
+        "ផ្អែម",
+        " ",
+        "និង",
+        "ជំងឺ",
+        "មហារីក",
+        "ជាដើម",
+        " ",
+        "នៅក្នុង",
+        "ក្របខណ្ឌ",
+        "ទូទាំង",
+        "ប្រទេស",
+        "នា",
+        "ពេល",
+        "ខាងមុខ",
+        "៕"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "B-Disease"
+        ],
+        [
+          "I-Disease"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "រក្សាសិទ្ធដោយ៖",
+      "tokens": [
+        "រក្សា",
+        "សិទ្ធ",
+        "ដោយ៖"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    },
+    {
+      "sentence": "សុទ្ធលី",
+      "tokens": [
+        "សុទ្ធ",
+        "លី"
+      ],
+      "bio_tags": [
+        [
+          "O"
+        ],
+        [
+          "O"
+        ]
+      ]
+    }
+  ]
+}
